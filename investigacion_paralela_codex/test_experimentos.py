@@ -2,7 +2,7 @@
 import unittest
 from fractions import Fraction
 from itertools import product
-from experimento_decisiones import solve
+from experimento_decisiones import solve, product_weight
 from experimento_intervenciones import outcome
 
 
@@ -22,6 +22,16 @@ class Experimentos(unittest.TestCase):
     def test_intervention(self):
         self.assertTrue(all(outcome(0, x, 0) == outcome(1, x, 0) for x in (0, 1)))
         self.assertTrue(all(outcome(0, x, 1) != outcome(1, x, 1) for x in (0, 1)))
+
+    def test_asymmetric_or_counterexample(self):
+        worlds = list(product((0, 1), repeat=4))
+        prior = (Fraction(1, 8), Fraction(1, 8), Fraction(1, 2), Fraction(7, 8))
+        weights = tuple(product_weight(w, prior) for w in worlds)
+        edges = ((0, 1), (0, 3), (0, 2, 3))
+        labels = tuple(tuple(int(any(w[i] for i in edge)) for edge in edges) for w in worlds)
+        exact, pair_rule = solve(worlds, labels, weights=weights)
+        self.assertEqual(exact[0], Fraction(183, 64))
+        self.assertEqual(pair_rule[0], Fraction(31, 8))
 
 
 if __name__ == '__main__':

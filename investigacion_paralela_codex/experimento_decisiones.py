@@ -9,10 +9,15 @@ from itertools import product, combinations
 import json
 
 
-def solve(worlds, labels, costs=None):
+def solve(worlds, labels, costs=None, weights=None):
     n = len(worlds[0])
     costs = costs or (1,) * n
+    weights = tuple(Fraction(v) for v in (weights or (1,) * len(worlds)))
     root = tuple(range(len(worlds)))
+
+    @lru_cache(None)
+    def mass(state):
+        return sum((weights[j] for j in state), Fraction(0))
 
     def split(state, bit):
         return tuple(j for j in state if worlds[j][bit] == 0), tuple(j for j in state if worlds[j][bit] == 1)
@@ -26,7 +31,7 @@ def solve(worlds, labels, costs=None):
             left, right = split(state, bit)
             if not left or not right:
                 continue
-            cost = costs[bit] + Fraction(len(left), len(state)) * optimum(left)[0] + Fraction(len(right), len(state)) * optimum(right)[0]
+            cost = costs[bit] + mass(left) / mass(state) * optimum(left)[0] + mass(right) / mass(state) * optimum(right)[0]
             choices.append((cost, bit))
         return min(choices)
 
@@ -39,11 +44,11 @@ def solve(worlds, labels, costs=None):
             left, right = split(state, bit)
             if not left or not right:
                 continue
-            separated = sum(labels[j] != labels[k] and worlds[j][bit] != worlds[k][bit]
-                            for offset, j in enumerate(state) for k in state[offset + 1:])
+            separated = sum((weights[j] * weights[k] for offset, j in enumerate(state)
+                            for k in state[offset + 1:] if labels[j] != labels[k] and worlds[j][bit] != worlds[k][bit]), Fraction(0))
             choices.append((-Fraction(separated, costs[bit]), bit, left, right))
         _, bit, left, right = min(choices)
-        cost = costs[bit] + Fraction(len(left), len(state)) * greedy(left)[0] + Fraction(len(right), len(state)) * greedy(right)[0]
+        cost = costs[bit] + mass(left) / mass(state) * greedy(left)[0] + mass(right) / mass(state) * greedy(right)[0]
         return cost, bit
 
     return optimum(root), greedy(root)
@@ -125,6 +130,36 @@ def main():
     print(json.dumps(dict(family='OR shared, 4 bits, heterogeneous costs', checked=checked,
                           losses=len(losses), worst=(dict(costs=worst[0], edges=worst[1],
                               exact=str(worst[2][0]), greedy=str(worst[3][0])) if worst else None))))
+    # Product priors. Four predetermined asymmetric priors, all with unit observation costs.
+    prior_vectors = ((Fraction(1, 4),) * 4,
+                     (Fraction(1, 4), Fraction(1, 2), Fraction(3, 4), Fraction(1, 2)),
+                     (Fraction(1, 8), Fraction(3, 8), Fraction(5, 8), Fraction(7, 8)),
+                     (Fraction(1, 8), Fraction(1, 8), Fraction(1, 2), Fraction(7, 8)))
+    losses = []
+    checked = 0
+    for probabilities in prior_vectors:
+        weights = tuple(product_weight(w, probabilities) for w in worlds)
+        for k in (2, 3):
+            for selected in combinations(subsets, k):
+                if len(set().union(*map(set, selected))) < n:
+                    continue
+                labels = tuple(tuple(int(any(w[i] for i in edge)) for edge in selected) for w in worlds)
+                exact, proposed = solve(worlds, labels, weights=weights)
+                checked += 1
+                if proposed[0] > exact[0]:
+                    losses.append((probabilities, selected, exact, proposed))
+    worst = max(losses, key=lambda x: x[3][0] / x[2][0]) if losses else None
+    print(json.dumps(dict(family='OR shared, 4 bits, asymmetric product priors, unit costs',
+                          checked=checked, losses=len(losses),
+                          worst=(dict(prior=[str(x) for x in worst[0]], edges=worst[1],
+                                      exact=str(worst[2][0]), greedy=str(worst[3][0])) if worst else None))))
+
+
+def product_weight(world, probabilities):
+    out = Fraction(1)
+    for bit, probability in zip(world, probabilities):
+        out *= probability if bit else 1 - probability
+    return out
 
 
 if __name__ == '__main__':

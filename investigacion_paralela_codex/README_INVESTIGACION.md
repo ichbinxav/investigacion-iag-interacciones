@@ -12,8 +12,9 @@ Fecha: 23-12-2026. Rama independiente `codex/experimentos-mates-20261223`, nacid
 | Dos o tres decisiones OR compartidas, 4 bits, coste 1, subconjuntos de tamaño 1–3 que cubren las 4 variables | 255 | 0 | Empate dentro de esta familia enumerada |
 | De dos a cuatro OR de pares, 5 bits, coste 1, cubren las 5 variables | 165 | 0 | Empate dentro de esta familia enumerada |
 | Dos o tres OR compartidas, 4 bits, cuatro vectores de costes explícitos | 1.020 | 747 | OR(3), OR(0,1,3), OR(0,2,3), costes (1,1,1,2): 5 frente a 3 |
+| Dos o tres OR compartidas, 4 bits, cuatro distribuciones producto asimétricas fijadas, coste 1 | 1.020 | 282 | Probabilidades (1/8,1/8,1/2,7/8), OR(0,1), OR(0,3), OR(0,2,3): 31/8 frente a 183/64 |
 
-**No inferir optimalidad para OR con costes iguales:** el banco es pequeño. La política de separación queda refutada como regla universal y como regla fiable con costes desiguales. Los 1.020 casos son combinaciones de 255 estructuras y cuatro vectores de coste; no representan una distribución de aplicaciones reales.
+**No inferir optimalidad para OR con mundos equiprobables y costes iguales:** el banco es pequeño. La política de separación queda refutada como regla universal, y falla tanto con costes desiguales como con probabilidades desiguales. Cada grupo de 1.020 casos combina 255 estructuras con cuatro vectores fijados; no representa una distribución de aplicaciones reales. Los resultados con probabilidad desigual usan peso del par igual al producto de probabilidades de ambos mundos.
 
 `experimento_intervenciones.py` contrasta dos mecanismos: H0: y=x; H1: y=x XOR a. Si el entorno pasivo fija a=0, todos los historiales pasivos tienen la misma distribución en ambos mecanismos y el error mínimo con prior uniforme es 1/2. Al intervenir con a=1, una respuesta sin ruido los identifica y el error baja a cero. Es una instancia de identificabilidad conocida, no una física descubierta ni una idea inédita.
 
@@ -21,9 +22,9 @@ Fecha: 23-12-2026. Rama independiente `codex/experimentos-mates-20261223`, nacid
 
 Sea S el conjunto de mundos compatibles y L(w) la etiqueta de decisión. Si L es constante en S, V(S)=0. En otro caso, con mundos equiprobables y lectura determinista de bit a:
 
-V(S) = min_a {c_a + |S_0|/|S| V(S_0) + |S_1|/|S| V(S_1)},
+V(S) = min_a {c_a + P(S_0|S) V(S_0) + P(S_1|S) V(S_1)},
 
-omitiendo bits que no separen S. La prueba es inducción en el número de mundos: toda política tiene alguna primera lectura; una vez observado su resultado, cada subproblema debe resolverse y la inducción da su coste mínimo. El código calcula V como `Fraction`.
+omitiendo bits que no separen S. Con mundos equiprobables, P(S_i|S)=|S_i|/|S|. La prueba es inducción en el número de mundos: toda política tiene alguna primera lectura; una vez observado su resultado, cada subproblema debe resolverse y la inducción da su coste mínimo. El código calcula V como `Fraction`.
 
 La intuición que falla: contar pares separados no mide si la observación es necesaria para la *decisión*. Para XOR(b1,b2), b0 no cambia la respuesta, pero separa pares de mundos con etiquetas diferentes porque esos pares también difieren en otros bits. El contador de pares premia un bit completamente irrelevante.
 
@@ -39,7 +40,7 @@ python3 experimento_intervenciones.py
 python3 -m unittest -v test_experimentos.py
 ```
 
-Python estándar, sin descargas ni dependencias. Se probaron tres comprobaciones pequeñas independientes; todas pasan.
+Python estándar, sin descargas ni dependencias. Se probaron cuatro comprobaciones pequeñas independientes; todas pasan.
 
 ## Siguientes experimentos de esta rama
 
