@@ -1,0 +1,34 @@
+{
+  "bytes_fp32": 103022592,
+  "bytes_sin_perdida": 84648754,
+  "bytes_bloques_WL7": 12788838,
+  "hash_matriz": "33af236a0cdc8a027684b0e5153ee3f7a0e877cd986b7e6bd817ca19428a865a",
+  "devStates": {
+    "estados": 1024,
+    "filas": 50304,
+    "columnas": 512,
+    "sin_refinar": 0,
+    "minimo_intervalos": 105277,
+    "casos_optimos": 1024,
+    "refinamientos": 105277,
+    "maximo": 1618,
+    "errores_proxy": 101,
+    "errores_finales": 0,
+    "evaluaciones_proxy": 51511296,
+    "bytes_proxy": 26560512
+  },
+  "70teacher": {
+    "estados": 512,
+    "filas": 50304,
+    "columnas": 512,
+    "sin_refinar": 0,
+    "minimo_intervalos": 43385,
+    "casos_optimos": 512,
+    "refinamientos": 43385,
+    "maximo": 1705,
+    "errores_proxy": 50,
+    "errores_finales": 0,
+    "evaluaciones_proxy": 25755648,
+    "bytes_proxy": 26560512
+  }
+}

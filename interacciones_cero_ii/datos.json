@@ -1,0 +1,49 @@
+{
+  "imagenes": {
+    "reserva": {
+      "n": 597,
+      "lecturas": 20156,
+      "posibles": 38208,
+      "maximo": 52,
+      "errores_extra": 0,
+      "errores_clasificador": 75
+    },
+    "ruido": {
+      "n": 1000,
+      "lecturas": 43682,
+      "posibles": 64000,
+      "maximo": 52,
+      "errores_extra": 0,
+      "errores_clasificador": null
+    }
+  },
+  "sensores": {
+    "8000": {
+      "ambiguos": 1927,
+      "positivos": 367,
+      "secuencial": 9666,
+      "vecinos": 8862,
+      "solo_pasado_y_bloque": 8986,
+      "retrospectivo": 4971,
+      "errores": 0
+    },
+    "9000": {
+      "ambiguos": 936,
+      "positivos": 75,
+      "secuencial": 4269,
+      "vecinos": 3881,
+      "solo_pasado_y_bloque": 3957,
+      "retrospectivo": 2152,
+      "errores": 0
+    },
+    "7000": {
+      "ambiguos": 3909,
+      "positivos": 1623,
+      "secuencial": 21823,
+      "vecinos": 19417,
+      "solo_pasado_y_bloque": 19656,
+      "retrospectivo": 10952,
+      "errores": 0
+    }
+  }
+}
