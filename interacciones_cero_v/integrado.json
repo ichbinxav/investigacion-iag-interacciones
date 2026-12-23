@@ -1,0 +1,177 @@
+{
+  "overhead_s": 1.352528795003309,
+  "arrays": {
+    "entrada": 19721548,
+    "capas": 19235304,
+    "salida": 21363596
+  },
+  "bytes": 60320448,
+  "base": 281706496,
+  "kv": 6291456,
+  "matrices": [
+    [
+      "gpt_neox.layers.0.attention.query_key_value.weight",
+      3145728,
+      794624,
+      0
+    ],
+    [
+      "gpt_neox.layers.0.mlp.dense_h_to_4h.weight",
+      4194304,
+      1058880,
+      8
+    ],
+    [
+      "gpt_neox.layers.0.attention.dense.weight",
+      1048576,
+      266240,
+      0
+    ],
+    [
+      "gpt_neox.layers.0.mlp.dense_4h_to_h.weight",
+      4194304,
+      1058872,
+      7
+    ],
+    [
+      "gpt_neox.layers.1.attention.query_key_value.weight",
+      3145728,
+      794624,
+      0
+    ],
+    [
+      "gpt_neox.layers.1.mlp.dense_h_to_4h.weight",
+      4194304,
+      1058816,
+      0
+    ],
+    [
+      "gpt_neox.layers.1.attention.dense.weight",
+      1048576,
+      266240,
+      0
+    ],
+    [
+      "gpt_neox.layers.1.mlp.dense_4h_to_h.weight",
+      4194304,
+      1059088,
+      34
+    ],
+    [
+      "gpt_neox.layers.2.attention.query_key_value.weight",
+      3145728,
+      794632,
+      1
+    ],
+    [
+      "gpt_neox.layers.2.mlp.dense_h_to_4h.weight",
+      4194304,
+      1058824,
+      1
+    ],
+    [
+      "gpt_neox.layers.2.attention.dense.weight",
+      1048576,
+      266240,
+      0
+    ],
+    [
+      "gpt_neox.layers.2.mlp.dense_4h_to_h.weight",
+      4194304,
+      1058864,
+      6
+    ],
+    [
+      "gpt_neox.layers.3.attention.query_key_value.weight",
+      3145728,
+      794624,
+      0
+    ],
+    [
+      "gpt_neox.layers.3.mlp.dense_h_to_4h.weight",
+      4194304,
+      1058824,
+      1
+    ],
+    [
+      "gpt_neox.layers.3.attention.dense.weight",
+      1048576,
+      266240,
+      0
+    ],
+    [
+      "gpt_neox.layers.3.mlp.dense_4h_to_h.weight",
+      4194304,
+      1058816,
+      0
+    ],
+    [
+      "gpt_neox.layers.4.attention.query_key_value.weight",
+      3145728,
+      794624,
+      0
+    ],
+    [
+      "gpt_neox.layers.4.mlp.dense_h_to_4h.weight",
+      4194304,
+      1058816,
+      0
+    ],
+    [
+      "gpt_neox.layers.4.attention.dense.weight",
+      1048576,
+      266240,
+      0
+    ],
+    [
+      "gpt_neox.layers.4.mlp.dense_4h_to_h.weight",
+      4194304,
+      1058832,
+      2
+    ],
+    [
+      "gpt_neox.layers.5.attention.query_key_value.weight",
+      3145728,
+      794624,
+      0
+    ],
+    [
+      "gpt_neox.layers.5.mlp.dense_h_to_4h.weight",
+      4194304,
+      1058816,
+      0
+    ],
+    [
+      "gpt_neox.layers.5.attention.dense.weight",
+      1048576,
+      266240,
+      0
+    ],
+    [
+      "gpt_neox.layers.5.mlp.dense_4h_to_h.weight",
+      4194304,
+      1058824,
+      1
+    ]
+  ],
+  "fresh": {
+    "segundos": 8.60099951599841,
+    "huella": "b9494c2273e658fdfbd3e532d2b5f0daa85a1a74b0b216a67c5f35ac0ed59be1",
+    "igual": true,
+    "tokens": 1024,
+    "refinamientos": [
+      17877,
+      260
+    ]
+  },
+  "audit": {
+    "segundos": 7.976206280000042,
+    "huella": "e5caf126c18c532b0ffb98f1df0f059c9062cf620900b92a57f2075d4d8b8e3c",
+    "igual": true,
+    "tokens": 992,
+    "refinamientos": [
+      18268,
+      235
+    ]
+  }
+}

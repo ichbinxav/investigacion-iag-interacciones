@@ -1,0 +1,17 @@
+{
+  "exhaustivos": 12008,
+  "aleatorios": 1000,
+  "electricidad": {
+    "ambiguos": 3909,
+    "minimo": 11093,
+    "segundos": {
+      "IV": 3.7466056589983054,
+      "V": 0.03190826100035338
+    }
+  },
+  "un_bloque_sintetico": {
+    "n": 2049280,
+    "ocultos": 213075,
+    "segundos": 3.2894356699980563
+  }
+}

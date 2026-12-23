@@ -1,0 +1,48 @@
+{
+  "fresh": {
+    "directa": {
+      "carga": 0.9574927630019374,
+      "generar": 12.179198874997383,
+      "total": 13.13669163799932,
+      "huella": "b9494c2273e658fdfbd3e532d2b5f0daa85a1a74b0b216a67c5f35ac0ed59be1",
+      "estados": "bf2ea117235ab0eec684ae72b7daec98e33ce760096615ec8aabf3d6f6e1ff1c"
+    },
+    "IV": {
+      "carga": 0.9976069100011955,
+      "generar": 8.942128440001397,
+      "total": 9.939735350002593,
+      "huella": "b9494c2273e658fdfbd3e532d2b5f0daa85a1a74b0b216a67c5f35ac0ed59be1",
+      "estados": "bf2ea117235ab0eec684ae72b7daec98e33ce760096615ec8aabf3d6f6e1ff1c"
+    },
+    "V": {
+      "carga": 1.0734567230028915,
+      "generar": 8.181925489996502,
+      "total": 9.255382212999393,
+      "huella": "b9494c2273e658fdfbd3e532d2b5f0daa85a1a74b0b216a67c5f35ac0ed59be1",
+      "estados": "bf2ea117235ab0eec684ae72b7daec98e33ce760096615ec8aabf3d6f6e1ff1c"
+    }
+  },
+  "audit": {
+    "V": {
+      "carga": 0.9943510459997924,
+      "generar": 7.709226331993705,
+      "total": 8.703577377993497,
+      "huella": "e5caf126c18c532b0ffb98f1df0f059c9062cf620900b92a57f2075d4d8b8e3c",
+      "estados": "317b9ae5b16b68ec12498a2c2322b0adda3690fa40377f5611f6e64c0913436e"
+    },
+    "IV": {
+      "carga": 0.9833986049998202,
+      "generar": 8.506586705996597,
+      "total": 9.489985310996417,
+      "huella": "e5caf126c18c532b0ffb98f1df0f059c9062cf620900b92a57f2075d4d8b8e3c",
+      "estados": "317b9ae5b16b68ec12498a2c2322b0adda3690fa40377f5611f6e64c0913436e"
+    },
+    "directa": {
+      "carga": 0.7047574179960066,
+      "generar": 11.701548757002456,
+      "total": 12.406306174998463,
+      "huella": "e5caf126c18c532b0ffb98f1df0f059c9062cf620900b92a57f2075d4d8b8e3c",
+      "estados": "317b9ae5b16b68ec12498a2c2322b0adda3690fa40377f5611f6e64c0913436e"
+    }
+  }
+}
