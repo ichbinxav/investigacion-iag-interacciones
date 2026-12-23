@@ -1,0 +1,1 @@
+{"acierto": 1.0, "liston": 0.5166666666666667, "seg": 4.9, "estado": "fiable", "ley": "s0' = (min(u1,u3)%2+u4)%2", "lenguaje": "enteros", "avisos": [], "errores": [], "tipo": "funcion", "k": 10, "arreglo": "", "extra": "eco", "n": 300, "reloj": 78.3}

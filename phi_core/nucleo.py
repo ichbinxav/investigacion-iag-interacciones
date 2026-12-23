@@ -84,8 +84,8 @@ class PhiCore:
                 try: x = np.array(reproduce(m, V)) - lb; m.predice(m.inicia(V[0][0][1]), V[0][1][0])
                 except Exception as e: s.registro.append((s.n, l.nombre, repr(e)[:150])); continue
                 pre = math.log(s.exito[l.nombre] / sum(s.exito.values())) if s.op['memoria'] else 0.
-                R.append((x.sum() + pre - min(3., .1 * m.bits * math.log(2)), m, x.mean() - 3 * x.std() / math.sqrt(len(x)) if x.sum() > 3 + math.log(len(M) * len(s.act)) else -1., l, x))
-        R.sort(key=lambda r: -r[0]); R = R[:8]; w = np.exp(np.clip([r[0] - R[0][0] for r in R], -50, 0)); w /= w.sum(); s.C = [(float(q), r[1], r[2], r[3]) for q, r in zip(w, R)]
+                R.append((x.sum() + pre - min(3., .1 * m.bits * math.log(2)), m, s._fia(x, len(M) * len(s.act), m, V, base), l, x))
+        R.sort(key=lambda r: (r[2] <= 0, -r[0])); R = R[:8]; w = np.exp(np.clip([r[0] - R[0][0] for r in R], -50, 0)); w /= w.sum(); s.C = [(float(q), r[1], r[2], r[3]) for q, r in zip(w, R)]
         g = s.C[0]; s.ley = g[1] if g[3] is not None else None; s.estado = 'fiable' if g[3] is not None and g[2] > 0 else 'no lo se'; s.cus = 0.
         s.nv = sum(len(e) - 1 for e in V); s.media = float(np.mean(reproduce(g[1], V))); s.desv = float(np.std(reproduce(g[1], V))) + .3
         if s.E:
@@ -94,6 +94,17 @@ class PhiCore:
                 z = c[1].inicia(s.E[-1][0][1])
                 for u, o in s.E[-1][1:]: z = c[1].avanza(z, u, o)
                 s.zs.append(z)
+    def _err(s, m, V):
+        R = []
+        for e in V:
+            z = m.inicia(e[0][1])
+            for u, o in e[1:]: R.append(sum(float(a != b) if t == 'entero' else min(3., abs(a - b) / q) for a, b, t, q in zip(m.predice(z, u), o, s.forma['salida'], s.esc))); z = m.avanza(z, u, o)
+        return np.array(R)
+    def _fia(s, x, k, m, V, base):
+        "se fia si gana a la ignorante en probabilidad Y en prediccion: asi un lenguaje que declare mal sus probabilidades no engana a la maquina"
+        if x.sum() <= 3 + math.log(k): return -1.
+        d = s._err(base, V) - s._err(m, V); b = lambda v, c: v.mean() - c * v.std() / math.sqrt(max(1, len(v) - 1))
+        return min(b(x, 3), b(d, 2))
     # ---------- vigilar y reparar
     def _vigila(s, u, o):
         "suma de sorpresas: si la ley en la que confiaba empieza a fallar mas de lo que falla el ruido, el mundo ha cambiado"

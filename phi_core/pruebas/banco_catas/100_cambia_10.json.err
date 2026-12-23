@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/phi_core/pruebas/junta_prueba.py", line 46, in <module>
+    r = nucleo.examina(U(t, k), nucleo.PhiCore(L, semilla=k), n=int(os.environ.get('N', 300))); r.update(tipo=t, k=k, arreglo=os.environ.get('ARREGLO', ''), extra=os.environ.get('EXTRA', ''), n=int(os.environ.get('N', 300)), reloj=round(time.time() - q, 1)); print(json.dumps(r, default=str))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/phi_core/pruebas/../nucleo.py", line 145, in examina
+    f = _grifo(mundo, n); t = time.process_time(); maquina.nuevo(mundo.forma); maquina.explora(f, n); maquina.acaba(); seg = time.process_time() - t; m = maquina.predictor(); r = np.random.default_rng([5, semilla]); ok = tot = lis = 0; ig = Ignorante([e for e in (getattr(maquina, 'E', None) or getattr(maquina, 'eps', [])) if e], mundo.forma); m = m or ig
+                                                                               ^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/phi_core/pruebas/../nucleo.py", line 68, in explora
+    if s.n >= s.prox and n > 0: s.piensa(); s.prox = int(s.n * 1.5) + 4
+                                ^^^^^^^^^^
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/phi_core/pruebas/../nucleo.py", line 89, in piensa
+    g = s.C[0]; s.ley = g[1] if g[3] is not None else None; s.estado = 'fiable' if g[3] is not None and g[2] > 0 else 'no lo se'; s.cus = 0.
+        ~~~^^^
+IndexError: list index out of range

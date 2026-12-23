@@ -67,7 +67,7 @@ def ensaya(mundo, maquina, meta, H=25, seg=.1, modo='critico', tope=40, aprende=
         if nota >= 0:                                   # la primera ley no sabe llegar: que mande la siguiente
             giros += 1
             if giros >= len(K): break
-            K = K[1:] + K[:1]; cambio = True; continue
+            K = K[1:] + K[:1]; continue
         giros = 0; ult = len(plan) if modo == 'entero' else _ultimo(L, Z, plan, llega); marca = (id(K[0]['c']), len(K[0]['fix']), tuple(plan[:ult]))
         if not ult or marca in hecho: break
         if not enini:
@@ -88,7 +88,8 @@ def ensaya(mundo, maquina, meta, H=25, seg=.1, modo='critico', tope=40, aprende=
             except Exception: pass
         K = tras
     info['ensayo'] = n
-    if cambio and K:                                    # dejar en la maquina lo que el ensayo ha ensenado
+    if cambio and K:                                    # dejar en la maquina lo que el ensayo ha ensenado; si no enseno nada, la maquina queda intacta
+        K.sort(key=lambda k: next(i for i, c in enumerate(C0) if c is k['c']))       # en el orden en que la maquina las tenia
         b = max(k['a'] for k in K); w = [max(1e-12, k['c'][0]) * math.exp(max(-7., k['a'] - b)) for k in K]; t = sum(c[0] for c in C0) / sum(w)
         maquina.C = [(float(x * t), mod(k), k['c'][2], k['c'][3]) for x, k in zip(w, K)] + [c for c in maquina.C if not any(c is q for q in C0)]
         if K[0]['c'][1] is not cima0 and getattr(maquina, 'estado', None) == 'fiable': maquina.estado = 'no lo se'       # la ley en la que confiaba cayo en el ensayo

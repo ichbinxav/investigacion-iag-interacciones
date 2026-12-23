@@ -103,10 +103,10 @@ def pruebas(cual):
         ad = Vacias(); det = []; p = N.aprende(ad, range(3000), .02, detalle=det); R = N.raices(ad, range(50000, 52000), 3); g, f, _ = N.mide(ad, p, R); C = N.Caminos(ad, range(50000, 52000), 3); b = N.mide_caminos(p, C)
         print(f'raíces sin acciones (una de cada cuatro): elegida [{p.texto()}], coste {g.mean():.3f}, fallos {f.mean():.4f}; coste 0 en las vacías: {bool((g[::4] == 0).all())}; matrices = paso a paso: {bool(np.allclose(g, b[0]))}')
     if cual == 'riesgo':                           # ¿cuántas veces sale una política que incumple? Moneda, riesgo real medido con 20.000 casos nuevos
-        ad = Moneda(); a, b = int(sys.argv[3]), int(sys.argv[4]); VR = N.Caminos(ad, range(10 ** 6, 10 ** 6 + 20000), 1); malas = 0; L = []; E = []
+        ad = Moneda(); a, b = int(sys.argv[3]), int(sys.argv[4]); nv = int(sys.argv[5]) if len(sys.argv) > 5 else 20000; VR = N.Caminos(ad, range(10 ** 6, 10 ** 6 + nv), 1); malas = 0; L = []; E = []
         for s in range(a, b):
             det = []; p = N.aprende(ad, range(s * 1000, s * 1000 + 700), .05, semilla=s, detalle=det); g, f, _ = N.mide_caminos(p, VR); L.append(f.mean()); malas += f.mean() > .05; E.append([d for d in det if d['_pol'] is p][0]['escalon'])
-        guarda(que='prueba de riesgo con la moneda', semillas=[a, b], aprendizajes=len(L), incumplen_el_5_por_ciento=int(malas), riesgo_medio=np.mean(L), riesgo_maximo=max(L), escalones={e: E.count(e) for e in set(E)})
+        guarda(que='prueba de riesgo con la moneda', semillas=[a, b], casos_para_medir=nv, aprendizajes=len(L), incumplen_el_5_por_ciento=int(malas), riesgo_medio=np.mean(L), riesgo_maximo=max(L), escalones={e: E.count(e) for e in set(E)})
 
 
 def resumen(cod=None, lo=20, hi=25):
@@ -127,7 +127,7 @@ def resumen(cod=None, lo=20, hi=25):
     for x in R:
         if x['que'] == 'techo' and x.get('codigo') == cod: print(f"techo {x['app']:10s} clase {x['clase']:8s} casos {x['casos']} suelo estimado {x['suelo_estimado']:.2f} certificado {x['suelo_certificado']:.2f} ({x['vale_para']})")
     P = [x for x in R if x['que'].startswith('prueba de riesgo') and x.get('codigo') == cod]
-    if P: print('moneda, riesgo real medido con 20.000 casos nuevos:', sum(x['aprendizajes'] for x in P), 'aprendizajes,', sum(x['incumplen_el_5_por_ciento'] for x in P), 'por encima del 5 % prometido; máximo', max(x['riesgo_maximo'] for x in P))
+    if P: print('moneda, riesgo real medido con casos nuevos (20.000 u 8.000):', sum(x['aprendizajes'] for x in P), 'aprendizajes,', sum(x['incumplen_el_5_por_ciento'] for x in P), 'por encima del 5 % prometido; máximo', max(x['riesgo_maximo'] for x in P))
 
 
 if __name__ == '__main__':

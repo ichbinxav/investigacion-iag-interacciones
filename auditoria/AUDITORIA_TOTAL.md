@@ -1,6 +1,6 @@
 # Auditoría total
 
-23 de diciembre de 2026, 12:55. Reúne los 39 informes de parte, las 7 comprobaciones, `CONTRADICCIONES.md` y `HUECOS.md`. No se ha cambiado ningún archivo original.
+23 de diciembre de 2026, 12:50. Reúne los 39 informes de parte, las 7 comprobaciones, `CONTRADICCIONES.md` y `HUECOS.md`. No se ha cambiado ningún archivo original.
 
 **Cómo leerlo.** «Confirmado» significa que una segunda parte intentó tumbarlo y no pudo, o que lo he repetido yo hoy (marcado **[hoy]**). Lo que solo miró una parte va marcado «una sola mirada». Las rutas sin más son de `auditoria/`.
 
@@ -53,11 +53,11 @@
 **PHI CORE y automejora**
 - `phi_core/nucleo.py` no comprueba que un lenguaje dé probabilidades honradas. Con uno tramposo: gana 20 de 20, se declara fiable y acierta 0,20 **[hoy, versión `7ccc1ea8…`]**. En los lenguajes de verdad no se ha visto ese fallo; solo se miraron 3 mundos.
 - `phi_core/HUELLAS_1245.sha256` ya no cuadra con `nucleo.py`: se editó después **[hoy]**. El cambio está solo en `examina`.
-- La Inventora sale más cara (0,02 s por observación, 6 vidas, de una de ellas 99 mundos de 100) **[hoy]**:
+- La Inventora sale más cara (0,02 s por observación, las 6 vidas completas) **[hoy]**:
 
 | Ahorro de la Inventora | Observaciones | Coste total |
 |---|---|---|
-| Frente a la Memoria | +13,6 % [9,0; 18,0] | **−7,6 %** [−13,3; −2,2] |
+| Frente a la Memoria | +13,6 % [9,1; 18,0] | **−7,6 %** [−13,3; −2,2] |
 | Frente al Compresor | +6,5 % [2,1; 10,7] | **−17,6 %** [−25,1; −10,6] |
 
   Es práctica, con el Mac cargado. Si se repitiera en la prueba, fallaría «¿Sale a cuenta?».
@@ -93,7 +93,7 @@
 - En `selector_contexto`, el ahorro de parar por umbral es −15,7 % de mediana, con un intervalo que incluye el cero (una sola mirada).
 
 **Trazabilidad**
-- Unos 50 programas apuntan a carpetas temporales borradas: 43 en `compensacion_05B` y 9 en `phi/`, además de los de `rondas_05B`, `exl3_05B` y `combinado_05B`. El códec no se puede volver a ejecutar desde su carpeta.
+- 87 programas llevan escrita una carpeta temporal: 43 en `compensacion_05B`, 25 en `rondas_05B`, 9 en `phi/`, 8 en `exl3_05B` y 2 en `combinado_05B` **[hoy, por búsqueda de la ruta]**. Donde se probó, ya no existe y el programa falla. El códec no se puede volver a ejecutar desde su carpeta.
 - `IAG_TODO_LO_UTIL.md` y la matriz de Interacciones dan por perdidos originales que ya están en Descargas.
 - El experimento de `codec_contra_estandar` no se puede repetir: falta su carpeta `decisivo`.
 
@@ -117,7 +117,7 @@
 | 2 | Tope que solo cuenta lo cobrado, y detector de copias que aprenden al examinarse | No cae donde caía el original; misma nota en 5 mundos | `04/examinador2.py` |
 | 3 | Resumen para 24 vidas | De romperse con 12 a funcionar; ahorro falso del 8 % eliminado | `04/resumen2.py` |
 | 4 | 24 vidas sin biblioteca en vez de 12 | El paso 1 pasa del 55 al 75 % en el caso difícil (simulación) | `02/potencia2.py` |
-| 5 | Falsas alarmas: nunca más de 12 | Aprobar con un 10 % de falsas: de 53 a 0 % (simulación) | `02/potencia2.py` |
+| 5 | Falsas alarmas: nunca más de 12 | Aprobar con un 10 % de falsas: de 53 a 0 % (simulación). Precio: una máquina con un 2 % de falsas aprueba menos, 41 % en vez de 56 % | `02/potencia2.py` |
 | 6 | Mundos «cerca» sin repetir | 8 parejas repetidas de 96 → 0 | `04/mundos_corregido.py` |
 | 7 | Memoria de leyes que aguanta ruido | Tareas mal: de 15, 85 y 99 % a 0, 0 y 0,1 % | `05/memoria_ruido.py` |
 | 8 | Alarma para excepciones raras | 25 → 46 de 500, sin falsas alarmas. Solo sirve sin ruido | `01/alarma_rara.py` |

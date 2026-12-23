@@ -1,0 +1,1 @@
+{"acierto": 1.0, "liston": 0.48333333333333334, "seg": 1.85, "estado": "fiable", "ley": "s0' = (u4-(u1*u3)%2)%2", "lenguaje": "enteros", "avisos": [], "errores": [], "tipo": "funcion", "k": 10, "arreglo": "", "extra": "ocultas", "n": 100, "reloj": 59.0}

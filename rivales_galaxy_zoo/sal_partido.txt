@@ -1,0 +1,3 @@
+galaxias 45608 | calibracion 3000 | votos por panel: min 20 mediana 38 max 70
+trayectorias listas 3 s
+modelo ajustado: 108 puntos con peso > 0,001 | 22 s

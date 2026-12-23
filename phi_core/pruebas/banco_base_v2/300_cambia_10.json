@@ -1,0 +1,1 @@
+{"acierto": 1.0, "liston": 0.20666666666666667, "seg": 4.22, "estado": "fiable", "ley": "s0' = (3*s0+2*u0)%5", "lenguaje": "repara", "avisos": [177], "errores": [], "tipo": "cambia", "k": 10, "arreglo": "", "extra": "", "n": 300, "reloj": 34.8}

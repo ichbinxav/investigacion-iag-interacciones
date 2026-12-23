@@ -1,0 +1,12 @@
+galaxias 45608 | calibracion 3000 | votos por panel: min 20 mediana 38 max 70
+trayectorias listas 7 s
+modelo ajustado: 112 puntos con peso > 0,001 | 61 s
+tablas de parada optima listas 343 s
+fijo       k=32             cal: 31.68 votos, 39 fallos (limite 1.69%) | resto de desarrollo: 31.70 votos, fallos 1.50% | 351 s
+ventaja    m=5              cal: 11.97 votos, 44 fallos (limite 1.88%) | resto de desarrollo: 11.91 votos, fallos 1.31% | 358 s
+beta       umbral=0.94      cal: 13.43 votos, 28 fallos (limite 1.28%) | resto de desarrollo: 13.22 votos, fallos 0.89% | 361 s
+posterior  tau=0.019        cal: 10.84 votos, 45 fallos (limite 1.92%) | resto de desarrollo: 10.78 votos, fallos 1.38% | 362 s
+optima     lam=250          cal: 11.43 votos, 40 fallos (limite 1.73%) | resto de desarrollo: 11.35 votos, fallos 1.13% | 362 s
+dos_senales a=4,b=6 cal: 13.24 votos, 32 fallos | resto: 13.08 votos, fallos 0.86%
+pedir todo el panel: 39.32 votos
+guardado 405 s
