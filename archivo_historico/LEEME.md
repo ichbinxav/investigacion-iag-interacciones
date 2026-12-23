@@ -1,0 +1,5 @@
+# Recuperación histórica del 22 de diciembre
+
+LX contiene 16 archivos extraídos de Interacciones_LX.zip, incluidos el controlador, señales y particiones. El ZIP completo conserva los otros experimentos. Para la numeración original consultar Interacciones_Indice_I_a_LXVII.md. Los directorios LXIV a LXVIII de interacciones_originales en esta rama son prototipos posteriores que reutilizaron números por error. No sustituyen los originales.
+
+En una copia temporal de LX ejecutar python adaptive.py con NumPy y SciPy. Sobrescribe adaptive.csv en dicha copia. Repetición del 23 de diciembre idéntica en las seis primeras columnas de las 450 filas, excluido el tiempo. Cero errores y cero abstenciones, cota de riesgo calculada 0,00067769955 bajo las hipótesis de theory.md. Señales simuladas. El archivo core.py permite filtrar planes con riesgo declarado cero y excluye riesgos desconocidos. No deduce el riesgo por sí mismo. La ruta de señales se llama por separado. El código recibe las 100 lecturas y usa prefijos, sin medir adquisición física.
