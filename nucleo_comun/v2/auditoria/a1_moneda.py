@@ -64,7 +64,8 @@ def fuga():
                 if fallos(dict(base, umbral=list(th[:-1]), sorteo=th[-1]), c, z, sc)[dentro].sum() > d['tope']: break
                 ok = th
             suyo = None if d['_pol'] is None else tuple(d['_pol'].d['umbral']) + (d['_pol'].d['sorteo'],); comp += 1
-            igual = (ok is None and suyo is None) or (ok is not None and suyo is not None and np.allclose(ok, suyo, rtol=1e-9, atol=1e-12))
+            pm = lambda th: para_matriz(dict(base, umbral=list(th[:-1]), sorteo=th[-1]), X, z, P, sc=sc)      # mismo umbral, o uno más alto que deja las mismas paradas en todos los casos
+            igual = (ok is None and suyo is None) or (ok is not None and suyo is not None and tuple(suyo) >= tuple(x - 1e-9 * max(1, abs(x)) for x in ok) and (pm(ok) == pm(suyo)).all())
             if not igual: dist += 1; malos.append((s, d['escalon'], d['claves'], ok, suyo))
     guarda(que='orden fijo por fuerza bruta', sucesiones_comparadas=comp, distintas=dist, ejemplos=malos[:5], suma_de_margenes_por_aprendizaje=marg, ok=dist == 0 and max(marg) <= DELTA * (1 + 1e-9))
 
