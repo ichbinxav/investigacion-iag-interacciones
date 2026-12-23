@@ -1,0 +1,8 @@
+{
+  "vertices": 1048576,
+  "edges": 2095104,
+  "queries": 5853,
+  "minimum": 1305,
+  "seconds": 2.4415996110037668,
+  "staircase": 2047
+}
