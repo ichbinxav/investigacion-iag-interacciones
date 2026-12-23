@@ -5,7 +5,6 @@ nucleo_comun/datos_nuevos/
 *.gguf
 *.safetensors
 *.parquet
-*.pkl
 __pycache__/
 node_modules/
 .DS_Store
@@ -24,3 +23,6 @@ nucleo_comun/datos_nuevos/galaxy_zoo/gz_decals_volunteers_1_and_2.parquet
 nucleo_comun/datos_nuevos/galaxy_zoo/examen.npz
 nucleo_comun/datos_nuevos/musique/examen.jsonl
 nucleo_comun/datos_nuevos/musique/musique_ans_v1.0_dev.jsonl
+nucleo_comun/revision/competidor/rasgos_exa.pkl
+nucleo_comun/revision/competidor/rasgos_des.pkl
+nucleo_comun/revision/competidor/final_D2.pkl
