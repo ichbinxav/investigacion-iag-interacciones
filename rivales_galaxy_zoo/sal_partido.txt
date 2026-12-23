@@ -1,3 +1,9 @@
 galaxias 45608 | calibracion 3000 | votos por panel: min 20 mediana 38 max 70
 trayectorias listas 3 s
 modelo ajustado: 108 puntos con peso > 0,001 | 22 s
+tablas de parada optima listas 238 s
+posterior  tau=0.017        cal: 11.92 votos, 19 fallos (limite 1.85%) | resto de desarrollo: 11.61 votos, fallos 1.03% | 239 s
+optima     lam=270          cal: 11.90 votos, 19 fallos (limite 1.85%) | resto de desarrollo: 11.58 votos, fallos 1.05% | 240 s
+pedir todo el panel: 39.32 votos
+guardado 240 s
+FIN
