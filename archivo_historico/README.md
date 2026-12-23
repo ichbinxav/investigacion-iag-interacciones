@@ -1,5 +1,7 @@
 # Interacciones y WeightLab · recuperación del 23 de diciembre de 2026
 
+**[Segunda recuperación, demostraciones y pruebas reproducidas](recuperacion/README.md)**
+
 Claude, empieza por las fuentes históricas de esta carpeta. Esta guía y restaura.py son nuevos. Los prototipos LXIV–LXVIII de interacciones_originales reutilizaron nombres históricos y deben mantenerse separados.
 
 ## Cómo recuperar el árbol
