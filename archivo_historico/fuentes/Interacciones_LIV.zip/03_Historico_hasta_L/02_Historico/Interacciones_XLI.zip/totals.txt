@@ -1,0 +1,10 @@
+clean {'n': 226801, 'positives': 11566, 'lower': 94926, 'XL': 113656, 'repeat': 190899, 'XLI': 119440, 'no_anchor': 117925, 'whole': 115157, 'oracle_policy': 113487} savings -5.09 37.43
+burst {'n': 226801, 'positives': 11566, 'lower': 94926, 'XL': 132064, 'repeat': 70733, 'XLI': 71299, 'no_anchor': 95827, 'whole': 70733, 'oracle_policy': 70171} savings 46.01 -0.8
+early {'n': 226801, 'positives': 11566, 'lower': 94926, 'XL': 131208, 'repeat': 84133, 'XLI': 95817, 'no_anchor': 96650, 'whole': 124016, 'oracle_policy': 83141} savings 26.97 -13.89
+window {'n': 226801, 'positives': 11566, 'lower': 94926, 'XL': 124233, 'repeat': 134283, 'XLI': 118410, 'no_anchor': 118007, 'whole': 124246, 'oracle_policy': 109941} savings 4.69 11.82
+rain 24.95
+temp 20.51
+wind 32.84
+stocks 16.67
+routes 32.59
+flights 26.32

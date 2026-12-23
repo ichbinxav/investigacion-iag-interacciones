@@ -1,0 +1,21 @@
+# Órbitas 12 · Protocolo del 21 de diciembre de 2026
+
+**Pregunta primaria.** ¿Alguna de las cinco asignaciones mantiene un aumento de perplejidad estrictamente inferior al 2 % en cada lote frente a la mejor referencia de cuatro bits ensayada, con un archivo que no supere 3.331.832.224 bytes? La igualdad con el límite de calidad no pasa. El coste máximo sí admite igualdad. Se exige además, para hablar de evidencia de no inferioridad y no solo de cumplimiento puntual, que el límite superior unilateral simultáneo al 95 % quede por debajo del umbral en ambos lotes. La incertidumbre se calcula por ventanas emparejadas y conjuntamente para las diez comparaciones de modelos y lotes frente a los tres controles. No se estimará la probabilidad de éxito con textos externos.
+
+Usar los archivos de controles de Órbitas 11 sin sustituir el mejor por un punto más favorable. GPTQ‑Int4 y AWQ de Qwen conservan vocabulario FP16. GPTQ con vocabulario E8 es un control adicional cercano a cuatro bits efectivos. Se usa el de menor NLL global de cada lote. El original BF16 y el candidato de 3,5 del barrido 11 son contexto. Sus puntuaciones históricas solo se usan donde los objetivos sean idénticos. No se comparan las cifras de la rama 17.
+
+**Origen y calibración.** Reconstruir todos los bloques de Qwen2.5‑7B‑Instruct desde BF16 comprobando huellas, calcular en FP32. Por franja de 512 canales se generan dos alternativas E8 con propagación triangular y flujos rANS independientes. Se guardará una por franja. Calibrar con 768 entradas de seis ventanas de 128 posiciones de validación. Los cuatro contextos auxiliares de 32 posiciones de validación son para medir el error local reservado. Se excluyen secuencias de ocho tokens consecutivos compartidas con cal7, test7 o extra. No usar estos contextos para ajustar las tasas. Estimar la sensibilidad mediante retropropagación en las dos primeras ventanas de calibración. El signo aleatorio tiene semilla 20261222. Se guardan 64 filas de respuesta por franja para calcular métricas.
+
+**Cinco hipótesis a coste comparable.**
+
+1. F · Fisher. Priorizar la reducción de error ponderado por el cuadrado de las derivadas de la pérdida de predicción.
+2. C · Compensación. Repartir entre capas con un término cruzado de errores proyectados y una penalización del daño individual. El signo y magnitud corresponden a una aproximación lineal.
+3. S · Sensibilidad. Usar la reducción de error de salida de la proyección en calibración por byte, ajustada por la energía de su señal.
+4. P · Subespacios. Dar más valor al error sobre los ocho modos de activación principales de la franja.
+5. G · Global. Combinar las señales de sensibilidad de la red bajo una sola restricción de bytes, midiendo la brecha al óptimo del objetivo de asignación.
+
+Se fijarán las fórmulas y los repartos antes de ejecutar la prueba. Si se ensayan variantes posteriores, se registrarán aparte. El objeto de comparación es la elección de las franjas, manteniendo el códec y el vocabulario comunes. Se incluirán índices, pesos pequeños, escalas, tablas, configuración y tokenizador. Se excluyen software común y datos de laboratorio.
+
+**Comprobación de la ley.** Usar las dos tasas físicas por franja para contrastar la predicción de daño energético proporcional a 2 elevado a menos dos veces la tasa. Comprobar si el incremento de precisión reduce el error local en las posiciones reservadas. Comprobar si persiste la dirección del error proyectado o se invalida la hipótesis de la ley con cancelación. Comparar la clasificación pronosticada en calibración con las cinco perplejidades sin ajustar el pronóstico a los resultados. No equiparar estas pruebas con una demostración global del 2 %.
+
+**Evaluación.** Primera muestra y segunda muestra de las ocho primeras filas de test7 y extra, 128 objetivos por fila. Mismas posiciones y 152.064 clases, sin eliminación de etiquetas infrecuentes. Las muestras se utilizaron en investigaciones anteriores y carecen de independencia externa. Evaluar las cinco opciones, sin retocar la temperatura sobre la prueba. Informar por separado de NLL, perplejidad, variación relativa y acierto top 1. Un dato conjunto para las 2.048 posiciones será descriptivo. No servirá para sustituir los dos lotes. Se declara toda reducción forzosa del alcance.

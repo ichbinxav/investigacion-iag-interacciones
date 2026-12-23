@@ -1,0 +1,5 @@
+# Cambio del contraste de interacción antes de puntuar los textos
+
+El plan G fijado en plans12.json no destinó ningún ascenso al bloque 25. El contraste original de los bloques 23 y 25 queda **inviable**, pues quitarle al 25 una mejora que nunca recibió dejaría dos pares de modelos idénticos. Esto no significa que se haya omitido el bloque 25. Se usa una alternativa elegida por longitud de bytes antes de observar ninguna de las nuevas perplejidades.
+
+Para un diagnóstico alternativo se conserva el 23 y se toma, entre los bloques posteriores al 23, el que tiene mayor coste acumulado de ascensos de G. Resultó el 27. Se mantienen los cuatro estados del diseño factorial, los objetivos de NLL, la tasa de beneficio por byte y el prefijo de 23 bloques compartido. Se recalcula el estado 11 para verificar la repetición de G con un segundo lector. Es un análisis exploratorio. No prueba directamente la observación de Órbitas 11 sobre el 25. No cambia ninguna de las cinco variantes ni el criterio de éxito.

@@ -1,0 +1,14 @@
+Pythia 1B 1011781632
+ref 3.982775833 bits PPL 47.657333 gap 0.0000% CI [0. 0.] accuracy 0.329102 windows 16
+base 2.482055717 bits PPL 63.596402 gap 33.4452% CI [23.6644 43.7661] accuracy 0.293945 windows 16
+selected 2.494552690 bits PPL 63.274283 gap 32.7692% CI [23.2086 42.889 ] accuracy 0.293945 windows 16
+control 2.493805762 bits PPL 63.547797 gap 33.3432% CI [23.7414 43.5121] accuracy 0.291016 windows 16
+selected vs base 2.494552690 bits PPL 63.274283 gap -0.5065% CI [-0.9402 -0.0847] accuracy 0.293945 windows 16
+selected vs matched control 2.494552690 bits PPL 63.274283 gap -0.4304% CI [-1.2309  0.4292] accuracy 0.293945 windows 16
+Fisher selected diag@1 full linear/quadratic {'linear': -0.05469215893904334, 'quadratic': 0.04716661979327851, 'diagonal': 0.02277686732628033, 'cross': 0.024389752466998184, 'surrogate': -0.031108849042404085} diag {'linear': -0.10994632415355696, 'quadratic': 0.19758173244458074, 'diagonal': 0.07924201264734605, 'cross': 0.11833971979723469, 'surrogate': -0.011155457931266585}
+Fisher test 2.494552690 bits PPL 63.393356 gap 33.0191% CI [23.5782 43.3443] accuracy 0.294922 windows 16
+Qwen 1.5B 1543714304
+ref 3.979318738 bits PPL 23.571751 gap 0.0000% CI [0. 0.] accuracy 0.423828 windows 8
+base 2.480916749 bits PPL 45.164092 gap 91.6026% CI [ 75.6948 110.9964] accuracy 0.347656 windows 8
+trust selected 2.496211631 bits PPL 40.278192 gap 70.8748% CI [56.6526 87.9499] accuracy 0.352539 windows 8
+trust vs base 2.496211631 bits PPL 40.278192 gap -10.8181% CI [-12.4064  -9.1284] accuracy 0.352539 windows 8

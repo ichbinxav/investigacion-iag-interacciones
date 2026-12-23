@@ -1,0 +1,18 @@
+PPL GPTQ 42.65236222525883 limit 43.505409469764004 WL16 799.774385222482
+Selected on dev fp16 bytes of full neural variant 2379428092 bpw 2.4995251147435926
+no_memory dev 905.58 test 702.95 change GPTQ +1548.08% WL16 -12.11%
+protect40 dev 544.99 test 501.84 change GPTQ +1076.58% WL16 -37.25%
+n1024 dev 571.02 test 550.42 change GPTQ +1190.48% WL16 -31.18%
+n4096 dev 471.66 test 502.24 change GPTQ +1077.53% WL16 -37.20%
+n16384 dev 455.06 test 407.86 change GPTQ +856.25% WL16 -49.00%
+fp16 dev 454.81 test 408.37 change GPTQ +857.43% WL16 -48.94%
+hybrid dev 461.82 test 369.79 change GPTQ +766.97% WL16 -53.76%
+unigram dev 706.33 test 515.32 change GPTQ +1108.19% WL16 -35.57%
+route dev 505.21 test 489.94 change GPTQ +1048.68% WL16 -38.74%
+layer0 dev 512.16 test 502.92 change GPTQ +1079.11% WL16 -37.12%
+layer3 dev 544.65 test 464.92 change GPTQ +990.02% WL16 -41.87%
+layer13 dev 595.67 test 606.99 change GPTQ +1323.12% WL16 -24.10%
+layer27 dev 642.55 test 593.10 change GPTQ +1290.55% WL16 -25.84%
+fixed dev 496.32 test 426.84 change GPTQ +900.74% WL16 -46.63%
+neural dev 492.59 test 428.28 change GPTQ +904.12% WL16 -46.45%
+gate mean [0.01198183 0.96400483 0.00668271 0.00654926 0.00527581 0.00550555]

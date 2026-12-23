@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+pyarrow
+scikit-learn
+rank_bm25
+tokenizers
+# onnxruntime: only after approved network-isolated environment validation

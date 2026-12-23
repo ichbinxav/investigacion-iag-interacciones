@@ -1,0 +1,1 @@
+18 configurations: decoder roundtrip, exact byte accounting, non-increasing error

@@ -1,0 +1,12 @@
+Shared eight-token sequences between new windows and calibration or old test 0
+GPTQ PPL calibration / old / new 25.339 69.832 39.703 correct 36 of 96
+base PPL calibration / old / new 21145.406 36871.947 20598.802 correct 2 of 96
+local4 PPL calibration / old / new 2376.291 1443386.137 10277592.86 correct 0 of 96
+local48 PPL calibration / old / new 212.97 248527.937 188736.328 correct 0 of 96
+predict4 PPL calibration / old / new 2552.59 1148135.243 600714.647 correct 0 of 96
+final4 PPL calibration / old / new 2093.313 14710.214 7311.74 correct 0 of 96
+final48 PPL calibration / old / new 1659.916 18333.679 9502.774 correct 0 of 96
+multi PPL calibration / old / new 153.884 11450.732 3557.354 correct 1 of 96
+constant PPL calibration / old / new 2670.703 12274.072 5476.412 correct 0 of 96
+GPTQ target 40.49687231281474
+All 29 source fragment hashes match earlier run

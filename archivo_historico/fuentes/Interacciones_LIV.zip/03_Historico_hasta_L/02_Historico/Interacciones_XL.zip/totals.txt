@@ -1,0 +1,19 @@
+all {'blocks': 12208, 'n': 1476685, 'positives': 173885, 'lb': 901785, 'clean': 1029827, 'repeat': 1384719, 'burst': 1111868, 'burst_repeat': 510405, 'spread': 1122755, 'spread_repeat': 719224, 'tree': 1041803, 'first16': 1098893, 'fixed16': 1434927} gap 0.14198728078200462 saving 0.2562917097259444
+new {'blocks': 6175, 'n': 789552, 'positives': 27258, 'lb': 265401, 'clean': 316645, 'repeat': 475497, 'burst': 373203, 'burst_repeat': 183199, 'spread': 380643, 'spread_repeat': 251124, 'tree': 316889, 'first16': 324196, 'fixed16': 326902} gap 0.19308141265481282 saving 0.33407571446297246
+ecg 10.86
+dem 6.12
+bolite 17.45
+ascent 24.34
+daily-min-temperatures 26.93
+daily-total-female-births 35.35
+monthly-sunspots 23.74
+power 20.98
+bike 25.69
+concrete 21.6
+wine 17.06
+air 23.21
+temperaturas 1.03
+abalone 14.04
+max 28.86
+stock 35.9
+face 19.18

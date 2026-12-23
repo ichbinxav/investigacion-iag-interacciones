@@ -1,0 +1,1 @@
+Extensión exploratoria posterior al modelo 59. Cinco nuevas inicializaciones 60–64. Mismos dígitos de prueba reutilizados, sin selección entre semillas. Evaluar cuantización por columna 2/3/4/8 bits con redondeo próximo, conservación de suma redondeada por restos mayores y minimización conjunta. Exactitud y pérdida media. No interpretar como validación en otro corpus.

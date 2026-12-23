@@ -1,0 +1,9 @@
+# Hipótesis exploratoria de corrección de la salida
+
+Decisión previa al cálculo de la perplejidad, tras ver los estados de los primeros bloques. Usar solo la trayectoria con corrección acumulada. Cada fila de logits se centra restando su media sobre el vocabulario. Con X y T los estados finales normalizados de estudiante y profesor, y Q y W las matrices de salida respectivas, se descompone el residuo en A=X(W−Q)ᵀ y D=(T−X)Wᵀ. A ya se puede predecir exactamente desde X si se dispone de W. D recoge lo que los errores anteriores propagan hasta los logits.
+
+Probar dos regresiones de rango reducido por separado para A y D. Ponderar ambas por el efecto conjunto en ventanas de calibración omitidas una a una. Se aceptan sólo pares de ganancias en {0, 1/32, …, 1,5} que, antes de redondear, no empeoren la distorsión cuadrática total de los logits en ninguna de esas seis ventanas. Elegir el par que minimice la suma global de errores en esos pliegues, con desempate lexicográfico y sin selección por PPL. La cuantización y los correctores internos ya han visto esas seis ventanas. Los pliegues dejan fuera una ventana sólo para el ajuste de la salida. El reajuste con seis ventanas no tiene garantía de generalizar.
+
+Tope por rama de 32 direcciones, o menos según el remanente en bytes dejando un margen de 200 kB. Guardar factores en FP16 y ganancias en FP32. Informar del resultado también si los pesos de mezcla son cero. El control principal se mantiene intacto. Los cambios fuera de este plan son exploratorios.
+
+Se añade antes de observar pérdidas el control a igual número de direcciones que ajusta A+D directamente. Se calibra una ganancia por el mismo procedimiento (la restricción incluye cero). El rango del control es el doble del de una de las dos ramas, de modo que no haya ventaja de parámetros. Guardar sus factores por separado.

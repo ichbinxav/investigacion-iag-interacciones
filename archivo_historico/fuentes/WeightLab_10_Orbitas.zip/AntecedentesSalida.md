@@ -1,0 +1,13 @@
+# Corrección de los logits · Antecedentes y alcance
+
+Revisión dirigida del 20 de diciembre de 2026.
+
+**La cuestión abierta** es si separar el error de la matriz de salida del heredado de capas anteriores y calibrar conjuntamente las dos correcciones mejora la generalización a igual tamaño. No encontré una descripción idéntica en las fuentes revisadas. Eso no acredita novedad.
+
+**Antecedentes próximos.** [Hinton y colaboradores, §2.1](https://arxiv.org/pdf/1503.02531) relacionan el ajuste de logits centrados con la destilación a alta temperatura. [LFQ, ecuación 3](https://arxiv.org/html/2605.29756v1) calibra el último bloque por entropía cruzada tras proyectar al vocabulario. [ARCHead](https://arxiv.org/abs/2608.02703) corrige la matriz de salida cuantizada con factores de bajo rango ponderados por activaciones. [SAES-SVD](https://arxiv.org/abs/2602.03051) ya combina errores locales y acumulados al factorizar capas. [CoreQ](https://arxiv.org/abs/2602.05902) adapta por capa la intensidad de la compensación heredada.
+
+**Cómo interpretar el ajuste.** Cada rama es una [regresión multivariante de rango reducido](https://pmc.ncbi.nlm.nih.gov/articles/PMC3444519/). Combinar predicciones obtenidas dejando fuera un pliegue mediante mínimos cuadrados con ganancias no negativas sigue el principio de [Breiman](https://statistics.berkeley.edu/tech-reports/367). Exigir que cada ventana conserve su propia referencia se asemeja a las [garantías por grupo de Ustun y colaboradores](https://proceedings.mlr.press/v97/ustun19a.html). [Group DRO](https://arxiv.org/abs/1911.08731) minimiza la peor pérdida absoluta, un criterio distinto.
+
+**Garantía exacta.** Si \(L_g(a,b)\) es el error cuadrático de logits centrados en el pliegue \(g\), la restricción equivale a \(\max_g[L_g(a,b)-L_g(0,0)]\leq0\). El par nulo siempre es viable. Por linealidad, cualquier promedio ponderado de esas pérdidas con pesos no negativos tampoco empeora. Esto cubre únicamente las predicciones de esos pliegues antes del redondeo. La cuantización interna ya vio todas las ventanas. El reajuste final, el archivo FP16, los textos nuevos y la perplejidad quedan fuera de la garantía. [Guo](https://arxiv.org/abs/2610.16020) estudia límites afines bajo supuestos distintos.
+
+**Control decisivo.** La suma de los dos correctores tiene rango como máximo \(r_A+r_D\). Una regresión directa sobre \(A+D\) con ese rango puede igualar o mejorar su objetivo de entrenamiento si optimiza exactamente la misma pérdida y penalización sobre la matriz combinada. Comparar ambos archivos decodificados a iguales bytes, con y sin restricciones por ventana, en documentos independientes permitiría atribuir una posible ventaja a la separación o a la calibración.

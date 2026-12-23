@@ -1,0 +1,6 @@
+Validación PPL por número de cambios por bloque [('0', 52.49786963834958), ('8', 52.094989568206124), ('64', 57.09066513564874), ('512', 71.14928800362725), ('1024', 74.8523655281241)]
+Intercambios 224 bytes 481679698 bits 2.496211620255868
+PPL prueba WL10, WL9, ref 40.35648690042068 40.27819204997788 23.57175146428723
+Cambio porcentual frente WL9 y ref 0.1943852155668946 71.20699308900925
+Ventanas con mejora sobre WL9 2 de 8
+IC descriptivo 95% cambio porcentual vs WL9 (bootstrap por ventana) [-0.48220082  0.8780753 ]

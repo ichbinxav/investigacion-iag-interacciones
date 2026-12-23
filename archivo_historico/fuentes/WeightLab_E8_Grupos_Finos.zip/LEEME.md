@@ -1,0 +1,5 @@
+# Grupos finos dentro de una matriz E8
+
+Experimento sobre Pythia-70M E8 de WeightLab 26. Se mantiene el resto del modelo. Se recodifica la proyección de salida del MLP del último bloque en 16 grupos de 128 columnas, con escalas propias. Se evalúan 10.920 asignaciones con dos subidas y dos bajadas de presupuesto. Los criterios individual y conjunto utilizan el mismo objetivo cuadrático en calibración. El conjunto incluye los términos cruzados. Se imponen y verifican 577.373 bytes por matriz, con directorio de longitudes y relleno para las variantes regeneradas. Los datos se recargan antes de evaluar el modelo. Los archivos de matrices generados pueden reconstruirse y no forman parte del ZIP.
+
+Los dos cortes de 512 predicciones proceden de los bancos históricos de WL26. No se usaron para escoger los grupos. No constituyen una replicación independiente del proyecto. Se prueba una sola matriz, en un modelo de 70 millones de parámetros. La perplejidad agregada se calcula con la media geométrica de las dos perplejidades al tener igual tamaño.

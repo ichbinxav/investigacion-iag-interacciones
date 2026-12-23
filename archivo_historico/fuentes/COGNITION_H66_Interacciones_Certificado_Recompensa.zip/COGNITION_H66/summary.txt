@@ -1,0 +1,39 @@
+
+N 7
+learned bfs ops 230.5 ms 0.0766 tot 1554.4 entries 772 bytes 12917 length 120.3 pairs 0
+learned scan:1024 ops 214.9 ms 0.0618 tot 1538.9 entries 772 bytes 12917 length 120.7 pairs 9.3
+equal bfs ops 178 ms 0.0678 tot 1948.7 entries 772 bytes 8408 length 59.8 pairs 0
+equal scan:1024 ops 165.9 ms 0.0494 tot 1936.5 entries 772 bytes 8408 length 59.7 pairs 9.2
+equal_bytes bfs ops 126.8 ms 0.0459 tot 2360.4 entries 1149 bytes 12912 length 60.3 pairs 0
+equal_bytes scan:1024 ops 123.1 ms 0.0391 tot 2356.7 entries 1149 bytes 12912 length 60.3 pairs 8.2
+LEARNED SCAN VS LEARNED BFS / EQUAL SCAN / BYTE SCAN
+learned bfs [('operations', 6.74, [4.21, 9.28], 25), ('tail_ms', 19.33, [12.44, 24.56], 25), ('total_ops', 1.0, [0.61, 1.41], 25)]
+equal bfs [('operations', -20.75, [-31.53, -10.79], 6), ('tail_ms', 8.79, [-7.57, 22.88], 17), ('total_ops', 21.03, [18.72, 23.4], 30)]
+equal scan:1024 [('operations', -29.58, [-42.06, -17.98], 5), ('tail_ms', -25.08, [-45.72, -7.94], 8), ('total_ops', 20.53, [18.17, 22.95], 30)]
+equal_bytes scan:1024 [('operations', -74.55, [-93.24, -57.06], 2), ('tail_ms', -58.05, [-81.09, -37.35], 2), ('total_ops', 34.7, [32.73, 36.64], 30)]
+
+N 8
+learned bfs ops 452.1 ms 0.1547 tot 3650.2 entries 2288 bytes 39913 length 128.6 pairs 0
+learned scan:1024 ops 403.5 ms 0.107 tot 3601.6 entries 2288 bytes 39913 length 135.2 pairs 10.4
+equal bfs ops 422.6 ms 0.1611 tot 4849.0 entries 2288 bytes 28691 length 74.2 pairs 0
+equal scan:1024 ops 368.8 ms 0.1018 tot 4795.2 entries 2288 bytes 28691 length 74.3 pairs 10.3
+equal_bytes bfs ops 331.5 ms 0.1296 tot 5582.7 entries 3145 bytes 39906 length 73.9 pairs 0
+equal_bytes scan:1024 ops 291.2 ms 0.0834 tot 5542.4 entries 3145 bytes 39906 length 73.9 pairs 10.1
+LEARNED SCAN VS LEARNED BFS / EQUAL SCAN / BYTE SCAN
+learned bfs [('operations', 10.76, [7.71, 13.51], 27), ('tail_ms', 30.81, [24.61, 35.98], 28), ('total_ops', 1.33, [0.93, 1.71], 27)]
+equal bfs [('operations', 4.53, [-7.39, 13.87], 20), ('tail_ms', 33.58, [24.42, 41.18], 25), ('total_ops', 25.73, [24.14, 27.27], 30)]
+equal scan:1024 [('operations', -9.41, [-23.26, 1.72], 16), ('tail_ms', -5.12, [-16.09, 3.01], 17), ('total_ops', 24.89, [23.37, 26.37], 30)]
+equal_bytes scan:1024 [('operations', -38.57, [-57.46, -23.79], 3), ('tail_ms', -28.28, [-41.78, -17.26], 4), ('total_ops', 35.02, [33.86, 36.11], 30)]
+
+N 9
+learned bfs ops 1250.9 ms 0.7315 tot 10586.3 entries 7052 bytes 182774 length 212.5 pairs 0
+learned scan:1024 ops 1071.2 ms 0.4479 tot 10406.7 entries 7052 bytes 182774 length 208.2 pairs 10.9
+equal bfs ops 1175.2 ms 0.7352 tot 14355.3 entries 7052 bytes 100440 length 88.8 pairs 0
+equal scan:1024 ops 994.8 ms 0.479 tot 14174.9 entries 7052 bytes 100440 length 88.8 pairs 10.9
+equal_bytes bfs ops 693.9 ms 0.3986 tot 19261.0 entries 12519 bytes 182767 length 89.3 pairs 0
+equal_bytes scan:1024 ops 591.2 ms 0.3228 tot 19158.2 entries 12519 bytes 182767 length 89.3 pairs 10.6
+LEARNED SCAN VS LEARNED BFS / EQUAL SCAN / BYTE SCAN
+learned bfs [('operations', 14.36, [10.72, 17.63], 27), ('tail_ms', 38.76, [25.48, 48.73], 28), ('total_ops', 1.7, [1.18, 2.26], 27)]
+equal bfs [('operations', 8.84, [-0.25, 17.16], 16), ('tail_ms', 39.07, [26.63, 48.82], 26), ('total_ops', 27.51, [25.7, 29.62], 30)]
+equal scan:1024 [('operations', -7.68, [-19.39, 3.09], 12), ('tail_ms', 6.48, [-5.28, 16.71], 14), ('total_ops', 26.58, [24.75, 28.65], 30)]
+equal_bytes scan:1024 [('operations', -81.21, [-101.89, -62.31], 0), ('tail_ms', -38.77, [-58.63, -21.07], 6), ('total_ops', 45.68, [44.51, 46.76], 30)]

@@ -1,0 +1,10 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interacciones LIII</title>
+<style>body{margin:5% auto;padding:16px;max-width:760px;background:#102e34;color:#f8fffd;font:17px/1.5 system-ui}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}input,select{box-sizing:border-box;display:block;width:100%;padding:12px;border:0;border-radius:6px;margin-top:8px;font-size:16px}output{color:#86e3cf;font-size:26px;display:block;margin:20px auto}small{color:#c4dedf}</style>
+<h1>Coste de proteger un pico</h1><p>45.032 imágenes · RMSE ≤ 0,05 · alarma ≥ 0,90</p>
+<section><label>Verificación<select id="b"><option value="491669">Máximo de 64 píxeles</option><option value="1933833">Máximo de 16</option><option value="132097">Máximo de 256</option><option value="45032">Máximo global</option><option value="17377018">LII · píxeles directos</option></select></label>
+<label>€ por millón de píxeles<input id="p" type="number" min="0" placeholder="Coste real evitable"></label>
+<label>Proyección / píxel<input id="r" type="number" min="0" step="any" value="1"></label>
+<label>Verificación / píxel<input id="v" type="number" min="0" step="any" value="1"></label>
+<label>Otros costes incrementales (€)<input type="number" id="f" min="0" placeholder="Calibración, energía, latencia…"></label></section><output id="o"></output>
+<small>Simulación. Si el máximo de 64 exige 64 lecturas, introduce 64. Si la proyección exige dos exposiciones equivalentes, introduce 2. Un resultado negativo indica sobrecoste. No hay ahorro facturable si el aparato ya captura toda la imagen por un precio fijo.</small>
+<script>function compute(){let e=k=>document.getElementById(k),a=['b','p','r','v','f'].map(k=>e(k).value),[b,p,r,v,f]=a.map(Number),s=46112768-21146432*r-b*v;e('o').textContent=a.some(x=>Number(x)<0)||!a[2]||!a[3]?'Revisa las entradas':(100*s/46112768).toFixed(2)+' % variable · '+(a[1]&&a[4]?(s*p/1e6-f).toFixed(2)+' € netos estimados':'faltan costes para el neto')}</script><script>document.addEventListener('input',compute);compute()</script></html>

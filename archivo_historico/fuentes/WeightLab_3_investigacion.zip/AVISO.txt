@@ -1,0 +1,6 @@
+Estos tres archivos binarios son versiones modificadas de EleutherAI Pythia.
+70_opt.bin   https://huggingface.co/EleutherAI/pythia-70m
+160_tail.bin https://huggingface.co/EleutherAI/pythia-160m
+410_tail.bin https://huggingface.co/EleutherAI/pythia-410m
+Se modificaron los pesos y el formato con cuantización de precisión mixta, permutación de vocabulario, corrección de proyección y codificación entrópica. Los dos últimos también incluyen representaciones dispersas en la cola del vocabulario. Licencia de los pesos de partida Apache 2.0, ver LICENSE-Pythia. Experimento privado, no avalado por EleutherAI.
+Extraer en el mismo directorio que el código. Los archivos .bin requieren el lector del experimento. No son interoperables directamente con Transformers ni llama.cpp. No usar con datos no confiables.

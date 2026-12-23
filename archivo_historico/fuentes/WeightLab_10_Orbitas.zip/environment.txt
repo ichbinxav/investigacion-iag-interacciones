@@ -1,0 +1,11 @@
+Python 3.12.16
+Linux x86_64
+g++ (Debian 14.2.0-19) 14.2.0
+model name	: INTEL(R) XEON(R) PLATINUM 8573C
+MemTotal:       10206444 kB
+1
+numpy==2.3.5
+scipy==1.17.0
+threadpoolctl==3.6.0
+tokenizers==0.21.4
+[{'user_api': 'blas', 'internal_api': 'openblas', 'prefix': 'libscipy_openblas', 'version': '0.3.30', 'threading_layer': 'pthreads', 'architecture': 'SkylakeX'}, {'user_api': 'blas', 'internal_api': 'openblas', 'prefix': 'libscipy_openblas', 'version': '0.3.30', 'threading_layer': 'pthreads', 'architecture': 'SkylakeX'}]

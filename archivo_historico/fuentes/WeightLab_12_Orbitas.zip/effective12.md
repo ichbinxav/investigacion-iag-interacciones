@@ -1,0 +1,5 @@
+# Sensibilidad a la definición de cuatro bits
+
+En el protocolo se fijaron tres controles. Hay además una puntuación histórica completa de Órbitas 11 en el extremo de 4,0 bits del barrido. Se añade sin sustituir el análisis primario. El control es una técnica interna obtenida a partir de BF16, evaluada en ambos lotes, y fue seleccionada entre candidatos múltiples. Se comprueba que las 1.024 etiquetas coincidan en cada lote. El análisis se fija antes de conocer las pérdidas de los candidatos de Órbitas 12.
+
+Se calculan por separado el mejor control de los cuatro, el mejor entre los dos controles de tasa efectiva próxima a cuatro que no superan 4,0 y el mejor de los tres controles fijados originalmente. La referencia se escoge una vez por lote según la NLL media. Para el análisis con cuatro controles se vuelve a calcular el remuestreo de los 40 contrastes. Se comprueba cuántas veces una vía se mantiene por debajo del umbral al omitir una ventana y volver a escoger la mejor referencia de cuatro. No se corrige la selección realizada en Órbitas 11 ni el resto de análisis secundarios. Los resultados son descriptivos.

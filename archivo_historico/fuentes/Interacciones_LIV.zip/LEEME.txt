@@ -1,0 +1,1 @@
+Abre 01_LIII/Interacciones_LIII.md. La carpeta 01_LIII también contiene LII, el SDK y el historial Git. En 02_LI se incluye el estudio económico. En 03_Historico_hasta_L se conservan los paquetes anteriores disponibles. Los datos externos se recuperan según las instrucciones de cada ensayo.

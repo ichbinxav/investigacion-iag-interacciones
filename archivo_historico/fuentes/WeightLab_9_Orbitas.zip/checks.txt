@@ -1,0 +1,3 @@
+overlap between sizes 314
+Reader single sample deltas [(['s', 'compact'], [0.0, 0.0]), (['b', 'utf'], [0.0, 0.0]), (['s', 'limited'], [0.0, 0.0]), (['b', 'pickutf'], [-1.1763115903562493e-07, 0.0]), (['b', 'poolutf'], [5.005898913168494e-07, 0.0])]
+Validated all counts, samples, rates, overlaps, ranges and stored reader cross-checks.

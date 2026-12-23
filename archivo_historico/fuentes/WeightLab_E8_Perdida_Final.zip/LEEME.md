@@ -1,0 +1,3 @@
+# Selección E8 por pérdida lingüística
+
+La prueba reutiliza Pythia-70M y WL26. De 10.920 asignaciones posibles en una matriz se toman las cuatro mejores según cada criterio local, con cinco asignaciones únicas en total. Se escoge la de menor pérdida de predicción en 288 posiciones de calibración. Se mantienen independientes de esa selección las dos muestras históricas reservadas de 512 posiciones cada una. Las variantes tienen 577.373 bytes por matriz, se recargan desde disco y conservan el resto del modelo. Los grupos, semillas y medidas están en los JSON. Ejecutar el script con los paquetes de WL26. Las rutas reproducen la organización de la sesión, con el proyecto en /mnt/data/WL26. Las matrices generadas son temporales y no se adjuntan.

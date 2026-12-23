@@ -1,0 +1,14 @@
+acero 9
+agricultura 120
+aviacion 120
+banca 120
+electricidad 120
+forestal 120
+inmobiliario 96
+joyeria 120
+meteorologia 120
+vino 30
+china 2135
+flower 2135
+jacksboro_fault_dem 1083
+topobathy 85

@@ -1,0 +1,15 @@
+Selected on dev gated
+GPTQ 42.65236222525883 threshold 43.505409469764004 4-bit local threshold 442.4471404087726
+bf16 bpw 16.000069 raw 40.312 tuned 40.312 change GPTQ -5.49% correct 49 KL 0.0000
+q4 bpw 4.125589 raw 433.772 tuned 433.772 change GPTQ +916.99% correct 30 KL 2.7117
+low bpw 2.230973 raw 26154.334 tuned 7431.665 change GPTQ +17323.81% correct 8 KL 5.8169
+protected bpw 2.468071 raw 18442.141 tuned 2412.465 change GPTQ +5556.11% correct 7 KL 4.6875
+constant bpw 2.468086 raw 2873.999 tuned 2873.999 change GPTQ +6638.20% correct 6 KL 5.3657
+early48 bpw 2.469886 raw 1483.924 tuned 1483.924 change GPTQ +3379.11% correct 5 KL 4.4297
+early216 bpw 2.476211 raw 756.715 tuned 756.715 change GPTQ +1674.14% correct 15 KL 3.9241
+late216 bpw 2.471332 raw 1394.330 tuned 1394.330 change GPTQ +3169.06% correct 4 KL 4.4934
+unbounded bpw 2.476211 raw 2436.153 tuned 1568.542 change GPTQ +3577.50% correct 13 KL 4.4111
+gated bpw 2.477845 raw 705.135 tuned 799.774 change GPTQ +1775.10% correct 13 KL 4.0599
+direct comparison of first four blocks: unscaled losses per window
+low [ 9.1958 13.4666  9.3025 10.3355 11.7141  7.0162]
+protected [10.6454 11.6141  9.5578 10.6773  9.6257  6.814 ]

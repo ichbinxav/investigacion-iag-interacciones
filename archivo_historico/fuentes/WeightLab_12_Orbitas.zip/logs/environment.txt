@@ -1,0 +1,11 @@
+WeightLab 12 Órbitas, 21 December 2026
+Python 3.12.16
+numpy 2.3.5
+scipy 1.17.0
+threadpoolctl 3.6.0
+zstandard 0.25.0
+tokenizers optional, not installed
+g++ (Debian 14.2.0-19) 14.2.0
+model name	: AMD EPYC 9V74 80-Core Processor
+MemTotal:       10206448 kB
+export R11=$(cat basepath) OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 STRIPS=4 OMP_WAIT_POLICY=PASSIVE MALLOC_ARENA_MAX=2
