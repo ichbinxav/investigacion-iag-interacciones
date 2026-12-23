@@ -1,0 +1,42 @@
+{
+  "planos": 216,
+  "rotated": 36,
+  "gemv": 108,
+  "temporal": 108,
+  "synthetic_families": {
+    "total": 63,
+    "metadata_rows": 0,
+    "full_rows": 64
+  },
+  "synthetic_reuse": {
+    "first": [
+      0,
+      1,
+      2,
+      63,
+      4032,
+      4032,
+      64,
+      63,
+      4032,
+      63,
+      0,
+      0
+    ],
+    "second": [
+      0,
+      1,
+      2,
+      63,
+      0,
+      0,
+      64,
+      63,
+      0,
+      0,
+      0,
+      63
+    ]
+  },
+  "lazy_proportional_and_threshold": true
+}
