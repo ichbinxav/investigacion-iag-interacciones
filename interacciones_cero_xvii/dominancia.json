@@ -1,0 +1,22 @@
+{
+  "real": {
+    "rows": 50304,
+    "kept": 50304,
+    "rank_mod_p": 512,
+    "rank_seconds": 0.6112622880027629,
+    "line_seconds": 0.18270211799972458,
+    "families": 0,
+    "verified_rows": 0
+  },
+  "synthetic": {
+    "rows": 100101,
+    "kept": 603,
+    "queries": 128,
+    "build_seconds": 0.9512982790038222,
+    "direct_seconds": 0.3917173489826382,
+    "reduced_seconds": 0.005530087059014477,
+    "families": 101,
+    "verified_rows": 100101
+  },
+  "collective_positive_and_negative": true
+}

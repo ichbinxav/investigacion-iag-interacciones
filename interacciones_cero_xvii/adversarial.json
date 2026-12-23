@@ -1,0 +1,10 @@
+{
+  "exact_comparisons": 165,
+  "accelerated": 162,
+  "fallback": 3,
+  "synthetic_families": {
+    "total": 63,
+    "metadata_rows": 0,
+    "full_rows": 64
+  }
+}
