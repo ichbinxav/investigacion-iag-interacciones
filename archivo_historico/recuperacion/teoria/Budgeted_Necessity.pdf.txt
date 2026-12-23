@@ -1,0 +1,617 @@
+MATHEMATICAL NOTE                                                        QUERY COMPLEXITY      /   21 DEC 2026
+
+
+
+PRELIMINARY VERSION / PRIORITY NOT ESTABLISHED
+
+
+
+
+Necessary coordinates under a
+cardinality constraint
+Exact additive query counts with known interaction orders
+and complete observation layers
+
+  Abstract. A score assigns nonnegative mass to interactions and credits those fully contained in a
+  retained set. We ask which coordinates occur in every set meeting a prescribed score with at most 𝑘
+  coordinates. Given the total mass at each order and arbitrary complete observation layers, the exact
+  deterministic worst-case number of additional queries equals the residual rank of a linear evaluation
+  map. This holds both for recovering the whole intersection and for deciding membership of one
+  specified coordinate, using different maps. We evaluate both ranks by incidence algebra, including
+  gaps in the active orders. The result concerns exact measurements. The threshold is part of the
+  worst-case input.
+
+1. Observation model
+Let 𝑁 = {1, …, 𝑛}, 1 ≤ 𝑘 < 𝑛, and let 𝐾 ⊆ {1, …, 𝑛} be nonempty with min 𝐾 ≤ 𝑘. For every non­
+empty 𝑇 ⊆ 𝑁 of size in 𝐾, let 𝑤𝑇 ≥ 0. All other weights are zero. Positive order totals 𝑊𝑙 = ∑|𝑇 |=𝑙 𝑤𝑇
+are given for 𝑙 ∈ 𝐾 and sum to one. The oracle returns the real number
+                                             𝑅𝑤 (𝑆) = ∑ 𝑤𝑇 .
+                                                         𝑇 ⊆𝑆
+
+This is an induced hyperedge weight query. For independent fair signs it also equals the variance fraction
+                                      √
+of the conditional mean of 𝑓(𝑥) = ∑𝑇 𝑤𝑇 ∏𝑖∈𝑇 𝑥𝑖 given 𝑥𝑆 . Orthogonality of distinct sign products
+and averaging over the missing signs prove the claim.
+The input includes a threshold 𝜏 ∈ (0, 1), the profile 𝑊 , and all scores on layers 𝑏 ∈ 𝐵 ⊆ {0, …, 𝑛}. A
+layer consists of all sets of one size. We promise at least one set of size at most 𝑘 scores at least 𝜏 . Define
+                                            𝐶𝑘 =        ⋂           𝑆.
+                                                   |𝑆|≤𝑘,𝑅𝑤(𝑆) ≥𝜏
+
+The tasks are to produce 𝐶𝑘 or to decide whether a specified 𝑖 belongs to it. Monotonicity lets us intersect
+only the qualifying 𝑘-sets. Indeed, any smaller witness omitting a coordinate extends to such a 𝑘-set still
+omitting it since 𝑘 < 𝑛.
+Scope of the result
+Without a cap, a coordinate is necessary precisely when 𝑅𝑤(𝑁∖{𝑖}) < 𝜏 . This test works for any
+monotone score. It does not imply the remaining necessary coordinates suffice together. An arbitrary
+Boolean black box with only point evaluations is a different model. On the all-zero transcript any unseen
+input could be the sole one with value one, changing every variable from irrelevant to relevant. Thus
+exact relevance can require all 2𝑛 point evaluations.
+
+
+
+
+RESEARCH DRAFT     /   NOT PEER REVIEWED                                                                      1
+MATHEMATICAL NOTE                                                     QUERY COMPLEXITY     /   21 DEC 2026
+
+
+
+
+What a fixed 95% target changes
+The following two benchmarks separate the effect of a cardinality cap from that of the interaction model.
+They also show that a high fixed threshold alone need not make exact necessity easy.
+A monotone score with no interaction assumptions
+Suppose an oracle supplies an arbitrary monotone score between zero and one. We know at least one
+set of size at most 𝑘 passes. No profile is given. Fix any threshold strictly between zero and one. For
+deterministic algorithms and ordinary set-score queries the exact worst-case counts are
+                                             𝑛                 𝑛−1
+                                     𝑄all = ( ),    𝑄one = (       ).
+                                             𝑘                  𝑘
+Proof. The upper bounds follow by querying all 𝑘-sets, or just those omitting 𝑖. For a lower bound take
+all scores below size 𝑘 to be zero and all those above it to be one. On the layer of size 𝑘 any binary
+assignment is monotone. For the whole intersection return zero on the first ( 𝑛𝑘 ) − 2 distinct queries to
+this layer. With at least two unqueried rows the answer is still undetermined, since either row could be
+the sole passing set. Answer one on the penultimate row. Whether the last row passes then changes the
+intersection. For the one-coordinate task let every 𝑘-set containing 𝑖 pass. If every tested 𝑘-set omitting
+it fails, one untested such row can still change the answer. All these alternatives satisfy the promise.
+A fixed target inside the nonnegative interaction model
+The reduction in Section 5 yields a concrete lower bound with the same size, budget and threshold as the
+small-query example in Section 10. Start with 29 coordinates, a cap of 14 and all orders from 1 through
+29 active. Give the profile and all deletions of one or two coordinates. In each lower-bound construction
+of Theorems 1 and 2, the uniform score is at most 14    29 , so the common threshold can be chosen below
+0.6. A singleton of sufficiently large mass transfers the construction to a target of 0.95, 30 coordinates
+and a cap of 15. For the resulting profiles, the respective necessary query counts are at least
+                                29                      28
+                            (      ) − 1 = 77,558,759, ( ) = 40,116,600.
+                                14                      14
+
+  Reading these bounds. The two lower bounds can use different profiles. The 434-query example
+  has only singleton and pair interactions. The hard families allow orders through 29. The contrast is
+  due to the structure assumed, with no change in the requested 95% target.
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                  2
+MATHEMATICAL NOTE                                                     QUERY COMPLEXITY     /   21 DEC 2026
+
+
+
+
+2. Why a decision can cost as much as recovery
+Let 𝑉 be the vector space of real perturbations 𝑣 supported on orders in 𝐾 with zero total at each order
+and zero scores on the free layers. Let 𝐸 map such perturbations to their scores on every 𝑘-set. Let 𝐸𝑖
+keep only the rows indexed by 𝑘-sets omitting 𝑖. We write 𝑅𝑣 even for signed perturbations.
+
+  Theorem 1 (residual rank). For each fixed positive profile on 𝐾, the exact deterministic worst-
+  case costs, over thresholds and feasible weights, are
+                                 𝑄all = dim 𝐸(𝑉 ),    𝑄one = dim 𝐸𝑖(𝑉 ) .
+  The lower bounds still hold for adaptive real linear queries on the weights. The matching upper
+  bounds use only nonadaptive queries on the target layer. Computation between queries is unre­
+  stricted.
+
+Upper bounds. Let 𝐴 collect the constraints for the profile and free layers. Append a basis of the target
+rows modulo the row span of 𝐴. The number of added rows is the rank increment, equal to the displayed
+dimension by rank-nullity. Query these rows and reconstruct all target scores by linear combinations
+with the known data. For one coordinate a single qualifying reconstructed score outside 𝑖 refutes
+necessity. The whole intersection follows from all qualifying scores.
+Uniform perturbation argument. Start at the weight vector 𝑢 uniform within each order with the
+prescribed totals. Every supported entry is positive and all 𝑘-sets have the same score 𝑏 ∈ (0, 1). Fix 𝑙 ∈
+𝐾 with 𝑙 ≤ 𝑘 and let 𝑢𝑙 denote the probability measure uniform on the 𝑙-sets. Use a baseline
+                                          𝑤0 = 𝑢 + 𝜂(𝜈 − 𝑢𝑙 ),
+where 𝜈 is a probability measure on that order. Choose 𝜂 > 0 small enough to leave every entry at least
+half the smallest entry of 𝑢. Put 𝜌 = min𝑇 𝑢4𝑇 , taking the minimum over supported entries.
+For either target map 𝐿 of positive rank 𝑝, choose a 𝑝-dimensional subspace 𝑈 ⊆ 𝑉 on which 𝐿 is
+injective. For the whole intersection fix a particular 𝑘-set 𝑆0 and omit its row from 𝐿 in the following
+norm calculation. Injectivity survives because all 𝑘-scores of a perturbation sum to zero. This follows by
+counting the 𝑘-supersets of each support. For the one-coordinate problem keep every row of 𝐸𝑖 .
+On the unit sphere of 𝑈 the largest absolute value among these retained outputs has positive minimum
+𝑐, by compactness. Take 𝜂 < 𝜌 2𝑐 as well, before running an algorithm. If fewer than 𝑝 queries are made
+on the baseline, their linear forms annihilate some unit 𝑣 ∈ 𝑈 . Choose its sign so one retained output
+increases by at least 𝜌𝑐 for 𝑤1 = 𝑤0 + 𝜌𝑣. All weights remain nonnegative. Free data, threshold and
+answers on the entire adaptive transcript coincide. The next page specifies baselines for which the
+required answers differ. Rank zero already follows from the upper bound.
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                  3
+MATHEMATICAL NOTE                                                         QUERY COMPLEXITY   /   21 DEC 2026
+
+
+
+
+3. Separating the answers
+                                                                              (𝑘)
+Whole intersection. Take 𝜈 uniform on the 𝑙-subsets of 𝑆0 . Write 𝑎 = ( 𝑛𝑙 ) . The score at 𝑆0 is 𝑏 + 𝜂(1 −
+                                                                                  𝑙
+                                                        ( 𝑘−1𝑙 )
+𝑎). For every other 𝑘-set the bonus from 𝜈 is at most     ( 𝑘𝑙 )
+                                                                 = 1 − 𝑘𝑙 . Set
+                                                                1
+                                          𝜏 = 𝑏 + 𝜂(1 − 𝑎 −       ).
+                                                               2𝑘
+For sufficiently small 𝜂 this is in (0, 1). Only 𝑆0 qualifies, so the baseline intersection equals 𝑆0 . Every
+other score lies less than 2𝜂 below the threshold. On the indistinguishable perturbation, some other 𝑘-
+set qualifies. It omits at least one member of 𝑆0 . The new intersection therefore differs, whether or not
+𝑆0 remains feasible.
+One coordinate. Take 𝜈 to be a point mass at an 𝑙-set containing 𝑖. Set 𝜏 = 𝑏 + 𝜂( 12 − 𝑎). All 𝑘-sets
+omitting 𝑖 fall below the threshold by 𝜂2 . Some 𝑘-set containing the distinguished 𝑙-set passes. The
+perturbation makes an outsider pass. Both instances satisfy the feasibility promise and the answers differ.
+This completes Theorem 1.
+4. Consecutive interaction orders
+Suppose 𝐾 = {1, …, 𝑑} and all deletions of at most 𝑠 coordinates are known, i.e. 𝐵 = {𝑛 − 𝑠, …, 𝑛}.
+Denote 𝑡 = 𝑛 − 𝑘.
+
+  Theorem 2. If 𝑠 ≥ min(𝑑, 𝑡), both costs vanish. Otherwise
+                                                   𝑛
+                                    𝑄all = (              ) − 1,
+                                             min(𝑑, 𝑘, 𝑡)
+                                                      𝑛−1
+                                       𝑄one = (                    ).
+                                                  min(𝑑, 𝑘, 𝑡 − 1)
+  In particular, free deletion layers below this boundary do not reduce either worst-case cost for these
+  orders.
+
+Proof. If 𝑠 ≥ 𝑡 the target layer is available. If 𝑠 ≥ 𝑑, expand the multilinear polynomial 𝑅𝑤 in deletion
+indicators 𝑦𝑖 = 1 − 𝑥𝑖 , where 𝑥𝑖 indicates retention. Its degree is at most 𝑑. Values on deletion sets of
+sizes zero through 𝑑 determine all coefficients by ordinary subset inversion.
+Otherwise put 𝑞 = min(𝑑, 𝑡). On a layer of 𝑘-sets, polynomials of degree at most 𝑑 span a space of
+                    𝑛
+dimension 𝐷 = ( min(𝑑,𝑘,𝑡) ). For 𝑑 ≤ min(𝑘, 𝑡), lower-degree monomials lift to homogeneous degree 𝑑
+by summing their 𝑑-supersets and dividing by the number of such supersets in a 𝑘-set. The inclusion
+rank proved on the next page gives the dimension. For larger 𝑑, indicators of retained sets or their
+complements span all functions on this layer. The profile fixes the layer mean. Hence dim 𝐸(𝑉 ) ≤ 𝐷 −
+1.
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                    4
+MATHEMATICAL NOTE                                                       QUERY COMPLEXITY     /   21 DEC 2026
+
+
+
+
+5. A basis of invisible perturbations
+For a 𝑞-set 𝐴, let 𝑧𝐴(𝑥) = ∏𝑎∈𝐴 (1 − 𝑥𝑎 ). Differences 𝑧𝐴 − 𝑧𝐴′ of two such polynomials have zero
+constant coefficient. The sums of coefficients at every order cancel by the binomial theorem. Both terms
+vanish when fewer than 𝑞 coordinates are deleted. Consequently the coefficients of their difference
+belong to 𝑉 whenever 𝑠 < 𝑞 ≤ 𝑑.
+On the target layer the evaluations of the 𝑧𝐴 form the inclusion matrix of 𝑞-sets in 𝑡-sets, using the
+deleted set as row index. Its rank is 𝐷 because 𝑞 = min(𝑑, 𝑡). Every column has the same positive sum
+and all columns together span the constants as well. Their differences span a space of dimension 𝐷 − 1,
+precisely the zero-mean part of the polynomial evaluation space. This proves the first formula.
+Restrict to the 𝑘-sets that omit coordinate 𝑖. Every polynomial of degree at most 𝑑 on the 𝑛 − 1 remaining
+variables extends to one on the full layer. Subtracting a suitable multiple of 𝑥𝑖 makes its full-layer mean
+zero, since the mean of 𝑥𝑖 is 𝑛𝑘 > 0. This does not change any restricted value. Hence the restricted
+                                                                                                    𝑛−1
+image is the entire degree-at-most-𝑑 evaluation space on the smaller layer. Its dimension is ( min(𝑑,𝑘,𝑡−1) ),
+including the single-row case 𝑘 = 𝑛 − 1. This proves Theorem 2.
+Inclusion rank over the reals
+For 0 ≤ 𝑎 ≤ 𝑏 ≤ 𝑚, let 𝑃𝑏,𝑎 record inclusion of 𝑎-sets in 𝑏-sets of an 𝑚-element ground set. Its rank is
+the smaller of ( 𝑚        𝑚
+                 𝑎 ) and ( 𝑏 ), the classical inclusion rank of Gottlieb [1]. For completeness, if 𝑎 ≤ 𝑚 −
+𝑏, the Gram entry for columns with intersection of size 𝑐 is
+                                                    𝑎
+                                    𝑚 − 2𝑎 + 𝑐          𝑚 − 2𝑎     𝑐
+                                (              ) = ∑(            )( ).
+                                      𝑚−𝑏          𝑗=0
+                                                       𝑚 − 𝑏 − 𝑗   𝑗
+
+We use zero for an out-of-range binomial coefficient. The matrix with entries ( 𝑐𝑗 ) is 𝑃𝑎,𝑗 𝑃𝑎,𝑗  ⊤
+                                                                                                     and is
+positive semidefinite. The 𝑗 = 𝑎 term is a strictly positive multiple of the identity. Thus the columns are
+independent. If 𝑎 > 𝑚 − 𝑏, complementing both index sets and transposing reduces to the previous case.
+A fixed high threshold can still be hard
+To transfer any hard family above with a common threshold 𝜏 to a higher target 𝜃, add one coordinate of
+                    𝜃−𝜏                                                                      1
+singleton mass 𝜆 = 1−𝜏  and scale all old weights by 1 − 𝜆. Raise the budget by one. If 𝜃 > 2−𝜏 , omitting
+the new coordinate cannot pass. With it present, the old criterion is recovered exactly. Each new query
+is simulated by one old query, and free deletions up to 𝑠 transfer as well. The profile and dimension
+change in this reduction. The formulas of Theorems 1 and 2 take a worst case over thresholds.
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                     5
+MATHEMATICAL NOTE                                                             QUERY COMPLEXITY   /   21 DEC 2026
+
+
+
+
+6. Missing orders and arbitrary free layers
+The preceding construction uses consecutive orders. We now allow any 𝐾 and 𝐵 as in Section 1. Define
+ℎ𝑚(𝑗) = ( 𝑚        𝑚                 𝑚
+          𝑗 ) − ( 𝑗−1 ) for 0 ≤ 𝑗 ≤ ⌊ 2 ⌋. For 1 ≤ 𝑗 ≤ min(𝑘, 𝑛 − 𝑘) put
+                                                                           𝑏−𝑗
+                          𝐾𝑗 = 𝐾 ∩ {𝑗, …, 𝑛 − 𝑗}, 𝑝𝑗(𝑏) = ((                   ))     .
+                                                                           𝑙−𝑗    𝑙∈𝐾𝑗
+
+
+Only layers 𝑗 ≤ 𝑏 ≤ 𝑛 − 𝑗 enter the calculation. Define 𝐽 to contain the indices 𝑗 for which 𝑝𝑗(𝑘) lies
+outside the span of the 𝑝𝑗(𝑏) from free layers in that range. Empty vectors contribute no index. Put
+                            𝐽 ′ = ⋃ {𝑗 − 1, 𝑗} ∩ {0, …, min(𝑘, 𝑛 − 1 − 𝑘)},
+                                  𝑗∈𝐽
+
+where the intersection is applied to the entire union.
+
+  Theorem 3 (order-dependent costs). Under the assumptions of Theorem 1,
+                                𝑄all = ∑ ℎ𝑛(𝑗) ,       𝑄one = ∑ ℎ𝑛−1 (𝑗).
+                                          𝑗∈𝐽                     𝑗∈𝐽 ′
+
+  When only deletions of sizes zero through 𝑠 < 𝑛 − 𝑘 are given, an index 𝑗 belongs to 𝐽 exactly
+  when some 𝑙 ∈ 𝐾𝑗 satisfies 𝑙 ≤ 𝑘 and |𝐾𝑗 | > max(0, 𝑠 − 𝑗 + 1).
+
+The layer decomposition
+Write 𝐹𝑗 for the functions on 𝑗-sets and 𝐻𝑗 for those 𝑢 satisfying ∑𝐴⊇𝐶,|𝐴|=𝑗 𝑢(𝐴) = 0 for every (𝑗 −
+1)-set 𝐶. Set 𝐻0 = 𝐹0 . With the usual Euclidean inner product, 𝐻𝑗 is the orthogonal complement of the
+image of 𝑃𝑗,𝑗−1 . By inclusion rank its dimension is ℎ𝑛(𝑗) for 𝑗 ≤ 𝑛2 .
+Let 𝑢 be harmonic, meaning 𝑢 ∈ 𝐻𝑗 . Put 𝑈 (𝑥) = ∑|𝐴|=𝑗 𝑢(𝐴) ∏𝑎∈𝐴 𝑥𝑎 . The sum of its partial deriva­
+tives vanishes by the preceding condition. Therefore 𝑈 (𝑥 + 𝑐𝟏) = 𝑈 (𝑥) and 𝑈 (𝟏 − 𝑥) = (−1)𝑗 𝑈 (𝑥).
+Its values on a 𝑏-set are 𝑃𝑏,𝑗 𝑢, taken as zero if 𝑏 < 𝑗. By complementation they also vanish if 𝑏 > 𝑛 − 𝑗.
+For 𝑏 ≤ 𝑛2 , splitting off 𝐻𝑏 and iterating the orthogonal-complement identity yields the direct sum
+                                                  min(𝑏,𝑛−𝑏)
+                                           𝐹𝑏 =      ⊕         𝑃𝑏,𝑗 𝐻𝑗 .
+                                                     𝑗=0
+
+Indeed each inclusion map in the iteration is injective, and a product of consecutive maps is a positive
+multiple of the corresponding inclusion matrix by counting chains. For 𝑏 > 𝑛2 , complement the layer
+and use the sign identity. This is the usual harmonic decomposition on Boolean slices [2].
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                       6
+MATHEMATICAL NOTE                                                      QUERY COMPLEXITY      /   21 DEC 2026
+
+
+
+
+7. Proof of the order-dependent formula
+Decompose each weight layer 𝑙 into the images of 𝐻𝑗 as above. Write 𝑢𝑙,𝑗 ∈ 𝐻𝑗 for its harmonic
+coordinates. The constant component is fixed by 𝑊𝑙 . Every positive-order component has zero sum since
+summing the defining equations of 𝐻𝑗 gives zero and each inclusion matrix has constant column sums.
+For 𝑗 ≤ 𝑏 ≤ 𝑛 − 𝑗 the 𝑗-component of the score on layer 𝑏 is
+                                                      𝑏−𝑗
+                                          𝑃𝑏,𝑗 ∑ (         )𝑢 .
+                                               𝑙∈𝐾𝑗
+                                                      𝑙 − 𝑗 𝑙,𝑗
+
+This follows by counting 𝑙-sets between a fixed 𝑗-set and a 𝑏-set. Free layers impose the corresponding
+scalar row constraints independently on every component. If 𝑝𝑗(𝑘) is outside their span, a vector of radial
+coefficients annihilates the free rows but not 𝑝𝑗(𝑘) . Multiplying it by an arbitrary element of 𝐻𝑗 shows the
+entire 𝑗-component is attainable as a perturbation. Otherwise it vanishes. The direct sum and Theorem
+1 give the first formula.
+Restricting to sets missing one coordinate
+Let 𝑚 = 𝑛 − 1 and fix the omitted coordinate 𝑖. Use harmonic spaces on the other 𝑚 elements. Each
+harmonic vector of order 𝑗 there extends by zero on 𝑗-sets containing 𝑖. In addition, for any harmonic
+vector 𝑣 of order 𝑗 − 1 on those 𝑚 elements, define
+                                    𝑢(𝐴) = ∑ 𝑣(𝐴 ∖ {𝑎}) (𝑖 ∉ 𝐴),
+                                             𝑎∈𝐴
+
+                           𝑢(𝐶 ∪ {𝑖}) = −(𝑚 − 2𝑗 + 2)𝑣(𝐶)         (|𝐶| = 𝑗 − 1).
+For a (𝑗 − 1)-set without 𝑖, the first formula contributes (𝑚 − 𝑗 + 1)𝑣(𝐶) − (𝑗 − 1)𝑣(𝐶) to the down-
+sum. The second cancels it. For a set containing 𝑖 the harmonic equations for 𝑣 suffice. On the restricted
+𝑘-layer this lift gives (𝑘 − 𝑗 + 1)𝑃𝑘,𝑗−1 𝑣. The two lifts are independent by their entries containing 𝑖.
+They exhaust 𝐻𝑗 since ℎ𝑛(𝑗) = ℎ𝑚(𝑗) + ℎ𝑚(𝑗−1) , with the first term interpreted as zero when 2𝑗 = 𝑛.
+Unavailable orders on the smaller layer vanish. Repeated orders span the same subspace and are counted
+once, proving the formula for 𝐽 ′ .
+Consecutive deletion layers
+For 𝑠 < 𝑛 − 𝑘, let 𝑎 = max(0, 𝑠 − 𝑗 + 1). The free radial matrix uses the 𝑎 largest consecutive row
+indices in the Pascal matrix on 0, …, 𝑛 − 2𝑗, with columns 𝑙 − 𝑗. Its rank is min(𝑎, |𝐾𝑗 |). If there are
+more columns than rows, adjoining row 𝑘 − 𝑗 increases rank exactly when some selected column index
+is at most 𝑘 − 𝑗. To see this, take the smallest such index and any 𝑎 larger columns. The resulting square
+minor is positive by the argument on the next page.
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                    7
+MATHEMATICAL NOTE                                                         QUERY COMPLEXITY    /   21 DEC 2026
+
+
+
+
+8. Pascal minors and consequences
+For increasing nonnegative indices 𝑥1 < … < 𝑥𝑎 and 𝑦1 < … < 𝑦𝑎 , a square minor with entries ( 𝑥𝑦 𝑖 ) is
+                                                                                                         𝑗
+positive if 𝑦𝑖 ≤ 𝑥𝑖 for each 𝑖. The entry counts paths from (−𝑥𝑖 , 0) to (0, 𝑦𝑗 ) with steps (1, 0) and (1, 1).
+In the determinant expansion, families with a shared vertex cancel by exchanging tails at the first shared
+vertex in a fixed topological order, using the first two source indices there to break ties. Disjoint paths
+must preserve the order of the endpoints. Such a family exists by rising at the earliest possible steps and
+then going horizontally. The higher path is strictly above the lower one throughout their common range
+of horizontal positions. Thus a positive contribution remains. If some 𝑦𝑖 > 𝑥𝑖 , the first 𝑖 rows can reach
+fewer than 𝑖 columns, so the determinant vanishes.
+For the free rows of Section 7, choose as many of the largest available row indices as needed to form a
+square minor with the selected columns. They dominate the sorted columns coordinatewise because the
+row indices end at 𝑛 − 2𝑗. After adjoining a smaller target row, only the first matched column needs the
+extra check. This proves the final claim of Theorem 3, including the empty free matrix case.
+Example with missing orders
+Take 𝑛 = 20, 𝑘 = 5, 𝑠 = 2. All individual and pair deletion scores and the order totals are freely given.
+The table counts additional measurements in the worst case over feasible inputs. There are 15,504 sets
+of size five.
+ Active orders                        Indices 𝐽           Indices 𝐽 ′                All                One
+ 1, 2                                      none                 none                   0                    0
+ 3                                             3                  2, 3               950                 950
+ 2, 3                                        2, 3              1, 2, 3              1,120                968
+ 1, 2, 3                                  1, 2, 3            0, 1, 2, 3             1,139                969
+ 1 through 20                              1 to 5               0 to 5            15,503               11,628
+
+For triples alone, the size-one and size-two harmonic components can be recovered from the deletion
+data. With simultaneous mass on orders one, two and three, those components receive indistinguishable
+contributions from more than one order. The largest order alone therefore fails to specify the exact cost.
+
+  A limitation for approximate decisions. The lower bound uses scores that can be close to the
+  threshold. In particular it gives no uniform hardness result at a specified positive separation margin.
+  If scores have deterministic error at most 𝜀, a score interval wholly on one side of the threshold
+  can certify the corresponding comparison. Intervals meeting the threshold can require additional
+  information. The proofs do not give a condition number bound for interpolation.
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                         8
+MATHEMATICAL NOTE                                                     QUERY COMPLEXITY     /   21 DEC 2026
+
+
+
+
+9. Turning the rank bound into measurements
+Consider the consecutive-order case with no free target information beyond the profile, and let 𝑟 =
+min(𝑑, 𝑘, 𝑛 − 𝑘). On the target layer use the 𝑝 = ( 𝑛𝑟 ) columns 1[𝐴 ⊆ 𝑆] for |𝐴| = 𝑟. The indicator
+notation here means one when the condition holds and zero otherwise. The following construction
+avoids listing all 𝑘-sets to select a basis.
+Recursive design. When 𝑟 = 0 take any 𝑘-set. When 𝑟 = min(𝑘, 𝑛 − 𝑘) > 0 take the whole layer.
+Otherwise concatenate the design for (𝑛 − 1, 𝑘, 𝑟) and the design for (𝑛 − 1, 𝑘 − 1, 𝑟 − 1) with coordi­
+nate 𝑛 added to the sets of the second design. The resulting incidence matrix is block triangular with
+invertible diagonal blocks, by induction. Its size obeys Pascal’s identity.
+Saving one query. The exact layer mean is
+                                                     ( 𝑘𝑙 )
+                                            𝑅𝑘 = ∑ 𝑊𝑙 𝑛 .
+                                                 𝑙∈𝐾
+                                                     (𝑙)
+Compute the mean row in this basis. Replace any design row whose coefficient in this linear combination
+is nonzero by the known mean. Query the remaining 𝑝 − 1 scores and solve the resulting square system.
+                                                                                                (𝑛)
+Equivalently, if 𝑅(𝑆) = ∑𝐴⊆𝑆,|𝐴|=𝑟 𝑐𝐴 on the target layer, the known sum of the 𝑐𝐴 equals 𝑅𝑘 ( 𝑘𝑟 ) . For
+                                                                                                    𝑟
+the one-coordinate task use the design on 𝑛 − 1 coordinates without dropping a row.
+Certified search after interpolation
+Let 𝐹 be forced in, 𝑃 undecided, and 𝑎 = 𝑘 − |𝐹 | the number of additions. For every ℎ, gather the
+coefficients of 𝑟-sets in 𝐹 ∪ 𝑃 with exactly ℎ elements of 𝑃 . Each completion uses exactly ( ℎ𝑎 )( 𝑟−ℎ
+                                                                                                     |𝐹 |
+                                                                                                          )
+of those coefficients. Summing that many smallest or largest values in each group gives valid lower and
+upper bounds. The procedure works even when interpolation gives signed coefficients.
+If the lower bound meets the threshold, the entire branch passes. Its common coordinates are 𝐹 unless
+every undecided coordinate is needed. If the upper bound falls short, the branch fails. Otherwise split
+on a coordinate. The intersection of all passing branches is the required answer. At quadratic order one
+may subtract 𝑎𝑖 + 𝑎𝑗 from each pair coefficient and restore (𝑘 − 1) ∑𝑖∈𝑆 𝑎𝑖 as a separate linear term.
+Bounding the new terms separately and intersecting the two intervals is valid for any chosen potentials.
+
+  Queries and computation differ. The dimension argument saves oracle evaluations. The subse­
+  quent search may still visit exponentially many branches. Finding a good set is also distinct from
+  proving that no alternative omits a given coordinate.
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                  9
+MATHEMATICAL NOTE                                                    QUERY COMPLEXITY    /   21 DEC 2026
+
+
+
+
+9.1. Constructing queries for any active orders
+Proposition. The designs of Theorem 3 can be selected without a scan of the target layer. The number
+of arithmetic operations for selecting the extra queries is polynomial in 𝑛 and the residual dimension,
+without a bound here on bit costs. Reading and processing previously supplied scores is separate.
+Known part. For each supplied layer, expand its score vector in the direct sum of Section 6. If
+𝑗 ∉ 𝐽 , express 𝑝𝑗(𝑘) as a linear combination of supplied rows and take the same combination of the
+corresponding harmonic coordinates. This fixes the 𝑗-component at the target. An identically zero row
+requires no data. The constant component is its known mean. Subtract all fixed components. For the
+one-coordinate task restrict this known polynomial to sets omitting 𝑖 and use Section 7 for the residual.
+Selecting rows. Write 𝑚 = 𝑛 or 𝑚 = 𝑛 − 1 and let 𝐼 be 𝐽 or 𝐽 ′ respectively. Put 𝐷 = ∑𝑗∈𝐼 ℎ𝑚(𝑗) .
+Obtain a polynomial basis for the residual by finding bases of the down-map kernels of Section 6 𝑚at the
+                                                                                                (𝑗)
+orders in 𝐼. Include the constant if 0 ∈ 𝐼. This uses at most (𝑚 + 1)𝐷 monomial positions since ℎ      =
+                                                                                                  𝑚(𝑗)
+ 𝑚−𝑗+1
+𝑚−2𝑗+1 . The evaluation vectors of the basis on the layer are independent.
+Process these polynomials in turn. By triangular elimination, subtract multiples of the preceding pivot
+polynomials to get a polynomial 𝑔 vanishing on all previously selected rows. It is still nonzero on the
+layer. With 𝑔(𝑆) = ∑𝐴⊆𝑆 𝑐𝐴 define
+                                                                𝑚 − |𝐴 ∪ 𝐵|
+                          𝑇 (𝐵) =       ∑       𝑔(𝑆) = ∑ 𝑐𝐴 (               ).
+                                    |𝑆|=𝑘,𝑆⊇𝐵          𝐴
+                                                                𝑘 − |𝐴 ∪ 𝐵|
+
+At least one support 𝐵 of 𝑔 has 𝑇 (𝐵) ≠ 0 because
+                                    ∑ 𝑐𝐵 𝑇 (𝐵) = ∑ 𝑔(𝑆)2 > 0.
+                                     𝐵               |𝑆|=𝑘
+
+Until |𝐵| = 𝑘, append an element preserving a nonzero sum. Such an element exists since
+                                  ∑ 𝑇 (𝐵 ∪ {𝑎}) = (𝑘 − |𝐵|)𝑇 (𝐵).
+                                  𝑎∉𝐵
+
+At termination 𝑇 (𝐵) = 𝑔(𝐵) ≠ 0. The new row is distinct from all earlier rows and the evaluation
+matrix is triangular with nonzero diagonal. Exactly 𝐷 score queries suffice, chosen without knowing
+their answers. Sparse sums and elimination above have polynomial arithmetic cost in 𝑚 and 𝐷. There
+is no search claim for finding all feasible completions from the interpolated polynomial.
+
+  Implementation. The general solver bounds signed polynomials by grouping terms by both total
+  degree and number of undecided variables as in Section 9. Missing coefficients are counted as zeros.
+  For a single coordinate the search can stop at the first qualifying set that omits it.
+
+
+
+
+RESEARCH DRAFT   /   NOT PEER REVIEWED                                                                10
+MATHEMATICAL NOTE                                                    QUERY COMPLEXITY    /     21 DEC 2026
+
+
+
+
+10. Exact checks and a data example
+Rank checks. The implementation stacks the known profile and free rows above the target rows and
+computes rank differences directly over the rationals using integer matrices. For 2 ≤ 𝑛 ≤ 8 the counts
+matched in 13,842 parameter configurations for both tasks. These comprise 11,260 deletion-prefix cases
+and 2,582 cases with a seeded choice of free layers. They cover all active order sets with min 𝐾 ≤ 𝑘
+in the stated range for the deletion-prefix checks, using 0 ≤ 𝑠 ≤ 𝑛 − 𝑘. A separate search test matched
+exhaustive enumeration in 138 small instances. The general construction passed 252 interpolation tests.
+In 224 end-to-end trials with complete free layers, both the fitted scores and the decisions agreed with
+direct enumeration.
+Designed instance. For 𝑛 = 30, 𝑘 = 15, use singleton weights 88,000 at coordinate 4, 2,300 at each
+of 13 and 26, and 200 through 210 elsewhere. Pair weights between 1 and 5 total 1,304. Normalize by
+99,445 and use threshold 0.95. All 15-sets containing the three distinguished coordinates pass because
+15 ⋅ 210 + 1304 < 99445                                                       99445
+                     20 . Every other 15-set fails because 2300 + 14 ⋅ 200 > 20 . Only coordinate 4
+is indispensable without a budget. The interpolation design used 434 queries plus the known profile.
+Seven search nodes certified the 17,383,860 passing sets out of 155,117,520. This favorable example is
+deliberately constructed.
+Gaps in the active orders. In the 20-coordinate setting of Section 8 with pair and triple masses only, we
+supplied all 210 single and double deletions. The weights on pairs {1, 2} and {1, 20} were 100,000 and
+20,000, with the remaining weights from 1 to 5. At 95%, exactly the 136 five-sets containing coordinates
+1, 2 and 20 pass. Asking only whether 20 is mandatory used 968 additional queries. Finding all necessary
+coordinates used 1,120. An independent checker validated each response and the intersection from the
+planted masses.
+A fixed covariance score on handwritten digits
+Using 1,221 images from the 64-pixel digits data [9], let 𝑋 be the integer image matrix, 𝑎 its number of
+rows and 𝑢 its vector of column sums. Define
+                                                     2             ∑𝑖,𝑗∈𝑆 𝑀𝑖𝑗
+                        𝑀𝑖𝑗 = (𝑎(𝑋 ⊤ 𝑋)𝑖𝑗 − 𝑢𝑖 𝑢𝑗 ) , 𝑅(𝑆) =                    .
+                                                                   ∑𝑖,𝑗∈𝑁 𝑀𝑖𝑗
+
+The retained signal is the squared Frobenius norm fraction of the empirical covariance retained in a
+principal block. This score makes no assertion about digit classification. Its unnormalized singleton
+and pair weights are 𝑀𝑖𝑖 and 2𝑀𝑖𝑗 . For this example the whole matrix was available. To illustrate an
+alternative measurement model, all 64 single and 2,016 double deletions were simulated to reconstruct
+it using the known normalization. This protocol was not query-minimal.
+ Pixels                          Possible sets           Passing       Necessary             Search nodes
+ 40                     250,649,105,469,666,120                0        infeasible                     65
+ 41                     146,721,427,591,999,680               99                32                    483
+ 42                      80,347,448,443,237,920            2,377                28                  2,719
+
+Monotonicity then gives a minimum of 41 pixels. The 32 common pixels retain only 83.722% on their
+own. Of the 13 other pixels appearing in some solution, nine more must be chosen. Only 99 of the 715
+such choices work. Without a cap only 13 pixels were mandatory. Of the 99 passing sets, 66 met the same
+95% threshold on the 360 held-out images and 55 on a separate 216-image subset. Requiring success on
+all three subsets leaves 49 solutions with 35 common pixels, adding positions 12, 13 and 63 in one-based
+row-major order. All subsets derive from the same data source. These are descriptive checks and do not
+establish population guarantees.
+
+
+
+
+RESEARCH DRAFT   /   NOT PEER REVIEWED                                                                  11
+MATHEMATICAL NOTE                                                    QUERY COMPLEXITY     /   21 DEC 2026
+
+
+
+
+11. Auditing the covariance example
+Let 𝑍 = ∑𝑖,𝑗∈𝑁 𝑀𝑖𝑗 and 𝐿(𝐷) = 𝑍(1 − 𝑅(𝑁 ∖ 𝐷)) denote the unnormalized loss after deleting 𝐷. Set
+𝐿𝑖 = 𝐿({𝑖}). For distinct indices the identity
+                                      𝐿𝑖 + 𝐿𝑗 − 𝐿({𝑖, 𝑗}) = 2𝑀𝑖𝑗
+recovers the off-diagonal entries. The diagonals follow by subtracting twice the off-diagonal row sum
+from each 𝐿𝑖 . In this example we use the full two-order structure, so deletion probes up to order two
+determine every response.
+Suppose 𝐴 is already deleted and ℎ more deletions must come from the undecided pool 𝑃 . For 𝑖 ∈ 𝑃 ,
+write 𝑔𝑖 = 2 ∑𝑗∈𝑁∖𝐴 𝑀𝑖𝑗 − 𝑀𝑖𝑖 . For any 𝐶 ⊆ 𝑃 of size ℎ,
+
+                             𝐿(𝐴 ∪ 𝐶) = 𝐿(𝐴) + ∑ 𝑔𝑖 − 2          ∑        𝑀𝑖𝑗 .
+                                                    𝑖∈𝐶       𝑖<𝑗,𝑖,𝑗∈𝐶
+
+For ℎ > 0, let 𝑑𝑖 be the sum of the ℎ − 1 largest values of 𝑀𝑖𝑗 for 𝑗 ∈ 𝑃 ∖ {𝑖}. The final subtraction is
+at most ∑𝑖∈𝐶 𝑑𝑖 . Therefore a lower bound is 𝐿(𝐴) plus the ℎ smallest values of 𝑔𝑖 − 𝑑𝑖 summed over
+the pool. An upper bound is 𝐿(𝐴) plus the sum of the ℎ largest 𝑔𝑖 . For ℎ = 0 the current loss suffices.
+Exact certificate. A branch fails if twenty times its lower bound exceeds 𝑍. It passes if twenty times its
+upper bound is at most 𝑍. Branches split in descending order of 𝐿𝑖 , using the smaller coordinate index
+to break ties. Each terminal record gives a prefix of decisions and the number of completions. A second
+implementation, using only Python integers, verifies the prefixes are pairwise disjoint, checks that their
+completion counts sum to the layer size, recomputes lower bounds on rejected branches and directly
+checks every accepted completion. The 41-pixel certificate has 242 terminal records.
+Provenance and scope. The images come from the scikit-learn copy of the UCI digits test set. Stratified
+splits with seeds 21 and 22 recreate the index sets from the preceding study. The first passing 41-set
+in the specified traversal retained 95.706% on the calculation sample, 95.272% on the 360-image subset
+and 95.298% on the 216-image subset. The 360 images have been used in prior unrelated modeling
+experiments. These checks are internal to one dataset.
+
+  Reproducibility. The source package includes the rank calculations, both search implementations,
+  archived input tables, all passing sets for the three sizes, and the independent checker. The checker
+  can run using the Python standard library alone. The code counts queries to a specified oracle. A
+  physical measurement or an evaluation of a real model could be more expensive than one such query.
+
+
+
+
+RESEARCH DRAFT    /   NOT PEER REVIEWED                                                                12
+MATHEMATICAL NOTE                                                                  QUERY COMPLEXITY        /   21 DEC 2026
+
+
+
+
+12. Relation to prior work
+The inclusion rank in Section 5 is classical [1]. The direct sum in Section 6 is an instance of the
+harmonic decomposition of functions on Boolean slices [2]. Hilbert functions for unions of layers and
+their generalizations already address polynomial evaluation ranks [3]. Hypergraph reconstruction from
+additive queries is an established problem [4]. The use of linear perturbations to obtain query lower
+bounds follows the cut-dimension approach [5]. Bernasconi and Egidi [11] treat Hilbert functions in the
+Boolean setting.
+The closest optimization comparison located is Aksoy, Friedman, Veldt and Young [6]. Available
+summaries of their Theorem 5.1 describe a dimension bound using optimal induced subhypergraph
+indicators for deterministic cut queries in the exact densest fixed-size subhypergraph problem. Our
+measurements are additive induced weights. The overlap in strategy and binomial ranks is substantive.
+A lower bound for returning an optimizer cannot by itself determine the cost of deciding which coordi­
+nates belong to every threshold-feasible solution, especially under a given profile and additional free
+observations.
+The narrower question for further review is whether the decision-to-rank identity, with the specified-
+coordinate restriction and arbitrary permitted orders and observed layers, follows from an existing
+theorem on these tasks. The distinction between relevance and selecting one sufficient subset is itself
+established [7, 8]. Without a cap, necessity is exactly the veto-player property of the threshold game
+[10]. The present draft makes no priority claim. An independent proof check and a closer comparison
+with [3, 5, 6] are needed before submission.
+References and data
+[1]  D. H. Gottlieb (1966). A certain class of incidence matrices. Proceedings of the American Mathematical Society
+     17, 1233-1237.
+[2] Y. Filmus and E. Mossel. Harmonicity and invariance on slices of the Boolean cube. arXiv 1507.02713.
+[3] S. Venkitesh. On affine Hilbert functions of unions of layers in finite grids. arXiv 2111.06993.
+[4] N. H. Bshouty and H. Mazzawi. Optimal query complexity for reconstructing hypergraphs. arXiv 1001.0405.
+[5] A. Graur, T. Pollner, V. Ramaswamy and S. M. Weinberg. New query lower bounds for submodular function
+     minimization. arXiv 1911.06889.
+[6] S. G. Aksoy, E. Friedman, N. Veldt and S. J. Young (2026). Query complexity of densest sub(hyper)graph problems.
+     arXiv 2610.17581.
+[7] R. Kohavi and G. H. John (1997). Wrappers for feature subset selection. Artificial Intelligence 97, 273-324.
+[8] P. Rodler. A formal proof and simple explanation of the QuickXplain algorithm. Artificial Intelligence Review.
+[9] E. Alpaydin and C. Kaynak (1998). Optical Recognition of Handwritten Digits. UCI Machine Learning Repository.
+     Scikit-learn digits subset.
+[10] Simple games. Chapter 6 of the cooperative game theory notes hosted by CWI, discussion of veto players.
+[11] A. Bernasconi and L. Egidi (1999). Hilbert function and complexity lower bounds for symmetric Boolean functions.
+     Information and Computation 153.
+This draft was prepared with AI assistance. Its reasoning and claim of scope require independent review.
+
+
+
+
+RESEARCH DRAFT       /   NOT PEER REVIEWED                                                                             13
+

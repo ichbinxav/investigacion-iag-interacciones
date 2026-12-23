@@ -1,0 +1,514 @@
+INTERACCIONES / XLIV                                                                         TEORÍA DE LA MEDICIÓN
+
+
+01 / PREGUNTA Y RESULTADO
+
+
+El precio de desconocer la respuesta
+ Afirmación                                             Fundamento                         Estado
+
+ Existe una fórmula exacta finita para todo n, B y      Árboles de separación y
+                                                                                           Demostración escrita
+ f.                                                     cobertura residual.
+
+ A partir de un umbral, el exceso relativo es           Estabilización del juego
+                                                                                           Demostración escrita
+ proporcional a 1/(f+1).                                normalizado.
+
+ Hay valores exactos para n de 2 a 6 y todo f, con      Certificados racionales y          Prueba asistida por
+ B = n.                                                 estabilización.                    cálculo
+
+ Para 128 posiciones, B = 16, f = 2, el exceso está     Distribución por bloques y
+                                                                                           Cotas verificadas
+ entre 12,92 % y 37,50 %.                               estrategia de prefijos.
+
+ Valor exacto en 128 y expresión elemental en n.        Las cotas aún difieren.            Abierto
+
+ Prioridad científica.                                  Revisión bibliográfica dirigida.   Sin confirmar
+
+
+
+La pregunta
+¿Cuánto cuesta encontrar y certificar un vector binario desconocido en comparación con certificar
+el mismo vector si ya conocemos su valor? Se permite preguntar si hay algún uno en un intervalo
+contiguo de hasta B posiciones. Todas las consultas cuestan una unidad y pueden repetirse.
+
+El vector permanece fijo. Exigimos acierto para cualquier entrada y hasta f respuestas falsas en
+total, incluso si se coordinan. El coste que se optimiza es el de la ejecución con todas las respuestas
+correctas, denominado coste limpio. Los fallos efectivos pueden obligar a pagar más.
+
+
+
+
+La esperanza es sobre la aleatoriedad privada del procedimiento. El adversario fija el vector antes
+de ver la semilla. C es el mínimo número de pruebas que certifican el vector conocido con cero
+fallos. El denominador ya incorpora el presupuesto de fallos.
+
+
+   Consecuencia para XLII. Garantizar para todo vector un sobrecoste del 5 % respecto al certificado
+   resulta imposible con 128 posiciones, ancho 16 y dos fallos. Cabe superar ese objetivo en promedio
+   en una población concreta. Compararse con la mejor política adaptativa exige otra referencia.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                              XLIV   ·   01
+INTERACCIONES / XLIV                                                            TEORÍA DE LA MEDICIÓN
+
+
+02 / TEOREMA CENTRAL · PRIMERA PARTE
+
+
+Una fórmula para cualquier tamaño
+Sean n ≥ 1, 1 ≤ B ≤ n y d = f + 1. Para cada racha maximal Z de ceros, sea P(Z) la familia de
+subconjuntos de Z cuyos puntos distan al menos B entre sí, incluido el vacío. Sea H el historial
+limpio de pruebas de descubrimiento. Escribamos c(i) para el número de respuestas de H que
+cambiarían al invertir solo la posición i de x.
+
+
+
+
+Enunciado
+Considérese la familia finita de árboles T que separan todos los vectores mediante consultas
+legales. Cada nodo interno divide en dos partes no vacías los candidatos limpios que llegan a él.
+H(T,x) es la ruta de x. Para cualquier n, B y f vale la siguiente expresión.
+
+
+
+
+Aquí Δ es el conjunto de distribuciones sobre los vectores. A es no creciente en d. Si M =
+B(2n−B+1)/2, entonces A es constante para d ≥ M. En particular, el algoritmo de cálculo solo
+necesita resolver un número finito de juegos para describir todos los presupuestos de error a
+tamaño fijo.
+
+Prueba · testigos necesarios y suficientes
+Si una posición tiene menos de d testigos, su vecino a distancia de Hamming uno reproduce las
+respuestas limpias con a lo sumo f falsedades. En sentido inverso, toda alternativa añade un uno en
+algún cero o solo elimina unos. En el primer caso contradice los d negativos que cubren ese cero.
+En el segundo, contradice los d positivos que aíslan uno de los unos eliminados.
+
+Una consulta positiva aísla como máximo un uno. Una negativa cubre solo ceros de una racha y
+alcanza como máximo un punto de cada conjunto espaciado. Por tanto se requieren al menos los
+sumandos anteriores. Sin historia, repitiendo d veces cada uno individual y cada parte de una
+partición de las rachas en intervalos de ancho B se alcanza dC.
+
+
+   Lectura. La fórmula exacta es una optimización finita. No conocemos una expresión elemental en n
+   que evite calcular los árboles o resolver un problema equivalente.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                              XLIV    ·   02
+INTERACCIONES / XLIV                                                             TEORÍA DE LA MEDICIÓN
+
+
+03 / TEOREMA CENTRAL · SEGUNDA PARTE
+
+
+Por qué basta este juego finito
+1. Completar un historial al menor coste
+Para una racha, numerar los ceros desde 1 y poner E(j) = 0 para j ≤ 0. La máxima suma de deuda
+sobre puntos espaciados satisface
+
+
+
+
+O se omite j o el anterior punto elegido está como mínimo B posiciones antes. Para alcanzar esta
+cota se añaden E(j)−E(j−1) intervalos que empiezan en j y llegan hasta j+B−1, truncados al final de la
+racha. Cubren j exactamente E(j)−E(j−B) veces, cantidad suficiente. Cada deuda de un uno se paga
+repitiendo su consulta individual. Esto prueba la fórmula de L.
+
+2. Aplazar toda pregunta que ya tiene respuesta
+Fijada una semilla de una política correcta, seguir las posibles ejecuciones limpias. Si todos los
+candidatos restantes contestan igual, simular esa contestación sin pagar la prueba. Conservar solo
+consultas que separan. La política original termina identificando x, pues dos entradas con la misma
+transcripción limpia darían la misma salida.
+
+Las pruebas aplazadas formaban una terminación válida. Sustituirlas por la terminación mínima
+anterior no aumenta el coste limpio. A la inversa, se puede ejecutar cualquier árbol de separación,
+completar los testigos de su hoja y, ante una discrepancia, volver a empezar con mayoría de 2f+1
+lecturas por posición. Si no hay discrepancia, ningún otro vector puede haber generado la
+transcripción. La política reconstruye incluso bajo errores.
+
+3. Minimax y estabilización
+Ninguna ruta reducida repite prueba. Hay como máximo M pruebas, luego el juego es finito y el
+teorema minimax intercambia la mezcla de árboles y la distribución q. Añadir a cada hoja una copia
+de un certificado mínimo permite pasar de d a d+1, gastando C más. Así A no crece.
+
+Si d ≥ M, todas las deudas son lineales. En una racha, cualquier conjunto espaciado suma a lo sumo
+|H| créditos porque un negativo cubre como máximo uno de sus puntos. Perder un punto de
+cardinalidad cuesta d y no puede compensarse ahorrando más de |H| créditos. Basta elegir un
+conjunto de cardinalidad máxima con mínimo crédito. La pendiente total de L es C para todo árbol
+y toda entrada. El juego de excesos queda fijo. Esto concluye la prueba.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                               XLIV   ·   03
+INTERACCIONES / XLIV                                                                   TEORÍA DE LA MEDICIÓN
+
+
+04 / CERTIFICADOS · INTERVALOS DE LONGITUD HASTA N
+
+
+Valores exactos con dos a seis posiciones
+Cada celda es un cociente de costes. Por ejemplo, 9/8 significa un 12,5 % adicional sobre el
+certificado. La columna final da A en la zona estable y permite extrapolar a todos los f indicados.
+
+ n      f=0                           f=1              f=2       f=3       A estable          Desde
+
+ 2      4/3                           7/6              10/9      13/12     1/3                f≥0
+
+ 3      13/9                          19/16            9/8       35/32     3/8                f≥1
+
+ 4      44/29                         49/40            23/20     89/80     9/20               f≥1
+
+ 5      999/625                       97/78            659/567   212/189   92/189             f≥2
+
+ 6      3669843/2201641               1111/876         53/45     17/15     8/15               f≥2
+
+
+
+
+Para cada fila se verificaron ambos extremos, el primer d estable y un d al menos M. El orden
+monótono completa todos los d intermedios. Para n = 5, A con f = 1 es 19/39 y con f = 2 es 92/189.
+La diferencia es pequeña y exacta. Una constante por tamaño desde el primer error tampoco
+funciona.
+
+Ejemplo que se puede comprobar a mano
+Con tres posiciones, asignar masas 1/8, 2/8, 2/8 y 3/8 a 000, 100, 001 y 111. Como C es
+respectivamente 1, 2, 2 y 3, cada unidad de exceso en estas cuatro rutas pesa 1/8 en el juego A. Un
+negativo que cubre solo una parte de una racha de longitud dos o tres malgasta al menos una
+consulta. En 111 toda pregunta de longitud mayor que uno se malgasta.
+
+Si se empieza con el centro, hay gasto extra en 000, 100 y 001. Si se empieza con un extremo, lo hay
+en 000 y en el extremo opuesto activo. Aún hay que separar el extremo elegido activo de 111,
+pagando una unidad extra en uno de ellos. Con una pareja inicial se malgasta en 000 y 111 y queda
+la misma separación. Si se empieza con el intervalo completo, se malgasta en 111 y la siguiente
+pregunta en la rama positiva fuerza otras dos unidades por los mismos casos, omitiendo 000.
+Luego A ≥ 3/8.
+
+Para d ≥ 2, la mezcla del archivo n3b3d3.json empieza por la pareja izquierda con probabilidad 1/4,
+por el intervalo completo con 5/8 y por el centro con 1/8. Las continuaciones y los certificados de los
+extremos del tramo están en el paquete. La cota inferior se alcanza.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                       XLIV   ·   04
+INTERACCIONES / XLIV                                                                 TEORÍA DE LA MEDICIÓN
+
+
+05 / APLICACIÓN · COTA INFERIOR
+
+
+Cómo trasladar la prueba a 128 posiciones
+Para impedir que una consulta enseñe algo de dos bloques a la vez, separamos los bloques por
+unos. Las preguntas que tocan un separador siempre reciben un sí en el recorrido limpio. Dentro
+de cada bloque usamos una distribución difícil del juego pequeño.
+
+La distribución correcta para pegar juegos
+Para un bloque de tamaño k, tomar una distribución dual óptima q, definir Z y cambiar de
+distribución como sigue. El cambio corrige el hecho de que el objetivo es un cociente por entrada.
+
+
+
+
+Bajo P, el coste esperado de cualquier política local es al menos dR*/Z y el certificado esperado
+cuesta d/Z. En un vector mayor, condicionar en todos los demás bloques. Simular gratuitamente las
+pruebas que salen del bloque, pues sus respuestas están determinadas fuera o por un separador.
+Las pruebas internas deben resolver el bloque incluso si los f errores caen allí. Así se conserva la
+cota local aunque las consultas se intercalen.
+
+Los g unos separadores necesitan d testigos privados cada uno, distintos de las pruebas locales y
+de los testigos de los demás separadores. El certificado global es aditivo. La razón de las esperanzas
+acota por abajo la peor razón por entrada. Para bloques de tamaños k que pueden repetirse,
+resulta
+
+
+
+
+Dieciocho bloques de seis y uno de dos
+Se usan 18 × 6 + 2 + 18 = 128 posiciones, con ancho máximo 16. Para f = 2, el bloque de seis tiene R*
+= 53/45 y Z = 13/35. El de dos tiene R* = 10/9 y Z = 2/3. Sustituyendo se obtiene
+
+
+
+
+Para cualquier d ≥ 3 se pueden usar las mismas distribuciones de la zona estable. El valor de cada
+estrategia frente a ellas, descontado el certificado, es no creciente y coincide en los extremos
+comprobados. Por tanto el exceso es como mínimo (2055/5301)/d.
+
+
+   Qué excluye. El objetivo del 5 % sobre el certificado es imposible para f de 0 a 6 en este bloque. El
+   argumento requiere costes uniformes y respuestas OR. Las medidas que devuelven un recuento o
+   una suma firmada permiten otros juegos.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                    XLIV   ·   05
+INTERACCIONES / XLIV                                                                       TEORÍA DE LA MEDICIÓN
+
+
+06 / APLICACIÓN · COTA SUPERIOR
+
+
+Una estrategia que alcanza el límite
+superior
+Se descompone la entrada de izquierda a derecha. Cada paso consume j ceros y un uno si j es de 0
+a 15, o un grupo de 16 ceros si j = 16. Para el último grupo incompleto se rellenan ceros virtuales y
+se truncan las consultas. Sea k el símbolo siguiente, con k = 16 al terminar.
+
+Un árbol ordenado identifica j mediante preguntas sobre los primeros a bits todavía sin consumir.
+Una respuesta positiva significa j < a. Una negativa significa j ≥ a. El coste del certificado simple de
+cada símbolo es c(j) = 1 para 0 y 16, y 2 en los demás casos. La suma de estos costes es
+exactamente C.
+
+Créditos reutilizables
+Sea H la lista de longitudes consultadas durante el paso. Si j es positivo, el prefijo de longitud j
+acredita sus ceros. Cuando j es menor que 16, cada prefijo a con j < a ≤ j+1+k aísla el uno actual.
+Esas respuestas pueden descontarse de las d copias necesarias. Una cota superior para el exceso
+unitario de ese paso es
+
+
+
+
+La mezcla de 18 árboles de prefix3.json y un potencial no negativo con valor cero en 16 cumplen las
+siguientes desigualdades. El programa prefix_check.py verifica los 289 pares con fracciones. El
+algoritmo nunca consulta k para tomar su decisión.
+
+
+
+
+Al sumar, el potencial final es cero y se resta el inicial. Se completan las deudas y ante una
+contradicción se aplica la recuperación segura. Para d ≥ 3, los créditos solo pueden aumentar. El
+exceso queda acotado por 9/(8d). Para d = 1, 2 se usan otros árboles.
+
+ Errores permitidos               Cota inferior de R*            Cota superior de R*   Exceso posible
+
+ 0                                12900196/8765967               43/18                 47,16 a 138,89 %
+
+ 1                                2933/2454                      79/50                 19,52 a 58,00 %
+
+ 2                                5986/5301                      11/8                  12,92 a 37,50 %
+
+ 3                                7753/7068                      41/32                 9,69 a 28,13 %
+
+
+La política se ejecutó 38.124 veces sobre 706 entradas construidas, con y sin fallos. El mayor
+cociente esperado observado fue 11/8. Esto verifica esa política en el ensayo. La prueba para
+cualquier entrada proviene de las desigualdades anteriores.
+
+
+
+
+Documento privado para revisión    /   21 de diciembre de 2026                                            XLIV   ·   06
+INTERACCIONES / XLIV                                                              TEORÍA DE LA MEDICIÓN
+
+
+07 / COROLARIO · TAMAÑO GRANDE
+
+
+Qué ocurre al crecer el sistema
+Para ancho B y presupuesto d fijos, escribir R(n) para el cociente, con el ancho truncado si n < B.
+Existe un límite R(infinito) cuando n crece. Se puede acotar por ambos lados a partir del juego de un
+único tamaño k. Las desigualdades siguientes son válidas para cualquier k ≥ 1.
+
+
+
+
+Prueba de existencia
+El coste de repetir d veces cada bit y recurrir a mayoría ante discrepancias da R(n) ≤ B, pues C ≥ n/B.
+Con t = suelo((n+1)/(k+1)) bloques de tamaño k y g = n−kt separadores o unos de relleno, g/t tiende
+a 1. Además Z ≤ B/k. La construcción de la página 5 da para cualquier k fijo
+
+
+
+
+Tomando tamaños k que se acerquen al límite superior, el miembro derecho se aproxima a ese
+límite superior. Así coinciden ambos límites. En particular, el supremo sobre k del miembro derecho
+es el límite exacto.
+
+Prueba de la cota superior
+Cortar la línea cada k posiciones con fase uniforme entre las k posibles. Resolver cada bloque
+completo con la mejor política de tamaño k. Los dos extremos incompletos cuestan como máximo
+2kd en limpio mediante consultas individuales. Cada bloque admite por separado el presupuesto f
+global.
+
+Fijar un certificado simple óptimo del vector antes de elegir la fase. Una prueba de longitud l se
+divide en una parte más el número de cortes internos, con media 1+(l−1)/k. Usar un certificado
+formado por positivos individuales e intervalos negativos. Tras cortar, estas partes siguen siendo un
+certificado para los bloques. El coste esperado de los bloques completos es como máximo
+dR(k)C(1+(B−1)/k). Al dividir entre dC, el término de los extremos desaparece porque C ≥ n/B. Queda
+la cota anunciada.
+
+
+   Alcance. Se obtiene una aproximación convergente a ancho fijo. Resolver el juego local para un k
+   grande sigue siendo caro. El corolario no se aplica directamente si B crece con n.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                 XLIV    ·   07
+INTERACCIONES / XLIV                                                                TEORÍA DE LA MEDICIÓN
+
+
+08 / AUDITORÍA Y PUBLICACIÓN
+
+
+Qué tendría que revisar un tercero
+Cómo auditar las fracciones
+Cada archivo JSON contiene una distribución q sobre entradas y una mezcla de árboles con pesos
+racionales. Para la cota superior se recorre cada árbol en todos los vectores, se completa su
+certificado y se toma el peor coste esperado relativo. Para la inferior se minimiza el pago
+ponderado a q sobre todos los árboles deterministas.
+
+En el estado de candidatos S e historial H se minimiza sobre consultas que separan S la suma de
+valores de ambos hijos con esa consulta añadida. En una hoja x se usa q(x)L(x,H)/(dC(x)). Se permite
+reducir S al soporte de q si se termina con el certificado contra el cubo completo. Aplazar las
+preguntas constantes sobre el soporte conserva el mínimo porque las ramas incompatibles
+siempre pueden resolverse por mayoría.
+
+Los dos valores racionales coinciden en los 42 juegos archivados, incluidas las 20 celdas principales.
+En seis posiciones el generador agrupa subárboles equivalentes entre 23.510.976 historias no
+terminales. El verificador separado vuelve a resolver el problema dual sin esa agrupación. La
+generación usa coma flotante para proponer soluciones. La igualdad final se comprueba con
+enteros y fracciones.
+
+Lean 4.19 comprobó seis lemas auxiliares sin admisiones. Entre ellos están la relación de
+factibilidad con el mínimo de discrepancias truncado, el presupuesto de repetición y las
+desigualdades del juego reducido de dos bits. La reducción a árboles, el oráculo, el programa lineal
+y el teorema completo solo cuentan con la prueba escrita y las comprobaciones especificadas.
+
+Antecedentes y pregunta editorial
+Du y Hwang, Competitive group testing (1993), DOI 10.1016/0166-218X(93)90011-C. Comparan
+ignorar el número de positivos con conocerlo. Aquí se compara con verificar un vector concreto.
+
+Grossman, Komargodski y Naor, Instance Complexity and Unlabeled Certificates in the
+Decision Tree Model (2020), DOI 10.4230/LIPIcs.ITCS.2020.56. La comparación con un certificado
+tiene antecedentes directos. Véase además Instance complexity of Boolean functions, arXiv
+2309.15026.
+
+Cicalese y Amgarten Quitzau, Fault tolerant interval group testing, nota de Bielefeld,
+math.uni-bielefeld.de/ahlswede/workshop/quitzau.pdf. Estudian intervalos con respuestas falsas,
+límite de positivos y etapas. La combinación de hipótesis y objetivo aquí es más específica.
+
+
+   Recomendación. Circular privadamente la prueba de estabilización y el límite a ancho fijo para
+   detectar equivalencias previas. Ninguna búsqueda certifica prioridad. Falta revisión externa y no se
+   ha enviado el manuscrito.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                   XLIV   ·   08
+INTERACCIONES / XLIV                                                                 TEORÍA DE LA MEDICIÓN
+
+
+09 / EXTENSIÓN XLIV · 128 POSICIONES
+
+
+Cuándo podemos certificar el 5 %
+Comparamos el peor cociente esperado de la estrategia con el mejor peor cociente esperado
+posible. Una cota U de la primera y otra L por debajo del segundo garantizan una brecha relativa
+como máximo U/L−1. No es una comparación punto por punto con el mejor árbol para cada
+entrada.
+
+Sin fallos · aprovechar que las longitudes son enteras
+En un árbol fijo las longitudes m de las hojas cumplen Kraft. Sea p(x) proporcional a
+(20669653/100000000) elevado a C(x), y sea μ = 1,43. Sumamos una penalización de Kraft no
+positiva al coste esperado y minimizamos cada término por separado.
+
+
+
+
+La desigualdad vale para cualquier mezcla porque la cota es común a todos los árboles. El mínimo
+está en el primer m con p ≥ μ/2 elevado a m+1, es decir, p ≥ μ·2^(−m−1). kraft.py agrupa por C y
+longitud de la racha final módulo 16. Añadir un uno incrementa C y reinicia la racha. Un cero
+incrementa C solo si el residuo anterior era cero. La suma de frecuencias es 2 elevado a 128. Todo
+el contraste se hace con enteros. Esta cota mejora la de la página 6 para f = 0.
+
+Con protección · resultado en el recorrido limpio
+Para d ≥ 3, las páginas 5 y 6 implican la siguiente garantía. El miembro derecho decrece con d. En d
+= 15 vale 4,79175 % redondeado hacia arriba. El umbral es suficiente y podría mejorar.
+
+
+
+
+ f              Inferior de R*                   Superior de R*       Brecha garantizada ≤
+
+ 0              2,2756                           43/18                4,979 %
+
+ 1              2933/2454                        79/50                32,197 %
+
+ 2              5986/5301                        11/8                 21,766 %
+
+ 13             25423/24738                      121/112              5,125 %
+
+ 14             5438/5301                        43/40                4,792 %
+
+
+
+     El denominador crece con la redundancia obligatoria. Elevar f para reducir la brecha porcentual
+     encarece la adquisición. No se recomienda hacerlo.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                   XLIV   ·   09
+INTERACCIONES / XLIV                                                                  TEORÍA DE LA MEDICIÓN
+
+
+10 / EXTENSIÓN XLIV · FALLOS REALES EN LA TRANSCRIPCIÓN
+
+
+Un objetivo diferente con solución exacta
+Máximo absoluto de consultas OR, contando los fallos
+Si el coste es el máximo absoluto sobre entradas, respuestas y semillas, el valor óptimo es W. Se
+admite cualquier ancho B ≥ 1. Este resultado previo del proyecto se incluye para distinguirlo del
+cociente R*.
+
+
+
+
+Superior. Preguntar cada bit hasta que un valor se repita f+1 veces. Gana el verdadero. Todo voto
+perdedor es falso y el total de votos perdedores no excede f.
+
+Inferior. Contestar siempre sí hasta justo antes de que la última posición i alcance f+1 consultas
+individuales. La ejecución debe llegar ahí porque, de otro modo, el vector de unos y el que solo
+tiene un cero en i seguirían siendo compatibles. Ya se han pagado al menos (n−1)(f+1)+f consultas.
+Contestar ahora no a las próximas f preguntas individuales de i y sí a las demás. Ambos vectores
+siguen siendo compatibles y hace falta al menos otra pregunta. La suma es W.
+
+Cómo reducir el trabajo tras una contradicción
+En la estrategia de prefijos, un historial imposible o una discrepancia prueban que se gastó al
+menos una falsedad. Reiniciar con r = f−1. Para cada posición parar al observar r+1 respuestas
+iguales. Descontar los votos minoritarios de r. Por inducción el presupuesto restante siempre es
+válido. El reinicio añade como máximo nf + f−1 preguntas. No se afirma que la política completa
+alcance W.
+
+ Falsedades inyectadas                   Antes · media          XLIV · media        Errores de salida
+
+ 1                                       490,24                 234,24              0/500
+
+ 2                                       742,34                 354,32              0/500
+
+ 14                                      3.783,85               1.451,97            0/500
+
+
+Se comparan las mismas semillas y posiciones alteradas, al comienzo o al azar en las primeras 8d
+respuestas, con seis densidades sintéticas. También se ensayaron f = 3, 13 y 15. Cero discrepancias
+en 3.000 ensayos por versión. Son promedios de un escenario de estrés.
+
+
+     Aplicación histórica con f = 2 sin inyectar errores. En 6.413 bloques y 115.434 ejecuciones de los
+     árboles, la mezcla requiere en esperanza 314.670,84 consultas OR frente a 233.751 del certificado. El
+     cociente agregado es 1,34618. No intervienen sumas ponderadas.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                     XLIV   ·   10
+

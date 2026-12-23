@@ -1,0 +1,114 @@
+INTERACCIONES / XLIV                                                                         MOTOR DE ADQUISICIÓN
+
+
+01 / RESULTADOS · SUMAS ENTERAS
+
+
+Qué cambia al acelerar la decisión
+ Afirmación                                      Prueba                                      Estado
+
+ BALANCED reproduce XXXII                        6.413 bloques con las mismas métricas       Comprobado
+
+ TURBO mejora al mejor plan fijo global          16.243 frente a 17.817 consultas            Banco histórico
+
+ Superioridad industrial o ante todo             Faltan costes medidos y comparativas
+                                                                                             Sin demostrar
+ competidor                                      externas
+
+
+Se procesaron 820.864 posiciones, 23.654 positivas, de 14 fuentes del banco XXXII. Se emularon
+sumas enteras exactas sobre bits. El precio físico de componer una consulta puede depender de
+sus pesos, de su longitud y de la precisión necesaria.
+
+ Método                                     Consultas           1 hilo · ms         4 hilos · ms        Errores
+
+ Recuento por mitades                       30.948              10,535              6,649               0
+
+ Momentos hasta 6                           18.136              14,161              8,100               0
+
+ BALANCED                                   17.530              67,474              37,516              0
+
+ TURBO                                      16.243              17,225              10,214              0
+
+ DEEP                                       16.229              67,165              40,281              0
+
+
+Medianas de tiempo transcurrido tras un calentamiento y 15 repeticiones en orden aleatorio. GCC
+14, C++17, optimización al enlazar, AMD EPYC 9V74. Se excluyen disco, preparación y hardware. Se
+incluyen ordenación, entrenamiento, simulador y comparación final. TURBO usó 17,218 ms de CPU
+con un hilo y 41,896 ms con cuatro. Solo se paralelizaron fuentes independientes.
+
+Qué se eliminó
+El perfil de XXXII registró 38.478 llamadas a recover, seis por bloque. Una resolvía la adquisición y
+cinco evaluaban alternativas. Ahora se calcula el coste de alternativas sobre el resultado ya
+reconstruido contando bits y divisiones. Se reutilizan predicciones iguales, potencias e inversos, y se
+actualiza un histograma de 32 bloques.
+
+XXXII en Python tardó aquí 13,902 s de mediana en tres pasadas. BALANCED conserva el predictor,
+consultas, bits, volumen y uso de signos por bloque. La aceleración de unas 206 veces incluye el
+simulador y la representación. El pico observado sin LTO fue 8.832 KiB frente a unos 60.064 KiB con
+Python, con entornos de ejecución distintos.
+
+
+   TURBO baja las consultas frente a momentos, pero tarda 3,064 ms más en calcular. A igualdad de
+   todo lo demás y sin solapamiento, compensa si cada lectura evitada tarda más de 1,62
+   microsegundos. DEEP ahorra otras 14 y exige unos 3,57 ms por lectura evitada.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                            XLIV   ·   01
+INTERACCIONES / XLIV                                                            MOTOR DE ADQUISICIÓN
+
+
+02 / COMPARADORES · LÍMITES
+
+
+Dónde merece la pena hacer un piloto
+Se recorrieron los 22 planes de TURBO como políticas fijas en cada bloque. Se cruzan dos órdenes
+con once métodos de división, empaquetado y momentos. La referencia de cada fila es el mejor fijo
+de esa fuente elegido a posteriori. Las tres filas se seleccionaron después de analizar los resultados.
+
+ Fuente · uso candidato                            Bloques      Fijo    TURBO       Reducción
+
+ Topobathy · mapas de relieve                      85           953     635         33,37 %
+
+ China · máscaras de imagen                        2.135        4.913   4.603       6,31 %
+
+ Diamantes · precios altos                         120          586     568         3,07 %
+
+
+TURBO ganó también en Jacksboro, empató en dos fuentes y perdió en ocho. El 8,83 % agregado
+compara contra un único plan fijo global. El banco se ha reutilizado y dos fotografías concentran
+dos tercios de los bloques. No se ha comparado contra todos los métodos publicados. Para
+diamantes la consulta ponderada tendría sentido si se sirve como operación de una base de datos.
+No sustituye una tasación.
+
+Contraste externo · demanda eléctrica alemana
+Open Power System Data, DOI 10.25832/time_series/2020-10-06. Umbral del percentil 97,5 de 2015
+y señal de 168 horas antes. En 325 bloques desde 2016, TURBO obtuvo 1.639 consultas y
+momentos 1.683. Ahorro del 2,61 %, intervalo del 95 % de −0,28 a 5,18 %, p = 0,0995. Se
+remuestrearon 41 grupos temporales y se permutaron signos 50.000 veces. El protocolo interno se
+fijó antes de descargar. No hubo auditoría externa.
+
+Protección y precio
+Si la salida es falsa, la reconstrucción ha consumido al menos un error. Cada lectura exacta de
+distancia de Hamming la refutaría. Exigir otras f confirmaciones imposibilita aceptar una salida falsa
+con solo f alteraciones. Ante contradicción se reinicia exigiendo f votos iguales con a lo sumo f−1
+falsedades restantes. Requiere sumas con signos. TURBO protegido frente a dos errores usó 29.069
+consultas en limpio y 54.431 al alterar las dos primeras por bloque. Cero discrepancias.
+
+AUTO estima adquisición, recargos, CPU, comprobaciones y latencia. Reevalúa alternativas hasta
+cuatro veces por tramo de 128 bloques si la mejora potencial estimada justifica el coste. Si cada
+precio previsto dista del real como máximo ε, el mínimo estimado cuesta como máximo el mínimo
+real más 2ε, por aplicar dos veces la desigualdad. No se ha calibrado ε en equipos reales.
+
+
+   El protocolo de máximos continuos está separado en Instrumentos. Las garantías del informe de
+   teoría se refieren a preguntas binarias OR.
+
+
+
+
+Documento privado para revisión   /   21 de diciembre de 2026                                 XLIV   ·   02
+

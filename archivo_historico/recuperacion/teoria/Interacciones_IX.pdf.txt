@@ -1,0 +1,369 @@
+INTERACCIONES IX                                                   NOTA DE INVESTIGACIÓN     /   21 DIC 2026
+
+
+
+01 / DECISIÓN
+
+
+
+
+Cuándo dejar de medir sin perder
+excepciones
+Qué puede certificar una muestra, qué añaden dos resúmenes numéricos y qué
+sigue siendo desconocido.
+
+  Caso principal. En una serie de 2.049.280 minutos válidos identificamos los 367 minutos de
+  al menos 8 kW. Usando resúmenes exactos de bloques de quince minutos, el verificador
+  necesitó 4.971 valores individuales, sus posiciones y el mapa de ausencias. El conjunto de
+  posiciones coincidió exactamente con el del archivo completo.
+
+La persona que prepara esa prueba ve primero todos los valores. Otra persona puede comprobar
+la clasificación sin volver a leerlos. Si los resúmenes ya existen y los valores se consultan en
+orden temporal, bastaron 9.666 lecturas individuales en el mismo ejemplo. La primera cifra es
+un mínimo retrospectivo. La segunda mide lo que ocurrió al consultar sin mirar adelante.
+Las seis preguntas investigadas
+ Vía                                                                                 Resultado y alcance
+ Incertidumbre                                      Máximo exacto de excepciones aún posibles por bloque.
+ Muestreo adaptativo                            Búsqueda dirigida y auditoría aleatoria en 581.012 parcelas.
+ Excepciones raras                            Comprobación de cada posición en doce escenarios eléctricos.
+ Cambio temporal                                          Un periodo sin picos fue seguido por otro con 31.
+ Causalidad                                     Efecto medio acotado en un experimento de 64.000 clientes.
+ Parada óptima                          Primer momento seguro y mínimo de valores revelados a posteriori.
+
+Cómo interpretar una orden de parada
+Se puede parar con certeza si todos los sistemas compatibles con la evidencia dan la misma
+clasificación para todas las posiciones. Con información insuficiente queda la posibilidad de
+acotar el riesgo de una declaración errónea mediante un muestreo controlado. Una afirmación
+sobre un archivo cerrado no garantiza lo que ocurrirá mañana.
+
+  Límite práctico. Los 25.979 minutos sin dato en origen siguen siendo desconocidos. Las
+  conclusiones eléctricas se restringen a lecturas disponibles. Tampoco detectan sucesos más
+  breves que la resolución de un minuto.
+
+
+
+
+ESTUDIO EXPLORATORIO   /   SIN REVISIÓN POR PARES                                                          1
+INTERACCIONES IX                                              NOTA DE INVESTIGACIÓN   /   21 DIC 2026
+
+
+
+02 / INCERTIDUMBRE ESTRUCTURAL
+
+Qué sigue siendo posible
+Consideramos un bloque con 𝑚 valores reales no negativos aún ocultos, suma exacta 𝑆 y suma
+exacta de cuadrados 𝑄. El umbral 𝑇 > 0 define un caso positivo cuando 𝑥 ≥ 𝑇 . Suponemos
+compatibles los resúmenes y conocidas las posiciones válidas. Cuando se lee 𝑣, se actualiza
+(𝑚, 𝑆, 𝑄) a (𝑚 − 1, 𝑆 − 𝑣, 𝑄 − 𝑣2 ).
+Teorema 1 · Intervalo extremo y parada
+Para 𝑚 ≥ 1 definimos 𝐷 = (𝑚 − 1)(𝑚𝑄 − 𝑆 2 ). Los valores extremos posibles en cualquier
+posición pendiente son
+                                       √                     √
+                                   𝑆− 𝐷                 𝑆+ 𝐷
+                       𝐿 = max(0,            ), 𝑈 =             .
+                                     𝑚                     𝑚
+
+Se puede parar cuando 𝑚 = 0, 𝑈 < 𝑇 o 𝐿 ≥ 𝑇 . Si 𝐿 < 𝑇 ≤ 𝑈 existe al menos una clasificación
+ambigua. Con una secuencia prefijada de lecturas, la primera vez que se satisface la regla es el
+primer instante seguro. Demostración. Para 𝑚 = 1 el valor es 𝑆. En otro caso, al fijar 𝑥 en una
+posición, Cauchy–Schwarz exige (𝑆 − 𝑥)2 ≤ (𝑚 − 1)(𝑄 − 𝑥2 ). Las raíces dan la expresión
+anterior. En cada raíz no negativa se alcanza la igualdad tomando las otras entradas iguales. La
+                                                                   𝑆2
+superior no supera 𝑆 porque 𝑄 ≤ 𝑆 2 . Si la inferior es negativa, 𝑚−1  ≤ 𝑄 ≤ 𝑆 2 permite poner
+un cero y distribuir el resto desde el reparto uniforme hasta la concentración completa, por
+continuidad. La permutación permite llevar ambos extremos a cualquier índice. □ La
+desigualdad clásica de Samuelson ya da estos límites antes de imponer no negatividad. Usamos
+enteros y comparaciones de cuadrados para no redondear umbrales.
+Cuántas excepciones pueden quedar
+Para que al menos 𝑘 entradas alcancen 𝑇 , con 1 ≤ 𝑘 ≤ 𝑚, se necesita 𝑆 ≥ 𝑘𝑇 . El máximo de 𝑄
+compatible con esa restricción es
+                               𝑄max = (𝑆 − (𝑘 − 1)𝑇 )2 + (𝑘 − 1)𝑇 2 .
+                                                                        2
+El mínimo es 𝑆𝑚 cuando 𝑆 ≥ 𝑚𝑇 y, en caso contrario, 𝑘𝑇 2 + (𝑆−𝑘𝑇      )
+               2
+                                                                  𝑚−𝑘 . El primero concentra el
+exceso en una entrada ya positiva. El segundo iguala cuanto es posible. Fijadas las 𝑘 posiciones,
+la región admisible es convexa y compacta. Por continuidad se alcanzan todos los valores
+intermedios. El mayor 𝑘 factible, o cero si no existe, es el máximo exacto de positivos
+pendientes. Las capacidades de bloques independientes se suman.
+
+  Un cálculo a mano. Tres lecturas suman 9 y sus cuadrados suman 41. Con umbral 4, el
+  máximo compatible supera 6. Si se revela un 6, las otras dos suman 3 y sus cuadrados suman
+  5. El máximo posible baja a 2. Ya podemos parar.
+
+
+
+
+ESTUDIO EXPLORATORIO   /   SIN REVISIÓN POR PARES                                                   2
+INTERACCIONES IX                                               NOTA DE INVESTIGACIÓN   /   21 DIC 2026
+
+
+
+03 / CONTRIBUCIÓN CANDIDATA
+
+El certificado de tamaño mínimo
+Un preparador conoce el bloque completo. El verificador conoce 𝑚, 𝑆, 𝑄 y recibe ciertos pares
+de posición y valor. Verifica las etiquetas únicamente con esos datos. No interpreta la selección
+de los índices como un código adicional. Cada par tiene coste uno. No se minimiza la longitud
+total en bits.
+Teorema 2 · Una ventana en los datos ordenados
+Entre todos los conjuntos de entradas que se pueden mantener ocultas, uno de tamaño máximo
+es una ventana consecutiva al ordenar las distancias 𝑑𝑖 = |𝑥𝑖 − 𝑇 | de un solo lado del umbral.
+Se busca la ventana más larga de ambos lados. Si su longitud es 𝑟∗ , hacen falta exactamente 𝑚 −
+𝑟∗ revelaciones. Para una ventana de 𝑟 elementos sean 𝐴 = ∑ 𝑑𝑖 y 𝐵 = ∑ 𝑑𝑖2 . El criterio es
+                            𝐴2 > (𝑟 − 1)𝐵      si todos están por debajo,
+                           𝐴2 ≥ (𝑟 − 1)𝐵      si todos alcanzan el umbral.
+Prueba. Si quedan dos elementos de clases distintas, intercambiarlos hace imposible verificar
+sus posiciones. Por tanto se oculta un solo lado. Al sustituir 𝑥𝑖 = 𝑇 ± 𝑑𝑖 en el teorema 1 se
+obtienen las condiciones, con desigualdad estricta para clasificar por debajo. Si 𝐵 = 0 todas las
+distancias son cero y la ventana es positiva. En otro caso
+                                                              𝐴2
+                                    min ∑ (1 − 𝑧𝑑𝑖 )2 = 𝑟 −      .
+                                    𝑧≥0
+                                          𝑖
+                                                              𝐵
+La condición equivale a que el mínimo sea menor que uno o a lo sumo uno, según el lado. Para
+                                               𝐴
+un conjunto factible con 𝐵 > 0, el óptimo 𝑧 = 𝐵   es positivo. Con ese mismo 𝑧, las 𝑟 menores
+pérdidas corresponden a las distancias más cercanas a 1𝑧 . Se pueden elegir consecutivas en la
+lista ordenada. Su pérdida no aumenta, de modo que también forman una ventana factible. En el
+caso de todos ceros se eligen ceros consecutivos. □
+Coste del cálculo
+Toda subventana de una ventana admisible sigue siendo admisible, ya que cada pérdida es no
+negativa. Una vez ordenada cada lista, se desplaza el extremo derecho e incrementa el izquierdo
+solo mientras falle el criterio. Se actualizan 𝐴 y 𝐵 en tiempo constante. Cada índice entra y sale
+como máximo una vez. Tiempo total 𝑂(𝑚 log 𝑚) con ordenación por comparación y memoria
+𝑂(𝑚). No hace falta probar 2𝑚 subconjuntos.
+
+
+
+
+ESTUDIO EXPLORATORIO   /   SIN REVISIÓN POR PARES                                                   3
+INTERACCIONES IX                                              NOTA DE INVESTIGACIÓN   /   21 DIC 2026
+
+
+
+04 / LÍMITES Y CASOS RAROS
+
+Cuándo es imposible parar antes
+Consultas sin mirar adelante
+Conocemos las sumas de un bloque ambiguo, pero el orden de sus valores es desconocido. En el
+peor caso, un procedimiento determinista que siempre acierta necesita 𝑚 − 1 lecturas. El último
+valor se obtiene restando a la suma. Prueba de necesidad. Si la media está por debajo del
+umbral, una realización que alcanza 𝑈 ≥ 𝑇 contiene necesariamente otro valor por debajo. Si la
+media alcanza el umbral, una realización con 𝐿 < 𝑇 contiene otro valor por encima. Se reservan
+dos valores de distinta clase y se contestan las primeras 𝑚 − 2 consultas con el resto, incluso si
+los índices se eligen de manera adaptativa. Los dos órdenes finales producen informes idénticos
+y etiquetas distintas. Esta construcción no depende de la rapidez del algoritmo. □ Con bloques
+disjuntos sin restricciones comunes, se suman los costes por bloque. Para el ensayo de 8 kW a
+quince minutos, el peor caso determinado por los resúmenes es 26.974 consultas. El orden
+cronológico requirió 9.666 con los valores reales. Un preparador con acceso al archivo completo
+puede demostrar el resultado revelando 4.971.
+Sin resúmenes ni restricciones
+Si en un archivo de 𝑁 posiciones todas las respuestas consultadas son negativas, una posición
+no visitada puede esconder una excepción. Para saber con certeza que no queda ninguna, se
+requieren las 𝑁 comprobaciones en el peor caso. Si se exige detectar mediante consulta una
+única excepción sin importar dónde esté con probabilidad al menos 1 − 𝛿, la probabilidad de
+consultar cada posición en el recorrido sin aciertos debe ser al menos 1 − 𝛿. Sumar da un coste
+esperado mínimo de (1 − 𝛿)𝑁 en ese recorrido. Un sorteo uniforme sin reemplazo de ⌈(1 −
+𝛿)𝑁 ⌉ índices alcanza la garantía para una excepción.
+
+  Detectar alguna y encontrar todas son objetivos distintos. Con 𝐾 positivas y una
+                                                                       ( 𝑁−𝐾 )
+  muestra uniforme de tamaño 𝑛, la probabilidad de no hallar ninguna es ( 𝑁𝑛 ) . La de
+                                                                              𝑛
+                    (𝑛)
+  hallarlas todas es ( 𝐾
+                       𝑁 . En ambos casos los coeficientes imposibles valen cero.
+                         )
+                       𝐾
+
+
+Estas garantías presuponen una población cerrada y lecturas correctas. Un flujo ilimitado
+admite un caso excepcional inmediatamente después de cualquier parada finita si no se
+restringe su evolución.
+
+
+
+
+ESTUDIO EXPLORATORIO   /   SIN REVISIÓN POR PARES                                                  4
+INTERACCIONES IX                                                             NOTA DE INVESTIGACIÓN      /   21 DIC 2026
+
+
+
+05 / PRUEBA ELÉCTRICA
+
+Dos millones de minutos examinados
+La serie UCI de una vivienda tiene 2.075.259 filas. Se convirtieron a vatios los valores de
+potencia activa media por minuto. Se conservaron las posiciones de las 25.979 ausencias. Los
+umbrales de 7, 8, 9 y 10 kW son ejemplos exploratorios, sin interpretación de seguridad. Dos
+minutos seguidos cuentan como dos observaciones, aunque correspondan al mismo episodio.
+Comparación con bloques de quince minutos
+ Umbral                        Positivos        Orden temporal            Mínimo posterior             Con máximo
+ 7 kW                              1.623                      21.823                    10.952                    6.208
+ 8 kW                               367                        9.666                     4.971                    1.784
+ 9 kW                                 75                       4.269                     2.152                       479
+ 10 kW                                10                       1.721                        901                       90
+Las tres últimas columnas cuentan accesos o revelaciones individuales posteriores a la preparación. El orden temporal y
+el mínimo usan las dos sumas. La última columna usa el máximo del bloque y lee todas las posiciones válidas de los
+bloques que pueden tener picos. Con 8 kW y solo la suma, la regla que deja de consultar en cuanto el
+total restante cae por debajo del umbral necesitó 706.242 lecturas. Con las dos sumas, 1.927
+bloques quedaron ambiguos al principio. El máximo compatible en todo el archivo era de 3.404
+minutos positivos entre las lecturas válidas. El recuento final fue 367. El certificado mínimo
+revela 300 positivas e implica las otras 67 a partir de las restricciones.
+Sensibilidad al tamaño de bloque para 8 kW
+ Duración                                  Orden temporal              Mínimo posterior                Con máximo
+ 5 minutos                                              964                          634                             854
+ 15 minutos                                           9.666                         4.971                         1.784
+ 60 minutos                                        135.624                        46.285                          5.698
+
+Se verificaron todas las etiquetas en doce combinaciones de tamaño y umbral. El algoritmo del
+mínimo coincidió con enumeración exhaustiva de subconjuntos en 24.541 casos pequeños. El
+verificador separado recuperó exactamente los 367 índices, usando el certificado entregado sin
+leer las potencias originales.
+
+  Coste real. Formar los resúmenes obliga a procesar todas las mediciones. Con quince
+  minutos hay 136.638 bloques no vacíos. Los 4.971 valores excluyen el coste de los resúmenes
+  y los índices. Si solo se desean picos y se puede decidir qué guardar, el máximo por bloque
+  es una referencia competitiva.
+
+
+
+
+ESTUDIO EXPLORATORIO       /   SIN REVISIÓN POR PARES                                                                      5
+INTERACCIONES IX                                                            NOTA DE INVESTIGACIÓN       /   21 DIC 2026
+
+
+
+06 / MUESTREO ADAPTATIVO
+
+Encontrar y comprobar en un bosque
+En las 581.012 parcelas de Covertype se eligió como excepción la clase 4, álamos y sauces. Hay
+2.747 positivas. En el ensayo se ocultaron las etiquetas y se conservaron disponibles las otras 54
+características de todas las parcelas.
+El último caso que la búsqueda dirigida no vio
+ Fase                                             Consultadas                    Halladas         Pendientes reales
+ Muestra inicial                                           5.810                         34                      2.713
+ Ronda dirigida 1                                         11.620                      2.291                           456
+ Ronda dirigida 2                                         17.430                      2.731                            16
+ Ronda dirigida 3                                         23.240                      2.746                             1
+ Ronda dirigida 4                                         29.050                      2.746                             1
+
+Un clasificador de 40 árboles aleatorizados se reajustó tras cada lote para priorizar las etiquetas
+restantes. En la última ronda no apareció ninguna positiva. Habría quedado una sin encontrar
+de habernos detenido allí. Con 29.050 etiquetas tomadas al azar se hallaron 145 positivas en la
+ejecución de comparación.
+Cómo certificar una parada con riesgo explícito
+Se congela la fase dirigida y se sortea sin reemplazo el resto. Si quedan 𝑀 posiciones y 𝐾
+positivas al empezar la auditoría, la cantidad 𝑍 de positivas en las primeras 𝑠 inspecciones sigue
+una distribución hipergeométrica. Con 𝑧 observadas, el límite superior para 𝐾 es el mayor
+entero 𝑘 con Pr𝑘(𝑍≤𝑧) > 𝛼. Se resta 𝑧 para acotar cuántas quedan. El límite se intersecta con los
+anteriores y con el número de posiciones sin leer. Se fijaron 18 controles antes del censo por
+estrategia y se usó 𝛼 = 0.01
+                          36 en cada uno. La desigualdad de la unión limita al 1 % el riesgo de
+que falle algún límite en las dos estrategias. Es válido elegir el momento de parada entre estos
+controles. No se asigna una probabilidad posterior al archivo.
+
+  La estrategia dirigida seguida de auditoría permitió certificar al menos el 99 % de los
+  positivos tras 249.834 consultas, el 43,0 %. La comparación aleatoria necesitó 580.430 en los
+  controles previstos. Se trata de una ejecución con semilla fija. Para obtener una cota
+  estadística de cero pendientes la estrategia dirigida llegó a 580.956 consultas. La certeza
+  incondicional sin estructura exige completar el censo.
+
+La última positiva ya se había encontrado al alcanzar las 84.246 consultas. Conocerlo retrospectivamente no permite
+parar de forma justificada en ese punto.
+
+
+
+
+ESTUDIO EXPLORATORIO       /   SIN REVISIÓN POR PARES                                                                       6
+INTERACCIONES IX                                                 NOTA DE INVESTIGACIÓN   /    21 DIC 2026
+
+
+
+07 / CAMBIO TEMPORAL Y CAUSALIDAD
+
+Lo que un archivo completo no revela
+Futuro · Una racha de ceros no cierra el problema
+Se dividió el calendario eléctrico en doce tramos consecutivos de igual cantidad de filas salvo
+redondeo, sin reordenar el tiempo. En cada uno se contaron los minutos válidos con potencia de
+al menos 8 kW.
+ Tramo                                       Válidos              Positivos                  Por millón
+ 1                                            172.930                    65                       375,9
+ 2                                            169.021                     0                          0,0
+ 3                                            172.932                    31                       179,3
+ 4                                            172.932                    90                       520,4
+
+El cuarto tramo superó todas las tasas anteriores. Con 10 kW, los tramos segundo y tercero
+registraron cero y el cuarto volvió a registrar un minuto. Es una comprobación descriptiva, sin
+asumir independencia entre minutos ni diagnosticar por qué cambió la serie. Para un flujo
+nuevo, conservar un monitor o un resumen de extremos evita depender de que el próximo
+tramo se parezca al anterior.
+Causas · Experimento aleatorizado de 64.000 clientes
+En el experimento de Hillstrom se compararon dos campañas, de artículos para hombre y para
+mujer, con un control sin correo. Se usaron recuentos de visitas y compras durante dos semanas.
+Las compras fueron infrecuentes.
+ Grupo                                                Clientes      Compras              Conversión
+ Sin correo                                             21.306            122                   0,573 %
+ Artículos para hombre                                  21.307            267                   1,253 %
+ Artículos para mujer                                   21.387            189                   0,884 %
+
+Con asignación aleatoria simple condicionada a los tamaños de grupo, respuestas potenciales
+fijas y sin interferencia, cada grupo es una muestra de los resultados potenciales que tendría
+toda la población con esa opción. Se invirtieron colas hipergeométricas con nivel 0,05/12 para
+las dos colas, los tres grupos y ambos resultados. Al restar los intervalos, el aumento medio de
+conversión de la primera campaña frente al control queda entre 0,402 y 0,959 puntos
+porcentuales, con cobertura simultánea de al menos 95 %.
+
+  La diferencia observada fue de 0,681 puntos. Incluso con todos los registros sigue sin
+  saberse exactamente quién compró gracias al mensaje. Si 𝑝1 y 𝑝0 son las dos tasas
+  potenciales, la proporción beneficiada está entre max(0, 𝑝1 − 𝑝0 ) y min(𝑝1 , 1 − 𝑝0 ).
+  Incorporar los intervalos anteriores da entre 0,402 % y 1,428 % para esa campaña.
+
+
+
+
+ESTUDIO EXPLORATORIO     /   SIN REVISIÓN POR PARES                                                        7
+INTERACCIONES IX                                                           NOTA DE INVESTIGACIÓN   /   21 DIC 2026
+
+
+
+08 / ORIGINALIDAD Y REPRODUCCIÓN
+
+Qué merece una revisión científica
+Propuesta de título. Minimum Disclosure for Exact Threshold Classification from Two Block
+Moments.
+
+  Candidata a contribución. Bajo resúmenes exactos y coste por valor revelado, reducir la
+  prueba más corta de todas las etiquetas de umbral a la ventana admisible más larga en
+  distancias ordenadas. El resultado diferencia un certificado posterior, el coste de una
+  secuencia concreta y el peor caso inevitable antes de consultar.
+
+Antecedentes localizados
+• Samuelson y sus extensiones y How deviant can you be? The complete solution. Los extremos
+  a partir de momentos y las cotas sobre estadísticos ordenados son conocidos.
+• Exact computation of the least trimmed squares estimate in simple linear regression. La
+  prueba del segundo teorema usa una reducción relacionada con mínimos cuadrados
+  recortados.
+• Callaghan y Müller-Hansen y Waudby-Smith y Ramdas. Existen reglas estadísticas para
+  finalizar revisiones y secuencias de confianza para muestreo sin reemplazo.
+• Apache Parquet, Page Index. Los índices de mínimos y máximos ya permiten saltar páginas.
+  El método con momentos es de interés sobre todo cuando se dispone de esos resúmenes y
+  faltan los extremos.
+• Causes of Effects aborda la diferencia entre efectos medios y respuestas individuales.
+La búsqueda dirigida del 21 de diciembre de 2026 no certifica prioridad. La cercanía a técnicas
+anteriores exige revisar si el teorema 2 ya se sigue de una formulación conocida. El informe no
+ha sido enviado a ninguna revista. Faltan pruebas con resúmenes redondeados y medición de
+coste total en sistemas reales.
+Datos y verificación
+Hébrail y Bérard, UCI, consumo eléctrico y Blackard, UCI, Covertype, con licencia CC BY 4.0.
+Hillstrom, MineThatData E-Mail Analytics Challenge. Los detalles de descarga,
+transformaciones y comprobación figuran en el archivo de reproducción. Para repetir la
+comprobación principal basta ejecutar python3 verificar.py en la carpeta descomprimida, con NumPy instalado. El
+verificador presupone que los resúmenes y valores entregados son auténticos.
+
+
+
+
+ESTUDIO EXPLORATORIO       /   SIN REVISIÓN POR PARES                                                             8
+
