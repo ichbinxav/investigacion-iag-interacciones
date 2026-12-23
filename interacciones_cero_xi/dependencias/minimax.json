@@ -1,0 +1,51 @@
+[
+  {
+    "grupos": 2,
+    "ancho": 2,
+    "resumenes": 2,
+    "entradas": 16,
+    "mayor_exceso": 1
+  },
+  {
+    "grupos": 3,
+    "ancho": 2,
+    "resumenes": 4,
+    "entradas": 64,
+    "mayor_exceso": 2
+  },
+  {
+    "grupos": 4,
+    "ancho": 2,
+    "resumenes": 7,
+    "entradas": 256,
+    "mayor_exceso": 2
+  },
+  {
+    "grupos": 5,
+    "ancho": 2,
+    "resumenes": 12,
+    "entradas": 1024,
+    "mayor_exceso": 3
+  },
+  {
+    "grupos": 2,
+    "ancho": 3,
+    "resumenes": 2,
+    "entradas": 64,
+    "mayor_exceso": 1
+  },
+  {
+    "grupos": 3,
+    "ancho": 3,
+    "resumenes": 4,
+    "entradas": 512,
+    "mayor_exceso": 2
+  },
+  {
+    "grupos": 2,
+    "ancho": 4,
+    "resumenes": 2,
+    "entradas": 256,
+    "mayor_exceso": 1
+  }
+]

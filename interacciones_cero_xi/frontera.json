@@ -1,0 +1,22 @@
+{
+  "fresh": {
+    "n": 32,
+    "nonwinners": 1609632,
+    "shell_forced": 1581469,
+    "counts": [
+      0,
+      1586160,
+      30919
+    ]
+  },
+  "audit": {
+    "n": 31,
+    "nonwinners": 1559331,
+    "shell_forced": 1530823,
+    "counts": [
+      0,
+      1535680,
+      36624
+    ]
+  }
+}

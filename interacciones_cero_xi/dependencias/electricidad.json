@@ -1,0 +1,16 @@
+{
+  "n": 2049280,
+  "positivas": 125828,
+  "bits_resumen": 512319,
+  "consultas": 171482,
+  "minimo": 167866,
+  "exceso": 3616,
+  "exceso_maximo_prefijo": 31896,
+  "bits_sin_protocolo": 683801,
+  "segundos": {
+    "preparar": 0.3349901370020234,
+    "consultar": 0.35292437099997187,
+    "minimo": 0.8162067250013934,
+    "garantia": 1.257575862997328
+  }
+}

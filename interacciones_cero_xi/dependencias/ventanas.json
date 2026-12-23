@@ -1,0 +1,28 @@
+{
+  "minimo": 167866,
+  "cronologico": {
+    "consultas": 171482,
+    "exceso": 3616,
+    "minimax": 31896
+  },
+  "extremos": {
+    "consultas": 170023,
+    "exceso": 2157,
+    "minimax": 31896
+  },
+  "central": {
+    "consultas": 169982,
+    "exceso": 2116,
+    "minimax": 31896
+  },
+  "soporte": {
+    "consultas": 169982,
+    "exceso": 2116,
+    "minimax": 31896
+  },
+  "simetrico": {
+    "consultas": 169845,
+    "exceso": 1979,
+    "minimax": 31896
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "3": {
+    "queries": 63,
+    "pairs": 3169152,
+    "initial_pruned": 1833694,
+    "adaptive_pruned": 2795319,
+    "adaptive_min": 262,
+    "adaptive_max": 33829,
+    "discrepancies": 0
+  },
+  "4": {
+    "queries": 63,
+    "pairs": 3169152,
+    "initial_pruned": 2658660,
+    "adaptive_pruned": 3097628,
+    "adaptive_min": 85,
+    "adaptive_max": 6647,
+    "discrepancies": 0
+  }
+}

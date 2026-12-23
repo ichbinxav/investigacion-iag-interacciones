@@ -1,0 +1,71 @@
+{
+  "semilla": 29127,
+  "dim": 512,
+  "totales": {
+    "casos": 708,
+    "filas": 7488,
+    "comparaciones_enteras": 4097
+  },
+  "detalle": {
+    "vacio": {
+      "casos": 1,
+      "filas": 0,
+      "comparaciones_enteras": 0
+    },
+    "una": {
+      "casos": 1,
+      "filas": 1,
+      "comparaciones_enteras": 0
+    },
+    "dos": {
+      "casos": 1,
+      "filas": 2,
+      "comparaciones_enteras": 0
+    },
+    "nulos": {
+      "casos": 1,
+      "filas": 7,
+      "comparaciones_enteras": 0
+    },
+    "maximos": {
+      "casos": 1,
+      "filas": 7,
+      "comparaciones_enteras": 5
+    },
+    "minimos": {
+      "casos": 1,
+      "filas": 7,
+      "comparaciones_enteras": 5
+    },
+    "cancelacion": {
+      "casos": 1,
+      "filas": 7,
+      "comparaciones_enteras": 13
+    },
+    "cancelacion_signo": {
+      "casos": 1,
+      "filas": 7,
+      "comparaciones_enteras": 8
+    },
+    "extremos": {
+      "casos": 100,
+      "filas": 1100,
+      "comparaciones_enteras": 196
+    },
+    "bits": {
+      "casos": 200,
+      "filas": 1600,
+      "comparaciones_enteras": 298
+    },
+    "cancelacion_extrema": {
+      "casos": 250,
+      "filas": 2500,
+      "comparaciones_enteras": 3572
+    },
+    "normales": {
+      "casos": 150,
+      "filas": 2250,
+      "comparaciones_enteras": 0
+    }
+  }
+}

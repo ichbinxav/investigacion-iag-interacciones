@@ -1,0 +1,46 @@
+{
+  "bruto": {
+    "tablas": 250,
+    "palabras": 2770,
+    "prefijo_siempre_optimo": 87
+  },
+  "paridad_global": {
+    "n": 1048576,
+    "consultas": 1048575,
+    "minimo": 1048575,
+    "exceso": 0,
+    "exceso_maximo_prefijo": 0,
+    "segundos": {
+      "preparar": 0.14628582600562368,
+      "consultar": 0.22304676699422998,
+      "minimo": 0.8649873660033336,
+      "garantia": 1.8810542170031113
+    }
+  },
+  "no_consecutivos_y_paridad": {
+    "n": 131072,
+    "consultas": 87336,
+    "minimo": 65511,
+    "exceso": 21825,
+    "exceso_maximo_prefijo": 43692,
+    "segundos": {
+      "preparar": 0.015563549000944477,
+      "consultar": 0.02352973699453287,
+      "minimo": 0.20128078500420088,
+      "garantia": 1.173885092997807
+    }
+  },
+  "prefijo_conectado": {
+    "n": 1048576,
+    "consultas": 524288,
+    "minimo": 524288,
+    "exceso": 0,
+    "exceso_maximo_prefijo": 0,
+    "segundos": {
+      "preparar": 0.11954740100190975,
+      "consultar": 0.17345544599811547,
+      "minimo": 0.8105297920046723,
+      "garantia": 1.5350379909941694
+    }
+  }
+}

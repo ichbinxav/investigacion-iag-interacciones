@@ -1,0 +1,7 @@
+{
+  "tests": 126,
+  "comparisons_exact": 950,
+  "rows": 20160,
+  "block_skips": 2160,
+  "full": 16875
+}
