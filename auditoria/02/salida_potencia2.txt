@@ -1,0 +1,60 @@
+1. PASO 1 ENTERO (tres rivales y control sin biblioteca). % que pasa segun lo que ahorre la Inventora en las vidas SIN biblioteca
+  media    ahorro 25 %: sin=0%,12 vidas: 91 | sin=0%,24 vidas: 99 | sin=5%,12 vidas: 78 | sin=5%,24 vidas: 92 | sin=10%,12 vidas: 55 | sin=10%,24 vidas: 74 | sin=15%,12 vidas: 31 | sin=15%,24 vidas: 44
+  media    ahorro 40 %: sin=0%,12 vidas: 100 | sin=0%,24 vidas: 100 | sin=5%,12 vidas: 100 | sin=5%,24 vidas: 100 | sin=10%,12 vidas: 100 | sin=10%,24 vidas: 100 | sin=15%,12 vidas: 97 | sin=15%,24 vidas: 100
+  media    ahorro 60 %: sin=0%,12 vidas: 100 | sin=0%,24 vidas: 100 | sin=5%,12 vidas: 100 | sin=5%,24 vidas: 100 | sin=10%,12 vidas: 100 | sin=10%,24 vidas: 100 | sin=15%,12 vidas: 100 | sin=15%,24 vidas: 100
+  practica ahorro 25 %: sin=0%,12 vidas: 72 | sin=0%,24 vidas: 89 | sin=5%,12 vidas: 56 | sin=5%,24 vidas: 76 | sin=10%,12 vidas: 36 | sin=10%,24 vidas: 53 | sin=15%,12 vidas: 20 | sin=15%,24 vidas: 29
+  practica ahorro 40 %: sin=0%,12 vidas: 99 | sin=0%,24 vidas: 100 | sin=5%,12 vidas: 99 | sin=5%,24 vidas: 100 | sin=10%,12 vidas: 95 | sin=10%,24 vidas: 100 | sin=15%,12 vidas: 88 | sin=15%,24 vidas: 98
+  practica ahorro 60 %: sin=0%,12 vidas: 100 | sin=0%,24 vidas: 100 | sin=5%,12 vidas: 100 | sin=5%,24 vidas: 100 | sin=10%,12 vidas: 100 | sin=10%,24 vidas: 100 | sin=15%,12 vidas: 100 | sin=15%,24 vidas: 100
+2. PASO 2: cuatro tipos de sexto universo, 6 vidas cada uno. ACTUAL: media positiva en los 4. ENMIENDA: ademas, limite inferior del 95 % de un lado > 0 en cada tipo
+  media    igual 25 %               actual 99  enmienda 15
+  media    igual 40 %               actual 100  enmienda 97
+  media    igual 60 %               actual 100  enmienda 100
+  media    40,40,40 y CERO          actual 25  enmienda 0
+  media    60,60,60 y CERO          actual 24  enmienda 0
+  media    60,60,60 y -10 %         actual 4  enmienda 0
+  media    media 25 %: 45,30,15,5   actual 42  enmienda 0
+  practica igual 25 %               actual 90  enmienda 2
+  practica igual 40 %               actual 100  enmienda 73
+  practica igual 60 %               actual 100  enmienda 100
+  practica 40,40,40 y CERO          actual 25  enmienda 0
+  practica 60,60,60 y CERO          actual 26  enmienda 0
+  practica 60,60,60 y -10 %         actual 7  enmienda 0
+  practica media 25 %: 45,30,15,5   actual 35  enmienda 0
+3. FALSAS ALARMAS en 600 mundos. ACTUAL: <=6 o no mas que la Nueva. ENMIENDA: <=6, o (no mas que la Nueva y <=12)
+  tasa verdadera de las dos  0.5 %: actual 97  enmienda 97   (solo <=6: 97)
+  tasa verdadera de las dos  1.0 %: actual 70  enmienda 70   (solo <=6: 61)
+  tasa verdadera de las dos  2.0 %: actual 54  enmienda 44   (solo <=6: 4)
+  tasa verdadera de las dos  3.0 %: actual 53  enmienda 9   (solo <=6: 0)
+  tasa verdadera de las dos  5.0 %: actual 52  enmienda 0   (solo <=6: 0)
+  tasa verdadera de las dos 10.0 %: actual 52  enmienda 0   (solo <=6: 0)
+4. LA INVENTORA DE OTRA VIDA: cada maquina entra como propia en una vida y como ajena en otra. Cobertura de los intervalos del 95 % con efecto cero; falso «gana» sin el minimo del 10 %
+  calidad de maquina 0.000, la siguiente vida       : cobertura 95.5, falso «gana» 2.1
+  calidad de maquina 0.000, una misma para todas    : cobertura 95.5, falso «gana» 2.4
+  calidad de maquina 0.000, 4 prestadas a 6 cada una: cobertura 94.8, falso «gana» 2.3
+  calidad de maquina 0.175, la siguiente vida       : cobertura 99.9, falso «gana» 0.1
+  calidad de maquina 0.175, una misma para todas    : cobertura 44.5, falso «gana» 27.6
+  calidad de maquina 0.175, 4 prestadas a 6 cada una: cobertura 82.4, falso «gana» 8.7
+  calidad de maquina 0.350, la siguiente vida       : cobertura 100.0, falso «gana» 0.0
+  calidad de maquina 0.350, una misma para todas    : cobertura 37.9, falso «gana» 30.5
+  calidad de maquina 0.350, 4 prestadas a 6 cada una: cobertura 77.6, falso «gana» 11.0
+5. CADENA ENTERA (los tres pasos, igual ahorro frente a todos, sin contar «no se rompe»)
+  media    ahorro 15 %: paso 1 38, paso 2 55, paso 3 41, los tres 9
+  media    ahorro 25 %: paso 1 91, paso 2 98, paso 3 96, los tres 85
+  media    ahorro 40 %: paso 1 100, paso 2 100, paso 3 100, los tres 100
+  media    ahorro 60 %: paso 1 100, paso 2 100, paso 3 100, los tres 100
+  practica ahorro 15 %: paso 1 20, paso 2 32, paso 3 29, los tres 2
+  practica ahorro 25 %: paso 1 73, paso 2 89, paso 3 85, los tres 56
+  practica ahorro 40 %: paso 1 99, paso 2 100, paso 3 100, los tres 99
+  practica ahorro 60 %: paso 1 100, paso 2 100, paso 3 100, los tres 100
+6. SUERTE AL MIRAR SEIS VECES: maquina parada en un acierto fijo; % de mundos que alguna vez marcan >=95 % (840 casillas, sin contar que van en racimo)
+  acierto 93.0: una mirada 1, en 3 miradas 3, en 6 6
+  acierto 93.5: una mirada 4, en 3 miradas 12, en 6 23
+  acierto 94.0: una mirada 13, en 3 miradas 33, en 6 55
+  acierto 94.5: una mirada 29, en 3 miradas 64, en 6 88
+7. MIRADA CONFIRMADA: al marcar >=95 % se repite con otras 600 predicciones y vale la media de las dos (o las dos por separado)
+  acierto 93.0, tres miradas: una sola marca 3, con media de dos 0, las dos 0
+  acierto 94.0, tres miradas: una sola marca 33, con media de dos 9, las dos 5
+  acierto 94.5, tres miradas: una sola marca 65, con media de dos 38, las dos 24
+  acierto 95.5, tres miradas: una sola marca 99, con media de dos 98, las dos 94
+  acierto 96.0, tres miradas: una sola marca 100, con media de dos 100, las dos 100
+  acierto 97.0, tres miradas: una sola marca 100, con media de dos 100, las dos 100

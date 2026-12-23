@@ -1,0 +1,129 @@
+
+## campana_4bits
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22 <- 1 work/curva.py
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a <- 1 work/correr.sh
+   ESTA tinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/outputs/Benchmarks/Mac_Qwen/WeightLab_barrido/dev <- 1 work/potencia.py
+   ESTA /Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python <- 1 work/correr.sh
+   ESTA SCRATCH/cuatro_bits <- 3 work/correr.sh
+
+## combinado_05B
+   ESTA tinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/controles/awq/model.safetensors <- 1 lib/lector.py
+   ESTA inezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/controles/gptq/model.safetensors <- 1 lib/lector.py
+   ESTA /xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/model.safetensors <- 1 lib/lector.py
+   ESTA ers/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/tokenizer.json <- 1 lanzar.sh
+   ESTA /Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python <- 2 corre.sh
+   ESTA SCRATCH <- 2 corre.sh
+   WEB  https://{l}.wikinews.org/w/api.php? <- 1 noticias.py
+   WEB  https://{l}.wikipedia.org/w/api.php? <- 1 textos.py
+
+## compensacion_05B
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign <- 1 lib/modelo.py
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/ <- 1 textos_nuevos/revision/loss.py
+   ESTA /xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/model.safetensors <- 1 textos_nuevos/revision/q0.py
+   ESTA ers/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/tokenizer.json <- 1 textos_nuevos/revision/b.py
+   ESTA /scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/ <- 1 textos_nuevos/revision/b.py
+   ESTA es/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/compensacion_05B/ <- 2 textos_nuevos/revision/e.py
+   ESTA 13-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/compensacion_05B/estados64 <- 1 textos_nuevos/revision/d.py
+   ESTA 45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/compensacion_05B/textos_nuevos/ <- 7 textos_nuevos/revision/a.py
+   ESTA /Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python <- 5 corre.sh
+   ESTA SCRATCH <- 4 textos_nuevos/corre.sh
+   ESTA SCRATCH/ <- 3 estados64/comp64.py
+   ESTA SCRATCH/codec <- 10 fase1.py
+   ESTA SCRATCH/compensacion <- 7 analiza.py
+   ESTA SCRATCH/compensacion/ <- 8 fase1.py
+   ESTA SCRATCH/compensacion/PROTOCOLO.md <- 1 historial/parche8.py
+   ESTA SCRATCH/compensacion/brazo.py <- 3 historial/parche4.py
+   ESTA SCRATCH/compensacion/capt/ <- 2 textos_nuevos/revision/d.py
+   NO   SCRATCH/compensacion/capt/{i <- 1 captura.py
+   ESTA SCRATCH/compensacion/fase1c.py <- 1 historial/parche7.py
+   ESTA SCRATCH/compensacion/ids_cal.npy <- 1 textos_nuevos/revision/q0.py
+   ESTA SCRATCH/compensacion/lib <- 9 captura.py
+   ESTA SCRATCH/compensacion/lib/comp.py <- 4 historial/parche.py
+   ESTA SCRATCH/verifica_nuevos <- 3 textos_nuevos/revision/d.py
+   ESTA SCRATCH/verifica_nuevos/ <- 1 textos_nuevos/revision/q0.py
+   NO   SCRATCH/verifica_nuevos/loss_{w <- 1 textos_nuevos/revision/s7.py
+   NO   SCRATCH/verifica_nuevos/loss_{which <- 1 textos_nuevos/revision/loss.py
+
+## exl3_05B
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/ <- 2 prepara.py
+   ESTA /xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/model.safetensors <- 1 revision/nuestro/propio.py
+   ESTA es/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/compensacion_05B/ <- 1 pond.py
+   ESTA /Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python <- 1 corre_x.sh
+   ESTA SCRATCH/ <- 1 pond.py
+   ESTA SCRATCH/compensacion/lib <- 3 brazo_x.py
+   NO   SCRATCH/rev_medida <- 1 revision/medida/kl.py
+   NO   SCRATCH/rev_nuestro_tmp/ <- 3 revision/nuestro/r1_capa0.py
+   WEB  https://huggingface.co/blockblockblock/Qwen2.5-0.5B-Instruct-exl3-3.0bpw/resolve/main/quantization_config.json <- 1 exl3b.py
+   WEB  .co/blockblockblock/Qwen2.5-0.5B-Instruct-exl3-4.0bpw/resolve/7009334dc77ad71f6a98d942d6df3ec64017f565/model.safetensors <- 1 revision/medida/kl.py
+   WEB  https://huggingface.co/blockblockblock/Qwen2.5-0.5B-Instruct-exl3-{b}.0bpw/resolve/{REV[b]}/model.safetensors <- 1 exl3.py
+   WEB  https://huggingface.co/{m}/resolve/main/model.safetensors <- 1 dec.py
+   WEB  https://huggingface.co/{m}/resolve/{rev}/{f} <- 1 exl3b.py
+   WEB  usercontent.com/turboderp-org/exllamav3/c18e9b40bed1d2bd9c30fbbc0ba0eeb19b4fbda1/exllamav3/conversion/standard_cal_data/ <- 1 prepara.py
+
+## intercambios_05B
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22 <- 1 intercambio.py
+   ESTA SCRATCH <- 1 intercambio.py
+
+## politicas_contexto
+   ESTA /xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/outputs/Benchmarks/Mac_Qwen/Interacciones <- 1 common.py
+   ESTA contero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/outputs/Interacciones_LXX/IX_Lanzar/questions.jsonl.gz <- 2 dedupe.py
+   ESTA zcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/audit_interacciones/IX_Lanzar/questions.jsonl.gz <- 2 cmp.py
+   ESTA ro/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/audit_interacciones/Leonardo_LXVIII/questions.jsonl.gz <- 1 cmp.py
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model <- 3 runner.py
+   ESTA SCRATCH/politicas <- 14 analisis.py
+   ESTA SCRATCH/politicas/resultados <- 3 analisis.py
+
+## resultados_vocabulario_05B
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model <- 3 banco.py
+   ESTA SCRATCH/cabeza <- 3 banco.py
+
+## rondas_05B
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign <- 2 comun.py
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/ <- 4 revision/reparto64/pot.py
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/ <- 1 revision/v1.py
+   ESTA /xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/model.safetensors <- 1 cpu/diag_mem.py
+   ESTA ers/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/tokenizer.json <- 1 revision/reparto64/textos_libres.py
+   ESTA /scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/ <- 6 revision/reparto64/fino.py
+   ESTA ces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/compensacion_05B <- 1 revision/critico/a.py
+   ESTA es/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/compensacion_05B/ <- 1 revision/critico/pond.py
+   ESTA 13-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/compensacion_05B/estados64 <- 3 revision/reparto64/cinco.py
+   ESTA 2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/compensacion_05B/resultados/sellado/ <- 1 revision/critico/pot.py
+   ESTA ces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/intercambios_05B <- 2 comun.py
+   ESTA rkspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/rondas_05B/ <- 5 revision/v1.py
+   ESTA /Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python <- 3 cierre.sh
+   ESTA SCRATCH <- 1 comun.py
+   ESTA SCRATCH/ <- 4 revision/critico/pond.py
+   ESTA SCRATCH/cabeza/lib/codec.py <- 1 revision/v5.py
+   ESTA SCRATCH/compensacion/lib <- 1 revision/critico/dec.py
+   ESTA SCRATCH/gpu_turno.sh <- 1 lanzar.sh
+   ESTA SCRATCH/rondas <- 18 cadena.sh
+   ESTA SCRATCH/rondas/cpu <- 1 cpu/t_magro.py
+   NO   SCRATCH/rondas/cpu/mini <- 2 cpu/t_eval.py
+   ESTA SCRATCH/rondas/preparar.py <- 2 cpu/t_magro.py
+   WEB  https://huggingface.co/api/models/{m}/refs <- 1 revision/critico/exl3.py
+   WEB  https://huggingface.co/api/models/{m}/tree/{r[ <- 1 revision/critico/exl3.py
+   WEB  https://huggingface.co/api/models?author={a}&search={q}&limit=40 <- 1 revision/critico/exl3.py
+   WEB  https://huggingface.co/blockblockblock/Qwen2.5-0.5B-Instruct-exl3-3.0bpw/resolve/main/quantization_config.json <- 1 revision/critico/exl3b.py
+   WEB  https://huggingface.co/blockblockblock/Qwen2.5-0.5B-Instruct-exl3-4.5bpw/resolve/main/model.safetensors <- 1 revision/critico/exl3.py
+   WEB  https://huggingface.co/{m}/resolve/main/model.safetensors <- 1 revision/critico/dec.py
+   WEB  https://huggingface.co/{m}/resolve/{rev}/{f} <- 1 revision/critico/exl3b.py
+   WEB  https://huggingface.co/{repo}/resolve/main/{f} <- 1 revision/critico/gguf.py
+
+## tres_ideas
+   WEB  https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4/resolve/e9c932ac1893a49ae0fc497ad6e1e86e2e39af20/ <- 2 logits.py
+
+## vectores_05B
+   ESTA /Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign <- 1 lib/comun.py
+   ESTA /Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python <- 4 cola1.sh
+   ESTA SCRATCH/ <- 3 revision/down.py
+   ESTA SCRATCH/vectores <- 4 cola1.sh
+
+## wl27_prueba
+   WEB  https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4/resolve/e9c932ac1893a49ae0fc497ad6e1e86e2e39af20/ <- 1 evalua.py
+   WEB  https://{l}.wikipedia.org/w/api.php? <- 1 textos.py
+
+## wl28_salida
+   ESTA /Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python <- 2 espera_textos.sh
+   ESTA SCRATCH <- 1 lanza_desarrollo.sh
+   WEB  https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GPTQ-Int4/resolve/e9c932ac1893a49ae0fc497ad6e1e86e2e39af20/ <- 3 archivo.py
+   WEB  https://{l}.wikipedia.org/w/api.php? <- 2 textos.py

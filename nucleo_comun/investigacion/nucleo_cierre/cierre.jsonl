@@ -1,0 +1,40 @@
+{"q": "adversario exacto", "r": 0.2, "d": 0.2, "T": 10, "capital_en_cualquier_momento": 0.0, "binomial_al_final": 0.09395240960000005, "binomial_nivel_nominal": 0.1073741824}
+{"q": "adversario exacto", "r": 0.3, "d": 0.1, "T": 10, "capital_en_cualquier_momento": 0.02421216419999999, "binomial_al_final": 0.02421216419999999, "binomial_nivel_nominal": 0.028247524900000005}
+{"q": "adversario exacto", "r": 0.1, "d": 0.3, "T": 12, "capital_en_cualquier_momento": 0.0, "binomial_al_final": 0.25104847687200016, "binomial_nivel_nominal": 0.282429536481}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.01, "d": 0.05, "R": 0, "binomial": 300, "capital": 402, "parando_n80": 402, "parando_media": 402.0, "s": 0.6794528961181641}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.01, "d": 0.05, "R": 0.0025, "binomial": 774, "capital": 1404, "parando_n80": 1237, "parando_media": 850.2738704192634, "s": 1.0883471965789795}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.01, "d": 0.05, "R": 0.005, "binomial": 1951, "capital": 4142, "parando_n80": 3440, "parando_media": 2212.0795497901713, "s": 1.8442301750183105}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.01, "d": 0.025, "R": 0, "binomial": 369, "capital": 482, "parando_n80": 481, "parando_media": 481.0, "s": 2.0222861766815186}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.01, "d": 0.025, "R": 0.0025, "binomial": 874, "capital": 1532, "parando_n80": 1519, "parando_media": 1038.6186584761326, "s": 2.416368246078491}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.01, "d": 0.025, "R": 0.005, "binomial": 2488, "capital": 4849, "parando_n80": 4144, "parando_media": 2714.3756936005675, "s": 3.2593631744384766}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.02, "d": 0.05, "R": 0, "binomial": 149, "capital": 200, "parando_n80": 200, "parando_media": 200.0, "s": 3.320080280303955}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.02, "d": 0.05, "R": 0.005, "binomial": 387, "capital": 704, "parando_n80": 617, "parando_media": 423.00067138954586, "s": 3.6067540645599365}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.02, "d": 0.05, "R": 0.01, "binomial": 969, "capital": 2068, "parando_n80": 1716, "parando_media": 1097.853278309664, "s": 4.179698944091797}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.02, "d": 0.025, "R": 0, "binomial": 183, "capital": 240, "parando_n80": 240, "parando_media": 240.0, "s": 4.286776065826416}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.02, "d": 0.025, "R": 0.005, "binomial": 438, "capital": 760, "parando_n80": 757, "parando_media": 516.6549820627656, "s": 4.5238871574401855}
+{"q": "casos de prueba, potencia 0,8 (rejilla 1 %)", "r": 0.02, "d": 0.025, "R": 0.01, "binomial": 1240, "capital": 2347, "parando_n80": 2000, "parando_media": 1346.9933255270155, "s": 5.169922113418579}
+{"q": "adversario, n fijo", "r": 0.2, "n": 12, "k": 0, "peor_caso": 0.06871947673600004, "binomial": 0.06871947673599997, "chernoff": 0.06871947673599997}
+{"q": "adversario, n fijo", "r": 0.2, "n": 20, "k": 1, "peor_caso": 0.07853474282012154, "binomial": 0.0691752902764109, "chernoff": 0.1527640781565053}
+{"q": "adversario, n fijo", "r": 0.2, "n": 25, "k": 2, "peor_caso": 0.12115216039201637, "binomial": 0.09822522284368877, "chernoff": 0.2510901575596005}
+{"q": "adversario, n fijo", "r": 0.3, "n": 16, "k": 2, "peor_caso": 0.12257142518158234, "binomial": 0.09935968017237841, "chernoff": 0.2533274790395903}
+{"q": "adversario, n fijo", "r": 0.1, "n": 30, "k": 1, "peor_caso": 0.21590761204133493, "binomial": 0.18369501919260367, "chernoff": 0.37768390369422217}
+{"q": "adversario, n fijo", "r": 0.2, "n": 30, "k": 3, "peor_caso": 0.16050895782181854, "binomial": 0.12271080639416353, "chernoff": 0.3326380154191037}
+{"q": "casos de prueba, potencia 0,8", "r": 0.01, "d": 0.05, "R": 0, "binomial": 299, "chernoff": 299}
+{"q": "casos de prueba, potencia 0,8", "r": 0.01, "d": 0.05, "R": 0.0025, "binomial": 773, "chernoff": 1104}
+{"q": "casos de prueba, potencia 0,8", "r": 0.01, "d": 0.05, "R": 0.005, "binomial": 1941, "chernoff": 3041}
+{"q": "casos de prueba, potencia 0,8", "r": 0.01, "d": 0.025, "R": 0, "binomial": 368, "chernoff": 368}
+{"q": "casos de prueba, potencia 0,8", "r": 0.01, "d": 0.025, "R": 0.0025, "binomial": 874, "chernoff": 1209}
+{"q": "casos de prueba, potencia 0,8", "r": 0.01, "d": 0.025, "R": 0.005, "binomial": 2470, "chernoff": 3595}
+{"q": "casos de prueba, potencia 0,8", "r": 0.02, "d": 0.05, "R": 0, "binomial": 149, "chernoff": 149}
+{"q": "casos de prueba, potencia 0,8", "r": 0.02, "d": 0.05, "R": 0.005, "binomial": 386, "chernoff": 550}
+{"q": "casos de prueba, potencia 0,8", "r": 0.02, "d": 0.05, "R": 0.01, "binomial": 969, "chernoff": 1518}
+{"q": "casos de prueba, potencia 0,8", "r": 0.02, "d": 0.025, "R": 0, "binomial": 183, "chernoff": 183}
+{"q": "casos de prueba, potencia 0,8", "r": 0.02, "d": 0.025, "R": 0.005, "binomial": 436, "chernoff": 603}
+{"q": "casos de prueba, potencia 0,8", "r": 0.02, "d": 0.025, "R": 0.01, "binomial": 1233, "chernoff": 1794}
+{"q": "alarma ajustada a D", "D": 10000, "meta": 0.9, "baja": 0.026179946215854, "alta": 0.5, "umbral": 0.003, "gasto": 0.02798395, "detecta_desde_R0": 0.90025, "avisos_con_riesgo_r": 0.0275, "dos_ritmos_cota": 0.0327, "detecta_si_2pct": 0.39, "s": 36.82391905784607}
+{"q": "alarma ajustada a D", "D": 10000, "meta": 0.955, "baja": 0.0010273507681793025, "alta": 1.0, "umbral": 0.001, "gasto": 0.03696465, "detecta_desde_R0": 0.96275, "avisos_con_riesgo_r": 0.04, "dos_ritmos_cota": 0.0327, "detecta_si_2pct": 0.696, "s": 35.33817219734192}
+{"q": "alarma ajustada a D", "D": 5000, "meta": 0.95, "baja": 0.05139696800771513, "alta": 1.0, "umbral": 0.001, "gasto": 0.06135815, "detecta_desde_R0": 0.94425, "avisos_con_riesgo_r": 0.025, "dos_ritmos_cota": 0.076, "detecta_si_2pct": 0.466, "s": 47.44470691680908}
+{"q": "coste de la regla", "app": "votos", "regla": "ventaja de m votos", "n": 2573, "media": 3.4069179945588806, "sd": 1.5393941643874884, "maximo": 23.0, "error": 0.030347990732954605}
+{"q": "alarma ajustada a D", "D": 20000, "meta": 0.9, "baja": 0.001144441900797323, "alta": 0.5, "umbral": 0.003, "gasto": 0.0134282, "detecta_desde_R0": 0.89725, "avisos_con_riesgo_r": 0.03, "dos_ritmos_cota": 0.01414, "detecta_si_2pct": 0.5425, "s": 44.413925886154175}
+{"q": "coste de la regla", "app": "selector", "regla": "un tamaño para todas", "n": 787, "media": 411.5540025412961, "sd": 278.83625493700174, "maximo": 2543.0, "error": 9.939439049778414}
+{"q": "coste de la regla", "app": "documentos", "regla": "enlace con umbral", "n": 787, "media": 756.1397712833545, "sd": 456.43595046489537, "maximo": 2478.0, "error": 16.27018448801968}

@@ -1,0 +1,35 @@
+{
+ "grupos con costes f=1 (semilla 20261223)": {
+  "casos": 400,
+  "igual_inferior": 207,
+  "igual_superior": 58,
+  "estrictamente_entre": 154,
+  "ejemplo": [
+   [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   [
+    6,
+    4,
+    3,
+    5
+   ],
+   1,
+   17,
+   12
+  ]
+ }
+}

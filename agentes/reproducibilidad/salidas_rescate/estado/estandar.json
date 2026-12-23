@@ -1,0 +1,23 @@
+{
+ "prueba": "estandar",
+ "programa": "codec_contra_estandar/analiza.py",
+ "sha_programa": "1a83991aa4748863",
+ "rutas_cambiadas": [],
+ "args": [
+  "M/rescate/decisivo",
+  "23",
+  "analisis.json"
+ ],
+ "codigo": 0,
+ "segundos": 5.3,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "analisis.json",
+   "publicado": "codec_contra_estandar/artefactos/analisis.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

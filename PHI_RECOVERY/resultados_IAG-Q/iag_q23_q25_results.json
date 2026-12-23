@@ -1,0 +1,25 @@
+{
+  "hypotheses": 9505,
+  "families": {
+    "exponential": {
+      "tasks": 100,
+      "mean_queries": 4.0,
+      "errors": 0
+    },
+    "polynomial": {
+      "tasks": 100,
+      "mean_queries": 3.86,
+      "errors": 0
+    },
+    "threshold": {
+      "tasks": 100,
+      "mean_queries": 5.78,
+      "errors": 0
+    }
+  },
+  "stored_tasks": 274,
+  "canonical_shapes": 785,
+  "out_of_language": 299,
+  "rejected_full_audit": 299,
+  "seconds": 0.6221242680001069
+}

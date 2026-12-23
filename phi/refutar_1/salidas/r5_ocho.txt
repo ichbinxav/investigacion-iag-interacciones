@@ -1,0 +1,9 @@
+mapa radio 3: 52277 estados, 0.03 s CPU
+palabras de 3: optimo demostrado en 100/100 (certificado del revisor: 98/100); 0.0 ms cada una sin contar el mapa
+palabras de 4: optimo demostrado en 100/100 (certificado del revisor: 85/100); 0.0 ms cada una sin contar el mapa
+palabras de 5: optimo demostrado en 100/100 (certificado del revisor: 60/100); 0.3 ms cada una sin contar el mapa
+palabras de 6: optimo demostrado en 40/40 (certificado del revisor: 41/100); 10.9 ms cada una sin contar el mapa
+palabras de 8: optimo demostrado en 4/8 (certificado del revisor: 14/100); 26.1 ms cada una sin contar el mapa
+        0.81 real         0.77 user         0.03 sys
+            38600704  maximum resident set size
+            29737416  peak memory footprint

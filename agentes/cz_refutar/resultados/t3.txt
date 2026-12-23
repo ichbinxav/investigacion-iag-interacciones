@@ -1,0 +1,2 @@
+n 3 funciones 2210251 profundidad 10 cierre completo False biyectivas 1344 no afines 0 6.1 s
+n 4 funciones 6488486 profundidad 8 cierre completo False biyectivas 33748 no afines 0 13.5 s

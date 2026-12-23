@@ -1,0 +1,4 @@
+votos semilla 1: aprende con 3601 en 21 s; prueba 1544; elegida regla {'rasgo': 0, 'signo': 1, 'umbral': 3.0, 'accion': 'voto'}
+  núcleo      coste     3.37  ahorro 0.934  fallos 0.0032
+  k votos fijos        coste     7.00  ahorro 0.864  fallos 0.0045  7.0  núcleo/rival 0.482 [0.473, 0.492]
+  ventaja de m votos   coste     3.37  ahorro 0.934  fallos 0.0032  3.0  núcleo/rival 1.000 [1.000, 1.000]

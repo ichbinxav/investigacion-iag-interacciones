@@ -1,0 +1,9 @@
+Escrito el 23-12-2026 antes de ejecutar mi selector.
+Que pruebo: un selector de frases ajustado con el flujo REAL (los diez documentos, sin documentos de solucion),
+con ajuste cruzado en 5 pliegues sobre las 3.205 preguntas historicas. Rivales con el mismo privilegio (tambien
+eligen dentro de la cohorte): G y L. E es rival con menos privilegio (solo se entreno fuera).
+Pliegue k = examen; pliegue k+1 = solo para fijar el corte (coste, sin etiquetas); otros 3 = ajuste.
+Medida principal: preguntas con toda la evidencia con ahorro >= 60 % (tokens del prompt historico), frente a L
+(3.172, 60,13 %), McNemar exacto pareado. Semilla de pliegues 22; se repite con 23 y 24 y se publican las tres.
+Mejora si: mas evidencia completa que L, p < 0,05 en la semilla 22 y ahorro >= 60 % en las tres.
+No es validacion externa: son preguntas de desarrollo ya muy vistas.

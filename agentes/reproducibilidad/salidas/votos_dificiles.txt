@@ -1,0 +1,25 @@
+
+todas: 10000 imagenes. Con todos los votos coincide con la etiqueta oficial 99.22 %
+  4 tandas  discrepa del panel: 28 por id, 38.4 al azar | errores frente a la etiqueta oficial: 88, 89.8 | votos por imagen 4.8
+  fijo 11   discrepa del panel: 44 por id, 58.5 al azar | errores frente a la etiqueta oficial: 93, 102.2 | votos por imagen 11.0
+  fijo 20   discrepa del panel: 27 por id, 36.0 al azar | errores frente a la etiqueta oficial: 87, 87.5 | votos por imagen 20.0
+
+claras: 90 % o mas: 8759 imagenes. Con todos los votos coincide con la etiqueta oficial 99.97 %
+  4 tandas  discrepa del panel: 0 por id, 0.0 al azar | errores frente a la etiqueta oficial: 3, 3.0 | votos por imagen 4.3
+  fijo 11   discrepa del panel: 0 por id, 0.0 al azar | errores frente a la etiqueta oficial: 3, 3.0 | votos por imagen 11.0
+  fijo 20   discrepa del panel: 0 por id, 0.0 al azar | errores frente a la etiqueta oficial: 3, 3.0 | votos por imagen 20.0
+
+dudosas: 70-90 %: 905 imagenes. Con todos los votos coincide con la etiqueta oficial 98.67 %
+  4 tandas  discrepa del panel: 0 por id, 0.5 al azar | errores frente a la etiqueta oficial: 12, 12.5 | votos por imagen 7.0
+  fijo 11   discrepa del panel: 5 por id, 2.9 al azar | errores frente a la etiqueta oficial: 16, 14.7 | votos por imagen 11.0
+  fijo 20   discrepa del panel: 0 por id, 0.2 al azar | errores frente a la etiqueta oficial: 12, 12.2 | votos por imagen 20.0
+
+muy dudosas: < 70 %: 336 imagenes. Con todos los votos coincide con la etiqueta oficial 81.25 %
+  4 tandas  discrepa del panel: 28 por id, 37.9 al azar | errores frente a la etiqueta oficial: 73, 74.3 | votos por imagen 13.8
+  fijo 11   discrepa del panel: 39 por id, 55.6 al azar | errores frente a la etiqueta oficial: 74, 84.5 | votos por imagen 11.0
+  fijo 20   discrepa del panel: 27 por id, 35.8 al azar | errores frente a la etiqueta oficial: 72, 72.3 | votos por imagen 20.0
+
+Etiqueta oficial, por id: solo acierta tandas 16, solo acierta fijo 11 11, McNemar p = 0.442
+orden 0 tandas (votos por imagen, imagenes): [(4, 10000), (3, 1419), (5, 464), (8, 163)] sin decidir al final 69 | encargos de 200: 247 = 370 USD; ideal 239; fijo 11 = 550, 825 USD; fijo 20 = 1000, 1500 USD
+orden 1 tandas (votos por imagen, imagenes): [(4, 10000), (3, 1586), (5, 470), (8, 158)] sin decidir al final 80 | encargos de 200: 247 = 370 USD; ideal 242; fijo 11 = 550, 825 USD; fijo 20 = 1000, 1500 USD
+orden 2 tandas (votos por imagen, imagenes): [(4, 10000), (3, 1453), (5, 490), (8, 174)] sin decidir al final 82 | encargos de 200: 247 = 370 USD; ideal 241; fijo 11 = 550, 825 USD; fijo 20 = 1000, 1500 USD

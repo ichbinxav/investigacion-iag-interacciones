@@ -1,0 +1,10 @@
+1. fuerza bruta: 4800 certificados, 1644 aceptados, 0 aceptados falsos; 600/600 legítimos aceptados; suelo exacto (= mejor mínimo posible) en 350/600
+2. ventanas p=0.05: leído 1697 (izq-der 1996) de 2000; suelo sin conocer lo no leído 1616, conociéndolo todo 1616; L/Q 0.952; 18316 B; fabricar 626 ms, comprobar 67 ms, recalcular 0.06 ms
+2. ventanas p=0.05: leído 1721 (izq-der 1996) de 2000; suelo sin conocer lo no leído 1625, conociéndolo todo 1625; L/Q 0.944; 18576 B; fabricar 686 ms, comprobar 48 ms, recalcular 0.05 ms
+2. ventanas p=0.05: leído 1694 (izq-der 1996) de 2000; suelo sin conocer lo no leído 1616, conociéndolo todo 1616; L/Q 0.954; 18285 B; fabricar 683 ms, comprobar 54 ms, recalcular 4.66 ms
+2. ventanas p=0.25: leído 1854 (izq-der 1999) de 2000; suelo sin conocer lo no leído 1700, conociéndolo todo 1700; L/Q 0.917; 21222 B; fabricar 313 ms, comprobar 46 ms, recalcular 0.04 ms
+2. ventanas p=0.25: leído 1827 (izq-der 1999) de 2000; suelo sin conocer lo no leído 1657, conociéndolo todo 1657; L/Q 0.907; 21040 B; fabricar 297 ms, comprobar 41 ms, recalcular 0.04 ms
+2. ventanas p=0.25: leído 1849 (izq-der 1994) de 2000; suelo sin conocer lo no leído 1749, conociéndolo todo 1749; L/Q 0.946; 21243 B; fabricar 277 ms, comprobar 71 ms, recalcular 0.04 ms
+2. ventanas p=0.5: leído 1026 (izq-der 1990) de 2000; suelo sin conocer lo no leído 549, conociéndolo todo 549; L/Q 0.535; 12774 B; fabricar 239 ms, comprobar 93 ms, recalcular 0.04 ms
+2. ventanas p=0.5: leído 966 (izq-der 1989) de 2000; suelo sin conocer lo no leído 533, conociéndolo todo 533; L/Q 0.552; 12285 B; fabricar 300 ms, comprobar 83 ms, recalcular 0.04 ms
+2. ventanas p=0.5: leído 989 (izq-der 1989) de 2000; suelo sin conocer lo no leído 532, conociéndolo todo 532; L/Q 0.538; 12450 B; fabricar 327 ms, comprobar 65 ms, recalcular 0.04 ms

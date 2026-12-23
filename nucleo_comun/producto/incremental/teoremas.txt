@@ -1,0 +1,2 @@
+T2 violaciones 0 peor cociente {0.5: 1.75, 0.25: 3.0, 0.1: 5.0, 0.02: 6.0} cotas {0.5: 4, 0.25: 6, 0.1: 8, 0.02: 12}
+T1 errores 0 contraejemplos que fallan 0 certifica cruzada 0.1594 bolas 0.1114

@@ -1,0 +1,23 @@
+{
+ "gptq": {
+  "g_idx": 983040,
+  "qweight": 178913280,
+  "qzeros": 1397760,
+  "model.embed_tokens.weight": 272269312,
+  "weight": 86016,
+  "scales": 5591040,
+  "bias": 55296,
+  "model.norm.weight": 1792
+ },
+ "awq": {
+  "qweight": 178913280,
+  "qzeros": 1397760,
+  "lm_head.weight": 272269312,
+  "model.embed_tokens.weight": 272269312,
+  "weight": 86016,
+  "scales": 5591040,
+  "bias": 55296,
+  "model.norm.weight": 1792
+ },
+ "awq_cabeza_igual": true
+}

@@ -1,0 +1,32 @@
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:33: RuntimeWarning: divide by zero encountered in matmul
+  X = S.astype(float); O = (X*w) @ X.T; g = nx.Graph(); g.add_nodes_from(range(n))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:33: RuntimeWarning: overflow encountered in matmul
+  X = S.astype(float); O = (X*w) @ X.T; g = nx.Graph(); g.add_nodes_from(range(n))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:33: RuntimeWarning: invalid value encountered in matmul
+  X = S.astype(float); O = (X*w) @ X.T; g = nx.Graph(); g.add_nodes_from(range(n))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:22: RuntimeWarning: divide by zero encountered in matmul
+  M = np.array(U, float); n = np.array([len(l) for l in lotes]); G = (M*w) @ M.T
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:22: RuntimeWarning: overflow encountered in matmul
+  M = np.array(U, float); n = np.array([len(l) for l in lotes]); G = (M*w) @ M.T
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:22: RuntimeWarning: invalid value encountered in matmul
+  M = np.array(U, float); n = np.array([len(l) for l in lotes]); G = (M*w) @ M.T
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:11: RuntimeWarning: divide by zero encountered in matmul
+  t0 = S.sum(1)*0.; X = S.astype(float); O = (X*w) @ X.T; p = np.diag(O).copy(); np.fill_diagonal(O, 0)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:11: RuntimeWarning: overflow encountered in matmul
+  t0 = S.sum(1)*0.; X = S.astype(float); O = (X*w) @ X.T; p = np.diag(O).copy(); np.fill_diagonal(O, 0)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:11: RuntimeWarning: invalid value encountered in matmul
+  t0 = S.sum(1)*0.; X = S.astype(float); O = (X*w) @ X.T; p = np.diag(O).copy(); np.fill_diagonal(O, 0)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:62: RuntimeWarning: divide by zero encountered in matmul
+  Q = S[quedan]; nuevo = (Q & ~u) @ w; comun = (Q & u) @ w
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:62: RuntimeWarning: overflow encountered in matmul
+  Q = S[quedan]; nuevo = (Q & ~u) @ w; comun = (Q & u) @ w
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/lotes/lotes.py:62: RuntimeWarning: invalid value encountered in matmul
+  Q = S[quedan]; nuevo = (Q & ~u) @ w; comun = (Q & u) @ w
+ventanas 4 fraccion leida: plan 0.305 voraz 0.339 cortar 0.305 llegada 0.856 lruLleg 0.933 lruNuestro 0.124 cota 0.281 | plan/mejor rival 1.000 (min 1.000 max 1.000, pierde 0) | plan/cota 1.084 | ms 241 73 11
+ventanas 8 fraccion leida: plan 0.188 voraz 0.217 cortar 0.188 llegada 0.702 lruLleg 0.921 lruNuestro 0.083 cota 0.159 | plan/mejor rival 1.000 (min 1.000 max 1.000, pierde 0) | plan/cota 1.180 | ms 245 108 6
+prefijos 4 fraccion leida: plan 0.526 voraz 0.637 cortar 0.538 llegada 0.869 lruLleg 0.847 lruNuestro 0.502 cota 0.522 | plan/mejor rival 0.977 (min 0.970 max 0.982, pierde 0) | plan/cota 1.007 | ms 369 52 12
+prefijos 8 fraccion leida: plan 0.461 voraz 0.550 cortar 0.468 llegada 0.775 lruLleg 0.767 lruNuestro 0.445 cota 0.458 | plan/mejor rival 0.985 (min 0.983 max 0.988, pierde 0) | plan/cota 1.007 | ms 479 64 3
+temas 4 fraccion leida: plan 0.538 voraz 0.542 cortar 0.665 llegada 0.883 lruLleg 0.839 lruNuestro 0.495 cota 0.412 | plan/mejor rival 0.992 (min 0.989 max 0.997, pierde 0) | plan/cota 1.306 | ms 870 82 3
+temas 8 fraccion leida: plan 0.376 voraz 0.384 cortar 0.536 llegada 0.750 lruLleg 0.793 lruNuestro 0.347 cota 0.241 | plan/mejor rival 0.980 (min 0.955 max 1.009, pierde 1) | plan/cota 1.563 | ms 854 66 17
+azar 4 fraccion leida: plan 0.822 voraz 0.850 cortar 0.897 llegada 0.929 lruLleg 0.853 lruNuestro 0.754 cota 0.725 | plan/mejor rival 0.967 (min 0.967 max 0.968, pierde 0) | plan/cota 1.134 | ms 497 80 5
+azar 8 fraccion leida: plan 0.728 voraz 0.745 cortar 0.811 llegada 0.841 lruLleg 0.726 lruNuestro 0.618 cota 0.480 | plan/mejor rival 0.978 (min 0.972 max 0.981, pierde 0) | plan/cota 1.517 | ms 491 79 8

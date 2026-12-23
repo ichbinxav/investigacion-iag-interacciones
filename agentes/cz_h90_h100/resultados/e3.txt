@@ -1,0 +1,12 @@
+(a) maximo de respuestas distintas con UNA palabra: 30 de 30; palabras que separan las 30: 22284 ejemplo 2293
+(b) regla 6 bits (dos reglas segun bit 6) | dos palabras | rechazos de entrada 0.0 % | falsos % segun palabras extra {0: 100.0, 1: 10.0, 2: 2.2, 4: 0.25, 8: 0.0} | palabras mal contestadas, media 89.8 %
+(b) regla 6 bits (dos reglas segun bit 6) | una palabra+familia | rechazos de entrada 70.2 % | falsos % segun palabras extra {0: 29.75, 1: 6.1, 2: 1.4, 4: 0.2, 8: 0.0} | palabras mal contestadas, media 81.1 %
+(b) una posicion con otra regla | dos palabras | rechazos de entrada 0.0 % | falsos % segun palabras extra {0: 100.0, 1: 47.55, 2: 28.0, 4: 12.65, 8: 4.8} | palabras mal contestadas, media 54.4 %
+(b) una posicion con otra regla | una palabra+familia | rechazos de entrada 24.8 % | falsos % segun palabras extra {0: 75.25, 1: 44.25, 2: 30.2, 4: 15.75, 8: 5.75} | palabras mal contestadas, media 41.3 %
+(b) cambia con paridad global | dos palabras | rechazos de entrada 0.0 % | falsos % segun palabras extra {0: 100.0, 1: 50.1, 2: 27.05, 4: 7.25, 8: 0.65} | palabras mal contestadas, media 48.5 %
+(b) cambia con paridad global | una palabra+familia | rechazos de entrada 0.0 % | falsos % segun palabras extra {0: 100.0, 1: 49.15, 2: 24.3, 4: 7.25, 8: 0.4} | palabras mal contestadas, media 48.3 %
+(b) tabla local al azar (dentro de la hipotesis general) | dos palabras | rechazos de entrada 0.0 % | falsos % segun palabras extra {0: 0.0, 1: 0.0, 2: 0.0, 4: 0.0, 8: 0.0} | palabras mal contestadas, media 0.0 %
+(b) tabla local al azar (dentro de la hipotesis general) | una palabra+familia | rechazos de entrada 99.8 % | falsos % segun palabras extra {0: 0.2, 1: 0.05, 2: 0.0, 4: 0.0, 8: 0.0} | palabras mal contestadas, media 97.7 %
+H98: leyes lineales enteras fuera de las 5: 338 aceptadas en falso con una intervencion: 74 21.9 %
+   con puntos extra [(0, 0)] quedan 8
+   con puntos extra [(0, 0), (1, 0)] quedan 0

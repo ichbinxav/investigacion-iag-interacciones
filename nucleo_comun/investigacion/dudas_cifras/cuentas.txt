@@ -1,0 +1,47 @@
+## 1. Recuentos (enteros)
+XXX 59.975 / una a una 820.864: 92.69 % menos | fijo 62.305: 3.74 % menos | mejor por bloque 53.830: -11.42 % menos
+XXX verificado 90.038 / 820.864: 89.03 % menos | doble lectura 119.950: 24.94 % menos
+XXXV exceso sobre minimo 15.398: 28.41 % | lecturas una a una implicadas: 40560 | Dorfman implicado: 24405
+PHI-124 435/3020: 85.60 % menos | 435/500: 13.00 % menos
+LV 97,44/151,91: 35.86 % menos | 97,44/97,14: -0.31 % menos
+## 2. Bytes
+FP16 1090.0 MB 16.000 bits/peso; WL28 69.05 % menos; WL27 66.40 % menos
+Q6K 447.1 MB 6.562 bits/peso; WL28 24.54 % menos; WL27 18.09 % menos
+Q5K 374.7 MB 5.500 bits/peso; WL28 9.97 % menos; WL27 2.27 % menos
+Q4K 306.6 MB 4.500 bits/peso; WL28 -10.04 % menos; WL27 -19.45 % menos
+WL27 366.2 MB 5.375 bits/peso; WL28 7.88 % menos; WL27 0.00 % menos
+WL28 337.3 MB 4.952 bits/peso; WL28 0.00 % menos; WL27 -8.55 % menos
+GPTQ-Int4 aprox (2.179.989.504+3.395.391.640): 5575381144 | WL27 ahorra 723805616 12.98 % menos
+F frente a GPTQ: 40.24 % menos | GPTQ con las dos tablas a Q6_K: 4290 MB; F 22.33 % menos | a Q4_K: 16.88 % menos
+WL28 en modelo GPTQ, entrada FP16, frente a Q5K: 0.77 % menos
+WL28 en modelo GPTQ, entrada Q4_K, frente a Q5K: 0.92 % menos
+WL28 en modelo GPTQ, entrada FP16, frente a Q6K: 2.22 % menos
+WL28 en modelo GPTQ, entrada Q4_K, frente a Q6K: 2.64 % menos
+EXL3 bytes nuestros de mas: 3 bits 3.32 % 4 bits 2.49 %
+## 3. Precision certificada: efecto en bits leidos del modelo, salida = 7,7 % de los pesos, resto a 4,5
+B 3,21 frente a Q4_K 4,5 : salida 28.67 % menos ; modelo 2.21 % menos
+B 3,21 frente a rival fijado 4,67 : salida 31.26 % menos ; modelo 2.49 % menos
+B 3,21 frente a 2 bits + 64 repasos 2,68 : salida -19.78 % menos ; modelo -0.94 % menos
+Cota superior 95 % de cambio de decision: 0/100 -> 2.95 %; 0/3000 -> 0.100 %
+## 4. Contexto: recalculo desde respuestas guardadas
+preguntas completas 3205
+ejemplo de tipos int int str
+E 3205 preguntas; entrada 59.12 % menos ; salida +2.7 % ; coste 2/8 sin CPU 54.70 % menos ; contiene 1334 frente a 966 (gana 509, pierde 141); exacta 123 frente a 116
+I 350 preguntas; entrada 66.04 % menos ; salida +2.9 % ; coste 2/8 sin CPU 61.15 % menos ; contiene 147 frente a 92 (gana 70, pierde 15); exacta 17 frente a 13
+C 400 preguntas; entrada 61.77 % menos ; salida -0.3 % ; coste 2/8 sin CPU 57.38 % menos ; contiene 164 frente a 105 (gana 67, pierde 8); exacta 18 frente a 15
+prior 400 preguntas; entrada 51.05 % menos ; salida -0.7 % ; coste 2/8 sin CPU 47.45 % menos ; contiene 163 frente a 105 (gana 69, pierde 11); exacta 18 frente a 15
+bm25_docs 400 preguntas; entrada 72.75 % menos ; salida -4.9 % ; coste 2/8 sin CPU 67.90 % menos ; contiene 136 frente a 105 (gana 59, pierde 28); exacta 25 frente a 15
+## 5. Votos: reglas fijas sobre las 10.000 imagenes (descriptivo, datos ya vistos)
+votos totales 514200 min por imagen 50
+k fijos: fallos {3: 171, 5: 110, 7: 70, 9: 59, 11: 44, 13: 41, 15: 36, 20: 27}
+ventaja 2: 2.221 votos, 83 fallos (tope 40 votos); 55.58 % menos que 5 fijos (110 f.) 68.27 % menos que 7 fijos (70 f.) 79.81 % menos que 11 fijos (44 f.) 88.89 % menos que 20 fijos (27 f.)
+ventaja 3: 3.400 votos, 39 fallos (tope 40 votos); 32.00 % menos que 5 fijos (110 f.) 51.43 % menos que 7 fijos (70 f.) 69.09 % menos que 11 fijos (44 f.) 83.00 % menos que 20 fijos (27 f.)
+ventaja 4: 4.584 votos, 25 fallos (tope 40 votos); 8.32 % menos que 5 fijos (110 f.) 34.51 % menos que 7 fijos (70 f.) 58.33 % menos que 11 fijos (44 f.) 77.08 % menos que 20 fijos (27 f.)
+Con auditoria 5 %: regla 5.78 votos; 88.75 % menos que el panel; 17.40 % menos que 7 fijos sin auditar; 37.29 % menos que 7 fijos auditados igual
+## 6. Repartos al azar del nucleo (comparten casos con el examen: descriptivo)
+votos 26 repartos; razon nucleo/mejor rival mediana 0.916 [0.652; 1.534] ; nucleo mas caro en 5 ; empata 4 ; mas barato 17 ; ahorro nucleo mediana 94.1 %; fallos medianos nucleo 0.51 % rival 0.38 %; superan limite nucleo 0 rival 0
+selector 40 repartos; razon nucleo/mejor rival mediana 1.037 [1.000; 1.209] ; nucleo mas caro en 29 ; empata 11 ; mas barato 0 ; ahorro nucleo mediana 60.6 %; fallos medianos nucleo 0.86 % rival 1.16 %; superan limite nucleo 0 rival 0
+documentos 40 repartos; razon nucleo/mejor rival mediana 1.100 [0.980; 1.230] ; nucleo mas caro en 38 ; empata 0 ; mas barato 2 ; ahorro nucleo mediana 20.5 %; fallos medianos nucleo 0.92 % rival 1.47 %; superan limite nucleo 1 rival 3
+## 7. Votos: el nucleo frente a sortear entre dos ventajas vecinas (mismo riesgo; descriptivo)
+riesgo % [0.21 0.25 0.39 0.83 4.3 ] votos [5.737 4.584 3.4   2.221 1.   ]
+26 repartos: nucleo 2.939 votos y 0.559 % fallos; rival ventaja 3.224 y 0.462 %; sorteo al mismo riesgo medio 2.948 votos; razon media nucleo/sorteo 0.982; mas barato que el sorteo en 12

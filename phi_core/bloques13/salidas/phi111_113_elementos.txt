@@ -1,0 +1,16 @@
+aritmetica mod 1009: 3 operadores, conjunto 1009, distancia media 6.86; aprender inversos cuesta 3027
+    una direccion                                 90779 evaluaciones      18.0 ms
+    reversible (aprender + bidireccional)         17412 evaluaciones       4.0 ms
+    rival mapa (una anchura por inicio)          278484 evaluaciones      48.9 ms
+registro 8 bits: 17 operadores, conjunto 256, distancia media 6.50; aprender inversos cuesta 4352
+    una direccion                                168977 evaluaciones      19.5 ms
+    reversible (aprender + bidireccional)         68323 evaluaciones      10.3 ms
+    rival mapa (una anchura por inicio)          369920 evaluaciones      42.2 ms
+permutaciones S8: 2 operadores, conjunto 8, distancia media 24.09; aprender inversos cuesta 16
+    una direccion                               3863385 evaluaciones    3447.0 ms
+    reversible (aprender + bidireccional)        296956 evaluaciones     256.3 ms
+    rival mapa (una anchura por inicio)         8064000 evaluaciones    6762.9 ms
+TOTAL una direccion                               4123141 evaluaciones (  0.00 % menos)    3484.5 ms
+TOTAL reversible (aprender + bidireccional)        382691 evaluaciones ( 90.72 % menos)     270.5 ms
+TOTAL rival mapa (una anchura por inicio)         8712404 evaluaciones (-111.31 % menos)    6853.9 ms
+documento: 826.836 -> 129.348 evaluaciones (-84,36 %), 160,5 -> 32,2 ms

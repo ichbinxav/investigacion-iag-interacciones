@@ -1,0 +1,60 @@
+{
+ "lento_ventana": {
+  "episodios_de_fallo": 41,
+  "sin_aviso": 1,
+  "retraso_mediano_min": 66.0,
+  "retraso_max_min": 240
+ },
+ "rapido_ventana": {
+  "episodios_de_fallo": 48,
+  "sin_aviso": 0,
+  "retraso_mediano_min": 15.5,
+  "retraso_max_min": 67
+ },
+ "lento_nucleo": {
+  "lect_dia": 47.75,
+  "directo": 51.0,
+  "decisiones_distintas": 0
+ },
+ "rapido_nucleo": {
+  "lect_dia": 171.5,
+  "directo": 190.5,
+  "decisiones_distintas": 0
+ },
+ "bateria_SF7_lento": {
+  "cada_15_min": 15863,
+  "fijo_ajustado": 16096,
+  "certificado_envia_todo": 15465,
+  "local_cada_min_envia_cambios": 16141,
+  "certificado_local_envia_cambios": 15442
+ },
+ "bateria_SF7_rapido": {
+  "cada_15_min": 15863,
+  "fijo_ajustado": 17729,
+  "certificado_envia_todo": 15807,
+  "local_cada_min_envia_cambios": 16315,
+  "certificado_local_envia_cambios": 15693
+ },
+ "bateria_SF12_lento": {
+  "cada_15_min": 53107,
+  "fijo_ajustado": 71970,
+  "certificado_envia_todo": 20961,
+  "local_cada_min_envia_cambios": 18299,
+  "certificado_local_envia_cambios": 17600
+ },
+ "bateria_SF12_rapido": {
+  "cada_15_min": 53107,
+  "fijo_ajustado": 204012,
+  "certificado_envia_todo": 48588,
+  "local_cada_min_envia_cambios": 33959,
+  "certificado_local_envia_cambios": 33337
+ },
+ "lento_balance": {
+  "dif_calor": 0.01,
+  "previsto": 0.006
+ },
+ "rapido_balance": {
+  "dif_calor": 0.59,
+  "previsto": 0.588
+ }
+}

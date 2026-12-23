@@ -1,0 +1,203 @@
+{
+ "aplicacion": "sensores",
+ "version": "v1",
+ "veredicto": "gana",
+ "total": {
+  "n": 40556,
+  "unos": 13094,
+  "nucleo": 18657,
+  "referencia_una_a_una": 40556,
+  "regla_fija_mitad": 18657,
+  "minimo": 15398,
+  "dorfman": 24404,
+  "split": 31521,
+  "first": 54763,
+  "adaptive": 19773,
+  "split2": 21629,
+  "dif_mejor": -1108,
+  "dif_adaptive": -1116
+ },
+ "ic95_dif_adaptive_total": [
+  -1450.0,
+  -776.0
+ ],
+ "nota_ic": "remuestreo de bloques seguidos (336 posiciones; 100 en series cortas) con las políticas fijas",
+ "exacto": true,
+ "preguntas_legales": true,
+ "series": [
+  {
+   "serie": "abalone",
+   "n": 2785,
+   "unos": 39,
+   "nucleo": 357,
+   "referencia_una_a_una": 2785,
+   "regla_fija_mitad": 357,
+   "minimo": 231,
+   "dorfman": 622,
+   "split": 396,
+   "first": 358,
+   "adaptive": 366,
+   "split2": 396,
+   "mejor_rival": "first",
+   "dif_mejor": -1,
+   "dif_adaptive": -9,
+   "ic95_dif_adaptive": [
+    -24.0,
+    6.0
+   ],
+   "politica": "regla",
+   "accion": "mitad"
+  },
+  {
+   "serie": "air",
+   "n": 4896,
+   "unos": 376,
+   "nucleo": 1477,
+   "referencia_una_a_una": 4896,
+   "regla_fija_mitad": 1477,
+   "minimo": 748,
+   "dorfman": 1962,
+   "split": 1565,
+   "first": 1890,
+   "adaptive": 1388,
+   "split2": 1585,
+   "mejor_rival": "adaptive",
+   "dif_mejor": 89,
+   "dif_adaptive": 89,
+   "ic95_dif_adaptive": [
+    -3.0,
+    207.0
+   ],
+   "politica": "regla",
+   "accion": "mitad"
+  },
+  {
+   "serie": "bike",
+   "n": 11586,
+   "unos": 1726,
+   "nucleo": 3793,
+   "referencia_una_a_una": 11586,
+   "regla_fija_mitad": 3793,
+   "minimo": 2601,
+   "dorfman": 7001,
+   "split": 6374,
+   "first": 7817,
+   "adaptive": 4966,
+   "split2": 6265,
+   "mejor_rival": "adaptive",
+   "dif_mejor": -1173,
+   "dif_adaptive": -1173,
+   "ic95_dif_adaptive": [
+    -1482.0,
+    -858.0
+   ],
+   "politica": "regla",
+   "accion": "mitad"
+  },
+  {
+   "serie": "concrete",
+   "n": 687,
+   "unos": 6,
+   "nucleo": 70,
+   "referencia_una_a_una": 687,
+   "regla_fija_mitad": 70,
+   "minimo": 53,
+   "dorfman": 129,
+   "split": 76,
+   "first": 74,
+   "adaptive": 72,
+   "split2": 81,
+   "mejor_rival": "adaptive",
+   "dif_mejor": -2,
+   "dif_adaptive": -2,
+   "ic95_dif_adaptive": [
+    -4.0,
+    0.0
+   ],
+   "politica": "tabla",
+   "accion": null
+  },
+  {
+   "serie": "power",
+   "n": 6379,
+   "unos": 384,
+   "nucleo": 2112,
+   "referencia_una_a_una": 6379,
+   "regla_fija_mitad": 2112,
+   "minimo": 964,
+   "dorfman": 3011,
+   "split": 2356,
+   "first": 2135,
+   "adaptive": 2131,
+   "split2": 2410,
+   "mejor_rival": "adaptive",
+   "dif_mejor": -19,
+   "dif_adaptive": -19,
+   "ic95_dif_adaptive": [
+    -44.0,
+    6.0
+   ],
+   "politica": "regla",
+   "accion": "mitad"
+  },
+  {
+   "serie": "temperaturas",
+   "n": 13157,
+   "unos": 10553,
+   "nucleo": 10736,
+   "referencia_una_a_una": 13157,
+   "regla_fija_mitad": 10736,
+   "minimo": 10719,
+   "dorfman": 11470,
+   "split": 20626,
+   "first": 42377,
+   "adaptive": 10738,
+   "split2": 10764,
+   "mejor_rival": "adaptive",
+   "dif_mejor": -2,
+   "dif_adaptive": -2,
+   "ic95_dif_adaptive": [
+    -6.0,
+    0.0
+   ],
+   "politica": "regla",
+   "accion": "mitad"
+  },
+  {
+   "serie": "wine",
+   "n": 1066,
+   "unos": 10,
+   "nucleo": 112,
+   "referencia_una_a_una": 1066,
+   "regla_fija_mitad": 112,
+   "minimo": 82,
+   "dorfman": 209,
+   "split": 128,
+   "first": 112,
+   "adaptive": 112,
+   "split2": 128,
+   "mejor_rival": "first",
+   "dif_mejor": 0,
+   "dif_adaptive": 0,
+   "ic95_dif_adaptive": [
+    0.0,
+    0.0
+   ],
+   "politica": "regla",
+   "accion": "mitad"
+  }
+ ],
+ "lineas_adaptador": 49,
+ "sentencias_adaptador": 72,
+ "sha256_nucleo": "e2578030f40500581803e49f31c163dd17574c12c395288d9b0ef165d677ce7b",
+ "nucleo_sin_tocar": true,
+ "versiones_examinadas": 1,
+ "desarrollo_primer_tercio": {
+  "nota": "suma de 14 pruebas dentro del primer tercio; se probaron 14 variantes del predictor y 10 configuraciones de núcleo antes del único examen; nucleo_sin_predictor y adaptive (rejilla de 10x10 longitudes) se midieron después",
+  "nucleo_v1": 2202,
+  "regla_mitad_sin_nucleo": 2211,
+  "adaptive": 2341,
+  "nucleo_sin_predictor": 4409
+ },
+ "atribucion": "La ganancia viene del predictor logístico del adaptador y de la regla «mitad»; la tabla aprendida por el núcleo no ahorra ninguna pregunta en el examen (18657 con y sin ella)."
+}

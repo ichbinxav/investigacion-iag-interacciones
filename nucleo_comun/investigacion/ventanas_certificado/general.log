@@ -1,0 +1,17 @@
+bloques {0: 1, 7: 16} A_128 >= 0.4208430026822698 True
+f 0 sobrecoste minimo % 42.084 XLIV 38.766
+f 1 sobrecoste minimo % 21.042 XLIV 19.383
+f 2 sobrecoste minimo % 14.028 XLIV 12.922
+f 3 sobrecoste minimo % 10.521 XLIV 9.692
+f 4 sobrecoste minimo % 8.417 XLIV 7.753
+f 5 sobrecoste minimo % 7.014 XLIV 6.461
+f 6 sobrecoste minimo % 6.012 XLIV 5.538
+f 7 sobrecoste minimo % 5.261 XLIV 4.846
+f 8 sobrecoste minimo % 4.676 XLIV 4.307
+f 9 sobrecoste minimo % 4.208 XLIV 3.877
+f 10 sobrecoste minimo % 3.826 XLIV 3.524
+f 11 sobrecoste minimo % 3.507 XLIV 3.231
+caracteres de F2^2: C* 3/2 A_d [0.3333 0.     0.3333 0.     0.3333 0.    ] d(R_d-1) [0. 0. 0. 0.]
+aguja 3 A_d [0.66667 0.66667 0.66667] formula 0.6666666666666666
+aguja 4 A_d [1.25 1.25 1.25] formula 1.25
+al azar 40 periodicos 40 periodos {1: 38, 2: 2} inicio maximo 1 monotonia si C* entero 40 40.2 s

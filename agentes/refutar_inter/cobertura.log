@@ -1,0 +1,15 @@
+0.005 homogenea .9 0.0 % fallos
+0.005 mezcla media .9 0.0 % fallos
+0.005 mezcla media .58 0.0 % fallos
+0.01 homogenea .9 0.0 % fallos
+0.01 mezcla media .9 0.0 % fallos
+0.01 mezcla media .58 0.0 % fallos
+0.02 homogenea .9 0.5 % fallos
+0.02 mezcla media .9 0.4 % fallos
+0.02 mezcla media .58 0.05 % fallos
+0.05 homogenea .9 0.22 % fallos
+0.05 mezcla media .9 0.75 % fallos
+0.05 mezcla media .58 0.5 % fallos
+0.1 homogenea .9 0.32 % fallos
+0.1 mezcla media .9 0.5 % fallos
+0.1 mezcla media .58 0.2 % fallos

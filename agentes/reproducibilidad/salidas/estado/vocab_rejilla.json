@@ -1,0 +1,27 @@
+{
+ "prueba": "vocab_rejilla",
+ "programa": "SCRATCH/cabeza/analiza.py",
+ "sha_programa": "cb8350886f1ba1f9",
+ "rutas_cambiadas": [
+  [
+   "/private/tmp/claude-501/s/042050857586/scratchpad/cabeza",
+   1
+  ]
+ ],
+ "args": [
+  "grid_dev.json",
+  "grid_test.json"
+ ],
+ "codigo": 0,
+ "segundos": 21.8,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "resultados_vocabulario_05B/analisis_grid.md",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

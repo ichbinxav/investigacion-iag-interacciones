@@ -1,0 +1,20 @@
+RUIDO 1e-05
+PHI-150  estructura exacta: 74.0 % de 200 (el chat: 19 de 30 = 63,3 %); retardo incluido: 98.5 % (chat 30/30)
+         probabilidad de sacar entre 17 y 21 de 30 con ese acierto: 36 %
+         error mediano de trayectoria: 1.06e-05 (chat 1,18e-5)
+PHI-151  de los fallos, usan termino cubico: 40 de 52
+PHI-152  cambio del 30 % en un coeficiente: detectados 200 de 200, retraso mediano 1, percentil 95 1, maximo 2; falsas alarmas 8 en 200000 pasos
+PHI-153  estructura exacta tras 1, 2, 3 y 5 experimentos mas (2 pasos cada uno):
+         elegidos                         ['92.5 %', '91.5 %', '90.5 %', '91.5 %'] | con los tres terminos verdaderos, sobre o no alguno mas: 100.0 %
+         al azar, mismo rango amplio      ['88.0 %', '89.0 %', '89.0 %', '92.0 %'] | con los tres terminos verdaderos, sobre o no alguno mas: 100.0 %
+         mas datos en el rango pequeno    ['73.5 %', '74.0 %', '75.5 %', '76.0 %'] | con los tres terminos verdaderos, sobre o no alguno mas: 81.0 %
+RUIDO 0.001
+PHI-150  estructura exacta: 25.0 % de 200 (el chat: 19 de 30 = 63,3 %); retardo incluido: 94.0 % (chat 30/30)
+         probabilidad de sacar entre 17 y 21 de 30 con ese acierto: 0 %
+         error mediano de trayectoria: 1.07e-03 (chat 1,18e-5)
+PHI-151  de los fallos, usan termino cubico: 128 de 150
+PHI-152  cambio del 30 % en un coeficiente: detectados 200 de 200, retraso mediano 1, percentil 95 3, maximo 5; falsas alarmas 21 en 200000 pasos
+PHI-153  estructura exacta tras 1, 2, 3 y 5 experimentos mas (2 pasos cada uno):
+         elegidos                         ['65.5 %', '92.0 %', '92.0 %', '90.5 %'] | con los tres terminos verdaderos, sobre o no alguno mas: 100.0 %
+         al azar, mismo rango amplio      ['38.5 %', '59.0 %', '68.5 %', '86.0 %'] | con los tres terminos verdaderos, sobre o no alguno mas: 93.5 %
+         mas datos en el rango pequeno    ['26.0 %', '27.5 %', '26.0 %', '25.0 %'] | con los tres terminos verdaderos, sobre o no alguno mas: 26.5 %

@@ -1,0 +1,113 @@
+{
+ "costes, S cualquiera m=2": {
+  "casos": 135,
+  "superan": 0,
+  "con_estrella_distintos": 0,
+  "sin_estrella_y_maximo": 0,
+  "ejemplo": null
+ },
+ "costes, S cualquiera m=3": {
+  "casos": 3570,
+  "superan": 0,
+  "con_estrella_distintos": 0,
+  "sin_estrella_y_maximo": 264,
+  "ejemplo": [
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   [
+    1,
+    2,
+    2
+   ],
+   1,
+   11
+  ]
+ },
+ "camino x bit, costes (1, 1, 1, 1) f=1": {
+  "estrella": false,
+  "Q": 8,
+  "formula": 9
+ },
+ "camino x bit, costes (1, 1, 1, 2) f=1": {
+  "estrella": false,
+  "Q": 10,
+  "formula": 11
+ },
+ "camino x bit, costes (1, 1, 1, 3) f=1": {
+  "estrella": false,
+  "Q": 12,
+  "formula": 13
+ },
+ "camino x bit, costes (1, 1, 1, 4) f=1": {
+  "estrella": false,
+  "Q": 15,
+  "formula": 15
+ },
+ "camino x bit, costes (1, 1, 1, 5) f=1": {
+  "estrella": false,
+  "Q": 18,
+  "formula": 18
+ },
+ "camino x bit, costes (1, 1, 1, 6) f=1": {
+  "estrella": false,
+  "Q": 21,
+  "formula": 21
+ },
+ "costes alfabetos (3, 3) c=(1, 3) f=1": {
+  "Q": 10,
+  "formula": 10
+ },
+ "costes alfabetos (3, 3) c=(1, 3) f=2": {
+  "Q": 16,
+  "formula": 16
+ },
+ "costes alfabetos (3, 3) c=(2, 3) f=1": {
+  "Q": 12,
+  "formula": 12
+ },
+ "costes alfabetos (3, 3) c=(2, 3) f=2": {
+  "Q": 19,
+  "formula": 19
+ },
+ "costes alfabetos (3, 2) c=(1, 4) f=1": {
+  "Q": 13,
+  "formula": 13
+ },
+ "costes alfabetos (3, 2) c=(1, 4) f=2": {
+  "Q": 21,
+  "formula": 21
+ },
+ "costes alfabetos (3, 3, 2) c=(1, 1, 3) f=1": {
+  "Q": 11,
+  "formula": 11
+ },
+ "rama fuera de S, 3 simbolos": {
+  "necesarias": 2,
+  "m_menos_1": 1
+ }
+}

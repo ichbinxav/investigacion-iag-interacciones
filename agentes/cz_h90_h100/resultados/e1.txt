@@ -1,0 +1,21 @@
+tareas 960 en union 315 en grande 571
+cold dentro 315 falsos% dentro 0.0 | fuera 645 falsos% fuera 65.9 [62.7; 69.2] | falsos% todas 44.3 [41.0; 47.7] | acierto% todas 32.8 consultas 3.5
+   discrepancia % de entradas: mediana 48.4 p5 6.9 min 0.8
+   azar k1: 34.0  k2: 22.0  k4: 11.9  k8: 5.7 [3.7; 7.9]  k16: 2.6 [1.5; 3.9]  k32: 1.1  
+   div k1: 30.5  k2: 21.6  k4: 16.7  k8: 12.4 [9.4; 15.3]  k16: 9.0 [6.6; 11.4]  k32: 7.3  
+   indice k1: 65.9  k2: 60.8  k4: 51.9  k8: 35.5 [31.9; 39.0]  k16: 21.4 [17.5; 25.0]  k32: 10.2  
+challenge dentro 315 falsos% dentro 0.0 | fuera 645 falsos% fuera 65.3 [61.1; 69.4] | falsos% todas 43.9 [40.3; 47.5] | acierto% todas 32.8 consultas 3.6
+   discrepancia % de entradas: mediana 49.6 p5 7.7 min 0.8
+   azar k1: 35.5  k2: 22.5  k4: 11.3  k8: 5.1 [3.4; 6.9]  k16: 2.8 [1.6; 4.1]  k32: 0.9  
+   div k1: 32.1  k2: 23.3  k4: 16.1  k8: 11.2 [8.3; 14.0]  k16: 8.5 [6.2; 11.0]  k32: 7.6  
+   indice k1: 65.3  k2: 60.0  k4: 52.2  k8: 35.7 [31.5; 39.9]  k16: 21.4 [17.4; 25.3]  k32: 11.2  
+random dentro 315 falsos% dentro 0.0 | fuera 645 falsos% fuera 46.4 [42.6; 50.1] | falsos% todas 31.1 [27.9; 34.3] | acierto% todas 32.8 consultas 4.82
+   discrepancia % de entradas: mediana 43.3 p5 5.3 min 0.8
+   azar k1: 26.7  k2: 18.3  k4: 11.2  k8: 6.0 [4.2; 8.0]  k16: 2.5 [1.3; 3.6]  k32: 0.8  
+   div k1: 25.6  k2: 20.6  k4: 14.7  k8: 11.3 [8.7; 13.9]  k16: 8.7 [6.5; 11.0]  k32: 6.5  
+   indice k1: 46.4  k2: 42.2  k4: 38.1  k8: 29.0 [25.9; 32.0]  k16: 17.2 [13.9; 20.8]  k32: 9.9  
+grande dentro 571 falsos% dentro 0.0 | fuera 389 falsos% fuera 66.3 [61.2; 71.3] | falsos% todas 26.9 [23.0; 31.0] | acierto% todas 59.5 consultas 6.07
+   discrepancia % de entradas: mediana 39.0 p5 4.7 min 0.9
+   azar k1: 40.6  k2: 30.1  k4: 17.2  k8: 8.2 [5.6; 11.3]  k16: 3.9 [2.0; 6.0]  k32: 0.5  
+   div k1: 45.5  k2: 35.7  k4: 26.2  k8: 19.5 [15.5; 24.0]  k16: 13.1 [9.7; 17.0]  k32: 10.8  
+   indice k1: 66.3  k2: 62.5  k4: 54.5  k8: 42.2 [36.8; 47.6]  k16: 26.0 [21.5; 30.3]  k32: 13.6  

@@ -1,0 +1,11 @@
+certificado minimo frente a fuerza bruta: 150 casos, discrepancias 0
+minimo 80790 propuesta 426832 razon 5.283228122292363 parte de celdas leidas por alguna consulta 0.574921875
+minimo 81050 propuesta 416312 razon 5.136483652066626 parte de celdas leidas por alguna consulta 0.5378906250000001
+matrices solo cambiadas r 1 us 20.7
+matrices solo cambiadas r 10 us 35.3
+matrices solo cambiadas r 100 us 81.3
+matrices solo cambiadas r 300 us 192.7
+matrices solo cambiadas r 1000 us 565.6
+real 13.64
+user 3.73
+sys 0.36

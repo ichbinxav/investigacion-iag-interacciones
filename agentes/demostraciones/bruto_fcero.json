@@ -1,0 +1,40 @@
+{
+ "f=0 estrella m=1": {
+  "contraejemplos": 0,
+  "menor": null
+ },
+ "f=0 estrella m=2": {
+  "contraejemplos": 0,
+  "menor": null
+ },
+ "f=0 estrella m=3": {
+  "contraejemplos": 28,
+  "menor": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    1,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    0
+   ]
+  ]
+ }
+}

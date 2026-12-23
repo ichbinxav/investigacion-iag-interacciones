@@ -1,0 +1,32 @@
+{"b": 3, "mat": "up6", "filas": 128, "brazo": "comps", "err": 0.013947836318880663, "bpw": 3.125, "En": 0.016586866189306246, "s": 0.4}
+{"b": 3, "mat": "up6", "filas": 128, "brazo": "fila256 +0", "err": 0.01393136992459567, "bpw": 3.0178828418703008, "En": 0.014281057506922516, "s": 5.4}
+{"b": 3, "mat": "up6", "filas": 128, "brazo": "fila256 +1", "err": 0.013934162424450697, "bpw": 3.0178828418703008, "En": 0.014283920100567905, "s": 5.4}
+{"b": 3, "mat": "up6", "filas": 128, "brazo": "fila256 +2", "err": 0.013924578649083943, "bpw": 3.0178828418703008, "En": 0.014274095765424495, "s": 5.4}
+{"b": 3, "mat": "up6", "filas": 128, "brazo": "mcg_circ", "err": 0.013274694722278248, "bpw": 3.0178828418703008, "En": 0.013607899276366287, "s": 103.1}
+{"b": 3, "mat": "up6", "filas": 128, "brazo": "doble_mcg_circ", "err": 0.013343491448643354, "bpw": 3.0178828418703008, "En": 0.013678422850919678, "s": 98.2}
+Traceback (most recent call last):
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/antecedentes_codec/matrices.py", line 89, in <module>
+    t=time.time();f,bp=DEF[q];e=f()
+                                ^^^
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/antecedentes_codec/matrices.py", line 53, in exl3
+    M=np.stack([X[(j%16)*16:(j%16)*16+16,(j%(n//16))*16:(j%(n//16))*16+16].ravel() for j in range(12)]);s=min(np.arange(.62,.98,.03),key=lambda s:np.square(M-k(M,s)).sum())
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/numpy/_core/shape_base.py", line 460, in stack
+    raise ValueError('all input arrays must have the same shape')
+ValueError: all input arrays must have the same shape
+{"b": 4, "mat": "up6", "filas": 128, "brazo": "comps", "err": 0.0035609121016978353, "bpw": 4.125, "En": 0.0042346620072383585, "s": 0.5}
+{"b": 4, "mat": "up6", "filas": 128, "brazo": "fila256 +0", "err": 0.0036784025564546505, "bpw": 4.017882841870301, "En": 0.0037707331530688845, "s": 7.7}
+{"b": 4, "mat": "up6", "filas": 128, "brazo": "fila256 +1", "err": 0.003673902723219962, "bpw": 4.017882841870301, "En": 0.003766120370726303, "s": 7.7}
+{"b": 4, "mat": "up6", "filas": 128, "brazo": "fila256 +2", "err": 0.003673845589841762, "bpw": 4.017882841870301, "En": 0.0037660618032584908, "s": 7.7}
+{"b": 4, "mat": "up6", "filas": 128, "brazo": "mcg_circ", "err": 0.003535763384377973, "bpw": 4.017882841870301, "En": 0.003624513633366771, "s": 86.8}
+{"b": 4, "mat": "up6", "filas": 128, "brazo": "doble_mcg_circ", "err": 0.003443027201347109, "bpw": 4.017882841870301, "En": 0.0035294497042625632, "s": 87.5}
+Traceback (most recent call last):
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/antecedentes_codec/matrices.py", line 89, in <module>
+    UP=UN+16/mt
+                
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/antecedentes_codec/matrices.py", line 53, in exl3
+    M=np.stack([X[(j%(NF//16))*16:(j%(NF//16))*16+16,(j%(n//16))*16:(j%(n//16))*16+16].ravel() for j in range(12)]);s=min(np.arange(.62,.98,.03),key=lambda s:np.square(M-k(M,s)).sum())
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/numpy/_core/shape_base.py", line 460, in stack
+    raise ValueError('all input arrays must have the same shape')
+ValueError: all input arrays must have the same shape

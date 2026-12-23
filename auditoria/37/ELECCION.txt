@@ -1,0 +1,2 @@
+2026-12-23 12:04:46 Eleccion antes del examen de 3.000: m=2 (2,484 bits en 200 estados de calibracion). m=3 (2,485) y m=4 (B2 de cert37.py) van como secundarios. Rival: r3niv, repaso 64.
+89e1a2b6a2b73b004e1b73c9b33724201b5f50db9ed8a137b15d5845b1f784bf  cert37b.py

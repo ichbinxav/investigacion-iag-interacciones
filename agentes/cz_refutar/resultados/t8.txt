@@ -1,0 +1,8 @@
+familia doble etiquetas 1 N 3 maquinas 4096 | plan H | candidatos 30 palabras 109 | cumplen el historial 10576 | NO equivalentes 0
+familia doble etiquetas 1 N 3 maquinas 4096 | plan compacto | candidatos 30 palabras 109 | cumplen el historial 10576 | NO equivalentes 0
+familia doble etiquetas 2 N 2 maquinas 6561 | plan H | candidatos 30 palabras 248 | cumplen el historial 1208 | NO equivalentes 0
+familia doble etiquetas 2 N 2 maquinas 6561 | plan compacto | candidatos 30 palabras 248 | cumplen el historial 1208 | NO equivalentes 0
+familia lineal etiquetas 2 N 3 maquinas 117649 | plan H | candidatos 60 palabras 842 | cumplen el historial 48014 | NO equivalentes 0
+familia lineal etiquetas 2 N 3 maquinas 117649 | plan compacto | candidatos 60 palabras 853 | cumplen el historial 48014 | NO equivalentes 0
+familia doble etiquetas 1 N 4 maquinas 390625 | plan H | candidatos 12 palabras 48 | cumplen el historial 231951 | NO equivalentes 0
+familia doble etiquetas 1 N 4 maquinas 390625 | plan compacto | candidatos 12 palabras 48 | cumplen el historial 231951 | NO equivalentes 0

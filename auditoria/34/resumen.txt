@@ -1,0 +1,8 @@
+('pond', 3, 0) matrices 5 error 1.0457 a igual tamano 0.9037 bits menos 0.1070 peor 1.025 0.o mejor 0.891 0.v
+('pond', 3, 2) matrices 5 error 1.0311 a igual tamano 0.9102 bits menos 0.0914 peor 0.943 0.o mejor 0.904 0.g
+('pond', 4, 0) matrices 5 error 1.0289 a igual tamano 0.8891 bits menos 0.1070 peor 0.963 0.o mejor 0.873 0.k
+('pond', 4, 2) matrices 5 error 1.0237 a igual tamano 0.9037 bits menos 0.0914 peor 0.928 0.o mejor 0.895 0.g
+('simple', 3, 0) matrices 14 error 1.0365 a igual tamano 0.8905 bits menos 0.1113 peor 1.092 23.o mejor 0.872 12.d
+('simple', 3, 2) matrices 14 error 1.0268 a igual tamano 0.9012 bits menos 0.0957 peor 0.982 23.o mejor 0.885 12.d
+('simple', 4, 0) matrices 14 error 1.0348 a igual tamano 0.8891 bits menos 0.1113 peor 1.099 23.o mejor 0.870 23.d
+('simple', 4, 2) matrices 14 error 1.0282 a igual tamano 0.9024 bits menos 0.0957 peor 0.973 23.o mejor 0.886 12.d

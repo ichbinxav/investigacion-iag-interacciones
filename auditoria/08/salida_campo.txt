@@ -1,0 +1,16 @@
+ruido 0 y 0,01
+ruido 0    fotos   1: estructura exacta 1 de 100 campos; avisa de nodos raros sin haberlos 3 de 100 | control con 4 nodos distintos: avisa en 92 de 100, senala 160 de 400 y 5 inocentes
+ruido 0    fotos   2: estructura exacta 88 de 100 campos; avisa de nodos raros sin haberlos 0 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 294 de 400 y 6 inocentes
+ruido 0    fotos   3: estructura exacta 100 de 100 campos; avisa de nodos raros sin haberlos 0 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 365 de 400 y 3 inocentes
+ruido 0    fotos   5: estructura exacta 100 de 100 campos; avisa de nodos raros sin haberlos 0 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 398 de 400 y 2 inocentes
+ruido 0    fotos   8: estructura exacta 100 de 100 campos; avisa de nodos raros sin haberlos 0 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 400 de 400 y 0 inocentes
+ruido 0.01 fotos   2: estructura exacta 63 de 100 campos; avisa de nodos raros sin haberlos 5 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 269 de 400 y 5 inocentes
+ruido 0.01 fotos   3: estructura exacta 96 de 100 campos; avisa de nodos raros sin haberlos 4 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 353 de 400 y 5 inocentes
+ruido 0.01 fotos   5: estructura exacta 98 de 100 campos; avisa de nodos raros sin haberlos 5 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 391 de 400 y 3 inocentes
+ruido 0.01 fotos   8: estructura exacta 99 de 100 campos; avisa de nodos raros sin haberlos 5 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 400 de 400 y 1 inocentes
+ruido 0.01 fotos  15: estructura exacta 99 de 100 campos; avisa de nodos raros sin haberlos 3 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 400 de 400 y 3 inocentes
+ruido 0.05 fotos   3: estructura exacta 7 de 100 campos; avisa de nodos raros sin haberlos 7 de 100 | control con 4 nodos distintos: avisa en 47 de 100, senala 64 de 400 y 3 inocentes
+ruido 0.05 fotos   5: estructura exacta 10 de 100 campos; avisa de nodos raros sin haberlos 5 de 100 | control con 4 nodos distintos: avisa en 73 de 100, senala 117 de 400 y 2 inocentes
+ruido 0.05 fotos   8: estructura exacta 54 de 100 campos; avisa de nodos raros sin haberlos 4 de 100 | control con 4 nodos distintos: avisa en 93 de 100, senala 189 de 400 y 4 inocentes
+ruido 0.05 fotos  15: estructura exacta 99 de 100 campos; avisa de nodos raros sin haberlos 3 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 315 de 400 y 1 inocentes
+ruido 0.05 fotos  30: estructura exacta 100 de 100 campos; avisa de nodos raros sin haberlos 8 de 100 | control con 4 nodos distintos: avisa en 100 de 100, senala 395 de 400 y 6 inocentes

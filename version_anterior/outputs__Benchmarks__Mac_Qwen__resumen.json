@@ -1,0 +1,733 @@
+{
+  "checked_at": "2026-12-22T04:06:15.891240+01:00",
+  "processes": {
+    "WeightLab": {
+      "state": "stopped_after_pilot",
+      "pid": 5321,
+      "time": 1797903411.662335,
+      "ratio_vs_bf16": {
+        "3.5": 1.5217385267724537,
+        "2.5": 5.81862819956719
+      },
+      "engineering_limit": 1.5
+    },
+    "Conjunto": {
+      "state": "completed",
+      "pid": 5322,
+      "passed": []
+    },
+    "Interacciones": {
+      "pid": 5114,
+      "time": 1797908774.753815,
+      "state": "running",
+      "stage": "full",
+      "method": "B",
+      "records": 18,
+      "limit": 3205
+    }
+  },
+  "policies": {
+    "A": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.5993078729452478
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.5993078729452478
+      },
+      "records": 8
+    },
+    "A_bm25": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.603262884686689
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.603262884686689
+      },
+      "records": 8
+    },
+    "A_rrf": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.603262884686689
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.603262884686689
+      },
+      "records": 8
+    },
+    "A_tfidf": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6026449141020888
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6026449141020888
+      },
+      "records": 8
+    },
+    "B": {
+      "all_available_pairs": {
+        "n": 18,
+        "full_correct": 2,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766",
+          "wiki:8945"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.5216822723230632
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6258806080830552
+      },
+      "records": 18
+    },
+    "B_bm25": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6302064021752565
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6302064021752565
+      },
+      "records": 8
+    },
+    "B_rrf": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6282288963045359
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6282288963045359
+      },
+      "records": 8
+    },
+    "B_tfidf": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6285996786552961
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6285996786552961
+      },
+      "records": 8
+    },
+    "C": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6486219255963417
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6486219255963417
+      },
+      "records": 8
+    },
+    "D": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6483747373625015
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6483747373625015
+      },
+      "records": 8
+    },
+    "E": {
+      "all_available_pairs": {
+        "n": 3205,
+        "full_correct": 116,
+        "correct": 123,
+        "lost_ids": [
+          "wiki:7766",
+          "wiki:8945",
+          "wiki:8702",
+          "wiki:8811",
+          "wiki:8326",
+          "wiki:8768",
+          "hot:7299",
+          "wiki:8899",
+          "wiki:8336",
+          "wiki:8574",
+          "wiki:7994",
+          "hot:7020",
+          "wiki:9347",
+          "hot:7056",
+          "hot:7105",
+          "hot:6707",
+          "wiki:9342",
+          "hot:6836",
+          "wiki:7776",
+          "hot:7275",
+          "wiki:8999",
+          "wiki:7840",
+          "wiki:8647",
+          "wiki:7860",
+          "wiki:8409",
+          "wiki:8475",
+          "wiki:8416",
+          "hot:6327",
+          "wiki:8721",
+          "wiki:8346",
+          "wiki:8888",
+          "wiki:9440",
+          "wiki:8858",
+          "hot:6370",
+          "wiki:8065",
+          "wiki:8342",
+          "wiki:9093",
+          "hot:6755",
+          "hot:7236",
+          "hot:6488",
+          "hot:6518",
+          "wiki:8867",
+          "wiki:9130",
+          "wiki:9225",
+          "wiki:8977",
+          "wiki:8809",
+          "wiki:8719",
+          "wiki:9267",
+          "wiki:8323",
+          "wiki:7888",
+          "wiki:8265",
+          "wiki:8382",
+          "hot:6396",
+          "wiki:9034",
+          "wiki:8491",
+          "wiki:8419",
+          "wiki:8311",
+          "hot:6346",
+          "hot:6483",
+          "wiki:8533",
+          "wiki:7773",
+          "wiki:8438",
+          "hot:7066",
+          "hot:6968",
+          "wiki:7625",
+          "hot:6701",
+          "wiki:7653",
+          "wiki:7550",
+          "wiki:8046",
+          "wiki:9316"
+        ],
+        "gained_ids": [
+          "hot:6915",
+          "wiki:7909",
+          "wiki:8245",
+          "wiki:8038",
+          "wiki:8041",
+          "wiki:7856",
+          "hot:6356",
+          "hot:7310",
+          "hot:6307",
+          "hot:7120",
+          "wiki:9339",
+          "wiki:7541",
+          "wiki:8200",
+          "hot:7010",
+          "hot:6313",
+          "wiki:8588",
+          "wiki:9007",
+          "wiki:8057",
+          "hot:7006",
+          "wiki:8807",
+          "wiki:8646",
+          "wiki:7688",
+          "hot:6364",
+          "hot:6251",
+          "wiki:8662",
+          "wiki:8233",
+          "wiki:8842",
+          "wiki:8783",
+          "wiki:7996",
+          "wiki:8388",
+          "wiki:7637",
+          "wiki:9246",
+          "hot:6536",
+          "wiki:8547",
+          "wiki:7921",
+          "wiki:7871",
+          "wiki:8524",
+          "wiki:9445",
+          "hot:7165",
+          "hot:7386",
+          "wiki:7759",
+          "wiki:8363",
+          "hot:6728",
+          "wiki:7939",
+          "wiki:8905",
+          "wiki:8144",
+          "hot:7385",
+          "wiki:8944",
+          "wiki:8763",
+          "wiki:8570",
+          "wiki:8666",
+          "wiki:7601",
+          "wiki:7884",
+          "wiki:9461",
+          "wiki:8538",
+          "wiki:9221",
+          "wiki:8527",
+          "hot:7030",
+          "wiki:9327",
+          "wiki:8189",
+          "wiki:8627",
+          "wiki:9468",
+          "hot:7287",
+          "wiki:8127",
+          "wiki:8698",
+          "wiki:8521",
+          "hot:7015",
+          "wiki:8100",
+          "wiki:9469",
+          "wiki:9193",
+          "wiki:8369",
+          "wiki:8960",
+          "hot:7026",
+          "wiki:7722",
+          "wiki:8596",
+          "wiki:9198",
+          "wiki:8225"
+        ],
+        "input_saving": 0.5911890882247086
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6120380669880114
+      },
+      "records": 3205
+    },
+    "F": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6624644666913855
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6624644666913855
+      },
+      "records": 8
+    },
+    "G": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6130268199233717
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6130268199233717
+      },
+      "records": 8
+    },
+    "H": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6084538375973303
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6084538375973303
+      },
+      "records": 8
+    },
+    "I": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 1,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [
+          "wiki:8554"
+        ],
+        "input_saving": 0.692621431219874
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 1,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [
+          "wiki:8554"
+        ],
+        "input_saving": 0.692621431219874
+      },
+      "records": 8
+    },
+    "J": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6115436905203313
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6115436905203313
+      },
+      "records": 8
+    },
+    "K": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6120380669880114
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6120380669880114
+      },
+      "records": 8
+    },
+    "L": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6093189964157706
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.6093189964157706
+      },
+      "records": 8
+    },
+    "bm25_docs": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.7859349894945
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.7859349894945
+      },
+      "records": 8
+    },
+    "crossfit": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.5993078729452478
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.5993078729452478
+      },
+      "records": 8
+    },
+    "full": {
+      "all_available_pairs": {
+        "n": 3205,
+        "full_correct": 116,
+        "correct": 116,
+        "lost_ids": [],
+        "gained_ids": [],
+        "input_saving": 0.0
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 1,
+        "lost_ids": [],
+        "gained_ids": [],
+        "input_saving": 0.0
+      },
+      "records": 3205
+    },
+    "prior": {
+      "all_available_pairs": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.5737238907428006
+      },
+      "pilot": {
+        "n": 8,
+        "full_correct": 1,
+        "correct": 0,
+        "lost_ids": [
+          "wiki:7766"
+        ],
+        "gained_ids": [],
+        "input_saving": 0.5737238907428006
+      },
+      "records": 8
+    }
+  },
+  "weight_samples": {
+    "mistralai/Mistral-7B-Instruct-v0.3": {
+      "tensors": 3,
+      "mean_relative_mse_reduction_percent": 35.27783422781403
+    },
+    "Qwen/Qwen2.5-14B-Instruct": {
+      "tensors": 3,
+      "mean_relative_mse_reduction_percent": 34.598456160794434
+    },
+    "Qwen/Qwen2.5-7B-Instruct": {
+      "tensors": 3,
+      "mean_relative_mse_reduction_percent": 44.65441149494029
+    }
+  },
+  "weightlab": {
+    "pilot/b4-m31": {
+      "target_bits": 4.0,
+      "effective_bits": 3.9999416233054403,
+      "raw_ppl": 12.021048671624492,
+      "scored_windows": 2,
+      "window_token_count": 128,
+      "payload_sha256": "bdc8d9f2f08a8b9de7d1e360308be66394aca35a1917250409e4451f15d4b941"
+    },
+    "pilot/b2.5-m31": {
+      "target_bits": 2.5,
+      "effective_bits": 2.499943307404257,
+      "raw_ppl": 58.79981104373064,
+      "scored_windows": 2,
+      "window_token_count": 128,
+      "payload_sha256": "95ed382417273f6107fc135911604930e6605ee135b7f9be6379840e14f90f8f"
+    },
+    "pilot/bf16": {
+      "target_bits": 16.0,
+      "effective_bits": null,
+      "raw_ppl": 10.105442215418469,
+      "scored_windows": 2,
+      "window_token_count": 128,
+      "payload_sha256": null
+    },
+    "pilot/b3.5-m31": {
+      "target_bits": 3.5,
+      "effective_bits": 3.499798474906021,
+      "raw_ppl": 15.377840749275062,
+      "scored_windows": 2,
+      "window_token_count": 128,
+      "payload_sha256": "44e77d539d10c280951fa085f1e56437f86999f55ec846303c055140f5a806af"
+    }
+  }
+}

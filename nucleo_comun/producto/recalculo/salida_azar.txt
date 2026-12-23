@@ -1,0 +1,7 @@
+azar {'incremental': {'calculos': (1, 4, 64), 'tiempo': (1, 4, 64)}, 'propuesta': {'calculos': (1, 4, 8), 'tiempo': (1, 8, 32)}, 'rehacer_parada': {'calculos': (0, 1, 8), 'tiempo': (0, 1, 32)}}
+azar u 0 r 10 calc/rehacer {'incremental': 0.0101, 'propuesta': 0.0082, 'rehacer_parada': 0.8139, 'incremental_sin_aviso': 0.015, 'propuesta_sin_aviso': 0.0132} prop/inc [0.815, 0.813, 0.814, 0.816, 0.816] t us/ronda {'rehacer': 997.3, 'incremental': 11.9, 'propuesta': 18.0, 'rehacer_parada': 1422.5, 'incremental_sin_aviso': 15.7, 'propuesta_sin_aviso': 22.1} blas 412.6 t prop/inc [1.438, 1.903, 1.361, 1.529, 1.419] mal 0 min []
+azar u 0.1 r 10 calc/rehacer {'incremental': 0.1084, 'propuesta': 0.093, 'rehacer_parada': 0.8122, 'incremental_sin_aviso': 0.1134, 'propuesta_sin_aviso': 0.0979} prop/inc [0.857, 0.86, 0.858, 0.857, 0.857] t us/ronda {'rehacer': 1018.3, 'incremental': 120.3, 'propuesta': 172.4, 'rehacer_parada': 1460.8, 'incremental_sin_aviso': 129.1, 'propuesta_sin_aviso': 175.2} blas 413.2 t prop/inc [1.443, 1.362, 1.354, 1.494, 1.533] mal 0 min []
+segundos 11.066896915435791
+real 17.64
+user 5.58
+sys 0.35

@@ -1,0 +1,46 @@
+[turno] empieza 10:59:30
+inicio                     huella 0.171 driver 0.000
+plan                       huella 0.176 driver 0.000
+modelo                     huella 1.316 driver 1.091
+suelta                     huella 1.316 driver 1.091
+eval                       huella 1.332 driver 1.091
+suelta                     huella 1.332 driver 1.091
+pon 2 bloques              huella 1.358 driver 1.091
+sonda escrita              huella 1.394 driver 1.108
+sin futuros                huella 1.394 driver 1.108
+siguiente preparada        huella 1.393 driver 1.108
+eval                       huella 1.427 driver 1.142
+83 83
+fin                        huella 1.427 driver 1.142
+F 1024 1.74 s 2.8376013934612274
+eval16                     huella 1.427 driver 1.142
+F 1024 1.3 s 2.8376013934612274
+eval16                     huella 1.427 driver 1.142
+F 1536 1.1 s 2.8376013785600662
+eval16                     huella 1.427 driver 1.142
+F 1536 1.22 s 2.8376013785600662
+eval16                     huella 1.427 driver 1.142
+F 2048 1.49 s 2.837601363658905
+eval16                     huella 1.427 driver 1.142
+F 2048 2.16 s 2.837601363658905
+eval16                     huella 1.427 driver 1.142
+solo cuerpo 0.93
+       13.25 real         4.38 user         0.24 sys
+          1244610560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              100900  page reclaims
+                 112  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1114  voluntary context switches
+                6746  involuntary context switches
+         57052576046  instructions retired
+         17132113826  cycles elapsed
+          1427457440  peak memory footprint
+[turno] acaba 10:59:43 codigo 0

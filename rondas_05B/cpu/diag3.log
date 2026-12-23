@@ -1,0 +1,28 @@
+[turno] empieza 09:02:03
+W1222 09:02:07.715000 58224 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+modelo                         huella 1.449 asignada 1.007 driver 1.091
+2.707123339176178 1.17 s
+eval 8                         huella 1.464 asignada 1.007 driver 1.091
+2.707123339176178 1.04 s
+eval 8                         huella 1.464 asignada 1.007 driver 1.091
+2.707123339176178 0.9 s
+eval 8                         huella 1.464 asignada 1.007 driver 1.091
+2.707123339176178 0.96 s
+eval 8                         huella 1.464 asignada 1.007 driver 1.091
+0.21
+pon                            huella 1.474 asignada 1.007 driver 1.091
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/042050857586/scratchpad/rondas/cpu/diag3.py", line 8, in <module>
+    t=time.time(); n='model.layers.5.mlp.up_proj.weight'; B.pon({n:P.partida[n]}); print(round(time.time()-t,2)); di('pon'); t=time.time(); B.pon({EMB:P.partida[EMB]}); print(round(time.time()-t,2)); di('pon tabla')
+                                                                                                                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/s/042050857586/scratchpad/rondas/comun.py", line 70, in pon
+    d = s.dif(s.act, p)
+        ^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/s/042050857586/scratchpad/rondas/comun.py", line 59, in dif
+    def dif(s, a, b): return [(n, *s.P.tes[n][j], int(b[n][j])) for n in b for j in (range(len(b[n])) if a is None else np.nonzero(a[n] != b[n])[0])]
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/s/042050857586/scratchpad/rondas/comun.py", line 59, in <listcomp>
+    def dif(s, a, b): return [(n, *s.P.tes[n][j], int(b[n][j])) for n in b for j in (range(len(b[n])) if a is None else np.nonzero(a[n] != b[n])[0])]
+                                                                                                                                   ~^^^
+KeyError: 'model.embed_tokens.weight'
+[turno] acaba 09:02:13 codigo 1

@@ -1,0 +1,108 @@
+{
+ "original": {
+  "mediana_ms": {
+   "anticipar": 12.905,
+   "comun": 4.078,
+   "filas": 4.018,
+   "filas_anticipar": 4.694,
+   "formula": 3.035,
+   "formula_instalada": 2.706,
+   "instalado": 4.927,
+   "nativo": 5.488,
+   "tabla": 9.719
+  },
+  "minimo_ms": {
+   "anticipar": 10.432,
+   "comun": 3.114,
+   "filas": 3.598,
+   "filas_anticipar": 3.91,
+   "formula": 2.2,
+   "formula_instalada": 1.739,
+   "instalado": 4.518,
+   "nativo": 4.533,
+   "tabla": 6.645
+  },
+  "nativo contra caches del autor": {
+   "gana": "0/21",
+   "ahorro_mediano": -33.02,
+   "min": -60.18,
+   "max": -11.88,
+   "p_signos": 1.0
+  },
+  "formula contra nativo": {
+   "gana": "19/21",
+   "ahorro_mediano": 49.7,
+   "min": -2.46,
+   "max": 59.04,
+   "p_signos": 0.00011
+  },
+  "comun contra nativo": {
+   "gana": "21/21",
+   "ahorro_mediano": 29.5,
+   "min": 8.1,
+   "max": 48.12,
+   "p_signos": 4.8e-07
+  },
+  "formula contra todas las caches": {
+   "gana": "17/21",
+   "ahorro_mediano": 24.89,
+   "min": -49.56,
+   "max": 49.16,
+   "p_signos": 0.0036
+  },
+  "preparacion_ms": 0.618
+ },
+ "nuevas": {
+  "mediana_ms": {
+   "anticipar": 13.292,
+   "comun": 4.123,
+   "filas": 4.154,
+   "filas_anticipar": 4.603,
+   "formula": 3.086,
+   "formula_instalada": 2.802,
+   "instalado": 4.736,
+   "nativo": 5.569,
+   "tabla": 9.707
+  },
+  "minimo_ms": {
+   "anticipar": 11.59,
+   "comun": 3.037,
+   "filas": 3.567,
+   "filas_anticipar": 3.687,
+   "formula": 2.202,
+   "formula_instalada": 1.738,
+   "instalado": 4.282,
+   "nativo": 4.619,
+   "tabla": 6.293
+  },
+  "nativo contra caches del autor": {
+   "gana": "1/21",
+   "ahorro_mediano": -30.37,
+   "min": -177.21,
+   "max": 1.43,
+   "p_signos": 1.0
+  },
+  "formula contra nativo": {
+   "gana": "21/21",
+   "ahorro_mediano": 51.19,
+   "min": 1.9,
+   "max": 71.57,
+   "p_signos": 4.8e-07
+  },
+  "comun contra nativo": {
+   "gana": "20/21",
+   "ahorro_mediano": 20.98,
+   "min": -1.69,
+   "max": 70.33,
+   "p_signos": 1e-05
+  },
+  "formula contra todas las caches": {
+   "gana": "20/21",
+   "ahorro_mediano": 34.87,
+   "min": -19.23,
+   "max": 56.81,
+   "p_signos": 1e-05
+  },
+  "preparacion_ms": 0.645
+ }
+}

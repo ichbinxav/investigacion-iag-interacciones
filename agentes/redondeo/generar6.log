@@ -1,0 +1,3 @@
+n 6 clases que cubren 16143 etiquetadas 7785062 s 4.1
+fallan 95 s 52.5
+$P -I generar.py 6 clases6.jsonl.gz  47.35s user 0.97s system 89% cpu 53.860 total

@@ -1,0 +1,180 @@
+{
+ "q15_leyes_dificiles": {
+  "al azar de grado 3": {
+   "aceptadas_falsas": 0.0,
+   "preguntas": 109.1875,
+   "aceptadas_falsas_con_24": 0.0,
+   "preguntas_con_24": 125.0725
+  },
+  "un termino cuadratico": {
+   "aceptadas_falsas": 0.005,
+   "preguntas": 52.9,
+   "aceptadas_falsas_con_24": 0.0,
+   "preguntas_con_24": 69.055
+  },
+  "un termino cubico": {
+   "aceptadas_falsas": 0.03,
+   "preguntas": 106.63,
+   "aceptadas_falsas_con_24": 0.0075,
+   "preguntas_con_24": 124.4475
+  },
+  "un punto cambiado": {
+   "aceptadas_falsas": 0.8725,
+   "preguntas": 34.71,
+   "aceptadas_falsas_con_24": 0.8425,
+   "preguntas_con_24": 50.45
+  }
+ },
+ "q18": {
+  "clases": 14,
+  "media_optima_sabiendo_la_clase": 4.859375,
+  "media_programa": 4.859375,
+  "media_real_programa": 8.0,
+  "nota": "sin que te digan la clase hay 256 candidatas: minimo 8 preguntas"
+ },
+ "q19": {
+  "un_bit": {
+   "1": {
+    "coordenadas_sueltas": 0.0823,
+    "sumas_al_azar": 0.5032
+   },
+   "3": {
+    "coordenadas_sueltas": 0.25025,
+    "sumas_al_azar": 0.87385
+   },
+   "4": {
+    "coordenadas_sueltas": 0.33075,
+    "sumas_al_azar": 0.93715
+   },
+   "6": {
+    "coordenadas_sueltas": 0.49735,
+    "sumas_al_azar": 0.98455
+   },
+   "12": {
+    "coordenadas_sueltas": 1.0,
+    "sumas_al_azar": 0.9998
+   }
+  },
+  "pendiente_nueva_al_azar": {
+   "1": {
+    "coordenadas_sueltas": 0.49795,
+    "sumas_al_azar": 0.4957
+   },
+   "3": {
+    "coordenadas_sueltas": 0.87205,
+    "sumas_al_azar": 0.8716
+   },
+   "4": {
+    "coordenadas_sueltas": 0.93795,
+    "sumas_al_azar": 0.93875
+   },
+   "6": {
+    "coordenadas_sueltas": 0.98545,
+    "sumas_al_azar": 0.98655
+   },
+   "12": {
+    "coordenadas_sueltas": 1.0,
+    "sumas_al_azar": 0.99975
+   }
+  },
+  "un_bit_con_la_suma_de_todo": "1 pregunta, siempre lo ve",
+  "localizar_un_bit_con_4_sumas": true,
+  "consultas_formula": {
+   "sin": 13000,
+   "con": 1240
+  }
+ },
+ "q25": {
+  "funciones_con_un_punto_cambiado": 1497,
+  "se_delatan_solas": 0.18370073480293925,
+  "aceptadas_sin_comprobar": 0.8162992651970608,
+  "fallan_en_un_solo_punto": 0.9443535188216039,
+  "deteccion": {
+   "1": 0.28428857937875984,
+   "2": 0.3466607985646063,
+   "4": 0.4658983857380651,
+   "8": 0.702821338091879,
+   "12": 0.9386979086377886,
+   "16": 0.9999999999999999
+  },
+  "cota_preguntas": 3.23292747231279,
+  "hipotesis": 9505,
+  "familias": {
+   "threshold": 240,
+   "exponential": 4352,
+   "polynomial": 4913
+  }
+ },
+ "q26": {
+  "ahorro": 0.6588888888888889,
+  "siempre_307_en_20_semillas": true,
+  "prueba_macro": 307,
+  "prueba_compartir": 19,
+  "prueba_compartir_mas_100_punteros": 119,
+  "control_macro": 707,
+  "control_original": 700,
+  "control_compartir": 151,
+  "control_compartir_mas_100_punteros": 251,
+  "arboles_distintos_en_prueba": 12
+ },
+ "q27": {
+  "0": {
+   "error_relativo_mediano": 2.4133506706040987e-14,
+   "maximo": 1.0837114963211909e-12,
+   "control_1_medida_mismo_dominio_max": 6.694367282733538e-13,
+   "control_1_medida_otro_dominio_min": 0.00022042374641261138,
+   "otro_dominio_mediana": 0.1319260868643207
+  },
+  "1e-06": {
+   "error_relativo_mediano": 9.436905692637924e-05,
+   "maximo": 0.002995834737412526,
+   "control_1_medida_mismo_dominio_max": 0.00018982907699884033,
+   "control_1_medida_otro_dominio_min": 0.005569490689159101,
+   "otro_dominio_mediana": 0.1890754992180559
+  },
+  "0.0001": {
+   "error_relativo_mediano": 0.006725415493020333,
+   "maximo": 0.05178865523058042,
+   "control_1_medida_mismo_dominio_max": 0.030850341414862634,
+   "control_1_medida_otro_dominio_min": 0.009806500646134093,
+   "otro_dominio_mediana": 0.14726648872000586
+  },
+  "0.01": {
+   "error_relativo_mediano": 0.34837672279089615,
+   "maximo": 0.5472374302124886,
+   "control_1_medida_mismo_dominio_max": 0.15836686319844884,
+   "control_1_medida_otro_dominio_min": 0.001565735248752198,
+   "otro_dominio_mediana": 0.14083453733764478
+  }
+ },
+ "q29": {
+  "grado_aceptado_segun_ruido": {
+   "0": {
+    "oscillator": 2,
+    "quartic": 4,
+    "exponential": 2,
+    "nonconservative": null
+   },
+   "1e-08": {
+    "oscillator": null,
+    "quartic": null,
+    "exponential": null,
+    "nonconservative": null
+   },
+   "1e-06": {
+    "oscillator": null,
+    "quartic": null,
+    "exponential": null,
+    "nonconservative": null
+   },
+   "0.001": {
+    "oscillator": null,
+    "quartic": null,
+    "exponential": null,
+    "nonconservative": null
+   }
+  },
+  "invariante_racional_del_no_conservativo": "(y+x+1/2)/(1+x)^2",
+  "variacion_maxima": 7.704492244936231e-12
+ }
+}

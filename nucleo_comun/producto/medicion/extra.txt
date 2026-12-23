@@ -1,0 +1,12 @@
+poda sin redondeo, distintas de 40000: 0
+preguntas por decisión (400 casos): media 6.486824324324324 máx 11
+{"candidata": 0, "congelada": false, "original": [0, 1146.56, 0.00577], "int16": [0, 1146.56, 0.00577]}
+{"candidata": 1, "congelada": false, "original": [0, 1146.56, 0.00577], "int16": [0, 1146.56, 0.00577]}
+{"candidata": 2, "congelada": false, "original": [0, 1146.56, 0.00577], "int16": [0, 1146.56, 0.00577]}
+{"candidata": 3, "congelada": false, "original": [0, 1090.16, 0.00577], "int16": [0, 1090.16, 0.00577]}
+{"candidata": 4, "congelada": false, "original": [1, 998.53, 0.00851], "int16": [1, 998.53, 0.00851]}
+{"candidata": 5, "congelada": false, "original": [2, 945.67, 0.01091], "int16": [2, 946.07, 0.01091]}
+{"candidata": 6, "congelada": false, "original": [5, 911.47, 0.01731], "int16": [5, 911.88, 0.01731]}
+{"candidata": 7, "congelada": false, "original": [6, 894.04, 0.0193], "int16": [6, 894.45, 0.0193]}
+{"candidata": 8, "congelada": true, "original": [6, 861.11, 0.0193], "int16": [6, 861.52, 0.0193]}
+{"candidata": 9, "congelada": false, "original": [9, 832.02, 0.02506], "int16": [9, 832.43, 0.02506]}

@@ -1,0 +1,19 @@
+mundo | mapa | desde cero por problema (parar al extraer / al generar) | bidireccional | compensa desde ... problemas EN ESE MUNDO
+  p=31: 2790 | 1394 / 941 | 148 | 2.0 frente a cero, 18.8 frente a bidireccional
+  p=43: 5418 | 2708 / 1915 | 241 | 2.0 frente a cero, 22.5 frente a bidireccional
+  p=61: 10980 | 5488 / 4346 | 595 | 2.0 frente a cero, 18.4 frente a bidireccional
+600 problemas en 3 mundos: extraer 1917900, generar 1440419 (documento 1.934.913: +0.9 % y +34.3 %)
+umbral mezclando los 3 mundos: 6.0 y 58.5 problemas EN TOTAL, repartidos entre los tres mundos
+longitudes: 200 por mundo
+  base: 4833 ± 51
+  +3 macros: 3078 ± 27
+  +9x: 3949 ± 36
+  +4x: 4225 ± 44
+  +2x+2: 4162 ± 49
+== macros con objetivos NO uniformes: programas de 2 o 3 piezas hechas con las macros (familia con estructura), p=61 y 1009, parar al generar el objetivo
+  p=61, 2 macros seguidas: sin macros 66, con macros 36 (-46 %) | objetivos uniformes: +46 %
+  p=61, 3 macros seguidas: sin macros 409, con macros 151 (-63 %) | objetivos uniformes: +53 %
+  p=61, 4 macros seguidas: sin macros 1440, con macros 562 (-61 %) | objetivos uniformes: +52 %
+  p=1009, 2 macros seguidas: sin macros 69, con macros 35 (-50 %) | objetivos uniformes: +27 %
+  p=1009, 3 macros seguidas: sin macros 418, con macros 160 (-62 %) | objetivos uniformes: +21 %
+  p=1009, 4 macros seguidas: sin macros 2010, con macros 658 (-67 %) | objetivos uniformes: +17 %

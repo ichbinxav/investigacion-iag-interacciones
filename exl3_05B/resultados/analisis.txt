@@ -1,0 +1,23 @@
+## examen [65, 63, 65]
+exl3_3  KL 0.16442  perplejidad +13.86 % [+13.04, +14.67]  KL por idioma en 0.13274 es 0.16447 zh 0.19604
+exl3_4  KL 0.04203  perplejidad +2.91 % [+2.60, +3.22]  KL por idioma en 0.03284 es 0.04230 zh 0.05096
+comps3  KL 0.15939  perplejidad +12.00 % [+11.22, +12.76]  KL por idioma en 0.12577 es 0.15891 zh 0.19349
+comps4  KL 0.04234  perplejidad +3.33 % [+3.01, +3.66]  KL por idioma en 0.03314 es 0.04024 zh 0.05363
+rot4    KL 0.07462  perplejidad +4.71 % [+4.23, +5.20]  KL por idioma en 0.05910 es 0.07336 zh 0.09140
+comps3 / exl3_3 razon de KL 0.969 [0.953, 0.986]  por idioma en 0.947 es 0.966 zh 0.987 | perplejidad -1.63 % [-2.35, -0.92] | textos con menos KL 59 %
+comps4 / exl3_4 razon de KL 1.007 [0.986, 1.029]  por idioma en 1.009 es 0.951 zh 1.053 | perplejidad +0.41 % [+0.00, +0.82] | textos con menos KL 53 %
+rot4 / exl3_4 razon de KL 1.775 [1.738, 1.814]  por idioma en 1.799 es 1.735 zh 1.794 | perplejidad +1.75 % [+1.19, +2.31] | textos con menos KL 0 %
+comps4 / rot4 razon de KL 0.567 [0.556, 0.579]  por idioma en 0.561 es 0.548 zh 0.587 | perplejidad -1.32 % [-1.84, -0.79] | textos con menos KL 100 %
+EXL3: KL a 3 bits / KL a 4 bits = 3.91
+## noticias [30, 30, 30]
+exl3_3  KL 0.15259  perplejidad +13.83 % [+12.91, +14.76]  KL por idioma en 0.10895 es 0.16834 zh 0.18048
+exl3_4  KL 0.03766  perplejidad +2.73 % [+2.25, +3.22]  KL por idioma en 0.02495 es 0.04191 zh 0.04614
+comps3  KL 0.15509  perplejidad +13.77 % [+12.67, +14.92]  KL por idioma en 0.11578 es 0.16902 zh 0.18048
+comps4  KL 0.03780  perplejidad +3.31 % [+2.86, +3.77]  KL por idioma en 0.02746 es 0.03902 zh 0.04692
+rot4    KL 0.06795  perplejidad +7.09 % [+6.44, +7.73]  KL por idioma en 0.04975 es 0.07209 zh 0.08200
+comps3 / exl3_3 razon de KL 1.016 [0.995, 1.039]  por idioma en 1.063 es 1.004 zh 1.000 | perplejidad -0.06 % [-1.07, +0.99] | textos con menos KL 44 %
+comps4 / exl3_4 razon de KL 1.004 [0.977, 1.031]  por idioma en 1.100 es 0.931 zh 1.017 | perplejidad +0.56 % [+0.01, +1.10] | textos con menos KL 46 %
+rot4 / exl3_4 razon de KL 1.804 [1.756, 1.853]  por idioma en 1.994 es 1.720 zh 1.777 | perplejidad +4.24 % [+3.47, +5.00] | textos con menos KL 0 %
+comps4 / rot4 razon de KL 0.556 [0.542, 0.570]  por idioma en 0.552 es 0.541 zh 0.572 | perplejidad -3.53 % [-4.21, -2.85] | textos con menos KL 100 %
+EXL3: KL a 3 bits / KL a 4 bits = 4.05
+VEREDICTO (umbral 0,87 a 3 y a 4 bits): NO GANAMOS

@@ -1,0 +1,6 @@
+== 1. PHI-85/87: 256 criterios x 4000 tareas (documento: 265 ms exhaustivo, 397 ms PHI, 0,661 ms sumas acumuladas)
+   exhaustivo, bucle Python           34.136 ms
+   exhaustivo, numpy                   2.132 ms
+   sumas acumuladas, bucle Python      0.338 ms
+   sumas acumuladas, numpy             0.021 ms
+   mismo lenguaje: Python 101 veces; numpy 99 veces

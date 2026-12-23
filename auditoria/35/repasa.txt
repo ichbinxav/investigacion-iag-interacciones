@@ -1,0 +1,40 @@
+== combinado: cifras publicadas recalculadas (bootstrap propio)
+examen parejas de documentos con >10 % de 8-gramas comunes: 13 ; grupos 171 de 180
+  actual-uniforme: publicado [-15.07, -16.23, -13.91] | propio por documento [-15.07, -16.23, -13.91] | por grupo de parecidos [-15.07, -16.46, -13.79] | mejoran 174 de 180
+  vocab-actual: publicado [-12.85, -13.38, -12.33] | propio por documento [-12.85, -13.38, -12.33] | por grupo de parecidos [-12.85, -13.38, -12.32] | mejoran 179 de 180
+  capas-actual: publicado [-10.22, -10.85, -9.59] | propio por documento [-10.22, -10.85, -9.59] | por grupo de parecidos [-10.22, -10.9, -9.53] | mejoran 178 de 180
+  ambos-actual: publicado [-20.98, -21.74, -20.24] | propio por documento [-20.98, -21.74, -20.24] | por grupo de parecidos [-20.98, -21.78, -20.18] | mejoran 180 de 180
+  ambos-vocab: publicado [-9.33, -9.96, -8.71] | propio por documento [-9.33, -9.96, -8.71] | por grupo de parecidos [-9.33, -10.01, -8.66] | mejoran 176 de 180
+  ambos-capas: publicado [-11.99, -12.48, -11.52] | propio por documento [-11.99, -12.48, -11.52] | por grupo de parecidos [-11.99, -12.48, -11.52] | mejoran 180 de 180
+  ambos-awq: publicado [57.09, 55.09, 59.12] | propio por documento [57.09, 55.09, 59.12] | por grupo de parecidos [57.09, 54.91, 59.32] | mejoran 0 de 180
+  interaccion [0.99, 0.7, 1.28] [0.99, 0.7, 1.28]
+noticias parejas de documentos con >10 % de 8-gramas comunes: 15 ; grupos 85 de 90
+  actual-uniforme: publicado [-15.7, -17.21, -14.29] | propio por documento [-15.7, -17.21, -14.29] | por grupo de parecidos [-15.7, -17.47, -14.22] | mejoran 86 de 90
+  vocab-actual: publicado [-13.82, -14.57, -13.04] | propio por documento [-13.82, -14.57, -13.04] | por grupo de parecidos [-13.82, -14.83, -12.94] | mejoran 90 de 90
+  capas-actual: publicado [-9.46, -10.28, -8.64] | propio por documento [-9.46, -10.28, -8.64] | por grupo de parecidos [-9.46, -10.33, -8.64] | mejoran 88 de 90
+  ambos-actual: publicado [-21.33, -22.4, -20.24] | propio por documento [-21.33, -22.4, -20.24] | por grupo de parecidos [-21.33, -22.86, -19.95] | mejoran 90 de 90
+  ambos-vocab: publicado [-8.71, -9.52, -7.88] | propio por documento [-8.71, -9.52, -7.88] | por grupo de parecidos [-8.71, -9.77, -7.76] | mejoran 88 de 90
+  ambos-capas: publicado [-13.1, -14.01, -12.19] | propio por documento [-13.1, -14.01, -12.19] | por grupo de parecidos [-13.1, -14.44, -11.9] | mejoran 90 de 90
+  ambos-awq: publicado [57.61, 54.56, 60.63] | propio por documento [57.61, 54.56, 60.63] | por grupo de parecidos [57.61, 53.3, 62.35] | mejoran 0 de 90
+  interaccion [0.83, 0.35, 1.33] [0.83, 0.14, 1.45]
+== fuga calibracion -> examen
+examen 8-gramas ya vistos en calibracion: media 0.51 % ; documentos >10 %: 0 ; max 4.3
+   vocab-actual sin esos documentos [-12.85, -13.38, -12.33]
+noticias 8-gramas ya vistos en calibracion: media 0.48 % ; documentos >10 %: 0 ; max 7.1
+paginas comunes examen/calib: 0
+paginas comunes examen/WL27: 0
+== vocabulario: filas
+filas vistas al calibrar 35858 ; no vistas con 3 bits 52607 ; no vistas con 2 bits 59056 ; vistas con 2 bits 0
+== daño de vocab frente a actual segun bits de la fila objetivo (examen; nats/token y aportacion a la media)
+  en 6 bits: 77.22% casos, -0.148, aporta -0.1146; no vistas en calibracion 0%
+  en 4 bits: 16.60% casos, -0.106, aporta -0.0177; no vistas en calibracion 4%
+  en 3 bits:  5.19% casos, +0.045, aporta +0.0023; no vistas en calibracion 100%
+  en 2 bits:  0.99% casos, +0.480, aporta +0.0048; no vistas en calibracion 100%
+  es 6 bits: 87.25% casos, -0.176, aporta -0.1533; no vistas en calibracion 0%
+  es 4 bits: 10.65% casos, -0.078, aporta -0.0083; no vistas en calibracion 2%
+  es 3 bits:  1.62% casos, +0.051, aporta +0.0008; no vistas en calibracion 100%
+  es 2 bits:  0.48% casos, +0.403, aporta +0.0019; no vistas en calibracion 100%
+  zh 6 bits: 83.55% casos, -0.162, aporta -0.1353; no vistas en calibracion 0%
+  zh 4 bits: 12.58% casos, -0.118, aporta -0.0148; no vistas en calibracion 1%
+  zh 3 bits:  0.46% casos, +0.003, aporta +0.0000; no vistas en calibracion 100%
+  zh 2 bits:  3.41% casos, +0.629, aporta +0.0214; no vistas en calibracion 100%

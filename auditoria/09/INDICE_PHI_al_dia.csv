@@ -1,0 +1,154 @@
+PHI,tema segun la historia,resultado segun la historia,trae cifra,estado de su bloque,programa nuestro (no es el original),reconstruccion posterior (phi_core/bloques13),sale la cifra
+PHI-001,Arquitectura del inventor,"Separar lenguaje, algoritmos, memoria y verificación.",no,Propuesta o sin cifras,,,
+PHI-002,Arquitectura del inventor,"Separar lenguaje, algoritmos, memoria y verificación.",no,Propuesta o sin cifras,,,
+PHI-003,Aprendizaje de frecuencias,"6.360 consultas frente a 8.007 adaptativas y 28.259 fijas, según el resultado comunicado.",si,No se puede comprobar,,phi03_frecuencias.py,no; 6.917 frente a 6.360
+PHI-004,Deliberación presupuestada,"Controlar exploración, composición y transferencia.",no,Propuesta o sin cifras,,,
+PHI-005,Deliberación presupuestada,"Controlar exploración, composición y transferencia.",no,Propuesta o sin cifras,,,
+PHI-006,Deliberación presupuestada,"Controlar exploración, composición y transferencia.",no,Propuesta o sin cifras,,,
+PHI-007,Deliberación presupuestada,"Controlar exploración, composición y transferencia.",no,Propuesta o sin cifras,,,
+PHI-008,Deliberación presupuestada,"Controlar exploración, composición y transferencia.",no,Propuesta o sin cifras,,,
+PHI-009,Deliberación presupuestada,"Controlar exploración, composición y transferencia.",no,Propuesta o sin cifras,,,
+PHI-010,Deliberación presupuestada,"Controlar exploración, composición y transferencia.",no,Propuesta o sin cifras,,,
+PHI-011,Aprender operaciones compuestas,"34,11 % menos longitud de programas, pero 104,38 % más expansiones.",si,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-012,Mapa reutilizable,930 estados; 2.790 frente a 5.580 expansiones.,si,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-013,Comprimir el mapa y aprender coordenadas,"Atajos, lenguajes contextuales, mapas parciales y evolución del inventor.",no,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-014,Comprimir el mapa y aprender coordenadas,"Atajos, lenguajes contextuales, mapas parciales y evolución del inventor.",no,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-015,Comprimir el mapa y aprender coordenadas,"Atajos, lenguajes contextuales, mapas parciales y evolución del inventor.",no,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-016,Comprimir el mapa y aprender coordenadas,"Atajos, lenguajes contextuales, mapas parciales y evolución del inventor.",no,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-017,Comprimir el mapa y aprender coordenadas,"Atajos, lenguajes contextuales, mapas parciales y evolución del inventor.",no,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-018,Comprimir el mapa y aprender coordenadas,"Atajos, lenguajes contextuales, mapas parciales y evolución del inventor.",no,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-019,Comprimir el mapa y aprender coordenadas,"Atajos, lenguajes contextuales, mapas parciales y evolución del inventor.",no,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-020,Comprimir el mapa y aprender coordenadas,"Atajos, lenguajes contextuales, mapas parciales y evolución del inventor.",no,Cifra o fórmula principal reproducida,busqueda_circuitos/a1_mapa930.py,,
+PHI-021,Búsqueda bidireccional,1.396.119 frente a 26.058 evaluaciones en 40 problemas.,si,Cifra o fórmula principal reproducida,busqueda_circuitos/a8_confirma21.py,,
+PHI-022,Descubrimiento de inversas,Buscar operaciones que reviertan otras operaciones.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/e2_restricciones.py,,
+PHI-023,Preimágenes no únicas,Razonar hacia atrás incluso cuando una operación pierde información.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/e2_restricciones.py,,
+PHI-024,Compresión de incertidumbre,Representar conjuntos de estados mediante restricciones.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/e2_restricciones.py,,
+PHI-025,Búsqueda sobre familias,Evitar enumerar estados individuales.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/e2_restricciones.py,,
+PHI-026,Abstracción recursiva,Construir leyes sobre familias de estados.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/e2_restricciones.py,,
+PHI-027,Diferencias finitas,Detectar estructuras polinómicas mediante cancelación.,no,Propuesta o sin cifras,,,
+PHI-028,Operadores simplificadores,Generar transformaciones que reduzcan complejidad.,no,Propuesta o sin cifras,,,
+PHI-029,Cancelación matemática,Relacionar fenómenos con operadores que los simplifican.,no,Propuesta o sin cifras,,,
+PHI-030,Evolución de operadores,Combinar y seleccionar transformaciones.,no,Propuesta o sin cifras,,,
+PHI-031,Profundidad estructural,Medir el coste de transformar un fenómeno en una representación sencilla.,no,Propuesta o sin cifras,,,
+PHI-032,Operadores probabilísticos,Investigar independencias y variables latentes.,no,Propuesta o sin cifras,,,
+PHI-033,Control de explosión combinatoria,"Combinar certificados, memoria y presupuestos.",no,Propuesta o sin cifras,,,
+PHI-034,Recurrencias desconocidas,200/200 reconstrucciones comunicadas.,si,"Compatible, no idéntico",memoria_economia/07_recurrencias.py,,
+PHI-035,Generalización de recurrencias,Identificación de \\(k\\) componentes bajo condiciones algebraicas.,no,"Compatible, no idéntico",memoria_economia/07_recurrencias.py,,
+PHI-036,Selección de familia matemática,"120 leyes reconstruidas y 40 controles aleatorios rechazados, según el historial.",si,"Compatible, no idéntico",dinamica/10_varios.py,,
+PHI-037,Evolución semántica,Generar expresiones mediante composición y mutación.,no,Propuesta o sin cifras,,,
+PHI-038,Abstracción de operaciones,Convertir fragmentos recurrentes en nuevas primitivas.,no,Propuesta o sin cifras,,,
+PHI-039,Operaciones que inventan operaciones,Modificar el propio inventor.,no,Propuesta o sin cifras,,,
+PHI-040,Eliminación semántica,Descartar expresiones equivalentes o incompatibles.,no,Propuesta o sin cifras,,,
+PHI-041,Descubrimiento de macros,"200 problemas; 32,96 % menos instrucciones.",si,"Compatible, no idéntico",busqueda_circuitos/a1_mapa930.py,,
+PHI-042,Rentabilidad de invenciones,"Contabilizar descubrimiento, verificación y reutilización.",no,"Compatible, no idéntico",busqueda_circuitos/a1_mapa930.py,,
+PHI-043,Operaciones condicionadas,Cada operación incluye condiciones de activación.,no,Propuesta o sin cifras,,,
+PHI-044,Búsqueda restringida,Ampliación progresiva del lenguaje para conservar completitud.,no,Propuesta o sin cifras,,,
+PHI-045,Presupuesto certificado,Limitar el coste de probar mecanismos nuevos.,no,Propuesta o sin cifras,,,
+PHI-046,Transferencia,Reutilizar estructuras entre dominios.,no,Propuesta o sin cifras,,,
+PHI-047,Mejorar el inventor,Aprender estrategias de selección.,no,Propuesta o sin cifras,,,
+PHI-048,Arquitectura integrada,"Unificar selección, invención y verificación.",no,Propuesta o sin cifras,,,
+PHI-049,Comparación de cuatro arquitecturas,600 problemas; la memoria convencional gana en expansiones.,si,"Compatible, no idéntico",busqueda_circuitos/a7_tres_modulos.py,,
+PHI-050,Activación dinámica,"34,02 % menos instrucciones comunicadas, con 9.549 comprobaciones adicionales.",si,"Compatible, no idéntico",busqueda_circuitos/a7_tres_modulos.py,,
+PHI-051,Compresión de caminos,"30.000 problemas; 46,86 % menos operaciones según los totales históricos.",si,No se puede comprobar,memoria_economia/14_programas_afines.py,phi51_52_caminos.py,"no; -49,3 % frente a -46,86 %"
+PHI-052,Amortización,Calcular cuándo resulta rentable una invención.,no,No se puede comprobar,memoria_economia/14_programas_afines.py,phi51_52_caminos.py,"no; -49,3 % frente a -46,86 %"
+PHI-053,Transferencia entre sistemas,"600 problemas; reducción comunicada del 84,29 % en consultas incluyendo aprendizaje.",si,No se puede comprobar,memoria_economia/04_orbitas.py,phi53_55_orbitas.py,no; depende de cuanto se repite
+PHI-054,Periodicidad,Saltar iteraciones mediante ciclos certificados.,no,No se puede comprobar,memoria_economia/04_orbitas.py,phi53_55_orbitas.py,no; depende de cuanto se repite
+PHI-055,Selección de algoritmos,Elegir automáticamente entre mecanismos disponibles.,no,No se puede comprobar,memoria_economia/04_orbitas.py,phi53_55_orbitas.py,no; depende de cuanto se repite
+PHI-056,Reconstrucción de funciones,300 funciones estructuradas y 100 controles aleatorios.,si,"Compatible, no idéntico",matematicas/a_certificados.py,,
+PHI-057,Límite de indistinguibilidad,Imposibilidad de certificar funciones arbitrarias sin observar suficientemente el dominio.,no,"Compatible, no idéntico",matematicas/a_certificados.py,,
+PHI-058,Clausura algebraica,"Descubrir familia, representación y ley de composición conjuntamente.",no,"Compatible, no idéntico",matematicas/a_certificados.py,,
+PHI-059,Descubrir álgebras observacionalmente,70 transformaciones y 2.548 composiciones verificadas según el historial.,si,Cifra o fórmula principal reproducida,memoria_economia/13_algebra_y_macros.py,,
+PHI-060,Representación por separación,Identificar coordenadas suficientes para distinguir transformaciones.,no,Cifra o fórmula principal reproducida,memoria_economia/13_algebra_y_macros.py,,
+PHI-061,Observaciones mínimas,Aplicar cobertura de pares mediante Interacciones.,no,Cifra o fórmula principal reproducida,memoria_economia/13_algebra_y_macros.py,,
+PHI-062,Composición directa,Eliminar tablas de decodificación mediante fórmulas.,no,Cifra o fórmula principal reproducida,memoria_economia/13_algebra_y_macros.py,,
+PHI-063,Síntesis de leyes,641 composiciones y cero errores comunicados.,si,Cifra o fórmula principal reproducida,memoria_economia/13_algebra_y_macros.py,,
+PHI-064,Equivalencia semántica,Eliminar expresiones funcionalmente redundantes.,no,Cifra o fórmula principal reproducida,memoria_economia/13_algebra_y_macros.py,,
+PHI-065,Sintetizador evolutivo,"11 problemas; 23,50 % de ahorro comunicado incluyendo descubrimiento inicial.",si,No se puede comprobar,memoria_economia/13_algebra_y_macros.py,phi65_67_sintetizador.py,"no; -21,2 % frente a -23,50 %"
+PHI-066,Conservación de capacidad,Ampliar el lenguaje sin perder expresividad anterior.,no,No se puede comprobar,memoria_economia/13_algebra_y_macros.py,phi65_67_sintetizador.py,"no; -21,2 % frente a -23,50 %"
+PHI-067,Inventor recursivo,Utilizar leyes descubiertas para acelerar nuevos descubrimientos.,no,No se puede comprobar,memoria_economia/13_algebra_y_macros.py,phi65_67_sintetizador.py,"no; -21,2 % frente a -23,50 %"
+PHI-068,Evolución multigeneracional,"240 problemas; fracaso ante una familia nueva: +141,79 % de coste.",si,No se puede comprobar,memoria_economia/13_algebra_y_macros.py,phi68_70_generaciones.py,"no; +49 a +111 % frente a +141,79 %"
+PHI-069,Reversibilidad metacomputacional,Poder desactivar modificaciones perjudiciales.,no,No se puede comprobar,memoria_economia/13_algebra_y_macros.py,phi68_70_generaciones.py,"no; +49 a +111 % frente a +141,79 %"
+PHI-070,Evidencia residual,Evaluar únicamente lo necesario de cada inventor.,no,No se puede comprobar,memoria_economia/13_algebra_y_macros.py,phi68_70_generaciones.py,"no; +49 a +111 % frente a +141,79 %"
+PHI-071,Inventor protegido,"300 problemas; sobrecoste del 24,75 % frente al original.",si,"Compatible, no idéntico",matematicas/f_economia.py,,
+PHI-072,Teorema de protección,Limitar matemáticamente el deterioro.,no,"Compatible, no idéntico",matematicas/f_economia.py,,
+PHI-073,Espacio compartido,Eliminar cálculos duplicados entre inventores.,no,"Compatible, no idéntico",matematicas/f_economia.py,,
+PHI-074,Cooperación,"11.688 evaluaciones evitadas, pero mayor tiempo total.",si,No se puede comprobar,matematicas/f_economia.py,phi074_076_cooperacion.py,"las proporciones si (+25,0 y +10,0 %), los totales no"
+PHI-075,Memoria selectiva,Conservar únicamente conocimiento rentable.,no,No se puede comprobar,matematicas/f_economia.py,phi074_076_cooperacion.py,"las proporciones si (+25,0 y +10,0 %), los totales no"
+PHI-076,Utilidad compartida,Elegir cálculos útiles para múltiples razonamientos.,no,No se puede comprobar,matematicas/f_economia.py,phi074_076_cooperacion.py,"las proporciones si (+25,0 y +10,0 %), los totales no"
+PHI-077,Caché económicamente selectiva,"16.000 tareas; 2,89 % de ahorro temporal comunicado frente a caché completa.",si,"Compatible, no idéntico",memoria_economia/11_caches.py,,
+PHI-078,Rentabilidad marginal,Valorar conocimiento por el coste que evita.,no,"Compatible, no idéntico",memoria_economia/11_caches.py,,
+PHI-079,Aprender criterios de selección,"16 estrategias; 12,88 % de ahorro simulado frente a LRU, sin amortizar entrenamiento.",si,"Compatible, no idéntico",memoria_economia/12_criterios_cache.py,,
+PHI-080,Eliminación certificada,Descartar estrategias mediante cotas.,no,"Compatible, no idéntico",memoria_economia/12_criterios_cache.py,,
+PHI-081,Inventor de criterios,Aprender cómo seleccionar e inventar mejores mecanismos.,no,"Compatible, no idéntico",memoria_economia/12_criterios_cache.py,,
+PHI-082,Eliminación anticipada,"35/40 estrategias descartadas; 22,79 % menos coste simulado.",si,"Compatible, no idéntico",memoria_economia/10_descarte_criterios.py,,
+PHI-083,Poda certificada,Eliminar candidatos que ya no pueden ganar.,no,"Compatible, no idéntico",memoria_economia/10_descarte_criterios.py,,
+PHI-084,Cotas futuras,Incorporar costes mínimos pendientes.,no,"Compatible, no idéntico",memoria_economia/10_descarte_criterios.py,,
+PHI-085,Certificados compartidos,1.024.000 a 2.008 consultas de coste; mayor tiempo total.,si,"Compatible, no idéntico",memoria_economia/08_politicas.py,,
+PHI-086,Evaluación acumulativa,"Aceleración comunicada de unas 401 veces, con diferencias de vectorización.",si,"Compatible, no idéntico",memoria_economia/08_politicas.py,,
+PHI-087,Factorización automática,Descubrir estructuras comunes en matrices de evaluación.,no,"Compatible, no idéntico",memoria_economia/08_politicas.py,,
+PHI-088,Cotas residuales,8.000 observaciones compartidas; poca reducción de actualizaciones.,si,No se puede comprobar,,phi088_091_cotas.py,"no; -1,5 a -10 % frente a -0,85 %"
+PHI-089,Integración de investigaciones,"Interacciones, TRACE, WeightLab y PHI.",no,No se puede comprobar,,phi088_091_cotas.py,"no; -1,5 a -10 % frente a -0,85 %"
+PHI-090,Cotas diferenciales,Comparar directamente diferencias entre estrategias.,no,No se puede comprobar,,phi088_091_cotas.py,"no; -1,5 a -10 % frente a -0,85 %"
+PHI-091,Certificar diferencias,Evitar calcular totalidades innecesarias.,no,No se puede comprobar,,phi088_091_cotas.py,"no; -1,5 a -10 % frente a -0,85 %"
+PHI-092,Certificación adaptativa,"221 frente a 400 observaciones; 71,69 % menos actualizaciones comunicadas.",si,No se puede comprobar,memoria_economia/09_certificado.py,phi092_094_adaptativa.py,no; depende de la cota
+PHI-093,Mediciones compartidas,Elegir observaciones que distingan múltiples hipótesis.,no,No se puede comprobar,memoria_economia/09_certificado.py,phi092_094_adaptativa.py,no; depende de la cota
+PHI-094,Proximidad al certificado,Priorizar observaciones según coste y distancia a una decisión.,no,No se puede comprobar,memoria_economia/09_certificado.py,phi092_094_adaptativa.py,no; depende de la cota
+PHI-095,Síntesis óptima de circuitos,168 matrices; 812 a 579 puertas XOR.,si,Cifra o fórmula principal reproducida,busqueda_circuitos/b1_gauss.py y b4_semilla_bidir.py,,
+PHI-096,Escalar a cuatro bits,20.160 transformaciones; búsqueda bidireccional más cara que el mapa completo reutilizable.,si,Cifra o fórmula principal reproducida,busqueda_circuitos/b1_gauss.py y b4_semilla_bidir.py,,
+PHI-097,Cotas algebraicas,Rango y número de filas diferentes.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/b1_gauss.py y b4_semilla_bidir.py,,
+PHI-098,Descubrir cotas,Certificar que una heurística nunca sobreestima.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/b1_gauss.py y b4_semilla_bidir.py,,
+PHI-099,Proyecciones,"68,33 % menos transiciones, pero mayor tiempo.",si,Cifra o fórmula principal reproducida,busqueda_circuitos/b3_coincidencia.py,,
+PHI-100,Compresión certificada,1.260 frente a 20.160 estados almacenados.,si,Cifra o fórmula principal reproducida,busqueda_circuitos/b3_coincidencia.py,,
+PHI-101,Consulta selectiva,Dejar de calcular cotas cuando una basta para decidir.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/b3_coincidencia.py,,
+PHI-102,IDA\* adaptativo,"88,44 % menos consultas y 36,57 % de ahorro temporal total comunicado.",si,No se puede comprobar,busqueda_circuitos/c3_cinco_bits.py,phi102_103_ida_proyecciones.py,"9.300 estados si; 88,44 % no"
+PHI-103,Espacios reducidos,9.300 estados proyectados frente a casi diez millones.,si,No se puede comprobar,busqueda_circuitos/c3_cinco_bits.py,phi102_103_ida_proyecciones.py,"9.300 estados si; 88,44 % no"
+PHI-104,Escalar cotas,Evaluación en seis y ocho bits.,no,No se puede comprobar,busqueda_circuitos/b6_cotas.py,phi104_107_cotas_algebraicas.py,no; 230 o 240 frente a 155 de 600
+PHI-105,Proyecciones algebraicas nuevas,Generar combinaciones XOR de columnas.,no,No se puede comprobar,busqueda_circuitos/b6_cotas.py,phi104_107_cotas_algebraicas.py,no; 230 o 240 frente a 155 de 600
+PHI-106,Orden aprendido,Seleccionar qué cota consultar primero; sin ventaja temporal.,no,No se puede comprobar,busqueda_circuitos/b6_cotas.py,phi104_107_cotas_algebraicas.py,no; 230 o 240 frente a 155 de 600
+PHI-107,Simetrías de proyecciones,Eliminar representaciones equivalentes.,no,No se puede comprobar,busqueda_circuitos/b6_cotas.py,phi104_107_cotas_algebraicas.py,no; 230 o 240 frente a 155 de 600
+PHI-108,Búsqueda de ocho bits,40 distancias óptimas comunicadas; no circuitos completos verificados.,si,Cifra o fórmula principal reproducida,busqueda_circuitos/c1_esferas.py,,
+PHI-109,Descomposición general,Resolver problemas mediante estados intermedios.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/c1_esferas.py,,
+PHI-110,Arquitectura IAG,Recuperar el objetivo general de descubrimiento.,no,Cifra o fórmula principal reproducida,busqueda_circuitos/c1_esferas.py,,
+PHI-111,Transferencia de reversibilidad,"300 problemas; 84,36 % menos evaluaciones incluyendo aprendizaje.",si,No se puede comprobar,busqueda_circuitos/e1_reversibles.py,phi111_113_reversibilidad.py,"no; 90-95 % frente a 84,36 %"
+PHI-112,Propiedades computacionales,Relacionar propiedades matemáticas con mecanismos de cálculo.,no,No se puede comprobar,busqueda_circuitos/e1_reversibles.py,phi111_113_reversibilidad.py,"no; 90-95 % frente a 84,36 %"
+PHI-113,Descubrimiento integrado,Observaciones → propiedad → algoritmo → certificado.,no,No se puede comprobar,busqueda_circuitos/e1_reversibles.py,phi111_113_reversibilidad.py,"no; 90-95 % frente a 84,36 %"
+PHI-114,Síntesis de leyes desconocidas,16 leyes reconstruidas y ocho controles rechazados.,si,"Compatible, no idéntico",memoria_economia/05_potencias.py,,
+PHI-115,Predicción rápida,"99,88 % menos consultas comunicadas mediante duplicación.",si,"Compatible, no idéntico",memoria_economia/05_potencias.py,,
+PHI-116,Inventar aceleraciones,"Aprender el mecanismo, no recibirlo previamente.",no,"Compatible, no idéntico",memoria_economia/05_potencias.py,,
+PHI-117,Composición sin tablas,"300/300 predicciones; aceleración comunicada de 21,4 veces frente a simulación directa.",si,"Compatible, no idéntico",memoria_economia/05_potencias.py,,
+PHI-118,Síntesis recursiva,Inventar programas de aceleración.,no,"Compatible, no idéntico",memoria_economia/05_potencias.py,,
+PHI-119,Exponenciación,"7,11 % menos multiplicaciones; inferior a `pow` en tiempo.",si,"Compatible, no idéntico",memoria_economia/05_potencias.py,,
+PHI-120,Optimización conjunta,"Representación, algoritmo y verificación.",no,"Compatible, no idéntico",memoria_economia/05_potencias.py,,
+PHI-121,UNIFIED,"Síntesis de cinemática, energía y lógica; 300/300 predicciones comunicadas.",si,"Compatible, no idéntico",dinamica/02_discreto.py,,
+PHI-122,Ecuación central,"Optimizar adquisición, representación, leyes, algoritmos y certificados.",no,"Compatible, no idéntico",dinamica/02_discreto.py,,
+PHI-123,Conocimiento ejecutable,Almacenar descubrimientos como mecanismos reutilizables.,no,"Compatible, no idéntico",dinamica/02_discreto.py,,
+PHI-124,Contraejemplos propios,100 leyes; 435 frente a 3.020 experimentos secuenciales.,si,"Compatible, no idéntico",matematicas/b_leyes761.py,,
+PHI-125,Reducción de ignorancia,Elegir experimentos que separan hipótesis.,no,"Compatible, no idéntico",matematicas/b_leyes761.py,,
+PHI-126,Cota experimental,Comparar consultas con un mínimo informacional.,no,"Compatible, no idéntico",matematicas/b_leyes761.py,,
+PHI-127,Descubrir variables temporales,"60 leyes, 120 variables relevantes y 30.720 predicciones comunicadas.",si,"Compatible, no idéntico",dinamica/02_discreto.py,,
+PHI-128,Insuficiencia de representación,Detectar cuándo una representación no puede explicar el fenómeno.,no,"Compatible, no idéntico",dinamica/02_discreto.py,,
+PHI-129,Estado interno mínimo,Reducir ocho variables observables a dos relevantes.,no,"Compatible, no idéntico",dinamica/02_discreto.py,,
+PHI-130,Estados invisibles,"40 autómatas, 280 estados y 4.994 consultas; uso de oráculo.",si,No se puede comprobar,dinamica/03_automatas.py,phi130_132_automatas.py,no comparable; depende del numero de letras
+PHI-131,Certificados de existencia,Distinguir estados mediante experimentos mínimos.,no,No se puede comprobar,dinamica/03_automatas.py,phi130_132_automatas.py,no comparable; depende del numero de letras
+PHI-132,Física continua,Extender estados discretos a dinámicas y campos.,no,No se puede comprobar,dinamica/03_automatas.py,phi130_132_automatas.py,no comparable; depende del numero de letras
+PHI-133,Aprendizaje sin oráculo,36 sistemas continuos; dimensión correcta en 14/36.,si,No se puede comprobar,refutar_2/r6_varios.py,phi133_135_dimension.py,"parecida; 16,2 y 14,8 frente a 14 y 12 de 36"
+PHI-134,Predicción frente a comprensión,Diferenciar exactitud predictiva de identificación estructural.,no,No se puede comprobar,refutar_2/r6_varios.py,phi133_135_dimension.py,"parecida; 16,2 y 14,8 frente a 14 y 12 de 36"
+PHI-135,Incertidumbre estructural,Diseñar experimentos para descubrir variables internas.,no,No se puede comprobar,refutar_2/r6_varios.py,phi133_135_dimension.py,"parecida; 16,2 y 14,8 frente a 14 y 12 de 36"
+PHI-136,Dinámicas no lineales,"60 sistemas; 12.000 predicciones autónomas y error mediano del 0,0569 % comunicado.",si,"Compatible, no idéntico",dinamica/04_henon_campo.py,,
+PHI-137,Selección de leyes,Equilibrar error y complejidad mediante BIC.,no,"Compatible, no idéntico",dinamica/04_henon_campo.py,,
+PHI-138,Descubrimiento residual,Utilizar errores para identificar dimensiones ausentes.,no,"Compatible, no idéntico",dinamica/04_henon_campo.py,,
+PHI-139,Variables ocultas y caos,Reconstrucción de una dinámica de Hénon.,no,"Compatible, no idéntico",dinamica/04_henon_campo.py y reconstruido/phi140_146.py,,
+PHI-140,Cambios físicos,Detectar la aparición de una interacción nueva.,no,"Compatible, no idéntico",dinamica/04_henon_campo.py y reconstruido/phi140_146.py,,
+PHI-141,Operadores residuales,Identificar términos matemáticos ausentes.,no,"Compatible, no idéntico",dinamica/04_henon_campo.py y reconstruido/phi140_146.py,,
+PHI-142,Experimentos discriminantes,"409 frente a 599 experimentos; 31,72 % de ahorro comunicado.",si,"Compatible, no idéntico",dinamica/04_henon_campo.py y reconstruido/phi140_146.py,,
+PHI-143,Campos espaciales,Reconstrucción de una dinámica de 32 posiciones.,si,"Compatible, no idéntico",dinamica/04_henon_campo.py y reconstruido/phi140_146.py,,
+PHI-144,Transferencia,Utilizar un mismo motor de síntesis en fenómenos diferentes.,no,"Compatible, no idéntico",dinamica/04_henon_campo.py y reconstruido/phi140_146.py,,
+PHI-145,Evolución del aprendizaje,Modificar el inventor mediante sus propios errores; pendiente de integración.,no,"Compatible, no idéntico",dinamica/04_henon_campo.py y reconstruido/phi140_146.py,,
+PHI-146,Geometrías desconocidas,"30 redes, 1.440 conexiones recuperadas y cero falsos positivos comunicados.",si,"Compatible, no idéntico",reconstruido/phi140_146.py,,
+PHI-147,Geometría emergente,Deducir topología a partir de dependencias.,no,"Compatible, no idéntico",reconstruido/phi140_146.py,,
+PHI-148,Operadores a partir de residuos,Seleccionar términos que expliquen errores sistemáticos.,no,"Compatible, no idéntico",reconstruido/phi140_146.py,,
+PHI-149,Adquisición mínima de conexiones,Reconstrucción dispersa mediante Interacciones.,no,"Compatible, no idéntico",reconstruido/phi140_146.py,,
+PHI-150,Universos parcialmente invisibles,30 universos; 19 estructuras exactas y 9.000 predicciones comunicadas.,si,"Compatible, no idéntico",reconstruido/phi150_153.py,,
+PHI-151,Ambigüedad física,Diferentes leyes pueden ser indistinguibles en un régimen limitado.,no,"Compatible, no idéntico",reconstruido/phi150_153.py,,
+PHI-152,Cambios de leyes,30/30 cambios detectados; retraso mediano de un paso comunicado.,si,"Compatible, no idéntico",reconstruido/phi150_153.py,,
+PHI-153,Conjuntos de leyes compatibles,Diseñar experimentos que rompan ambigüedades.,no,"Compatible, no idéntico",reconstruido/phi150_153.py,,

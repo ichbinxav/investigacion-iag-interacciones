@@ -1,0 +1,24 @@
+selector: 40 repartos. Versión 1: coste 0.4118, incumple 0. Rival fijo (un tamaño para todas, todo delta): 0.3770, incumple 0
+   versión 1                  coste 0.4118 incumple 0 riesgo medio 0.0084 | /v1 1.000, más barato en 0, igual 40 | /rival mediana 1.037 gana 0 empata 11 pierde 29
+   completo                   coste 0.3800 incumple 0 riesgo medio 0.0117 | /v1 0.923, más barato en 27, igual 11 | /rival mediana 1.000 gana 2 empata 31 pierde 7
+   mitad propuesta            coste 0.3776 incumple 0 riesgo medio 0.0118 | /v1 0.917, más barato en 29, igual 11 | /rival mediana 1.000 gana 0 empata 38 pierde 2
+   sin propuesta              coste 0.3963 incumple 0 riesgo medio 0.0100 | /v1 0.962, más barato en 19, igual 11 | /rival mediana 1.037 gana 2 empata 10 pierde 28
+   sin dos rasgos             coste 0.3806 incumple 0 riesgo medio 0.0115 | /v1 0.924, más barato en 25, igual 14 | /rival mediana 1.000 gana 0 empata 33 pierde 7
+   propuesta con todo delta   coste 0.3770 incumple 0 riesgo medio 0.0119 | /v1 0.915, más barato en 29, igual 11 | /rival mediana 1.000 gana 0 empata 40 pierde 0
+   elegida: {'propuesta': 37, 'dos rasgos': 3}
+documentos: 20 repartos. Versión 1: coste 0.7926, incumple 0. Rival fijo (enlace con umbral, todo delta): 0.7148, incumple 2
+   versión 1                  coste 0.7926 incumple 0 riesgo medio 0.0096 | /v1 1.000, más barato en 0, igual 20 | /rival mediana 1.106 gana 1 empata 1 pierde 18
+   completo                   coste 0.7215 incumple 0 riesgo medio 0.0136 | /v1 0.910, más barato en 19, igual 0 | /rival mediana 1.019 gana 7 empata 7 pierde 6
+   mitad propuesta            coste 0.7123 incumple 2 riesgo medio 0.0152 | /v1 0.899, más barato en 19, igual 0 | /rival mediana 1.005 gana 7 empata 10 pierde 3
+   sin propuesta              coste 0.7481 incumple 0 riesgo medio 0.0114 | /v1 0.944, más barato en 17, igual 1 | /rival mediana 1.034 gana 5 empata 3 pierde 12
+   sin dos rasgos             coste 0.7262 incumple 0 riesgo medio 0.0154 | /v1 0.916, más barato en 18, igual 1 | /rival mediana 1.025 gana 5 empata 7 pierde 8
+   propuesta con todo delta   coste 0.6966 incumple 7 riesgo medio 0.0178 | /v1 0.879, más barato en 19, igual 0 | /rival mediana 0.991 gana 19 empata 1 pierde 0
+   elegida: {'propuesta': 14, 'dos rasgos': 6}
+votos: 12 repartos. Versión 1: coste 0.0582, incumple 0. Rival fijo (ventaja de m votos, todo delta): 0.0624, incumple 0
+   versión 1                  coste 0.0582 incumple 0 riesgo medio 0.0052 | /v1 1.000, más barato en 0, igual 12 | /rival mediana 0.928 gana 8 empata 2 pierde 2
+   completo                   coste 0.0594 incumple 0 riesgo medio 0.0048 | /v1 1.022, más barato en 1, igual 8 | /rival mediana 0.940 gana 8 empata 2 pierde 2
+   mitad propuesta            coste 0.0601 incumple 0 riesgo medio 0.0048 | /v1 1.033, más barato en 2, igual 4 | /rival mediana 0.983 gana 8 empata 3 pierde 1
+   sin propuesta              coste 0.0594 incumple 0 riesgo medio 0.0048 | /v1 1.022, más barato en 1, igual 8 | /rival mediana 0.940 gana 8 empata 2 pierde 2
+   sin dos rasgos             coste 0.0586 incumple 0 riesgo medio 0.0050 | /v1 1.007, más barato en 0, igual 11 | /rival mediana 0.928 gana 8 empata 2 pierde 2
+   propuesta con todo delta   coste 0.0624 incumple 0 riesgo medio 0.0046 | /v1 1.073, más barato en 3, igual 1 | /rival mediana 1.000 gana 0 empata 12 pierde 0
+   elegida: {'propuesta': 3, 'tabla': 9}

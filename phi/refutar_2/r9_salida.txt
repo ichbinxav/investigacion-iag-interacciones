@@ -1,0 +1,5 @@
+CUSUM h=5: una cada 469 pasos; pasa 400 sin alarma el 43 %
+CUSUM h=8: una cada 9556 pasos; pasa 400 sin alarma el 96 %
+3 sigmas: una cada 370 pasos; pasa 400 sin alarma el 34 %
+4 sigmas: una cada 15787 pasos; pasa 400 sin alarma el 97 %
+simulado, 20.000 pruebas de 400 pasos sin alarma: h=5 42.6 %, h=8 95.7 %

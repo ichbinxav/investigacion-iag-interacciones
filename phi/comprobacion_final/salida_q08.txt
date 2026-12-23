@@ -1,0 +1,4 @@
+tal cual: [(np.float64(0.4688), np.float64(0.5415), 46, 43), (np.float64(0.147), np.float64(0.1623), 50, 50), (np.float64(0.0483), np.float64(0.0502), 50, 50)]
+gana en los tres presupuestos: 18 de 24 | por presupuesto: [20, 22, 19]
+error del selector / error de medir todo, mediana por presupuesto: [0.905, 0.924, 0.964]
+conjuntos correctos de 150, selector: de 136 a 148

@@ -1,0 +1,1 @@
+regla triple: mundos 1000 avisa por si solo 315 falso en silencio segun estados extra por accion {0: 685, 1: 644, 2: 607, 4: 532, 8: 414, 16: 226} transiciones de las acciones afectadas mal predichas: media 6.2 %

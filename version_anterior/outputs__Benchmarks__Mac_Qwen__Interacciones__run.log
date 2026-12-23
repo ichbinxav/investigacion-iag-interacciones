@@ -1,0 +1,26 @@
+W1222 02:20:30.353000 5114 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 22520.80it/s]
+pilot full 8
+pilot E 8
+pilot B 8
+pilot L 8
+pilot A 8
+pilot C 8
+pilot D 8
+pilot prior 8
+pilot crossfit 8
+pilot bm25_docs 8
+pilot A_bm25 8
+pilot A_tfidf 8
+pilot A_rrf 8
+pilot B_bm25 8
+pilot B_tfidf 8
+pilot B_rrf 8
+pilot F 8
+pilot G 8
+pilot H 8
+pilot I 8
+pilot J 8
+pilot K 8
+full full 3205
+full E 3205

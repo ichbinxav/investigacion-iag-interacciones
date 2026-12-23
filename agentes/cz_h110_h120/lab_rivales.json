@@ -1,0 +1,67 @@
+{
+ "azar_publicado": {
+  "mediana": 19.0,
+  "media": 21.0,
+  "min": 8,
+  "max": 51,
+  "p025": 9.0,
+  "p975": 41.0,
+  "igual_o_mejor_que_6": 0,
+  "de": 400
+ },
+ "azar_solo_casos_utiles": {
+  "mediana": 10.0,
+  "media": 10.28,
+  "min": 7,
+  "max": 14,
+  "p025": 8.0,
+  "p975": 13.0,
+  "igual_o_mejor_que_6": 0,
+  "de": 400
+ },
+ "minimo_posterior_adaptativo": 3,
+ "minimo_posterior_fijo": 3,
+ "certificados": {
+  "familias": 726,
+  "costes": 4356,
+  "distintos": 0,
+  "rho_distintos": 0
+ },
+ "sensores": {
+  "fijo": {
+   "media": 14,
+   "max": 14,
+   "errores": 0
+  },
+  "mayoria": {
+   "media": 11.523,
+   "max": 14,
+   "errores": 0
+  },
+  "reponer": {
+   "media": 8.96,
+   "max": 11,
+   "errores": 0
+  },
+  "aplazar": {
+   "media": 8.679,
+   "max": 11,
+   "errores": 0
+  },
+  "mundos": {
+   "media": 8.302,
+   "max": 11,
+   "errores": 0
+  },
+  "mundos_sin_plan": {
+   "media": 8.243,
+   "max": 11,
+   "errores": 0
+  }
+ },
+ "aplazar_menos_mundos": [
+  0.377,
+  0.355,
+  0.399
+ ]
+}

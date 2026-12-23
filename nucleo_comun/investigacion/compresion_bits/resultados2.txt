@@ -1,0 +1,54 @@
+== A. ensayo de 12 conjuntos (24 ventanas, tope 4, sueltas y conjunto con identicas reglas)
+0 22 suma -0.1378 real -0.133 resto 0.0048 ee 0.0139
+1 23 suma -0.1374 real -0.139 resto -0.0015 ee 0.0154
+2 22 suma -0.1374 real -0.1423 resto -0.0049 ee 0.0152
+3 22 suma -0.1372 real -0.1351 resto 0.0021 ee 0.0149
+4 22 suma -0.1372 real -0.1396 resto -0.0024 ee 0.0143
+5 23 suma -0.1369 real -0.1325 resto 0.0044 ee 0.015
+6 23 suma -0.1364 real -0.136 resto 0.0003 ee 0.0151
+7 21 suma -0.1364 real -0.1319 resto 0.0044 ee 0.0146
+8 23 suma -0.1362 real -0.1301 resto 0.0062 ee 0.0143
+9 23 suma -0.1362 real -0.1329 resto 0.0033 ee 0.0154
+10 23 suma -0.1362 real -0.135 resto 0.0012 ee 0.0142
+11 22 suma -0.1362 real -0.1365 resto -0.0003 ee 0.0148
+sueltas del sencillo en 64 ventanas que NO son el mismo cambio (tope 6 frente a 4), bytes: [('L00.attn', 129024, 229376), ('L00.mlp', 1069056, 1634304), ('L01.attn', 114688, 229376), ('L07.attn', 215040, 229376), ('L20.attn', 215040, 229376)]
+
+== B. trapecio: media de primera y ultima. Exacto si solo hay interacciones de a pares
+partida -> sencillo grupos con ambas 12 de 22 | suma primera -0.1135 | suma ultima -0.0822 | trapecio -0.0979 | real -0.1139 | (parcial: no comparable con real si faltan grupos) cociente ultima/primera 0.7245
+   mayores ultima-primera: [('L05.attn', -0.0257, -0.0162), ('L06.attn', -0.0246, -0.0166), ('L08.attn', -0.0208, -0.0141), ('L04.attn', -0.0152, -0.012), ('L14.attn', -0.0123, -0.01), ('L15.attn', -0.0081, -0.0063), ('L12.attn', -0.0039, -0.0021)] menores: [('L10.attn', 0.0003), ('L19.attn', -0.0005), ('L01.mlp', -0.0036)]
+sencillo -> r1 grupos con ambas 6 de 12 | suma primera -0.0692 | suma ultima -0.0584 | trapecio -0.0638 | real -0.0387 | (parcial: no comparable con real si faltan grupos) cociente ultima/primera 0.844
+   mayores ultima-primera: [('L00.mlp', 0.0154, 0.022), ('L09.attn', -0.0117, -0.0086), ('L17.mlp', -0.0308, -0.0296), ('L17.attn', -0.0048, -0.0043), ('L07.mlp', -0.0315, -0.0314), ('L06.attn', -0.0059, -0.0066)] menores: [('L17.attn', 0.0005), ('L07.mlp', 0.0001), ('L06.attn', -0.0007)]
+r1 -> r3 grupos con ambas 2 de 2 | suma primera -0.0041 | suma ultima -0.0043 | trapecio -0.0042 | real -0.0042 | (parcial: no comparable con real si faltan grupos) cociente ultima/primera 1.0595
+   mayores ultima-primera: [('L00.attn', 0.0015, 0.0014), ('L12.attn', -0.0055, -0.0057)] menores: [('L00.attn', -0.0001), ('L12.attn', -0.0001)]
+r3 r5 solo 1 de 3
+
+== C. curva por bit desde la partida
+attn d(2)/d(1) mediana 1.1175 cuartiles [1.02 1.35] n 20
+attn d(3)/d(2) mediana 1.0931 cuartiles [1.02 1.14] n 22
+attn d(-2)/d(-1) mediana 1.3714 cuartiles [1.2  1.95] n 10
+mlp d(2)/d(1) mediana 1.1736 cuartiles [1.1  1.35] n 23
+mlp d(-2)/d(-1) mediana 1.2007 cuartiles [1.04 1.32] n 7
+grupos con curva no convexa 32 de 48
+subidas de bit que empeoran 4 de 120 | bajadas que mejoran 2 de 96
+
+== D. mochila sobre sueltas medidas desde la partida
++-1 optimo exacto de la suma -0.1838 cota dual -0.1844 mejor por multiplicador -0.1538 hueco dual 0.0006 coincide con el guardado True
+todos optimo exacto de la suma -0.1956 cota dual -0.1963 mejor por multiplicador -0.1794 hueco dual 0.0007 coincide con el guardado False
+mitades (20): suma con las que eligen -0.2042 en las otras 32 -0.1735 | optimo de las otras 32 -0.1979
+
+== E. comprobaciones exactas con casos pequenos
+trapecio con pares, error max 0.0 | con un termino de orden K, error frente a (K/2-1)*I max 0.0 | violaciones de la cota arrepentimiento<=R(xg)-min R 0 de 300
+adversario m 1 arrepentimiento 0 formula eta*m(m-1) 0.0
+adversario m 2 arrepentimiento 0.02 formula eta*m(m-1) 0.02
+adversario m 3 arrepentimiento 0.06 formula eta*m(m-1) 0.06
+
+== F. cota de arrepentimiento tras medir UNA vez el conjunto, si ningun reparto rinde mas de rho por encima de su suma
+una_ronda_nueva R(xg)= 0.0437 real -0.1401
+una_pasada_extrapolada R(xg)= 0.0492 real -0.1276
+una_pasada_medida R(xg)= 0.0557 real -0.1399
+mejora real de r5 desde la partida -0.1588
+
+== G. encogimiento constante: aprendido en los 3 controles y juzgado en r1 (otra base)
+factor 0.7325
+r1 completa suma -0.0573 encogida -0.042 real -0.0385
+r1 prudente suma -0.0504 encogida -0.0369 real -0.0387

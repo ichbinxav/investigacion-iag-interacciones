@@ -1,0 +1,4 @@
+filas 400 (sin defecto hasta 14 bits, afin exacto): {(False, False): 349, (True, True): 51} discrepan []
+afines siempre 51 estados de esos modelos Counter({1: 38, 2: 13})
+programas de flujo distintos probados 84
+casos -> programa H91 {('flip',): 19, (): 19, ('flip', 'prefixxor'): 1, ('flip', 'gray', 'flip', 'prefixxor'): 7, ('gray', 'flip', 'prefixxor'): 3, ('flip', 'prefixxor', 'flip'): 2} sin programa []

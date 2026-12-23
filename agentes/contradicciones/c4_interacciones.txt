@@ -1,0 +1,11 @@
+pares 3205 B 1562
+exacta completo 116 E 123 conserva 46 pierde 70 gana 77 p=0.621
+contiene completo 966 E 1334 conserva 825 pierde 141 gana 509 p=9.66e-50
+contiene, palabra entera completo 945 E 1304 conserva 807 pierde 138 gana 497 p=1.74e-48
+  solo si/no (270) completo 100 E 98 conserva 97 pierde 3 gana 1 p=0.625
+  sin si/no (2935) completo 845 E 1206 conserva 710 pierde 135 gana 496 p=2.19e-49
+perdidas exactas 70 que aun contienen la respuesta 56
+salida 73338 75321 cortadas a 32: 1213 1270
+entrada 3806530 1556151
+azar (soluciones barajadas, sin si/no), media completo y E [2.7 2.7]
+Bulldog Drummond'S Bride | Bulldog Drummond's Bride | Bulldog Drummond's Bride was released first, released in 1939. 0.5

@@ -1,0 +1,4 @@
+# Criterio escrito antes de medir (23-12-2026)
+1. **Teorema B (suelo medio).** Se compara con el óptimo exacto (programación dinámica) en funciones de 3 y 4 bits, sin ruido y con ruido. Falla si el suelo supera al óptimo en más de 1e-6 en un solo caso. Se publica también lo flojo que queda (suelo/óptimo), aunque sea malo.
+2. **Ley del margen.** Se elige la regla secuencial con datos de ajuste y se mide con datos de examen. Rival: la mejor longitud fija exacta para ese mismo riesgo. Falla la ley si la regla, con error de examen <= riesgo, gasta menos que el suelo fuera del error de muestreo. Falla la utilidad si la regla ahorra menos del 40 % en todos los casos.
+3. **Imágenes reales (dígitos de scikit-learn, 16 bloques).** Se espera que el suelo salga pequeño. Si sale mayor de 4 bloques, mi afirmación de que con ejemplos no se certifica el mínimo queda en duda.

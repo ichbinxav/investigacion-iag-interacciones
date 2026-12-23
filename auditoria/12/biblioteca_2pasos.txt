@@ -1,0 +1,4 @@
+cadenas H91 en flujo distintas de hasta 2 pasos: 10
+instrucciones 338 clases salvo H91 delante/detras 332 tamanos {1: 326, 2: 6}
+estados por instruccion {2: 4, 3: 30, 4: 31, 5: 39, 6: 36, 7: 31, 8: 39, 9: 47, 10: 39, 11: 42}
+instrucciones que son dos de las otras encadenadas (con 0-1 operacion H91 en medio): 3 ('p1070321', 1, 'p1070368', 'p1070031')

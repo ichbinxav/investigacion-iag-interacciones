@@ -1,0 +1,17 @@
+{
+ "prueba": "politicas_lote",
+ "programa": "politicas_contexto/cmpbatch.py",
+ "sha_programa": "5859032ad649afb2",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.2,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

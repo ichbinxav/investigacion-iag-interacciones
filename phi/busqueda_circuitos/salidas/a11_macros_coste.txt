@@ -1,0 +1,20 @@
+mod   31 objetivos todos: longitud  -34.2 %  expansiones: al generar  +27.2 %, al sacar +100.0 %, capa entera  +67.0 %
+mod   31 objetivos 4    : longitud  -27.8 %  expansiones: al generar  +44.5 %, al sacar +137.8 %, capa entera +124.8 %
+mod   31 objetivos 6    : longitud  -31.7 %  expansiones: al generar  +31.5 %, al sacar +101.1 %, capa entera  +88.3 %
+mod   31 objetivos 8    : longitud  -34.5 %  expansiones: al generar   +6.2 %, al sacar  +81.9 %, capa entera  +49.6 %
+mod   31 objetivos 12   : longitud  -34.7 %  expansiones: al generar  +26.0 %, al sacar  +97.9 %, capa entera  +67.5 %
+mod  101 objetivos todos: longitud  -40.3 %  expansiones: al generar  +64.0 %, al sacar +100.0 %, capa entera  +83.0 %
+mod  101 objetivos 4    : longitud  -27.8 %  expansiones: al generar  +44.7 %, al sacar +142.5 %, capa entera +127.4 %
+mod  101 objetivos 6    : longitud  -31.3 %  expansiones: al generar  +52.8 %, al sacar +144.4 %, capa entera +133.9 %
+mod  101 objetivos 8    : longitud  -34.4 %  expansiones: al generar  +24.1 %, al sacar  +94.9 %, capa entera  +79.4 %
+mod  101 objetivos 12   : longitud  -39.1 %  expansiones: al generar   +3.4 %, al sacar  +74.1 %, capa entera  +39.2 %
+mod  251 objetivos todos: longitud  -44.6 %  expansiones: al generar  +79.8 %, al sacar +100.0 %, capa entera  +90.1 %
+mod  251 objetivos 4    : longitud  -27.8 %  expansiones: al generar  +44.7 %, al sacar +142.6 %, capa entera +127.4 %
+mod  251 objetivos 6    : longitud  -31.3 %  expansiones: al generar  +53.7 %, al sacar +151.9 %, capa entera +138.3 %
+mod  251 objetivos 8    : longitud  -33.6 %  expansiones: al generar  +53.1 %, al sacar +133.1 %, capa entera +128.4 %
+mod  251 objetivos 12   : longitud  -38.2 %  expansiones: al generar   +0.2 %, al sacar  +69.3 %, capa entera  +40.0 %
+mod 1009 objetivos todos: longitud  -47.6 %  expansiones: al generar  +91.2 %, al sacar +100.0 %, capa entera  +95.7 %
+mod 1009 objetivos 4    : longitud  -27.8 %  expansiones: al generar  +44.7 %, al sacar +142.6 %, capa entera +127.4 %
+mod 1009 objetivos 6    : longitud  -31.3 %  expansiones: al generar  +53.8 %, al sacar +153.5 %, capa entera +138.9 %
+mod 1009 objetivos 8    : longitud  -33.4 %  expansiones: al generar  +62.2 %, al sacar +157.9 %, capa entera +147.7 %
+mod 1009 objetivos 12   : longitud  -36.4 %  expansiones: al generar  +24.9 %, al sacar  +88.6 %, capa entera  +77.8 %

@@ -1,0 +1,142 @@
+[
+ {
+  "parametro": "antimonio",
+  "zonas": 7766,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 20,
+  "min_zonas_limpias": 7746,
+  "min_pct": 99.7,
+  "pct_determinaciones_bajo_corte": 99.95,
+  "descuadre": 0
+ },
+ {
+  "parametro": "arsenico",
+  "zonas": 7817,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 1292,
+  "min_zonas_limpias": 6525,
+  "min_pct": 83.5,
+  "pct_determinaciones_bajo_corte": 97.12,
+  "descuadre": 0
+ },
+ {
+  "parametro": "benceno",
+  "zonas": 7756,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 303,
+  "min_zonas_limpias": 7453,
+  "min_pct": 96.1,
+  "pct_determinaciones_bajo_corte": 99.27,
+  "descuadre": 0
+ },
+ {
+  "parametro": "benzo(a)pireno",
+  "zonas": 7750,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 861,
+  "min_zonas_limpias": 6889,
+  "min_pct": 88.9,
+  "pct_determinaciones_bajo_corte": 97.94,
+  "descuadre": 0
+ },
+ {
+  "parametro": "cadmio",
+  "zonas": 7796,
+  "corte_sobre_VP": 0.2,
+  "por_encima": 631,
+  "min_zonas_limpias": 7165,
+  "min_pct": 91.9,
+  "pct_determinaciones_bajo_corte": 98.59,
+  "descuadre": 0
+ },
+ {
+  "parametro": "cobre",
+  "zonas": 7982,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 152,
+  "min_zonas_limpias": 7830,
+  "min_pct": 98.1,
+  "pct_determinaciones_bajo_corte": 99.78,
+  "descuadre": 0
+ },
+ {
+  "parametro": "fluoruro",
+  "zonas": 7981,
+  "corte_sobre_VP": 0.467,
+  "por_encima": 1666,
+  "min_zonas_limpias": 6315,
+  "min_pct": 79.1,
+  "pct_determinaciones_bajo_corte": 96.46,
+  "descuadre": 0
+ },
+ {
+  "parametro": "mercurio",
+  "zonas": 7772,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 261,
+  "min_zonas_limpias": 7511,
+  "min_pct": 96.6,
+  "pct_determinaciones_bajo_corte": 99.58,
+  "descuadre": 0
+ },
+ {
+  "parametro": "niquel",
+  "zonas": 7931,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 352,
+  "min_zonas_limpias": 7579,
+  "min_pct": 95.6,
+  "pct_determinaciones_bajo_corte": 99.46,
+  "descuadre": 0
+ },
+ {
+  "parametro": "nitrito",
+  "zonas": 8262,
+  "corte_sobre_VP": 0.2,
+  "por_encima": 3618,
+  "min_zonas_limpias": 4644,
+  "min_pct": 56.2,
+  "pct_determinaciones_bajo_corte": 97.4,
+  "descuadre": 0
+ },
+ {
+  "parametro": "plomo",
+  "zonas": 8383,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 898,
+  "min_zonas_limpias": 7485,
+  "min_pct": 89.3,
+  "pct_determinaciones_bajo_corte": 98.95,
+  "descuadre": 0
+ },
+ {
+  "parametro": "selenio",
+  "zonas": 7784,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 32,
+  "min_zonas_limpias": 7752,
+  "min_pct": 99.6,
+  "pct_determinaciones_bajo_corte": 99.93,
+  "descuadre": 0
+ },
+ {
+  "parametro": "tri+tetracloroeteno",
+  "zonas": 7749,
+  "corte_sobre_VP": 0.5,
+  "por_encima": 92,
+  "min_zonas_limpias": 7657,
+  "min_pct": 98.8,
+  "pct_determinaciones_bajo_corte": 99.79,
+  "descuadre": 0
+ },
+ {
+  "parametro": "nitrato",
+  "zonas": 8179,
+  "corte_sobre_VP": 0.2,
+  "por_encima": 26488,
+  "min_zonas_limpias": 0,
+  "min_pct": 0.0,
+  "pct_determinaciones_bajo_corte": 73.41,
+  "descuadre": 0
+ }
+]

@@ -1,0 +1,23 @@
+margen_K64 {'margen': (100,), 'top': (100,), 'ix': (100,)}
+T2 casos con c=0,1,3,10 fallos, umbral 0.02 [149, 236, 386, 845] necesarios (beta=.05) 145.7
+T2 casos con c=0,1,3,10 fallos, umbral 0.01 [299, 473, 773, 1693] necesarios (beta=.05) 293.0
+T2 casos con c=0,1,3,10 fallos, umbral 0.005 [598, 947, 1549, 3389] necesarios (beta=.05) 587.4
+identidad de interaccion, fallos de 2000: 0
+escalon medio 0.47044025157232705 0.47044025157232705
+I frente a filtro: preguntas para 5000 USD 14793537.246085783 frente a todo 3227263.9256438394
+fallos<= 4 estricto 883.8 todo a la vista 547.9 rho de cambio 1.41
+fallos<= 8 estricto 716.2 todo a la vista 477.3 rho de cambio 0.589
+fallos<= 12 estricto 683.0 todo a la vista 466.9 rho de cambio 0.492
+fallos<= 16 estricto 610.7 todo a la vista 442.2 rho de cambio 0.329
+fallos<= 20 estricto 590.8 todo a la vista 432.5 rho de cambio 0.298
+fallos<= 22 estricto 583.2 todo a la vista 432.5 rho de cambio 0.28
+V= 0 rho estricto(600;1,29%)/historico(494;0,51%) 0.203
+V= 1000.0 rho estricto(600;1,29%)/historico(494;0,51%) 0.218
+V= 10000.0 rho estricto(600;1,29%)/historico(494;0,51%) 0.352
+V= 30000.0 rho estricto(600;1,29%)/historico(494;0,51%) 0.652
+razon estricto/regla, remuestreo con umbral reelegido, IC95 [0.683 0.774 0.861]
+P(mitad de prueba >2%) si el total es de k fallos fijos: {20: np.float64(0.006), 22: np.float64(0.026), 24: np.float64(0.075), 26: np.float64(0.162)}
+HotpotQA 18/574: p para H0 riesgo<=2% 0.0435
+riv umbral POR PROCEDENCIA: coste, fallos, coste Hotpot, fallos Hotpot, fallos 2Wiki [8.4365060e+02 8.6000000e-03 1.3440344e+03 6.3000000e-03 9.8000000e-03] | umbral comun: coste, fallos, fallos Hotpot [7.810141e+02 1.210000e-02 3.310000e-02]
+R0 umbral POR PROCEDENCIA: coste, fallos, coste Hotpot, fallos Hotpot, fallos 2Wiki [7.3286590e+02 8.9000000e-03 1.1290136e+03 6.7000000e-03 1.0100000e-02] | umbral comun: coste, fallos, fallos Hotpot [6.000341e+02 1.260000e-02 2.800000e-02]
+R2 umbral POR PROCEDENCIA: coste, fallos, coste Hotpot, fallos Hotpot, fallos 2Wiki [4.87373e+02 8.50000e-03 5.79733e+02 5.90000e-03 1.00000e-02] | umbral comun: coste, fallos, fallos Hotpot [4.399846e+02 1.160000e-02 1.790000e-02]

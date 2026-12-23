@@ -1,0 +1,26 @@
+desarrollo 1,  5000 filas: KL sensibilidad / KL contar palabras = 0.761 [0.742 0.782]
+desarrollo 1, 15000 filas: KL sensibilidad / KL contar palabras = 0.850 [0.822 0.880]
+desarrollo 1, 30000 filas: KL sensibilidad / KL contar palabras = 0.894 [0.824 0.970]
+desarrollo 1, 47520 filas: KL sensibilidad / KL contar palabras = 0.878 [0.793 0.963]
+comprobacion en el examen, bajada de KL q4im->mix_337: medida [4.13 4.05 3.74 3.09 2.92 2.75 3.37 3.11 2.44 0.81 2.23] prevista [4.89 4.49 4.68 3.96 3.34 3.26 4.26 3.71 3.19 0.95 2.37] cociente [1.18 1.11 1.25 1.28 1.14 1.19 1.26 1.19 1.31 1.17 1.07]
+  mix_330->mix_337: medida [0.152 0.091 0.134 0.039 0.034 0.01  0.206 0.278 0.155 0.053 0.082] prevista [0.175 0.124 0.151 0.042 0.039 0.01  0.199 0.304 0.279 0.092 0.092]
+eleccion en calibracion: f, KL prevista sin proteger dejando fuera, y dentro
+  0.00 2.119 0.0679
+  0.05 2.061 0.0710
+  0.10 2.023 0.0745
+  0.15 1.986 0.0782
+  0.20 1.966 0.0824
+  0.25 1.942 0.0870
+  0.30 1.936 0.0919
+  0.40 1.906 0.1042
+  0.50 1.878 0.1212
+examen: KL mix_337 publicada y cambio PREVISTO al reservar parte del cupo
+  f=0.00 {'en': 1.0, 'es': 0.61, 'zh': 0.91, 'ko': 0.53, 'ar': 0.52, 'hi': 0.24, 'fr': 1.28, 'de': 1.42, 'ja': 1.41, 'ru': 2.17, 'codigo': 1.23} | dentro 0.636 (razon con Q5 0.51) fuera 1.503 (razon 1.23) peor idioma dentro frente a Q5 0.70 | masa protegida ru 0.22 codigo 0.62
+  f=0.05 {'en': 0.98, 'es': 0.62, 'zh': 0.93, 'ko': 0.54, 'ar': 0.52, 'hi': 0.24, 'fr': 1.24, 'de': 1.41, 'ja': 1.43, 'ru': 2.1, 'codigo': 0.99} | dentro 0.639 (razon con Q5 0.52) fuera 1.435 (razon 1.17) peor idioma dentro frente a Q5 0.68 | masa protegida ru 0.27 codigo 0.79
+  f=0.10 {'en': 0.98, 'es': 0.63, 'zh': 0.95, 'ko': 0.54, 'ar': 0.53, 'hi': 0.24, 'fr': 1.2, 'de': 1.38, 'ja': 1.46, 'ru': 2.0, 'codigo': 0.89} | dentro 0.644 (razon con Q5 0.52) fuera 1.386 (razon 1.13) peor idioma dentro frente a Q5 0.68 | masa protegida ru 0.34 codigo 0.83
+  f=0.15 {'en': 0.98, 'es': 0.63, 'zh': 0.98, 'ko': 0.54, 'ar': 0.53, 'hi': 0.24, 'fr': 1.18, 'de': 1.35, 'ja': 1.53, 'ru': 1.91, 'codigo': 0.81} | dentro 0.652 (razon con Q5 0.53) fuera 1.356 (razon 1.11) peor idioma dentro frente a Q5 0.69 | masa protegida ru 0.37 codigo 0.85
+  f=0.20 {'en': 0.99, 'es': 0.64, 'zh': 0.99, 'ko': 0.55, 'ar': 0.54, 'hi': 0.24, 'fr': 1.16, 'de': 1.36, 'ja': 1.57, 'ru': 1.88, 'codigo': 0.76} | dentro 0.660 (razon con Q5 0.53) fuera 1.345 (razon 1.10) peor idioma dentro frente a Q5 0.69 | masa protegida ru 0.39 codigo 0.87
+  f=0.25 {'en': 1.0, 'es': 0.66, 'zh': 1.03, 'ko': 0.55, 'ar': 0.55, 'hi': 0.24, 'fr': 1.15, 'de': 1.36, 'ja': 1.6, 'ru': 1.82, 'codigo': 0.73} | dentro 0.672 (razon con Q5 0.54) fuera 1.332 (razon 1.09) peor idioma dentro frente a Q5 0.70 | masa protegida ru 0.41 codigo 0.87
+  f=0.30 {'en': 0.98, 'es': 0.67, 'zh': 1.06, 'ko': 0.56, 'ar': 0.56, 'hi': 0.25, 'fr': 1.16, 'de': 1.33, 'ja': 1.62, 'ru': 1.77, 'codigo': 0.69} | dentro 0.679 (razon con Q5 0.55) fuera 1.313 (razon 1.07) peor idioma dentro frente a Q5 0.71 | masa protegida ru 0.43 codigo 0.88
+  f=0.40 {'en': 0.98, 'es': 0.7, 'zh': 1.17, 'ko': 0.57, 'ar': 0.58, 'hi': 0.25, 'fr': 1.15, 'de': 1.32, 'ja': 1.65, 'ru': 1.69, 'codigo': 0.66} | dentro 0.708 (razon con Q5 0.57) fuera 1.293 (razon 1.06) peor idioma dentro frente a Q5 0.78 | masa protegida ru 0.45 codigo 0.90
+  f=0.50 {'en': 0.98, 'es': 0.7, 'zh': 1.28, 'ko': 0.59, 'ar': 0.6, 'hi': 0.25, 'fr': 1.15, 'de': 1.32, 'ja': 1.7, 'ru': 1.64, 'codigo': 0.63} | dentro 0.735 (razon con Q5 0.59) fuera 1.286 (razon 1.05) peor idioma dentro frente a Q5 0.86 | masa protegida ru 0.47 codigo 0.90

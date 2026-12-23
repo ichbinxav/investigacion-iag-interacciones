@@ -1,0 +1,6 @@
+mapa: 52277 estados, 109816 transiciones, 0.045 s CPU (documento 2,175 s con las 40 distancias)
+palabras de 4: circuitos completos y comprobados 40/40, puertas optimas 151, transiciones 483, 0 ms; Gauss suma 187 (18/40 optimos, 0.4 ms); mejor Gauss 4x8 155 (36/40, 24 ms); PMH 158 (34/40, 12 ms)
+palabras de 5: circuitos completos y comprobados 40/40, puertas optimas 183, transiciones 22038, 9 ms; Gauss suma 232 (12/40 optimos, 0.4 ms); mejor Gauss 4x8 188 (35/40, 25 ms); PMH 199 (26/40, 12 ms)
+palabras de 6: circuitos completos y comprobados 40/40, puertas optimas 218, transiciones 891041, 380 ms; Gauss suma 284 (9/40 optimos, 0.4 ms); mejor Gauss 4x8 224 (34/40, 24 ms); PMH 237 (23/40, 12 ms)
+matrices de 8 bits al azar resueltas con ese mapa: 0/6 (0.3 s)
+|GL(8,2)| = 5.348e+18; la bola de radio 6 tiene como mucho 2.73e+09 matrices: fraccion 5.1e-10

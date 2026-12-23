@@ -1,0 +1,14 @@
+1 prefijos-suma B=1: L1 36 lecturas reales 8 respuestas exactas True
+2 T=1000: 1 ancla 1000 2 anclas 2 O=2, cota alfa=.5: 8
+3 reglas con tope seguro 36 mejor peor-caso determinista 1.0 con azar y mismo tope 0.6667
+4 peor caso monedero a=.2 eps=.01: siempre 75.0 % ; monedero -1.0 %
+5a K=2, S inutil, c=.1, eps=.26: A 0.52 a* 0.556 coste cascada 0.532 coste a ciegas con sorteo 0.48
+5b c=.5 sin reutilizar, A=1: coste 0.5
+5c gemelos por coincidencia: G estimada 0.515 G verdadera .05; umbral imposibilidad (c=.1, eps=.01) 0.242 A real >= .9, coste <= 0.19
+6 casos 162 dif max 1.3322676295501878e-15
+  k min para 50%, beta=.01, n grande, alfa 0 7
+  k min para 50%, beta=.01, n grande, alfa 0.01 7
+  k min para 50%, beta=.01, n grande, alfa 0.05 7
+  k min para 50%, beta=.01, n grande, alfa 0.1 6
+7 n 3 lecturas por fase 3.0 OPT por fase 1
+7 n 4 lecturas por fase 4.0 OPT por fase 1

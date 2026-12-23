@@ -1,0 +1,661 @@
+{
+ "stable": {
+  "n": 40,
+  "medias": {
+   "lindstrom": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "h110": [
+    350.9,
+    55.0,
+    63
+   ],
+   "h110+escribe": [
+    350.9,
+    55.0,
+    63
+   ],
+   "hibrido": [
+    320.6,
+    55.0,
+    32
+   ],
+   "hibrido+escribe": [
+    320.6,
+    55.0,
+    32
+   ],
+   "olvida congelado": [
+    322.3,
+    55.0,
+    33
+   ],
+   "olvida": [
+    340.8,
+    55.0,
+    33
+   ]
+  },
+  "olvida - h110 (total)": [
+   -10.1,
+   -11.9,
+   -7.7
+  ],
+  "olvida - hibrido (total)": [
+   20.2,
+   18.8,
+   22.1
+  ],
+  "olvida - hibrido+escribe (total)": [
+   20.2,
+   18.7,
+   22.1
+  ],
+  "olvida - lindstrom (total)": [
+   -1009.2,
+   -1013.8,
+   -1004.2
+  ],
+  "olvida congelado - h110 (total)": [
+   -28.6,
+   -30.2,
+   -27.1
+  ],
+  "olvida congelado - hibrido (total)": [
+   1.7,
+   1.5,
+   1.9
+  ],
+  "olvida congelado - hibrido+escribe (total)": [
+   1.7,
+   1.5,
+   1.9
+  ],
+  "olvida congelado - lindstrom (total)": [
+   -1027.7,
+   -1032.7,
+   -1022.8
+  ]
+ },
+ "exception": {
+  "n": 40,
+  "medias": {
+   "lindstrom": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "h110": [
+    383.2,
+    87.3,
+    63
+   ],
+   "h110+escribe": [
+    508.1,
+    212.2,
+    63
+   ],
+   "hibrido": [
+    352.9,
+    87.3,
+    32
+   ],
+   "hibrido+escribe": [
+    497.9,
+    232.3,
+    40
+   ],
+   "olvida congelado": [
+    354.6,
+    87.3,
+    33
+   ],
+   "olvida": [
+    375.7,
+    89.9,
+    35
+   ]
+  },
+  "olvida - h110 (total)": [
+   -7.5,
+   -9.9,
+   -4.5
+  ],
+  "olvida - hibrido (total)": [
+   22.8,
+   20.8,
+   25.2
+  ],
+  "olvida - hibrido+escribe (total)": [
+   -122.2,
+   -131.4,
+   -112.9
+  ],
+  "olvida - lindstrom (total)": [
+   -974.3,
+   -979.1,
+   -969.1
+  ],
+  "olvida congelado - h110 (total)": [
+   -28.6,
+   -30.1,
+   -27.1
+  ],
+  "olvida congelado - hibrido (total)": [
+   1.7,
+   1.5,
+   1.9
+  ],
+  "olvida congelado - hibrido+escribe (total)": [
+   -143.2,
+   -151.7,
+   -134.5
+  ],
+  "olvida congelado - lindstrom (total)": [
+   -995.4,
+   -1000.5,
+   -990.1
+  ]
+ },
+ "pair": {
+  "n": 40,
+  "medias": {
+   "lindstrom": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "h110": [
+    482.9,
+    187.0,
+    63
+   ],
+   "h110+escribe": [
+    482.9,
+    187.0,
+    63
+   ],
+   "hibrido": [
+    573.6,
+    308.0,
+    32
+   ],
+   "hibrido+escribe": [
+    573.6,
+    308.0,
+    32
+   ],
+   "olvida congelado": [
+    454.3,
+    187.0,
+    33
+   ],
+   "olvida": [
+    465.8,
+    180.0,
+    33
+   ]
+  },
+  "olvida - h110 (total)": [
+   -17.1,
+   -18.9,
+   -14.7
+  ],
+  "olvida - hibrido (total)": [
+   -107.8,
+   -109.2,
+   -106.0
+  ],
+  "olvida - hibrido+escribe (total)": [
+   -107.8,
+   -109.3,
+   -105.9
+  ],
+  "olvida - lindstrom (total)": [
+   -884.2,
+   -888.8,
+   -879.1
+  ],
+  "olvida congelado - h110 (total)": [
+   -28.6,
+   -30.2,
+   -27.1
+  ],
+  "olvida congelado - hibrido (total)": [
+   -119.3,
+   -119.5,
+   -119.1
+  ],
+  "olvida congelado - hibrido+escribe (total)": [
+   -119.3,
+   -119.5,
+   -119.1
+  ],
+  "olvida congelado - lindstrom (total)": [
+   -895.7,
+   -901.2,
+   -890.7
+  ]
+ },
+ "mixture": {
+  "n": 40,
+  "medias": {
+   "lindstrom": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "h110": [
+    482.9,
+    187.0,
+    63
+   ],
+   "h110+escribe": [
+    482.9,
+    187.0,
+    63
+   ],
+   "hibrido": [
+    573.6,
+    308.0,
+    32
+   ],
+   "hibrido+escribe": [
+    573.6,
+    308.0,
+    32
+   ],
+   "olvida congelado": [
+    454.3,
+    187.0,
+    33
+   ],
+   "olvida": [
+    465.8,
+    180.0,
+    33
+   ]
+  },
+  "olvida - h110 (total)": [
+   -17.1,
+   -18.9,
+   -14.8
+  ],
+  "olvida - hibrido (total)": [
+   -107.8,
+   -109.3,
+   -106.0
+  ],
+  "olvida - hibrido+escribe (total)": [
+   -107.8,
+   -109.3,
+   -106.0
+  ],
+  "olvida - lindstrom (total)": [
+   -884.2,
+   -888.8,
+   -879.3
+  ],
+  "olvida congelado - h110 (total)": [
+   -28.6,
+   -30.1,
+   -27.1
+  ],
+  "olvida congelado - hibrido (total)": [
+   -119.3,
+   -119.5,
+   -119.1
+  ],
+  "olvida congelado - hibrido+escribe (total)": [
+   -119.3,
+   -119.5,
+   -119.1
+  ],
+  "olvida congelado - lindstrom (total)": [
+   -895.7,
+   -900.6,
+   -890.7
+  ]
+ },
+ "drift": {
+  "n": 40,
+  "medias": {
+   "lindstrom": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "h110": [
+    994.9,
+    699.0,
+    69
+   ],
+   "h110+escribe": [
+    999.5,
+    703.6,
+    68
+   ],
+   "hibrido": [
+    617.6,
+    352.0,
+    32
+   ],
+   "hibrido+escribe": [
+    567.6,
+    302.0,
+    32
+   ],
+   "olvida congelado": [
+    630.3,
+    363.0,
+    33
+   ],
+   "olvida": [
+    448.0,
+    162.2,
+    33
+   ]
+  },
+  "olvida - h110 (total)": [
+   -546.9,
+   -554.7,
+   -539.4
+  ],
+  "olvida - hibrido (total)": [
+   -169.6,
+   -175.7,
+   -163.5
+  ],
+  "olvida - hibrido+escribe (total)": [
+   -119.6,
+   -125.7,
+   -113.6
+  ],
+  "olvida - lindstrom (total)": [
+   -902.0,
+   -910.4,
+   -893.9
+  ],
+  "olvida congelado - h110 (total)": [
+   -364.6,
+   -368.6,
+   -360.6
+  ],
+  "olvida congelado - hibrido (total)": [
+   12.7,
+   12.5,
+   12.9
+  ],
+  "olvida congelado - hibrido+escribe (total)": [
+   62.7,
+   62.5,
+   62.9
+  ],
+  "olvida congelado - lindstrom (total)": [
+   -719.7,
+   -724.6,
+   -714.8
+  ]
+ },
+ "unstructured": {
+  "n": 40,
+  "medias": {
+   "lindstrom": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "h110": [
+    3200.0,
+    704.0,
+    64
+   ],
+   "h110+escribe": [
+    3200.0,
+    704.0,
+    64
+   ],
+   "hibrido": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "hibrido+escribe": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "olvida congelado": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "olvida": [
+    1350.0,
+    297.0,
+    27
+   ]
+  },
+  "olvida - h110 (total)": [
+   -1850.0,
+   -1850.0,
+   -1850.0
+  ],
+  "olvida - hibrido (total)": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "olvida - hibrido+escribe (total)": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "olvida - lindstrom (total)": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "olvida congelado - h110 (total)": [
+   -1850.0,
+   -1850.0,
+   -1850.0
+  ],
+  "olvida congelado - hibrido (total)": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "olvida congelado - hibrido+escribe (total)": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "olvida congelado - lindstrom (total)": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "cambia10": {
+  "n": 40,
+  "medias": {
+   "lindstrom": [
+    1350.0,
+    297.0,
+    27
+   ],
+   "h110": [
+    2711.3,
+    704.0,
+    69
+   ],
+   "h110+escribe": [
+    2711.3,
+    704.0,
+    69
+   ],
+   "hibrido": [
+    1205.6,
+    297.0,
+    32
+   ],
+   "hibrido+escribe": [
+    1205.6,
+    297.0,
+    32
+   ],
+   "olvida congelado": [
+    1208.4,
+    297.0,
+    33
+   ],
+   "olvida": [
+    715.2,
+    154.2,
+    33
+   ]
+  },
+  "olvida - h110 (total)": [
+   -1996.1,
+   -2017.5,
+   -1975.3
+  ],
+  "olvida - hibrido (total)": [
+   -490.4,
+   -511.5,
+   -469.3
+  ],
+  "olvida - hibrido+escribe (total)": [
+   -490.4,
+   -511.8,
+   -469.5
+  ],
+  "olvida - lindstrom (total)": [
+   -634.8,
+   -657.1,
+   -612.9
+  ],
+  "olvida congelado - h110 (total)": [
+   -1503.0,
+   -1504.8,
+   -1501.1
+  ],
+  "olvida congelado - hibrido (total)": [
+   2.8,
+   2.6,
+   2.9
+  ],
+  "olvida congelado - hibrido+escribe (total)": [
+   2.8,
+   2.6,
+   3.0
+  ],
+  "olvida congelado - lindstrom (total)": [
+   -141.6,
+   -145.8,
+   -137.4
+  ]
+ },
+ "H115 D3": {
+  "original": {
+   "n": 100,
+   "entrega": 20,
+   "cert": 0,
+   "ic95": [
+    0.0,
+    3.7
+   ],
+   "falsos": 20,
+   "aciertos": 925,
+   "preguntas": 2138.1,
+   "pasos": 173530
+  },
+  "profundo": {
+   "n": 100,
+   "entrega": 100,
+   "cert": 99,
+   "ic95": [
+    94.6,
+    99.8
+   ],
+   "falsos": 1,
+   "aciertos": 5000,
+   "preguntas": 1291.7,
+   "pasos": 160314
+  },
+  "dif_preguntas": [
+   -846.4,
+   -1000.2,
+   -681.0
+  ]
+ },
+ "H115 D1": {
+  "original": {
+   "n": 120,
+   "entrega": 120,
+   "cert": 120,
+   "ic95": [
+    96.9,
+    100.0
+   ],
+   "falsos": 0,
+   "aciertos": 6000,
+   "preguntas": 2343.7,
+   "pasos": 277787
+  },
+  "profundo": {
+   "n": 120,
+   "entrega": 120,
+   "cert": 119,
+   "ic95": [
+    95.4,
+    99.9
+   ],
+   "falsos": 1,
+   "aciertos": 6000,
+   "preguntas": 1735.1,
+   "pasos": 212524
+  },
+  "dif_preguntas": [
+   -608.6,
+   -629.7,
+   -587.8
+  ]
+ },
+ "H115 0": {
+  "original": {
+   "n": 40,
+   "entrega": 40,
+   "cert": 40,
+   "ic95": [
+    91.2,
+    100.0
+   ],
+   "falsos": 0,
+   "aciertos": 2000,
+   "preguntas": 495.6,
+   "pasos": 55458
+  },
+  "profundo": {
+   "n": 40,
+   "entrega": 40,
+   "cert": 40,
+   "ic95": [
+    91.2,
+    100.0
+   ],
+   "falsos": 0,
+   "aciertos": 2000,
+   "preguntas": 855.6,
+   "pasos": 107388
+  },
+  "dif_preguntas": [
+   360.0,
+   360.0,
+   360.0
+  ]
+ }
+}

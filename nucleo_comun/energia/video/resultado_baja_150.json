@@ -1,0 +1,44 @@
+{
+ "acierto_red": 0.852,
+ "clips": 150,
+ "baja": {
+  "cambios_respuesta": 0.02632768361581921,
+  "examen": {
+   "uniforme": {
+    "ajuste": 1.0,
+    "analiza": 1.0,
+    "ee": 0.0,
+    "fot_mal": 0.0,
+    "clips_mal": 0.0
+   },
+   "global": {
+    "ajuste": 0.022291968618361056,
+    "analiza": 0.9436,
+    "ee": 0.0027,
+    "fot_mal": 0.0003,
+    "clips_mal": 0.0
+   },
+   "bloque1": {
+    "ajuste": 0.010896279709706648,
+    "analiza": 0.3494,
+    "ee": 0.007,
+    "fot_mal": 0.0023,
+    "clips_mal": 0.02
+   },
+   "bloque4": {
+    "ajuste": 0.016741730672097666,
+    "analiza": 0.9318,
+    "ee": 0.0028,
+    "fot_mal": 0.0004,
+    "clips_mal": 0.0
+   },
+   "bloque16": {
+    "ajuste": 0.03425078510301034,
+    "analiza": 0.9016,
+    "ee": 0.0035,
+    "fot_mal": 0.0007,
+    "clips_mal": 0.0
+   }
+  }
+ }
+}

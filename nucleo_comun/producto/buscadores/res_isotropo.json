@@ -1,0 +1,109 @@
+{
+ "isotropo": {
+  "n": 6000,
+  "d": 128,
+  "plano": 3072000,
+  "cascada_int8_examen": {
+   "niveles": [
+    128
+   ],
+   "siembra": true,
+   "fallos": 0,
+   "bytes": 775761.92,
+   "p95": 778240.0,
+   "minimo": 772618.24
+  },
+  "cascada_int8_cambio": {
+   "niveles": [
+    128
+   ],
+   "siembra": true,
+   "fallos": 0,
+   "bytes": 775529.8133333334,
+   "p95": 778240.0,
+   "minimo": 772247.8933333333
+  },
+  "cascada_f32_examen": {
+   "niveles": [
+    128
+   ],
+   "siembra": false,
+   "fallos": 0,
+   "bytes": 3072000.0,
+   "p95": 3072000.0,
+   "minimo": 3072000.0
+  },
+  "cascada_f32_cambio": {
+   "niveles": [
+    128
+   ],
+   "siembra": false,
+   "fallos": 0,
+   "bytes": 3072000.0,
+   "p95": 3072000.0,
+   "minimo": 3072000.0
+  },
+  "int8_reord": {
+   "R": 12,
+   "bytes": 774144,
+   "recall": 1.0
+  },
+  "1bit_reord": {
+   "R": 800,
+   "bytes": 553600.0,
+   "recall": 0.996
+  },
+  "pca_int8_reord": {
+   "l": 128,
+   "R": 12,
+   "bytes": 774144,
+   "recall": 0.9996666666666666
+  },
+  "1bit_determinista_supervivientes": 6000.0,
+  "listas": {
+   "fijo": {
+    "lam": 50.0,
+    "examen": {
+     "recall": 0.9943333333333334,
+     "frac": 0.9629311111111112
+    },
+    "cambio": {
+     "recall": 0.9946666666666666,
+     "frac": 0.94672
+    }
+   },
+   "centro": {
+    "lam": 1.125,
+    "examen": {
+     "recall": 0.9983333333333333,
+     "frac": 0.9873088888888889
+    },
+    "cambio": {
+     "recall": 1.0,
+     "frac": 0.9980188888888889
+    }
+   },
+   "cota": {
+    "lam": 0.19,
+    "examen": {
+     "recall": 0.996,
+     "frac": 0.966655
+    },
+    "cambio": {
+     "recall": 0.9943333333333332,
+     "frac": 0.9603061111111112
+    }
+   },
+   "exacto": {
+    "examen": {
+     "recall": 1.0,
+     "frac": 1.0
+    },
+    "cambio": {
+     "recall": 1.0,
+     "frac": 1.0
+    }
+   }
+  }
+ }
+}

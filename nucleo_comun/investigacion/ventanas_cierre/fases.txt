@@ -1,0 +1,31 @@
+A) 110, costes (1,1,H), delta .05: coste medio viejo (T6) y nuevo (R1), fallos
+1 viejo 4.95 (exacto 4.94) nuevo 11.26 fallos 0.023666666666666666 0.0
+100 viejo 10.01 (exacto 10.76) nuevo 14.99 fallos 0.0225 0.0
+10000 viejo 554.86 (exacto 592.88) nuevo 15.02 fallos 0.021833333333333333 0.0
+1000000 viejo 60004.88 (exacto 58804.88) nuevo 14.97 fallos 0.023666666666666666 0.0
+B) n=12 w=5 k=3, costes 1 o 10^4, cadenas al azar: coste/(C* ln(1/2.4d)/D)
+0.05 viejo media 3.98 max 10.8 | nuevo media 12.34 max 36.5 fallos [2, 0]
+0.001 viejo media 2.30 max 9.0 | nuevo media 5.14 max 15.7 fallos [0, 0]
+1e-06 viejo media 1.68 max 4.9 | nuevo media 3.50 max 10.1 fallos [0, 0]
+C) R2 (tanteo + confirmacion secuencial segun C*), n=9 w=9 k=5 coste 1: coste*D/ln(1/d); objetivo C*
+todo unos d=5e-02 C*=1.800 R2 21.988 T6 10.859 fallos 0 t5
+todo unos d=1e-03 C*=1.800 R2 10.151 T6 7.943 fallos 0 t5
+todo unos d=1e-06 C*=1.800 R2 7.747 T6 6.265 fallos 0 t5
+todo unos d=1e-12 C*=1.800 R2 4.728 T6 5.537 fallos 0 t5
+todo unos d=1e-24 C*=1.800 R2 3.393 T6 5.359 fallos 0 t5
+todo unos d=1e-48 C*=1.800 R2 2.859 T6 5.199 fallos 0 t5
+todo unos d=1e-96 C*=1.800 R2 2.375 T6 5.073 fallos 0 t5
+7 unos d=5e-02 C*=2.333 R2 22.614 T6 10.757 fallos 0 t5
+7 unos d=1e-03 C*=2.333 R2 14.903 T6 8.075 fallos 0 t5
+7 unos d=1e-06 C*=2.333 R2 8.601 T6 6.409 fallos 0 t5
+7 unos d=1e-12 C*=2.333 R2 5.365 T6 5.521 fallos 0 t5
+7 unos d=1e-24 C*=2.333 R2 4.080 T6 5.396 fallos 0 t5
+7 unos d=1e-48 C*=2.333 R2 3.478 T6 5.201 fallos 0 t6
+7 unos d=1e-96 C*=2.333 R2 2.962 T6 5.061 fallos 0 t6
+5 unos d=5e-02 C*=5.000 R2 28.697 T6 10.914 fallos 0 t6
+5 unos d=1e-03 C*=5.000 R2 17.831 T6 8.034 fallos 0 t6
+5 unos d=1e-06 C*=5.000 R2 11.886 T6 6.351 fallos 0 t6
+5 unos d=1e-12 C*=5.000 R2 8.987 T6 5.603 fallos 0 t6
+5 unos d=1e-24 C*=5.000 R2 7.256 T6 5.400 fallos 0 t6
+5 unos d=1e-48 C*=5.000 R2 6.385 T6 5.170 fallos 0 t7
+5 unos d=1e-96 C*=5.000 R2 5.801 T6 5.076 fallos 0 t8

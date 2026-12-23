@@ -1,0 +1,12 @@
+{
+  "tasks": 256,
+  "classes": 14,
+  "reused": 242,
+  "new_classes": 14,
+  "errors": 0,
+  "unrestricted_queries": 2048,
+  "baseline_queries": 2048,
+  "restricted_mean": 4.859375,
+  "restricted_max": 7,
+  "seconds": 0.5963988290000088
+}

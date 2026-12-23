@@ -1,0 +1,132 @@
+
+ cat mundos 270 techo 0.867
+  certificado    ac 0.867 {'catalogo': 270}
+  mdl_ampliado   ac 0.867 {'catalogo': 270}
+  residuo_permutado ac 0.867 {'catalogo': 264, 'sin_explicacion': 6}
+  mdl_completo   ac 0.867 {'catalogo': 270}
+  bondad_mdl     ac 0.867 {'catalogo': 254, 'sin_explicacion': 16}
+  arbol          ac 0.780 {'catalogo': 270}
+  arbol_pasado   ac 0.862 {'catalogo': 270}
+  tabla_completa ac 0.321 {'catalogo': 270}
+  solo_catalogo  ac 0.867 {'catalogo': 270}
+
+ sinley mundos 270 techo 0.200
+  certificado    ac 0.198 {'catalogo': 270}
+  mdl_ampliado   ac 0.198 {'catalogo': 270}
+  residuo_permutado ac 0.198 {'catalogo': 267, 'sin_explicacion': 3}
+  mdl_completo   ac 0.198 {'catalogo': 270}
+  bondad_mdl     ac 0.198 {'catalogo': 269, 'sin_explicacion': 1}
+  arbol          ac 0.201 {'catalogo': 264, 'alarma': 6}
+  arbol_pasado   ac 0.201 {'catalogo': 266, 'alarma': 4}
+  tabla_completa ac 0.198 {'catalogo': 266, 'alarma': 4}
+  solo_catalogo  ac 0.198 {'catalogo': 270}
+
+ obs_tabla mundos 270 techo 0.867
+  certificado    ac 0.860 {'ley_observable': 270}
+  mdl_ampliado   ac 0.860 {'ley_observable': 270}
+  residuo_permutado ac 0.860 {'ley_observable': 270}
+  mdl_completo   ac 0.860 {'ley_observable': 270}
+  bondad_mdl     ac 0.860 {'ley_observable': 270}
+  arbol          ac 0.787 {'alarma': 263, 'catalogo': 7}
+  arbol_pasado   ac 0.777 {'alarma': 262, 'catalogo': 8}
+  tabla_completa ac 0.353 {'catalogo': 222, 'alarma': 48}
+  solo_catalogo  ac 0.360 {'catalogo': 270}
+
+ obs_puerta mundos 270 techo 0.869
+  certificado    ac 0.866 {'ley_observable': 268, 'catalogo': 2}
+  mdl_ampliado   ac 0.866 {'ley_observable': 270}
+  residuo_permutado ac 0.865 {'ley_observable': 267, 'catalogo': 3}
+  mdl_completo   ac 0.866 {'ley_observable': 270}
+  bondad_mdl     ac 0.659 {'ley_observable': 149, 'sin_explicacion': 118, 'catalogo': 3}
+  arbol          ac 0.644 {'catalogo': 138, 'alarma': 132}
+  arbol_pasado   ac 0.672 {'alarma': 150, 'catalogo': 120}
+  tabla_completa ac 0.339 {'catalogo': 269, 'alarma': 1}
+  solo_catalogo  ac 0.566 {'catalogo': 270}
+
+ oc_despl mundos 270 techo 0.867
+  certificado    ac 0.725 {'oculta': 245, 'catalogo': 25}
+  mdl_ampliado   ac 0.747 {'oculta': 268, 'catalogo': 2}
+  residuo_permutado ac 0.682 {'oculta': 213, 'ley_observable': 37, 'catalogo': 17, 'sin_explicacion': 3}
+  mdl_completo   ac 0.748 {'oculta': 269, 'catalogo': 1}
+  bondad_mdl     ac 0.379 {'catalogo': 220, 'sin_explicacion': 22, 'ley_observable': 28}
+  arbol          ac 0.345 {'alarma': 58, 'catalogo': 212}
+  arbol_pasado   ac 0.667 {'alarma': 232, 'catalogo': 38}
+  tabla_completa ac 0.240 {'catalogo': 257, 'alarma': 13}
+  solo_catalogo  ac 0.378 {'catalogo': 270}
+
+ oc_period mundos 270 techo 0.866
+  certificado    ac 0.866 {'oculta': 270}
+  mdl_ampliado   ac 0.866 {'oculta': 270}
+  residuo_permutado ac 0.821 {'oculta': 243, 'sin_explicacion': 5, 'ley_observable': 16, 'catalogo': 6}
+  mdl_completo   ac 0.866 {'oculta': 270}
+  bondad_mdl     ac 0.486 {'catalogo': 254, 'sin_explicacion': 12, 'ley_observable': 4}
+  arbol          ac 0.416 {'catalogo': 266, 'alarma': 4}
+  arbol_pasado   ac 0.667 {'alarma': 188, 'catalogo': 82}
+  tabla_completa ac 0.254 {'catalogo': 270}
+  solo_catalogo  ac 0.485 {'catalogo': 270}
+
+ oc_leyes mundos 270 techo 0.867
+  certificado    ac 0.755 {'oculta': 266, 'catalogo': 4}
+  mdl_ampliado   ac 0.756 {'oculta': 268, 'catalogo': 2}
+  residuo_permutado ac 0.667 {'oculta': 161, 'ley_observable': 70, 'catalogo': 35, 'sin_explicacion': 4}
+  mdl_completo   ac 0.755 {'oculta': 268, 'catalogo': 2}
+  bondad_mdl     ac 0.490 {'sin_explicacion': 169, 'catalogo': 84, 'ley_observable': 17}
+  arbol          ac 0.400 {'catalogo': 255, 'alarma': 15}
+  arbol_pasado   ac 0.489 {'catalogo': 191, 'alarma': 79}
+  tabla_completa ac 0.274 {'catalogo': 270}
+  solo_catalogo  ac 0.489 {'catalogo': 270}
+
+ oc_empujada mundos 270 techo 0.866
+  certificado    ac 0.678 {'oculta': 254, 'catalogo': 13, 'mezcla_sin_memoria': 3}
+  mdl_ampliado   ac 0.683 {'oculta': 264, 'mezcla_sin_memoria': 4, 'catalogo': 2}
+  residuo_permutado ac 0.572 {'ley_observable': 93, 'catalogo': 57, 'oculta': 110, 'sin_explicacion': 10}
+  mdl_completo   ac 0.683 {'oculta': 269, 'catalogo': 1}
+  bondad_mdl     ac 0.475 {'sin_explicacion': 166, 'catalogo': 90, 'ley_observable': 14}
+  arbol          ac 0.398 {'catalogo': 261, 'alarma': 9}
+  arbol_pasado   ac 0.463 {'catalogo': 217, 'alarma': 53}
+  tabla_completa ac 0.273 {'catalogo': 270}
+  solo_catalogo  ac 0.473 {'catalogo': 270}
+
+ oc_iid mundos 270 techo 0.866
+  certificado    ac 0.494 {'mezcla_sin_memoria': 243, 'catalogo': 23, 'oculta': 4}
+  mdl_ampliado   ac 0.495 {'mezcla_sin_memoria': 262, 'oculta': 4, 'catalogo': 4}
+  residuo_permutado ac 0.477 {'ley_observable': 134, 'catalogo': 119, 'oculta': 3, 'sin_explicacion': 14}
+  mdl_completo   ac 0.494 {'oculta': 266, 'catalogo': 3, 'ley_observable': 1}
+  bondad_mdl     ac 0.478 {'sin_explicacion': 144, 'catalogo': 105, 'ley_observable': 21}
+  arbol          ac 0.393 {'catalogo': 269, 'alarma': 1}
+  arbol_pasado   ac 0.444 {'catalogo': 266, 'alarma': 4}
+  tabla_completa ac 0.275 {'catalogo': 270}
+  solo_catalogo  ac 0.477 {'catalogo': 270}
+
+ ruido_sesgado mundos 270 techo 0.835
+  certificado    ac 0.835 {'catalogo': 270}
+  mdl_ampliado   ac 0.835 {'catalogo': 270}
+  residuo_permutado ac 0.835 {'catalogo': 266, 'sin_explicacion': 3, 'oculta': 1}
+  mdl_completo   ac 0.835 {'catalogo': 45, 'oculta': 225}
+  bondad_mdl     ac 0.835 {'catalogo': 264, 'sin_explicacion': 6}
+  arbol          ac 0.760 {'catalogo': 270}
+  arbol_pasado   ac 0.823 {'catalogo': 270}
+  tabla_completa ac 0.321 {'catalogo': 270}
+  solo_catalogo  ac 0.835 {'catalogo': 270}
+
+ trampa_suma4 mundos 270 techo 0.865
+  certificado    ac 0.203 {'catalogo': 270}
+  mdl_ampliado   ac 0.203 {'catalogo': 270}
+  residuo_permutado ac 0.203 {'catalogo': 264, 'sin_explicacion': 6}
+  mdl_completo   ac 0.203 {'catalogo': 269, 'ley_observable': 1}
+  bondad_mdl     ac 0.203 {'catalogo': 265, 'sin_explicacion': 5}
+  arbol          ac 0.240 {'catalogo': 185, 'alarma': 85}
+  arbol_pasado   ac 0.208 {'catalogo': 243, 'alarma': 27}
+  tabla_completa ac 0.281 {'catalogo': 116, 'alarma': 154}
+  solo_catalogo  ac 0.203 {'catalogo': 270}
+
+ trampa_retardo mundos 270 techo 0.867
+  certificado    ac 0.281 {'catalogo': 270}
+  mdl_ampliado   ac 0.281 {'catalogo': 261, 'oculta': 8, 'ley_observable': 1}
+  residuo_permutado ac 0.281 {'catalogo': 188, 'sin_explicacion': 76, 'oculta': 6}
+  mdl_completo   ac 0.280 {'catalogo': 262, 'oculta': 6, 'ley_observable': 2}
+  bondad_mdl     ac 0.281 {'catalogo': 255, 'sin_explicacion': 15}
+  arbol          ac 0.212 {'catalogo': 261, 'alarma': 9}
+  arbol_pasado   ac 0.250 {'catalogo': 260, 'alarma': 10}
+  tabla_completa ac 0.202 {'catalogo': 265, 'alarma': 5}
+  solo_catalogo  ac 0.281 {'catalogo': 270}

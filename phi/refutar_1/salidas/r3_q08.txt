@@ -1,0 +1,6 @@
+medidas mudas 108 | varianza total por disparo: 15 elegidas 31.875  las 540 35.859375  solo utiles 28.6875 | error relativo 15/540 0.9428090415820634  utiles/540 0.8944271909999159
+agrupadas a partes iguales entre 288 ajustes: 11.249999999999998 -> disparos equivalentes frente a 15 elegidas: 2.833333333333334  frente a utiles 2.5500000000000003
+15 medidas al azar: rango completo en 0.00025 ; varianza mediana si sirve 193.125
+        0.54 real         0.47 user         0.05 sys
+            88637440  maximum resident set size
+            57246296  peak memory footprint

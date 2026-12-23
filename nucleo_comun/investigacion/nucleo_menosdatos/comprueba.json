@@ -1,0 +1,72 @@
+{
+ "tope": 1,
+ "nivel_binomial": 0.1960032339999999,
+ "modelos": 2587,
+ "muestras": 220,
+ "peor_probabilidad_de_aceptar_mala": {
+  "teorema": 0.19497539517165616,
+  "salto": 0.3427305082157297,
+  "rejilla": 0.19497539517165616
+ },
+ "modelos_que_superan_delta": {
+  "teorema": 0,
+  "salto": 32,
+  "rejilla": 0
+ },
+ "casos_necesarios": {
+  "r=0.01 R=0": {
+   "nucleo_prueba": 408,
+   "nucleo_total": 907,
+   "una_familia": 299,
+   "3_familias": 408,
+   "14_familias": 561,
+   "32_familias": 643,
+   "52_familias": 692
+  },
+  "r=0.01 R=0.0025": {
+   "nucleo_prueba": 1082,
+   "nucleo_total": 2405,
+   "una_familia": 773,
+   "3_familias": 1082,
+   "14_familias": 1460,
+   "32_familias": 1736,
+   "52_familias": 1806
+  },
+  "r=0.01 R=0.005": {
+   "nucleo_prueba": 2686,
+   "nucleo_total": 5969,
+   "una_familia": 1941,
+   "3_familias": 2686,
+   "14_familias": 3918,
+   "32_familias": 4486,
+   "52_familias": 4851
+  },
+  "r=0.02 R=0": {
+   "nucleo_prueba": 203,
+   "nucleo_total": 452,
+   "una_familia": 149,
+   "3_familias": 203,
+   "14_familias": 279,
+   "32_familias": 320,
+   "52_familias": 344
+  },
+  "r=0.02 R=0.005": {
+   "nucleo_prueba": 540,
+   "nucleo_total": 1200,
+   "una_familia": 386,
+   "3_familias": 540,
+   "14_familias": 728,
+   "32_familias": 865,
+   "52_familias": 900
+  },
+  "r=0.02 R=0.01": {
+   "nucleo_prueba": 1341,
+   "nucleo_total": 2980,
+   "una_familia": 969,
+   "3_familias": 1341,
+   "14_familias": 1891,
+   "32_familias": 2238,
+   "52_familias": 2421
+  }
+ }
+}

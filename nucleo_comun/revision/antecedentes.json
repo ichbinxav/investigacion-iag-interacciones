@@ -1,0 +1,131 @@
+{
+ "conclusion": "El método no es nuevo, y no conviene presentarlo como tal. Todas las piezas que he buscado tienen fuente conocida, y en 2026 ya hay trabajos que juntan casi todas.\n\nEl más cercano es arXiv 2606.30852. Prueba a la vez una regla aprendida y reglas sencillas, reparte delta entre familias, usa orden fijo con prueba binomial exacta y despliega la candidata certificada más barata. Si ninguna compensa, vuelve al proceso completo; después propone una auditoría periódica. He comprobado con cálculo que la cota de Clopper-Pearson del núcleo toma las mismas decisiones que esa prueba binomial.\n\n(a) PIEZAS Y FUENTES\n- Learn-then-Test: 2110.01052.\n- Control de riesgo: 2101.02703.\n- Árboles y adquisición con coste: Norton 1989, Núñez 1991 y Turney 1995, citados en el repaso 2502.11067.\n- Vigilancia secuencial del riesgo: 2110.06177.\n- Apuestas para medias acotadas: Waudby-Smith y Ramdas.\n- Auditoría al azar con e-procesos: 2406.10490.\n\n(b) ¿EXISTE YA EL CONJUNTO?\nNo he encontrado ningún trabajo ni producto que reúna las cuatro cosas: elegir qué consultar con coste, garantía de muestra finita, alarma con e-valores que devuelve a la referencia, y un mismo motor sin cambios en dominios distintos. Hay trabajos que cubren dos o tres. No encontrarlo no prueba que sea nuevo, y la unión parece un paso previsible.\n\n(c) COMPETENCIA\n- IA: enrutadores como Bedrock, cachés como LangCache y vCache, y cascadas SQL de Snowflake.\n- Etiquetado: solapamiento dinámico de Toloka y SageMaker Ground Truth, este último cerrado a clientes nuevos.\n- Pruebas adaptativas: NCLEX.\n- Biblioteca: MAPIE ofrece control de riesgo y vigilancia, aunque no una política de adquisición.\n\n(d) QUÉ PUEDE DIFERENCIARSE CON HONESTIDAD\nEs ingeniería, no teoría: un contrato pequeño, un núcleo congelado de 234 líneas, reglas sencillas que compiten con la aprendida bajo la misma prueba, y auditoría integrada. Falta demostrar que eso ahorra trabajo a terceros frente a MAPIE más código propio.\n\nLos resultados actuales no permiten vender mejor rendimiento. En dos de las tres conexiones el núcleo acaba en la misma regla sencilla que el mejor rival. En documentos gasta un 12 % más que el mejor rival sencillo y un 67 % más que el selector histórico.\n\nFrase defendible: «una implementación pequeña y reutilizable de técnicas conocidas, con garantía bajo casos parecidos y auditoría posterior».",
+ "hallazgos": [
+  {
+   "titulo": "El antecedente más cercano ya hace casi toda la parte de elección y garantía",
+   "detalle": "«When Does Learning to Stop Help?» (Dong, Qin y Shah, 2606.30852) certifica juntas una familia aprendida y otra de presupuestos fijos. Recorre cada una de conservadora a agresiva, para en el primer suspenso, reparte delta/m y despliega la candidata certificada más barata, con vuelta al razonamiento completo. También propone auditar una muestra y recalibrar si el riesgo supera el objetivo. Diferencias con el núcleo: solo trata parada temprana en modelos de razonamiento, no elige entre varias acciones de consulta y su auditoría no usa e-valores. A cambio, recalibra; el núcleo solo vuelve a la referencia y se queda ahí. Su riesgo es perder una respuesta correcta que el proceso completo sí daba, no cualquier desacuerdo.",
+   "gravedad": "informativo",
+   "evidencia": "Leído en el texto del PDF: figura 1, sección 3.5, proposición 1 y guía de uso. Una búsqueda de «betting», «anytime» y «e-value» en ese texto no dio resultados. En nucleo.py: aprende() usa delta/3 y para en el primer suspenso; Ejecutor no reaprende tras la alarma.",
+   "url": "https://arxiv.org/abs/2606.30852"
+  },
+  {
+   "titulo": "Clopper-Pearson en orden fijo es la misma prueba que la binomial exacta de Learn-then-Test",
+   "detalle": "Aceptar una política cuando la cota superior de Clopper-Pearson no pasa del riesgo equivale a aceptarla cuando el valor p binomial no pasa de delta. No debe presentarse como garantía propia. Learn-then-Test es de Angelopoulos, Bates, Candès, Jordan y Lei (2021).",
+   "gravedad": "informativo",
+   "evidencia": "Medido: en 1.440 combinaciones de n, delta, riesgo y fallos hubo 0 decisiones distintas, y la cota coincide con la fórmula beta con diferencia máxima de 2,7e-15. Del artículo original leí solo la ficha y el resumen; el orden fijo lo vi en el buscador y en 2606.30852.",
+   "url": "https://arxiv.org/abs/2110.01052"
+  },
+  {
+   "titulo": "RouteCert: adquisición secuencial con coste y garantía frente a la información completa",
+   "detalle": "Compra fuentes o parejas de fuentes según lo que reducen la duda por unidad de coste, para y certifica con una prueba binomial exacta. Por defecto mide el acuerdo con un modelo que lo ve todo, que es casi la misma idea de «referencia». Se probó en emociones multimodales, actividad con sensores y electrocardiogramas, así que también cruza dominios. Garantiza por patrón de fuentes final, algo más fino que la garantía media del núcleo. Se abstiene en vez de seguir leyendo. No encontré vigilancia temporal en lo consultado.",
+   "gravedad": "informativo",
+   "evidencia": "Leído mediante la herramienta de lectura web, que resume: 200.000 de 212.555 caracteres.",
+   "url": "https://arxiv.org/abs/2608.15520"
+  },
+  {
+   "titulo": "BABR: política aprendida por programación dinámica con precios sombra y certificado Clopper-Pearson",
+   "detalle": "En cascadas de modelos decide si responder, llamar a otro modelo o pasar a una persona. Usa una recursión de Bellman con precios para el riesgo, parecida a la tabla del núcleo con lambda. Después certifica una sola política congelada con cotas de Clopper-Pearson. Se probó en MMLU y HotpotQA. No vi vigilancia de cambios.",
+   "gravedad": "informativo",
+   "evidencia": "Leído mediante la herramienta de lectura web: primeros 100.000 de 200.471 caracteres. La parte final no está comprobada.",
+   "url": "https://arxiv.org/abs/2612.02027"
+  },
+  {
+   "titulo": "Agentes de diagnóstico clínico con parada certificada",
+   "detalle": "«Safe to Stop?» decide parar, seguir pidiendo pruebas o derivar, con costes por prueba y Learn-then-Test. No elige la prueba, que la propone el modelo base. Sirve de aviso: solo pasa el criterio conjunto en 6 de 20 repartos, y los autores lo presentan como exploratorio, no como certificado de seguridad.",
+   "gravedad": "informativo",
+   "evidencia": "Leído mediante la herramienta de lectura web: primeros 100.000 de 132.609 caracteres.",
+   "url": "https://arxiv.org/abs/2609.09678"
+  },
+  {
+   "titulo": "La salida temprana con control de riesgo ya estaba publicada en 2024",
+   "detalle": "«Early Time Classification with Accumulated Accuracy Gap Control» usa Learn-then-Test, valor p binomial y orden fijo para parar antes, comparando con la predicción de la secuencia completa. «Fast yet Safe» controla la diferencia respecto al modelo completo en visión, texto e imagen. Ambos dejan los cambios de distribución como trabajo futuro.",
+   "gravedad": "informativo",
+   "evidencia": "Leídos mediante la herramienta de lectura web. Del segundo (2405.20915), solo 100.000 de 155.438 caracteres.",
+   "url": "https://arxiv.org/abs/2402.00857"
+  },
+  {
+   "titulo": "La alarma con apuestas es conocida, y también actuar al saltar",
+   "detalle": "Podkopaev y Ramdas (2110.06177) plantean la vigilancia secuencial del riesgo de un modelo desplegado. Timans y otros (2506.16416) usan por umbral el mismo producto de apuestas, 1 + lambda(z - riesgo). Drift2Act (2603.08578) consulta pocas etiquetas, calcula un certificado válido en todo momento y elige entre recalibrar, reentrenar, volver atrás o pasar a una persona. Xu, Karampatziakis y Mineiro (2406.10490) combinan etiquetado aleatorio con presupuesto y e-procesos. Volver a la referencia tras la alarma es un caso simple de esta línea.",
+   "gravedad": "informativo",
+   "evidencia": "Los cuatro leídos mediante la herramienta de lectura web, los tres primeros en parte. La fórmula de nucleo.py, e*(1+b*(fallo-riesgo)), coincide con la que describe 2506.16416.",
+   "url": "https://arxiv.org/abs/2506.16416"
+  },
+  {
+   "titulo": "Ya se combinan cascada, auditoría al azar y ajuste en línea",
+   "detalle": "JASCO (2612.06384) usa un juez barato, uno fuerte y una persona, y audita al azar con una tasa que baja hasta el 5 %, igual que la auditoría por defecto del núcleo. Se readapta, pero su garantía es asintótica y con condiciones. «Reliable AI-Assisted Decisions via Selective Auditing» (2610.31662) promete, según su resumen, control de errores no auditados sin supuestos sobre los datos. Conviene compararse con este último, porque la garantía inicial del núcleo exige casos parecidos.",
+   "gravedad": "informativo",
+   "evidencia": "JASCO: herramienta de lectura web más una búsqueda por palabras en el PDF. 2610.31662: solo ficha y resumen.",
+   "url": "https://arxiv.org/abs/2612.06384"
+  },
+  {
+   "titulo": "Un marco común de adquisición de información ya existe, sin garantía",
+   "detalle": "AFABench reúne bajo una misma interfaz políticas de adquisición con coste para salud, imagen, física y mercadotecnia. En lo leído no aparecen garantías estadísticas ni vigilancia. Los métodos miopes están a menudo entre los mejores en datos reales, y un método estático destaca en varios. Es la comparación académica natural para la tabla aprendida del núcleo, que solo se ha medido contra reglas sencillas y el selector histórico.",
+   "gravedad": "informativo",
+   "evidencia": "Leído mediante la herramienta de lectura web: primeros 100.000 de 183.617 caracteres. Los rivales actuales constan en examen_*.json.",
+   "url": "https://arxiv.org/abs/2508.14734"
+  },
+  {
+   "titulo": "En votos, el núcleo redescubre una regla publicada",
+   "detalle": "La política elegida es pedir votos hasta tener 3 de ventaja. Es la votación por margen delta de Boyarskaya e Ipeirotis, cuyos autores dicen que la matemática de base es clásica. El ahorro del 93,4 % es frente a leer unos 51 votos por imagen. Frente a la regla de ventaja la razón de costes es 1,0: ningún ahorro adicional.",
+   "gravedad": "informativo",
+   "evidencia": "examen_votos.json: regla con umbral 3, coste 3,38 votos y «ventaja de m votos» con el mismo coste. Del artículo leí la ficha y el resumen.",
+   "url": "https://arxiv.org/abs/2111.06390"
+  },
+  {
+   "titulo": "Los resultados propios no apoyan un mensaje de mejor rendimiento",
+   "detalle": "En documentos el núcleo gasta un 12,3 % más que «enlace con umbral» (intervalo de 10,6 % a 14,0 %) y un 67 % más que el selector histórico. Matiz: ese rival tuvo un 2,14 % de fallos en el examen, algo por encima del 2 % pedido, y el núcleo un 1,41 %. El histórico tuvo 4 fallos, frente a 23 del núcleo. En la conexión con selector empata exactamente con usar un mismo tamaño para todas las preguntas. Según el criterio escrito antes de medir, perder en una aplicación impide dar por apoyada la generalidad.",
+   "gravedad": "informativo",
+   "evidencia": "Leído en examen_documentos.json, examen_selector.json, examen_votos.json y CRITERIO_PREVIO.md. No he repetido los exámenes."
+  },
+  {
+   "titulo": "IA: los enrutadores comerciales ofrecen un ajuste de calidad, no una garantía visible",
+   "detalle": "Bedrock predice la calidad de dos modelos de una misma familia y cambia según una diferencia fijada, con un modelo de reserva. Su documentación dice que no ajusta las decisiones con datos de rendimiento de la aplicación y no menciona garantía estadística. Ese es un hueco real para el núcleo, aunque la investigación reciente ya lo ataca. Not Diamond entrena enrutadores con datos del cliente, según el buscador. De Martian y OpenRouter no obtuve detalles.",
+   "gravedad": "informativo",
+   "evidencia": "Documentación de Bedrock leída entera. Las dos páginas de Not Diamond que intenté abrir devolvieron error 403: solo buscador.",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html"
+  },
+  {
+   "titulo": "Caché: vCache ya promete un error máximo elegido por el usuario",
+   "detalle": "vCache aprende un umbral por entrada y, con cierta probabilidad, llama al modelo para comprobar. Su garantía supone datos del mismo origen y una curva sigmoide. LangCache de Redis usa un umbral de 0,85 por defecto y avisa de que un acierto de caché puede ser incorrecto. En caché, el rival técnico es vCache, no el umbral fijo.",
+   "gravedad": "informativo",
+   "evidencia": "vCache mediante la herramienta de lectura web: 100.000 de 112.269 caracteres. Página de conceptos de LangCache leída entera.",
+   "url": "https://arxiv.org/abs/2502.03771"
+  },
+  {
+   "titulo": "Procesamiento de datos con modelos: rivales con garantía y producto detrás",
+   "detalle": "BARGAIN elige umbrales entre un modelo barato y uno caro con garantía de muestra finita y una prueba válida al repetirse. Snowflake publica cascadas en flujo ejecutadas en Cortex AISQL; su garantía usa una aproximación normal. No comprobé si esos algoritmos están activos para clientes. Es probablemente el sector con competencia más directa.",
+   "gravedad": "informativo",
+   "evidencia": "BARGAIN (2509.02896) y Snowflake (2604.00660), leídos en parte mediante la herramienta de lectura web.",
+   "url": "https://arxiv.org/abs/2604.00660"
+  },
+  {
+   "titulo": "Etiquetado humano: pedir más votos solo cuando hace falta es una función comercial conocida",
+   "detalle": "El solapamiento dinámico de Toloka empieza con un mínimo de respuestas y pide otra si la confianza no llega al umbral, hasta un máximo. La documentación no presenta esa confianza como garantía comprobada. SageMaker Ground Truth busca al menos un 95 % de acierto con un conjunto de validación, sin que el cliente pueda cambiarlo, y ya no admite clientes nuevos.",
+   "gravedad": "informativo",
+   "evidencia": "Ground Truth leído entero. Toloka: leí la guía rusa mediante la herramienta; las páginas actuales de toloka.ai ya no mostraban esa función, así que no confirmo que siga a la venta.",
+   "url": "https://docs.aws.amazon.com/sagemaker/latest/dg/sms-automated-labeling.html"
+  },
+  {
+   "titulo": "Pruebas adaptativas: sector maduro con su propia estadística",
+   "detalle": "El examen NCLEX para cuando hay un 95 % de certeza de que el nivel está por encima o por debajo del corte, con un máximo de preguntas. La literatura usa la prueba secuencial de Wald y variantes desde hace años. Entrar aquí exigiría modelos psicométricos y validación que el núcleo no tiene.",
+   "gravedad": "informativo",
+   "evidencia": "Página de NCLEX leída mediante la herramienta. La literatura (por ejemplo 1106.2559) solo la vi en el buscador.",
+   "url": "https://www.nclex.com/computerized-adaptive-testing.page"
+  },
+  {
+   "titulo": "MAPIE es la alternativa genérica que un cliente técnico probaría primero",
+   "detalle": "Es una biblioteca abierta con control de riesgo, Learn-then-Test con orden fijo y vigilancia del riesgo desplegado. No vi una política de adquisición secuencial con costes. La diferencia práctica del núcleo sería unir esa política, la elección por coste y la auditoría tras un solo contrato.",
+   "gravedad": "informativo",
+   "evidencia": "Leí la portada y la página de pruebas de intercambiabilidad. Learn-then-Test, el orden fijo y la base en Podkopaev y Ramdas solo los vi en el buscador, porque las páginas de detalle dieron error 404.",
+   "url": "https://mapie.readthedocs.io/en/latest/content/exchangeability-testing/"
+  },
+  {
+   "titulo": "Lo que sí podría diferenciarse, y qué falta probar",
+   "detalle": "Candidatos honestos: (1) un mismo núcleo sin cambios para varias aplicaciones, con un adaptador corto; (2) elegir la siguiente consulta entre varias, no solo parar; (3) incluir reglas sencillas, de modo que el sistema pueda quedarse con una; (4) prueba, auditoría y vuelta a la referencia en una sola pieza pequeña y revisable. Para sostenerlo faltan una comparación con MAPIE más código propio en horas de integración, una con métodos de AFABench, y casos donde la acción aprendida gane a la mejor regla sencilla. También convendría recalibrar tras la alarma, como propone 2606.30852.",
+   "gravedad": "informativo",
+   "evidencia": "Deducido de nucleo.py, CONTRATO.md, los exámenes y los trabajos citados. No es una medición."
+  }
+ ],
+ "comprobado": "LOCAL\n- Leí enteros nucleo.py, CONTRATO.md, CRITERIO_PREVIO.md, ENMIENDA.md y los tres examen_*.json. De los adaptadores, solo las primeras 20 líneas.\n- Medí la equivalencia entre la cota del núcleo y la prueba binomial exacta: 0 decisiones distintas en 1.440 combinaciones.\n- El SHA-256 de nucleo.py al final sigue siendo e2578030f4050058... Creé mi carpeta y está vacía; no modifiqué archivos existentes del proyecto.\n\nLEÍDO DIRECTAMENTE\n- Pasajes clave de 2606.30852, extraídos del PDF.\n- Páginas completas de Bedrock, SageMaker Ground Truth y LangCache.\n\nLEÍDO MEDIANTE UNA HERRAMIENTA QUE RESUME LA PÁGINA\n(a menudo solo los primeros 100.000 caracteres)\n- Garantías y parada: 2402.00857, 2405.20915, 2602.03814, 2608.15520, 2609.09678, 2612.02027.\n- Vigilancia y auditoría: 2110.06177, 2406.10490, 2506.16416, 2603.08578, 2612.06384.\n- Cascadas y caché: 2502.03771, 2509.02896, 2604.00660, 2604.23577, 2607.25018.\n- Adquisición de información: 2502.11067, 2508.14734.\n- Webs: guía rusa de Toloka, NCLEX y dos páginas de MAPIE.\n\nSOLO FICHA Y RESUMEN\n- 2110.01052, 2111.06390 y 2610.31662.\n\nSOLO BUSCADOR\n- 2101.02703, el trabajo de Waudby-Smith y Ramdas, 1106.2559, Not Diamond y los detalles de Learn-then-Test en MAPIE.\n\nLas búsquedas no llevaban nombres del proyecto ni de personas del equipo.",
+ "no_comprobado": "- No hice una búsqueda profesional de patentes: solo una consulta general, sin coincidencia completa. No sirve para afirmar libertad de uso ni novedad.\n- Las fuentes históricas (Norton, Núñez, Turney) las conozco por el repaso 2502.11067, no por los originales. No pude confirmar en la web el trabajo de Howard de 1966 sobre valor de la información, y no abrí el de Wald.\n- De la mayoría de los artículos no leí el final ni los apéndices. Cuando digo que no vi vigilancia o garantía, me refiero a la parte consultada.\n- Muchos trabajos de 2026 son prepublicaciones. No comprobé su revisión por pares ni repetí sus resultados.\n- No probé ningún producto comercial. De Martian, OpenRouter, Labelbox, Hyperscience, Rossum e Instabase no obtuve documentación útil. Tampoco sé qué hacen por dentro los productos cerrados.\n- No confirmé que el solapamiento dinámico de Toloka siga disponible, ni que los algoritmos de Snowflake estén activos para clientes.\n- La revisión de documentos legales con parada garantizada y las cascadas de verificación de identidad aparecieron en el buscador como sectores cercanos, pero no los estudié.\n- No repetí los exámenes del núcleo ni medí el tiempo de integración, que es la ventaja que habría que demostrar."
+}

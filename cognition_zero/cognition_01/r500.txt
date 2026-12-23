@@ -1,0 +1,9 @@
+presupuesto 500
+acquisition {'cold': 100.0, 'replay': 100.0, 'placebo': 58.33, 'library': 74.58, 'hybrid': 84.58} BIDIRECCIONAL 100.0 errores 0
+transfer {'cold': 8.44, 'replay': 8.44, 'placebo': 7.4, 'library': 21.46, 'hybrid': 18.02} BIDIRECCIONAL 63.02 errores 10
+novel {'cold': 21.04, 'replay': 20.42, 'placebo': 16.67, 'library': 8.54, 'hybrid': 16.46} BIDIRECCIONAL 83.75 errores 1
+retention {'cold': 100.0, 'replay': 100.0, 'placebo': 58.33, 'library': 77.5, 'hybrid': 85.42} BIDIRECCIONAL 100.0 errores 0
+transferencia+novedad: hibrido-frio (4.86, [3.26, 6.46]) | bidireccional-hibrido (52.43, [48.68, 56.18])
+cold aciertos 182 errores 2 trabajo/acierto 3661.4 CPU 1.77
+hybrid aciertos 252 errores 2 trabajo/acierto 2591.0 CPU 2.54
+bidireccional aciertos 1007 trabajo/acierto 394.0

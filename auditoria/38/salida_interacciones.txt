@@ -1,0 +1,14 @@
+E    coincidencia exacta                n=3205 completo=116 metodo=123 perdidos=70 ganados=77 McNemar p=0.62
+E    contiene la respuesta              n=3205 completo=945 metodo=1304 perdidos=138 ganados=497 McNemar p=1.7e-48
+E    contiene, sin si/no                n=2935 completo=845 metodo=1206 perdidos=135 ganados=496 McNemar p=2.2e-49
+E    contiene, sin si/no ni truncadas   n=1481 completo=381 metodo=608 perdidos=33 ganados=260 McNemar p=6.5e-45
+B    coincidencia exacta                n=1562 completo=57 metodo=55 perdidos=38 ganados=36 McNemar p=0.91
+B    contiene la respuesta              n=1562 completo=465 metodo=627 perdidos=59 ganados=221 McNemar p=3.4e-23
+B    contiene, sin si/no                n=1427 completo=416 metodo=581 perdidos=56 ganados=221 McNemar p=2.4e-24
+B    contiene, sin si/no ni truncadas   n=730 completo=187 metodo=300 perdidos=9 ganados=122 McNemar p=1.9e-26
+EM en preguntas de si/no, contexto completo: 0 de 270
+respuestas cortadas a 32 tokens: {'full': 0.3785, 'E': 0.3963, 'B': 0.386}
+politicas con 8 preguntas: 19 | descartadas solo por wiki:7766: 19 | su respuesta contiene la correcta: 19
+mismo prompt en full y E: 82, texto distinto 9, cambia EM 0, cambia contiene 0
+mismo prompt en full y B: 35, texto distinto 5, cambia EM 0, cambia contiene 0
+mismo prompt en E y B: 540, texto distinto 43, cambia EM 0, cambia contiene 7

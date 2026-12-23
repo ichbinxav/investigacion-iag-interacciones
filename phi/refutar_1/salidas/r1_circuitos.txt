@@ -1,0 +1,29 @@
+--- 1. Gauss
+GL(3,2): 168 matrices, optimo 579; muestra 168: optimo 579, intercambio=3 -> 812, sumando fila -> 684, mejor de 4 formas x 6 ordenes -> 579 (+0.0 %)
+   tiempo: grupo ENTERO con distancias 0.33 ms; mejor Gauss sobre la muestra 15.2 ms = 90 us por matriz; Gauss simple 2.1 us
+GL(4,2): 20160 matrices, optimo 114610; muestra 1500: optimo 8598, intercambio=3 -> 13273, sumando fila -> 11494, mejor de 4 formas x 24 ordenes -> 8765 (+1.9 %)
+   tiempo: grupo ENTERO con distancias 129.48 ms; mejor Gauss sobre la muestra 642.7 ms = 428 us por matriz; Gauss simple 4.0 us
+--- 2. bidireccional en GL(4,2)
+coste medio por objetivo: capa completa 3666.675  corta al tocar 1871.2826388888889 | el mapa (241.920) compensa desde 65.97803186810938 y 129.28031018534153 objetivos AL AZAR
+semilla 96, 100 objetivos: 330504 capa; 166606 al tocar
+20.000 semillas, 100 objetivos: media 366746.1534 sd 36515.73167686043 dan justo 330.504: 7 semillas [   96  1557  2647  2693  3447  5431 13459]
+  n 20 esperado 73334 semillas 0-153 que aciertan: []
+  n 30 esperado 110000 semillas 0-153 que aciertan: []
+  n 40 esperado 146667 semillas 0-153 que aciertan: []
+  n 50 esperado 183334 semillas 0-153 que aciertan: []
+  n 60 esperado 220000 semillas 0-153 que aciertan: []
+  n 80 esperado 293334 semillas 0-153 que aciertan: []
+  n 100 esperado 366668 semillas 0-153 que aciertan: [96]
+  n 120 esperado 440001 semillas 0-153 que aciertan: []
+  n 150 esperado 550001 semillas 0-153 que aciertan: []
+  n 200 esperado 733335 semillas 0-153 que aciertan: []
+--- 3. A* con proyecciones, semilla 99
+estados por proyeccion {210}
+semilla 99 filas 128904 maximo con proyecciones 40824  bidireccional al tocar 184180
+semilla 42 filas 100884 maximo con proyecciones 32952  bidireccional al tocar 173035
+semilla 100 filas 106236 maximo con proyecciones 34404  bidireccional al tocar 185518
+semilla 101 filas 106344 maximo con proyecciones 34560  bidireccional al tocar 178218
+semilla 98 filas 98880 maximo con proyecciones 31560  bidireccional al tocar 169820
+        9.80 real         6.88 user         0.33 sys
+           154550272  maximum resident set size
+           102417032  peak memory footprint

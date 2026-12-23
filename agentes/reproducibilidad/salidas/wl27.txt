@@ -1,0 +1,59 @@
+
+en  200 documentos
+  Original  PPL     7.602 aciertos 57124 
+  WL27      PPL     7.633 aciertos 57021  cambio +0.41% [+0.35, +0.47] pierde 512 gana 409
+  4 bits    PPL     7.855 aciertos 56444  cambio +3.33% [+3.15, +3.52] pierde 2427 gana 1747
+  Q5_K      PPL     7.638 aciertos 56977  cambio +0.47% [+0.39, +0.55] pierde 1095 gana 948
+  WL27 frente a 4 bits: -2.83% [-3.00, -2.66]
+  WL27 frente a Q5_K: -0.07% [-0.17, +0.04]
+  4 bits frente a Q5_K: +2.85% [+2.64, +3.06]
+
+es  100 documentos
+  Original  PPL     5.383 aciertos 31739 
+  WL27      PPL     5.423 aciertos 31695  cambio +0.76% [+0.65, +0.86] pierde 450 gana 406
+  4 bits    PPL     5.483 aciertos 31573  cambio +1.87% [+1.68, +2.06] pierde 914 gana 748
+  Q5_K      PPL     5.405 aciertos 31730  cambio +0.42% [+0.33, +0.51] pierde 432 gana 423
+  WL27 frente a 4 bits: -1.09% [-1.27, -0.92]
+  WL27 frente a Q5_K: +0.34% [+0.20, +0.47]
+  4 bits frente a Q5_K: +1.44% [+1.25, +1.65]
+
+zh  25 documentos
+  Original  PPL     8.691 aciertos 7048 
+  WL27      PPL     8.765 aciertos 7022  cambio +0.85% [+0.52, +1.19] pierde 137 gana 111
+  4 bits    PPL     8.920 aciertos 6956  cambio +2.64% [+1.94, +3.30] pierde 290 gana 198
+  Q5_K      PPL     8.733 aciertos 7003  cambio +0.49% [+0.25, +0.71] pierde 129 gana 84
+  WL27 frente a 4 bits: -1.74% [-2.25, -1.23]
+  WL27 frente a Q5_K: +0.36% [-0.02, +0.74]
+  4 bits frente a Q5_K: +2.14% [+1.50, +2.76]
+
+ko  25 documentos
+  Original  PPL     5.897 aciertos 7657 
+  WL27      PPL     5.968 aciertos 7626  cambio +1.21% [+0.84, +1.62] pierde 157 gana 126
+  4 bits    PPL     5.992 aciertos 7635  cambio +1.61% [+1.24, +2.00] pierde 212 gana 190
+  Q5_K      PPL     5.898 aciertos 7665  cambio +0.02% [-0.19, +0.22] pierde 91 gana 99
+  WL27 frente a 4 bits: -0.39% [-0.62, -0.15]
+  WL27 frente a Q5_K: +1.19% [+0.78, +1.64]
+  4 bits frente a Q5_K: +1.59% [+1.20, +2.00]
+
+ar  25 documentos
+  Original  PPL     7.056 aciertos 7262 
+  WL27      PPL     7.163 aciertos 7255  cambio +1.52% [+1.15, +1.88] pierde 151 gana 144
+  4 bits    PPL     7.232 aciertos 7212  cambio +2.49% [+2.00, +3.00] pierde 223 gana 173
+  Q5_K      PPL     7.109 aciertos 7244  cambio +0.74% [+0.56, +0.93] pierde 91 gana 73
+  WL27 frente a 4 bits: -0.95% [-1.18, -0.74]
+  WL27 frente a Q5_K: +0.77% [+0.42, +1.13]
+  4 bits frente a Q5_K: +1.74% [+1.27, +2.24]
+
+hi  25 documentos
+  Original  PPL     2.848 aciertos 9004 
+  WL27      PPL     2.856 aciertos 9007  cambio +0.27% [+0.08, +0.46] pierde 107 gana 110
+  4 bits    PPL     2.861 aciertos 9023  cambio +0.44% [+0.19, +0.69] pierde 118 gana 137
+  Q5_K      PPL     2.847 aciertos 9005  cambio -0.05% [-0.15, +0.04] pierde 45 gana 46
+  WL27 frente a 4 bits: -0.16% [-0.34, -0.01]
+  WL27 frente a Q5_K: +0.33% [+0.10, +0.54]
+  4 bits frente a Q5_K: +0.49% [+0.23, +0.76]
+
+CALIDAD WL27 (ingles <2): True | 4 bits: False
+SIN DAÑO OCULTO WL27 {'es': np.True_, 'zh': np.True_, 'ko': np.True_, 'ar': np.True_, 'hi': np.True_}
+SIN DAÑO OCULTO 4 bits {'es': np.True_, 'zh': np.True_, 'ko': np.True_, 'ar': np.True_, 'hi': np.True_}
+PRODUCTO PROPIO (gana a 4 bits y a Q5_K): False

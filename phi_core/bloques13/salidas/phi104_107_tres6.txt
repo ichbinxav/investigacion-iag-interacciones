@@ -1,0 +1,4 @@
+tabla de tres columnas: 234360 estados = (2^6-1)(2^6-2)(2^6-4) = 234360; preparacion 2.19 s
+  uniforme : media parejas 6.55, XOR-2 6.88, ternas 8.18; XOR-2 > ternas en 1/300, ternas > XOR-2 en 284/300
+  palabras : media parejas 5.44, XOR-2 5.96, ternas 6.66; XOR-2 > ternas en 7/300, ternas > XOR-2 en 191/300
+documento: 600 matrices, 155 cotas mejoradas (25,8 %), 6.600 decisiones, orden aprendido sin ventaja de tiempo, preparacion 8 bits 38,48 s

@@ -1,0 +1,502 @@
+[
+{
+"S": 80,
+"ruido": 0,
+"sem": 11,
+"margen1": {
+"pct": 23.933,
+"mal": 0,
+"evaluadas": 286,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 23.978,
+"mal": 0,
+"evaluadas": 286,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 7.37,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+100,
+0
+]
+},
+"poda+1": {
+"pct": 7.041,
+"mal": 0,
+"evaluadas": 286,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 6.967,
+"mal": 0,
+"evaluadas": 285,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 80,
+"ruido": 0,
+"sem": 12,
+"margen1": {
+"pct": 22.85,
+"mal": 0,
+"evaluadas": 273,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 22.894,
+"mal": 0,
+"evaluadas": 273,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 7.134,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+100,
+0
+]
+},
+"poda+1": {
+"pct": 6.51,
+"mal": 0,
+"evaluadas": 273,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 6.534,
+"mal": 0,
+"evaluadas": 273,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 80,
+"ruido": 0.3,
+"sem": 11,
+"margen1": {
+"pct": 51.517,
+"mal": 0,
+"evaluadas": 617,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 51.561,
+"mal": 0,
+"evaluadas": 617,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 7.975,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+100,
+0
+]
+},
+"poda+1": {
+"pct": 11.221,
+"mal": 0,
+"evaluadas": 617,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 11.227,
+"mal": 0,
+"evaluadas": 613,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 80,
+"ruido": 0.3,
+"sem": 12,
+"margen1": {
+"pct": 49.6,
+"mal": 0,
+"evaluadas": 594,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 49.644,
+"mal": 0,
+"evaluadas": 594,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 7.643,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+100,
+0
+]
+},
+"poda+1": {
+"pct": 10.412,
+"mal": 0,
+"evaluadas": 594,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 10.468,
+"mal": 0,
+"evaluadas": 592,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 20,
+"ruido": 0,
+"sem": 11,
+"margen1": {
+"pct": 54.933,
+"mal": 0,
+"evaluadas": 658,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 54.978,
+"mal": 0,
+"evaluadas": 658,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 17.819,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+300,
+0
+]
+},
+"poda+1": {
+"pct": 21.174,
+"mal": 0,
+"evaluadas": 658,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 21.191,
+"mal": 0,
+"evaluadas": 655,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 20,
+"ruido": 0,
+"sem": 12,
+"margen1": {
+"pct": 53.6,
+"mal": 0,
+"evaluadas": 642,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 53.644,
+"mal": 0,
+"evaluadas": 642,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 17.384,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+300,
+0
+]
+},
+"poda+1": {
+"pct": 20.307,
+"mal": 0,
+"evaluadas": 642,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 20.346,
+"mal": 0,
+"evaluadas": 641,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 20,
+"ruido": 0.3,
+"sem": 11,
+"margen1": {
+"pct": 68.933,
+"mal": 0,
+"evaluadas": 826,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 68.978,
+"mal": 0,
+"evaluadas": 826,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 18.332,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+300,
+0
+]
+},
+"poda+1": {
+"pct": 24.745,
+"mal": 0,
+"evaluadas": 826,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 24.817,
+"mal": 0,
+"evaluadas": 824,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 20,
+"ruido": 0.3,
+"sem": 12,
+"margen1": {
+"pct": 67.517,
+"mal": 0,
+"evaluadas": 809,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 67.561,
+"mal": 0,
+"evaluadas": 809,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 18.169,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+300,
+0
+]
+},
+"poda+1": {
+"pct": 23.623,
+"mal": 0,
+"evaluadas": 809,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 23.677,
+"mal": 0,
+"evaluadas": 809,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 5,
+"ruido": 0,
+"sem": 11,
+"margen1": {
+"pct": 96.767,
+"mal": 0,
+"evaluadas": 1160,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 96.811,
+"mal": 0,
+"evaluadas": 1160,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 43.001,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+300,
+0
+]
+},
+"poda+1": {
+"pct": 65.663,
+"mal": 0,
+"evaluadas": 1160,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 65.718,
+"mal": 0,
+"evaluadas": 1159,
+"par": [
+300,
+2
+]
+}
+},
+{
+"S": 5,
+"ruido": 0,
+"sem": 12,
+"margen1": {
+"pct": 97.183,
+"mal": 0,
+"evaluadas": 1165,
+"par": [
+1,
+false
+]
+},
+"cruzada": {
+"pct": 97.228,
+"mal": 0,
+"evaluadas": 1165,
+"par": [
+1,
+true
+]
+},
+"poda": {
+"pct": 44.094,
+"mal": 0,
+"evaluadas": 1200,
+"par": [
+300,
+0
+]
+},
+"poda+1": {
+"pct": 66.609,
+"mal": 0,
+"evaluadas": 1165,
+"par": [
+300,
+1
+]
+},
+"propuesta": {
+"pct": 66.655,
+"mal": 0,
+"evaluadas": 1163,
+"par": [
+300,
+2
+]
+}
+}
+]

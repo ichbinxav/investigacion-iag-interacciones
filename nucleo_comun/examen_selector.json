@@ -1,0 +1,34 @@
+{
+ "app": "selector",
+ "desarrollo": 1573,
+ "examen": 1632,
+ "segundos": 3.9292280673980713,
+ "politica": "regla",
+ "regla": {
+  "rasgo": 0,
+  "signo": 1,
+  "umbral": 4.0,
+  "accion": "ampliar"
+ },
+ "referencia": 1139.3020833333333,
+ "nucleo": {
+  "coste": 456.4227941176471,
+  "ahorro": 0.5993838677251779,
+  "fallos": 10,
+  "tasa": 0.006127450980392157
+ },
+ "rivales": {
+  "un tamaño para todas": {
+   "coste": 456.4227941176471,
+   "ahorro": 0.5993838677251779,
+   "fallos": 10,
+   "tasa": 0.006127450980392157,
+   "umbral": 4.0,
+   "nucleo_entre_rival": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

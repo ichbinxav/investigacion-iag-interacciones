@@ -1,0 +1,43 @@
+H81 q 2 clase fria 7271 pares 13225
+H81 q 3 clase fria 4569 pares 8464
+
+ q2 150 mundos; previas 18.687 tablas peq 11.36 arbol optimo por accion 1.732 x6 10.39
+1 frio 6.06 frio_peso 5.767 trans 1.787 trans_peso 1.78 trans+previas 20.473 conjunto 5.72 | conj - (trans+previas) (-14.753, [-14.967, -14.527]) | conj-frio (-0.34, [-0.48, -0.2])
+2 frio 12.267 frio_peso 11.68 trans 3.533 trans_peso 3.527 trans+previas 22.22 conjunto 11.38 | conj - (trans+previas) (-10.84, [-11.107, -10.567]) | conj-frio (-0.887, [-1.087, -0.687])
+3 frio 18.353 frio_peso 17.533 trans 5.273 trans_peso 5.253 trans+previas 23.96 conjunto 16.267 | conj - (trans+previas) (-7.693, [-8.033, -7.347]) | conj-frio (-2.087, [-2.367, -1.82])
+4 frio 24.3 frio_peso 23.167 trans 7.02 trans_peso 6.933 trans+previas 25.707 conjunto 20.213 | conj - (trans+previas) (-5.493, [-6.007, -5.0]) | conj-frio (-4.087, [-4.54, -3.64])
+5 frio 30.047 frio_peso 28.613 trans 8.787 trans_peso 8.667 trans+previas 27.473 conjunto 23.433 | conj - (trans+previas) (-4.04, [-4.68, -3.38]) | conj-frio (-6.613, [-7.22, -6.013])
+6 frio 35.98 frio_peso 34.353 trans 10.5 trans_peso 10.38 trans+previas 29.187 conjunto 26.1 | conj - (trans+previas) (-3.087, [-3.86, -2.307]) | conj-frio (-9.88, [-10.653, -9.133])
+8 frio 47.853 frio_peso 45.587 trans 14.04 trans_peso 13.867 trans+previas 32.727 conjunto 30.653 | conj - (trans+previas) (-2.073, [-3.06, -1.087]) | conj-frio (-17.2, [-18.26, -16.16])
+10 frio 59.693 frio_peso 57.053 trans 17.44 trans_peso 17.24 trans+previas 36.127 conjunto 34.567 | conj - (trans+previas) (-1.56, [-2.66, -0.413]) | conj-frio (-25.127, [-26.327, -23.94])
+12 frio 71.533 frio_peso 68.373 trans 21.007 trans_peso 20.793 trans+previas 39.693 conjunto 38.193 | conj - (trans+previas) (-1.5, [-2.627, -0.28]) | conj-frio (-33.34, [-34.56, -32.093])
+ahorros K=6: trans/frio (70.82, [69.75, 71.83]) con previas (18.88, [17.52, 20.23]) conjunto/frio (27.46, [25.37, 29.49]) trans/conj (59.77, [58.25, 61.24]) conj/(trans+prev) (10.58, [7.84, 13.25])
+
+ q3 150 mundos; previas 12.227 tablas peq 11.773 arbol optimo por accion 1.357 x6 8.145
+1 frio 3.973 frio_peso 3.813 trans 1.427 trans_peso 1.38 trans+previas 13.653 conjunto 3.793 | conj - (trans+previas) (-9.86, [-9.993, -9.72]) | conj-frio (-0.18, [-0.28, -0.08])
+2 frio 8.14 frio_peso 7.78 trans 2.84 trans_peso 2.747 trans+previas 15.067 conjunto 7.593 | conj - (trans+previas) (-7.473, [-7.673, -7.273]) | conj-frio (-0.547, [-0.693, -0.413])
+3 frio 12.187 frio_peso 11.673 trans 4.207 trans_peso 4.16 trans+previas 16.433 conjunto 10.987 | conj - (trans+previas) (-5.447, [-5.727, -5.18]) | conj-frio (-1.2, [-1.413, -0.987])
+4 frio 16.1 frio_peso 15.487 trans 5.6 trans_peso 5.587 trans+previas 17.827 conjunto 13.72 | conj - (trans+previas) (-4.107, [-4.46, -3.76]) | conj-frio (-2.38, [-2.653, -2.093])
+5 frio 20.073 frio_peso 19.327 trans 7.04 trans_peso 7.0 trans+previas 19.267 conjunto 16.007 | conj - (trans+previas) (-3.26, [-3.687, -2.847]) | conj-frio (-4.067, [-4.447, -3.7])
+6 frio 24.147 frio_peso 23.26 trans 8.46 trans_peso 8.407 trans+previas 20.687 conjunto 18.013 | conj - (trans+previas) (-2.673, [-3.167, -2.193]) | conj-frio (-6.133, [-6.613, -5.667])
+8 frio 32.44 frio_peso 31.14 trans 11.26 trans_peso 11.173 trans+previas 23.487 conjunto 21.34 | conj - (trans+previas) (-2.147, [-2.713, -1.567]) | conj-frio (-11.1, [-11.713, -10.493])
+10 frio 40.667 frio_peso 38.933 trans 14.087 trans_peso 13.987 trans+previas 26.313 conjunto 24.4 | conj - (trans+previas) (-1.913, [-2.56, -1.253]) | conj-frio (-16.267, [-16.993, -15.533])
+12 frio 48.767 frio_peso 46.613 trans 16.88 trans_peso 16.74 trans+previas 29.107 conjunto 27.213 | conj - (trans+previas) (-1.893, [-2.527, -1.24]) | conj-frio (-21.553, [-22.353, -20.733])
+ahorros K=6: trans/frio (64.96, [63.68, 66.23]) con previas (14.33, [12.6, 16.07]) conjunto/frio (25.4, [23.55, 27.23]) trans/conj (53.03, [51.32, 54.7]) conj/(trans+prev) (12.92, [10.65, 15.25])
+
+ todo 300 mundos; previas 15.457 tablas peq 11.567 arbol optimo por accion 1.545 x6 9.268
+1 frio 5.017 frio_peso 4.79 trans 1.607 trans_peso 1.58 trans+previas 17.063 conjunto 4.757 | conj - (trans+previas) (-12.307, [-12.61, -12.003]) | conj-frio (-0.26, [-0.347, -0.177])
+2 frio 10.203 frio_peso 9.73 trans 3.187 trans_peso 3.137 trans+previas 18.643 conjunto 9.487 | conj - (trans+previas) (-9.157, [-9.41, -8.907]) | conj-frio (-0.717, [-0.84, -0.593])
+3 frio 15.27 frio_peso 14.603 trans 4.74 trans_peso 4.707 trans+previas 20.197 conjunto 13.627 | conj - (trans+previas) (-6.57, [-6.83, -6.317]) | conj-frio (-1.643, [-1.823, -1.467])
+4 frio 20.2 frio_peso 19.327 trans 6.31 trans_peso 6.26 trans+previas 21.767 conjunto 16.967 | conj - (trans+previas) (-4.8, [-5.117, -4.483]) | conj-frio (-3.233, [-3.523, -2.953])
+5 frio 25.06 frio_peso 23.97 trans 7.913 trans_peso 7.833 trans+previas 23.37 conjunto 19.72 | conj - (trans+previas) (-3.65, [-4.043, -3.263]) | conj-frio (-5.34, [-5.723, -4.97])
+6 frio 30.063 frio_peso 28.807 trans 9.48 trans_peso 9.393 trans+previas 24.937 conjunto 22.057 | conj - (trans+previas) (-2.88, [-3.337, -2.413]) | conj-frio (-8.007, [-8.51, -7.503])
+8 frio 40.147 frio_peso 38.363 trans 12.65 trans_peso 12.52 trans+previas 28.107 conjunto 25.997 | conj - (trans+previas) (-2.11, [-2.67, -1.533]) | conj-frio (-14.15, [-14.86, -13.457])
+10 frio 50.18 frio_peso 47.993 trans 15.763 trans_peso 15.613 trans+previas 31.22 conjunto 29.483 | conj - (trans+previas) (-1.737, [-2.383, -1.07]) | conj-frio (-20.697, [-21.56, -19.833])
+12 frio 60.15 frio_peso 57.493 trans 18.943 trans_peso 18.767 trans+previas 34.4 conjunto 32.703 | conj - (trans+previas) (-1.697, [-2.363, -1.013]) | conj-frio (-27.447, [-28.433, -26.457])
+ahorros K=6: trans/frio (68.47, [67.61, 69.31]) con previas (17.05, [15.93, 18.13]) conjunto/frio (26.63, [25.21, 28.07]) trans/conj (57.02, [55.81, 58.24]) conj/(trans+prev) (11.55, [9.73, 13.36])
+H82 q 2 clase amplia 7296 filas 300
+H82 q 3 clase amplia 4581 filas 300
+dentro 200 {'frio': 5.21, 'guiado': 4.195, 'mezcla': 4.205, 'minimo': 3.63, 'ingenua': 1.625, 'ingenua_ok': 1.0, 'ingenua_rechaza': 0.0, 'prev': 15.525} guiado vs frio (19.48, [17.47, 21.42]) mezcla vs guiado (0.01, [-0.065, 0.085]) guiado-minimo (0.565, [0.48, 0.65])
+fuera_primitiva 200 {'frio': 6.3, 'guiado': 6.28, 'mezcla': 6.255, 'minimo': 4.43, 'ingenua': 1.405, 'ingenua_ok': 0.0, 'ingenua_rechaza': 0.51, 'prev': 15.525} guiado vs frio (0.32, [-1.04, 1.69]) mezcla vs guiado (-0.025, [-0.105, 0.055]) guiado-minimo (1.85, [1.74, 1.96])
+fuera_compuesta 200 {'frio': 4.455, 'guiado': 4.63, 'mezcla': 4.59, 'minimo': 3.125, 'ingenua': 1.3, 'ingenua_ok': 0.0, 'ingenua_rechaza': 0.585, 'prev': 15.525} guiado vs frio (-3.93, [-6.04, -1.88]) mezcla vs guiado (-0.04, [-0.125, 0.045]) guiado-minimo (1.505, [1.375, 1.635])

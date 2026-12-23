@@ -1,0 +1,16 @@
+ex_flower a=3 k=2 color/mejor 1.01157 mejor 0.5793 mejor/inferior 1.08119
+ex_flower a=5 k=13 color/mejor 1.04881 mejor 0.5778 mejor/inferior 1.11115
+ex_flower a=5 k=5 color/mejor 1.03616 mejor 0.5531 mejor/inferior 1.12487
+ex_flower a=7 k=25 color/mejor 1.0706 mejor 0.5850 mejor/inferior 1.14661
+ex_mapa0 a=3 k=2 color/mejor 1.00551 mejor 0.5625 mejor/inferior 1.02198
+ex_mapa0 a=5 k=13 color/mejor 1.02076 mejor 0.5395 mejor/inferior 1.0375
+ex_mapa0 a=5 k=5 color/mejor 1.01728 mejor 0.5323 mejor/inferior 1.0425
+ex_mapa0 a=7 k=25 color/mejor 1.03711 mejor 0.5389 mejor/inferior 1.05625
+ex_mapa2 a=3 k=2 color/mejor 1.01526 mejor 0.5831 mejor/inferior 1.06717
+ex_mapa2 a=5 k=13 color/mejor 1.04799 mejor 0.5543 mejor/inferior 1.06596
+ex_mapa2 a=5 k=5 color/mejor 1.035 mejor 0.5485 mejor/inferior 1.07507
+ex_mapa2 a=7 k=25 color/mejor 1.05774 mejor 0.5525 mejor/inferior 1.08291
+ex_mapa10 a=3 k=2 color/mejor 1.03656 mejor 0.6236 mejor/inferior 1.31811
+ex_mapa10 a=5 k=13 color/mejor 1.09017 mejor 0.6144 mejor/inferior 1.18154
+ex_mapa10 a=5 k=5 color/mejor 1.04663 mejor 0.6048 mejor/inferior 1.27919
+ex_mapa10 a=7 k=25 color/mejor 1.08662 mejor 0.6061 mejor/inferior 1.18797

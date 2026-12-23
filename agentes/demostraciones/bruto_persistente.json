@@ -1,0 +1,27 @@
+{
+ "averia persistente m=1 f=1 hasta 4 preguntas": {
+  "casos": 2,
+  "D_mas_f_no_basta": 0,
+  "ejemplo": null
+ },
+ "averia persistente m=1 f=2 hasta 5 preguntas": {
+  "casos": 1,
+  "D_mas_f_no_basta": 0,
+  "ejemplo": null
+ },
+ "averia persistente m=2 f=1 hasta 6 preguntas": {
+  "casos": 30,
+  "D_mas_f_no_basta": 0,
+  "ejemplo": null
+ },
+ "averia persistente m=2 f=2 hasta 8 preguntas": {
+  "casos": 30,
+  "D_mas_f_no_basta": 0,
+  "ejemplo": null
+ },
+ "averia persistente m=3 f=1 hasta 6 preguntas": {
+  "casos": 407,
+  "D_mas_f_no_basta": 0,
+  "ejemplo": null
+ }
+}

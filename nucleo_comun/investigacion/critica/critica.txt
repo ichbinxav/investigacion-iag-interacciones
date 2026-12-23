@@ -1,0 +1,13 @@
+C1 r 0.2 K 25 k 2 binomial 0.0982 adversario 0.1212 cota C1 0.2511 OK
+C1 r 0.3 K 16 k 2 binomial 0.0994 adversario 0.1226 cota C1 0.2533 OK
+C1 r 0.2 K 30 k 3 binomial 0.1227 adversario 0.1605 cota C1 0.3326 OK
+C1 r 0.1 K 30 k 1 binomial 0.1837 adversario 0.2160 cota C1 0.3777 OK
+Cadena: casos 225 fallos 0 holgura minima 1.45e-02 | 3 pasos, 3000 casos, 0 fallos: directa 0.0998% suma 0.4092%
+Ventanas hasta n 2 : casos 1 fallos 0 0.4 s
+Ventanas hasta n 3 : casos 4 fallos 0 0.4 s
+Ventanas hasta n 4 : casos 9 fallos 0 0.4 s
+Ventanas hasta n 5 : casos 17 fallos 0 0.4 s
+Ventanas hasta n 6 : casos 28 fallos 0 0.4 s
+Ventanas hasta n 7 : casos 43 fallos 0 0.6 s
+Ventanas hasta n 8 : casos 62 fallos 0 1.4 s
+Ventanas hasta n 9 : casos 86 fallos 0 4.2 s

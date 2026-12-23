@@ -1,0 +1,9 @@
+{"que": "603_bytes", "bits": 4824.8, "bytes": 603.1}
+{"que": "margenes_vs_no_ceros", "coste_consulta": 2, "margenes": 0.56, "no_ceros": 0.4}
+{"que": "margenes_vs_no_ceros", "coste_consulta": 1, "margenes": 0.38, "no_ceros": 0.4}
+{"que": "percentil_basta", "casos": 7350, "errores": 0}
+{"que": "mensajes", "casos": 182, "sin_retraso_desacuerdos": 0, "con_retraso_1_mejoran": 11, "de": 84, "ejemplo_H_D_t_fin_instante_minimo_plan": [3, 1, 1, 5, 3, 2, [0, 2]]}
+10 {'regla': 165632, 'adaptador_C': 176386, 'escalon_0.5': 189457, 'escalon_1': 222825, 'escalon_2': 332286} {'regla': '0/399', 'adaptador_C': '0/399', 'escalon_0.5': '0/399', 'escalon_1': '0/399', 'escalon_2': '0/399'}
+60 {'regla': 90464, 'adaptador_C': 92786, 'escalon_0.5': 94782, 'escalon_1': 99567, 'escalon_2': 111589} {'regla': '0/202', 'adaptador_C': '0/202', 'escalon_0.5': '0/202', 'escalon_1': '0/202', 'escalon_2': '0/202'}
+300 {'regla': 32632, 'adaptador_C': 32707, 'escalon_0.5': 32963, 'escalon_1': 33226, 'escalon_2': 34371} {'regla': '0/6', 'adaptador_C': '0/6', 'escalon_0.5': '0/6', 'escalon_1': '0/6', 'escalon_2': '0/6'}
+s 8.9

@@ -1,0 +1,14 @@
+k1 w2 n2 azar 0.50000 inf 0.5 det 1
+k1 w2 n3 azar 0.60000 inf 0.5 det 1
+k1 w2 n4 azar 0.66667 inf 0.5 det 1
+k1 w2 n5 azar 1.02326 inf 1.0 det 2
+k1 w2 n6 azar 1.11111 inf 1.0 det 2
+k1 w3 n3 azar 1.00000 inf 1.0 det 2
+k1 w3 n4 azar 1.14286 inf 1.0 det 2
+k1 w3 n5 azar 1.20690 inf 1.0 det 2
+k1 w3 n6 azar 1.33333 inf 1.0 det 2
+k1 w4 n4 azar 1.50000 inf 1.5 det 3
+k1 w4 n5 azar 1.66667 inf 1.5 det 3
+k1 w4 n6 azar 1.72973 inf 1.5 det 3
+k1 w5 n5 azar 2.00000 inf 2.0 det 4
+k1 w5 n6 azar 2.18182 inf 2.0 det 4

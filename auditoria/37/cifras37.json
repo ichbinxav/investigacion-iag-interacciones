@@ -1,0 +1,1164 @@
+[
+{
+"seccion": "54",
+"que": "2,5 frente a 4 bits ",
+"recalculado": 276.68774,
+"escrito": 276.69,
+"coincide": true
+},
+{
+"seccion": "54",
+"que": "2,5 frente a 4 bits ic-",
+"recalculado": 267.85405,
+"escrito": 267.7,
+"coincide": true
+},
+{
+"seccion": "54",
+"que": "2,5 frente a 4 bits ic+",
+"recalculado": 285.85276,
+"escrito": 285.9,
+"coincide": true
+},
+{
+"seccion": "54",
+"que": "PPL bf16",
+"recalculado": 22.72373,
+"escrito": 22.72,
+"coincide": true
+},
+{
+"seccion": "54",
+"que": "PPL b4.25-m31",
+"recalculado": 25.44255,
+"escrito": 25.44,
+"coincide": true
+},
+{
+"seccion": "54",
+"que": "PPL b4-m31",
+"recalculado": 26.70335,
+"escrito": 26.7,
+"coincide": true
+},
+{
+"seccion": "54",
+"que": "PPL b2.5-m15",
+"recalculado": 100.58826,
+"escrito": 100.59,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "sencillo/partida ",
+"recalculado": -10.20903,
+"escrito": -10.2,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "sencillo/partida ic-",
+"recalculado": -11.20801,
+"escrito": -11.2,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "sencillo/partida ic+",
+"recalculado": -9.19319,
+"escrito": -9.2,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "conjunto/sencillo ",
+"recalculado": -0.21434,
+"escrito": -0.2,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "conjunto/sencillo ic-",
+"recalculado": -0.5359,
+"escrito": -0.5,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "conjunto/sencillo ic+",
+"recalculado": 0.10347,
+"escrito": 0.1,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "bloques de 8 ",
+"recalculado": -10.20903,
+"escrito": -10.2,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "bloques de 8 ic-",
+"recalculado": -11.3962,
+"escrito": -11.4,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "bloques de 8 ic+",
+"recalculado": -9.07848,
+"escrito": -9.1,
+"coincide": true
+},
+{
+"seccion": "56",
+"que": "ventanas mejor",
+"recalculado": 122.0,
+"escrito": 122,
+"coincide": true
+},
+{
+"seccion": "51",
+"que": "trellis_6",
+"recalculado": 0.43923,
+"escrito": 0.44,
+"coincide": true
+},
+{
+"seccion": "51",
+"que": "trellis_5",
+"recalculado": 1.02333,
+"escrito": 1.02,
+"coincide": true
+},
+{
+"seccion": "51",
+"que": "trellis_4",
+"recalculado": 4.55949,
+"escrito": 4.56,
+"coincide": true
+},
+{
+"seccion": "51",
+"que": "trellis_3",
+"recalculado": 14.62928,
+"escrito": 14.63,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en wl27 ",
+"recalculado": 0.40624,
+"escrito": 0.41,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en wl27 ic-",
+"recalculado": 0.3455,
+"escrito": 0.35,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en wl27 ic+",
+"recalculado": 0.46737,
+"escrito": 0.47,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en int4 ",
+"recalculado": 3.33258,
+"escrito": 3.33,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en int4 ic-",
+"recalculado": 3.1506,
+"escrito": 3.15,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en int4 ic+",
+"recalculado": 3.51801,
+"escrito": 3.52,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en q5k ",
+"recalculado": 0.47226,
+"escrito": 0.47,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en q5k ic-",
+"recalculado": 0.39439,
+"escrito": 0.39,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en q5k ic+",
+"recalculado": 0.54931,
+"escrito": 0.55,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es wl27 ",
+"recalculado": 0.7551,
+"escrito": 0.76,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es wl27 ic-",
+"recalculado": 0.64602,
+"escrito": 0.65,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es wl27 ic+",
+"recalculado": 0.86217,
+"escrito": 0.86,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es int4 ",
+"recalculado": 1.86685,
+"escrito": 1.87,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es int4 ic-",
+"recalculado": 1.68125,
+"escrito": 1.68,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es int4 ic+",
+"recalculado": 2.05773,
+"escrito": 2.06,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es q5k ",
+"recalculado": 0.41684,
+"escrito": 0.42,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es q5k ic-",
+"recalculado": 0.32574,
+"escrito": 0.33,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "es q5k ic+",
+"recalculado": 0.51112,
+"escrito": 0.51,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh wl27 ",
+"recalculado": 0.84961,
+"escrito": 0.85,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh wl27 ic-",
+"recalculado": 0.51557,
+"escrito": 0.52,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh wl27 ic+",
+"recalculado": 1.19326,
+"escrito": 1.19,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh int4 ",
+"recalculado": 2.63692,
+"escrito": 2.64,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh int4 ic-",
+"recalculado": 1.9396,
+"escrito": 1.94,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh int4 ic+",
+"recalculado": 3.29808,
+"escrito": 3.3,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh q5k ",
+"recalculado": 0.4864,
+"escrito": 0.49,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh q5k ic-",
+"recalculado": 0.25362,
+"escrito": 0.25,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "zh q5k ic+",
+"recalculado": 0.70302,
+"escrito": 0.71,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko wl27 ",
+"recalculado": 1.20963,
+"escrito": 1.21,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko wl27 ic-",
+"recalculado": 0.84599,
+"escrito": 0.84,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko wl27 ic+",
+"recalculado": 1.61463,
+"escrito": 1.62,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko int4 ",
+"recalculado": 1.60712,
+"escrito": 1.61,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko int4 ic-",
+"recalculado": 1.2392,
+"escrito": 1.24,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko int4 ic+",
+"recalculado": 1.99573,
+"escrito": 2.0,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko q5k ",
+"recalculado": 0.01525,
+"escrito": 0.02,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko q5k ic-",
+"recalculado": -0.18545,
+"escrito": -0.19,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ko q5k ic+",
+"recalculado": 0.21161,
+"escrito": 0.22,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar wl27 ",
+"recalculado": 1.51898,
+"escrito": 1.52,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar wl27 ic-",
+"recalculado": 1.15468,
+"escrito": 1.15,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar wl27 ic+",
+"recalculado": 1.88639,
+"escrito": 1.88,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar int4 ",
+"recalculado": 2.49254,
+"escrito": 2.49,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar int4 ic-",
+"recalculado": 2.00787,
+"escrito": 2.0,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar int4 ic+",
+"recalculado": 2.99566,
+"escrito": 3.0,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar q5k ",
+"recalculado": 0.74376,
+"escrito": 0.74,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar q5k ic-",
+"recalculado": 0.55112,
+"escrito": 0.56,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "ar q5k ic+",
+"recalculado": 0.92625,
+"escrito": 0.93,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi wl27 ",
+"recalculado": 0.27489,
+"escrito": 0.27,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi wl27 ic-",
+"recalculado": 0.07707,
+"escrito": 0.08,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi wl27 ic+",
+"recalculado": 0.45723,
+"escrito": 0.46,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi int4 ",
+"recalculado": 0.43895,
+"escrito": 0.44,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi int4 ic-",
+"recalculado": 0.19263,
+"escrito": 0.19,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi int4 ic+",
+"recalculado": 0.6876,
+"escrito": 0.69,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi q5k ",
+"recalculado": -0.05116,
+"escrito": -0.05,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi q5k ic-",
+"recalculado": -0.14611,
+"escrito": -0.15,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "hi q5k ic+",
+"recalculado": 0.04346,
+"escrito": 0.04,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en wl27/q5k ",
+"recalculado": -0.06571,
+"escrito": -0.07,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en wl27/q5k ic-",
+"recalculado": -0.16864,
+"escrito": -0.17,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "en wl27/q5k ic+",
+"recalculado": 0.03625,
+"escrito": 0.04,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "pierde",
+"recalculado": 512.0,
+"escrito": 512,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "gana",
+"recalculado": 409.0,
+"escrito": 409,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "peor documento wl27",
+"recalculado": 2.17658,
+"escrito": 2.2,
+"coincide": true
+},
+{
+"seccion": "61",
+"que": "peor documento int4",
+"recalculado": 7.62099,
+"escrito": 7.6,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "PPL uniforme",
+"recalculado": 36.63355,
+"escrito": 36.63,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "PPL actual",
+"recalculado": 31.11128,
+"escrito": 31.11,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "PPL capas",
+"recalculado": 27.93285,
+"escrito": 27.93,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "PPL vocab_en",
+"recalculado": 31.36644,
+"escrito": 31.37,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "PPL vocab",
+"recalculado": 27.1127,
+"escrito": 27.11,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "PPL ambos",
+"recalculado": 24.58335,
+"escrito": 24.58,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "PPL awq",
+"recalculado": 15.64933,
+"escrito": 15.65,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "capas/actual ",
+"recalculado": -10.21632,
+"escrito": -10.2,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "capas/actual ic-",
+"recalculado": -10.8419,
+"escrito": -10.9,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "capas/actual ic+",
+"recalculado": -9.59339,
+"escrito": -9.6,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "vocab/actual ",
+"recalculado": -12.85251,
+"escrito": -12.9,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "vocab/actual ic-",
+"recalculado": -13.36733,
+"escrito": -13.4,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "vocab/actual ic+",
+"recalculado": -12.33034,
+"escrito": -12.3,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "ambos/actual ",
+"recalculado": -20.98251,
+"escrito": -21.0,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "ambos/actual ic-",
+"recalculado": -21.70328,
+"escrito": -21.7,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "ambos/actual ic+",
+"recalculado": -20.24815,
+"escrito": -20.2,
+"coincide": true
+},
+{
+"seccion": "63",
+"que": "documentos mejores",
+"recalculado": 180.0,
+"escrito": 180,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q4im PPL",
+"recalculado": 0.23963,
+"escrito": 0.24,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q4im KL",
+"recalculado": 4.08276,
+"escrito": 4.08,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "mix_337 PPL",
+"recalculado": 0.00833,
+"escrito": 0.01,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "mix_337 KL",
+"recalculado": 0.63639,
+"escrito": 0.64,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q5im PPL",
+"recalculado": 0.10679,
+"escrito": 0.11,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q5im KL",
+"recalculado": 1.23821,
+"escrito": 1.24,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q5 PPL",
+"recalculado": 0.29801,
+"escrito": 0.3,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q5 KL",
+"recalculado": 4.2899,
+"escrito": 4.29,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q6 PPL",
+"recalculado": 0.06086,
+"escrito": 0.06,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q6 KL",
+"recalculado": 0.86344,
+"escrito": 0.86,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q6im PPL",
+"recalculado": -0.00509,
+"escrito": -0.01,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "q6im KL",
+"recalculado": 0.39331,
+"escrito": 0.39,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "razon KL q5im 6",
+"recalculado": 0.51396,
+"escrito": 0.51,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "razon KL q4im 6",
+"recalculado": 0.15587,
+"escrito": 0.16,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "razon KL q6 6",
+"recalculado": 0.73704,
+"escrito": 0.74,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "razon KL q5 5",
+"recalculado": 0.38339,
+"escrito": 0.38,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "razon KL q5im 5",
+"recalculado": 1.22817,
+"escrito": 1.23,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "razon KL q6 5",
+"recalculado": 1.66784,
+"escrito": 1.67,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "textos con menos KL",
+"recalculado": 239.0,
+"escrito": 239,
+"coincide": true
+},
+{
+"seccion": "66",
+"que": "textos con menos PPL",
+"recalculado": 142.0,
+"escrito": 142,
+"coincide": true
+},
+{
+"seccion": "69",
+"que": "rondas/sencillo ",
+"recalculado": -3.3216,
+"escrito": -3.3,
+"coincide": true
+},
+{
+"seccion": "69",
+"que": "rondas/sencillo ic-",
+"recalculado": -3.70379,
+"escrito": -3.7,
+"coincide": true
+},
+{
+"seccion": "69",
+"que": "rondas/sencillo ic+",
+"recalculado": -2.93666,
+"escrito": -2.9,
+"coincide": true
+},
+{
+"seccion": "69",
+"que": "una pasada/sencillo ",
+"recalculado": -0.9313,
+"escrito": -0.9,
+"coincide": true
+},
+{
+"seccion": "69",
+"que": "una pasada/sencillo ic-",
+"recalculado": -1.35557,
+"escrito": -1.4,
+"coincide": true
+},
+{
+"seccion": "69",
+"que": "una pasada/sencillo ic+",
+"recalculado": -0.49652,
+"escrito": -0.5,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/comps4/wiki/orig ",
+"recalculado": 3.97064,
+"escrito": 3.97,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/comps4/wiki/orig ",
+"recalculado": 2.05186,
+"escrito": 2.05,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/compn4/wiki/orig ",
+"recalculado": 4.54233,
+"escrito": 4.54,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/compn4/wiki/orig ",
+"recalculado": 2.31911,
+"escrito": 2.32,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/gptqf4/wiki/orig ",
+"recalculado": 16.12708,
+"escrito": 16.13,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/gptqf4/wiki/orig ",
+"recalculado": 7.28739,
+"escrito": 7.29,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/comps3/wiki/orig ",
+"recalculado": 18.33028,
+"escrito": 18.33,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/comps3/wiki/orig ",
+"recalculado": 8.11892,
+"escrito": 8.12,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/gptq_of/wiki/orig ",
+"recalculado": 20.51173,
+"escrito": 20.51,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/awq_of/wiki/orig ",
+"recalculado": 19.09976,
+"escrito": 19.1,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/uni4/wiki/orig ",
+"recalculado": 4.69595,
+"escrito": 4.7,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/rot4/wiki/orig ",
+"recalculado": 3.66981,
+"escrito": 3.67,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/comps3/wiki/gptqf4 ",
+"recalculado": 1.89723,
+"escrito": 1.9,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/comps3/wiki/gptqf4 ic-",
+"recalculado": 1.27545,
+"escrito": 1.28,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/comps3/wiki/gptqf4 ic+",
+"recalculado": 2.52431,
+"escrito": 2.53,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/comps4/wiki/gptqf4 ",
+"recalculado": -10.46822,
+"escrito": -10.47,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/comps4/wiki/gptqf4 ic-",
+"recalculado": -11.02191,
+"escrito": -11.0,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/comps4/wiki/gptqf4 ic+",
+"recalculado": -9.93662,
+"escrito": -9.94,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/comps3/tres/gptqf4 ",
+"recalculado": 0.77504,
+"escrito": 0.78,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/comps4/tres/gptqf4 ",
+"recalculado": -4.87991,
+"escrito": -4.88,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/comps4/tres/gptqf4 ic-",
+"recalculado": -5.23834,
+"escrito": -5.2,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/comps4/tres/gptqf4 ic+",
+"recalculado": -4.52499,
+"escrito": -4.5,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "tres/comps4/tres/gptqf4 ",
+"recalculado": -5.92793,
+"escrito": -5.93,
+"coincide": true
+},
+{
+"seccion": "70",
+"que": "wiki/compn4/wiki/gptq4 ",
+"recalculado": -15.66687,
+"escrito": -15.67,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "examen comps3/exl3_3 ",
+"recalculado": 0.96941,
+"escrito": 0.969,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "examen comps3/exl3_3 ic-",
+"recalculado": 0.95312,
+"escrito": 0.953,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "examen comps3/exl3_3 ic+",
+"recalculado": 0.98604,
+"escrito": 0.986,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "examen comps4/exl3_4 ",
+"recalculado": 1.00727,
+"escrito": 1.007,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "examen comps4/exl3_4 ic-",
+"recalculado": 0.98702,
+"escrito": 0.987,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "examen comps4/exl3_4 ic+",
+"recalculado": 1.02844,
+"escrito": 1.028,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "noticias comps3/exl3_3 ",
+"recalculado": 1.01642,
+"escrito": 1.016,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "noticias comps3/exl3_3 ic-",
+"recalculado": 0.99477,
+"escrito": 0.995,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "noticias comps3/exl3_3 ic+",
+"recalculado": 1.03909,
+"escrito": 1.039,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "noticias comps4/exl3_4 ",
+"recalculado": 1.00357,
+"escrito": 1.004,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "noticias comps4/exl3_4 ic-",
+"recalculado": 0.97676,
+"escrito": 0.977,
+"coincide": true
+},
+{
+"seccion": "71",
+"que": "noticias comps4/exl3_4 ic+",
+"recalculado": 1.03128,
+"escrito": 1.031,
+"coincide": true
+},
+{
+"seccion": "38",
+"que": "p de 25/14",
+"recalculado": 0.10813,
+"escrito": 0.11,
+"coincide": true
+},
+{
+"seccion": "38",
+"que": "p de 4/0",
+"recalculado": 0.125,
+"escrito": 0.125,
+"coincide": true
+},
+{
+"seccion": "5",
+"que": "p de 5/5",
+"recalculado": 1.0,
+"escrito": 1,
+"coincide": true
+},
+{
+"seccion": "62",
+"que": "p de 118/70",
+"recalculado": 0.00057,
+"escrito": 0.0006,
+"coincide": true
+},
+{
+"seccion": "58",
+"que": "cota con 0 de 640",
+"recalculado": 0.46699,
+"escrito": 0.47,
+"coincide": true
+}
+]

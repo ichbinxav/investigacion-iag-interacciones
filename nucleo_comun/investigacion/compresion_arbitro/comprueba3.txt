@@ -1,0 +1,20 @@
+0 gate_proj con 0,4: 0.0336 | elegida 0.7 ganancia 0.0485 4.7
+0 up_proj con 0,4: -0.0376 | elegida 0.9 ganancia 0.0018 5.1
+0 down_proj con 0,4: -0.0455 | elegida 0.95 ganancia 0.0004 5.6
+6 gate_proj con 0,4: 0.0112 | elegida 0.7 ganancia 0.0261 6.0
+6 up_proj con 0,4: -0.0303 | elegida 0.9 ganancia 0.0029 6.4
+6 down_proj con 0,4: 0.0087 | elegida 0.7 ganancia 0.0239 7.1
+12 gate_proj con 0,4: 0.0359 | elegida 0.6 ganancia 0.0448 7.6
+12 up_proj con 0,4: -0.0041 | elegida 0.7 ganancia 0.0164 8.3
+12 down_proj con 0,4: 0.0424 | elegida 0.6 ganancia 0.0492 9.0
+18 gate_proj con 0,4: 0.0163 | elegida 0.6 ganancia 0.0273 9.5
+18 up_proj con 0,4: -0.0054 | elegida 0.7 ganancia 0.0133 9.9
+18 down_proj con 0,4: 0.0017 | elegida 0.7 ganancia 0.0179 10.4
+23 gate_proj con 0,4: 0.0252 | elegida 0.7 ganancia 0.0407 10.8
+23 up_proj con 0,4: 0.0109 | elegida 0.7 ganancia 0.0308 11.2
+23 down_proj con 0,4: -0.0197 | elegida 0.8 ganancia 0.0079 11.8
+rango 0.0003687836441475314 0.049203441665769065 media 0.023465190807069068
+mlp.up_proj bits 3.3999720982142856 entropia 3.386268617109492 vuelta exacta True
+self_attn.q_proj bits 3.4028419961734695 entropia 3.3887309609661846 vuelta exacta True
+vocabulario: 3 bits bajos no nulos con exponente>0: 0 subnormales 0.0032725685956116863
+14.7

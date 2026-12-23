@@ -1,0 +1,86 @@
+{
+"azar": {
+"n": 60,
+"nolocal_propone": 60,
+"nolocal_exacta": 60,
+"tabla_propone": 60,
+"tabla_exacta": 60
+},
+"banco_L_tabla": 16,
+"fuera": {
+"mediana": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"segunda_aparicion": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"dos_mayores_antes": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"mayor_que_vecino_izq": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"pares": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"maximos_locales": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"orden_por_frecuencia": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"mitad_primera": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"aparece_tres": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"sin_extremos": {
+"nolocal": 0,
+"tabla": 0,
+"soporte": 6,
+"local": null
+},
+"un_distinto_menor_antes": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+},
+"intercambia_parejas": {
+"nolocal": null,
+"tabla": null,
+"soporte": null,
+"local": null
+}
+},
+"casos": 582,
+"sondas": 321
+}

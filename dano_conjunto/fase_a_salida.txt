@@ -1,0 +1,31 @@
+bases: {'partida': 96, 'sencillo': 91, 'r1': 86, 'r3': 86, 'r5': 84}
+
+== 1. Grupos NO tocados: el cambio de su valor al cambiar de base, es parejo o desigual?
+par de bases | grupos | rho | desviacion real entre grupos del resto (nats) | la que daria solo el ruido | fiabilidad entre mitades [IC95]
+partida  -> sencillo | 52 | 0.83 | 0.0041 | 0.0019 | +0.54 [+0.23 a +0.77]
+      los que mas se apartan: L06.mlp+1 -0.0139 (z=-5.0), L19.mlp-1 +0.0051 (z=+4.1), L02.mlp-1 -0.0144 (z=-3.6), L23.attn-1 +0.0023 (z=+2.9), L16.mlp-1 +0.0059 (z=+2.9), L02.attn-1 +0.0065 (z=+2.8)
+      grupos con |z|>2: 14 de 52 (por azar se esperan 2.4); |z|>3: 3
+partida  -> r1       | 38 | 0.79 | 0.0042 | 0.0018 | +0.57 [+0.18 a +0.82]
+partida  -> r3       | 38 | 0.79 | 0.0043 | 0.0018 | +0.58 [+0.17 a +0.80]
+partida  -> r5       | 32 | 0.81 | 0.0039 | 0.0019 | +0.42 [+0.02 a +0.73]
+      los que mas se apartan: L23.mlp-1 +0.0093 (z=+4.3), L21.mlp-1 +0.0056 (z=+3.3), L19.mlp-1 +0.0055 (z=+3.2), L23.mlp+1 -0.0052 (z=-3.1), L02.mlp-1 -0.0117 (z=-2.8), L22.mlp-1 +0.0043 (z=+2.8)
+      grupos con |z|>2: 13 de 32 (por azar se esperan 1.5); |z|>3: 4
+sencillo -> r1       | 68 | 0.98 | 0.0018 | 0.0015 | +0.18 [-0.20 a +0.58]
+sencillo -> r3       | 64 | 0.98 | 0.0018 | 0.0016 | -0.01 [-0.36 a +0.43]
+sencillo -> r5       | 58 | 1.00 | 0.0018 | 0.0016 | -0.22 [-0.61 a +0.40]
+r1       -> r3       | 82 | 1.00 | 0.0007 | 0.0008 | -0.12 [-0.40 a +0.20]
+r1       -> r5       | 76 | 1.00 | 0.0011 | 0.0009 | +0.08 [-0.19 a +0.33]
+r3       -> r5       | 80 | 1.00 | 0.0010 | 0.0007 | +0.53 [+0.07 a +0.74]
+
+== 2. Lo que esta en juego, SOLO entre grupos no tocados: elegir con medidas viejas o con frescas
+Se elige con las ventanas pares y se juzga con las impares de la base nueva. Subir y bajar 1 bit sin gastar mas bytes. 200 repartos de ventanas.
+partida  -> sencillo | 52 grupos-cambio | con viejas -0.0139 (12.4 cambios) | con frescas -0.0164 (11.2) | ventaja de re-medir -0.0024 [-0.0304 a +0.0215] | en comun 8.6
+partida  -> r1       | 38 grupos-cambio | con viejas +0.0110 (4.5 cambios) | con frescas +0.0040 (2.7) | ventaja de re-medir -0.0070 [-0.0365 a +0.0228] | en comun 1.3
+partida  -> r3       | 38 grupos-cambio | con viejas +0.0088 (4.4 cambios) | con frescas +0.0005 (3.1) | ventaja de re-medir -0.0083 [-0.0427 a +0.0089] | en comun 1.6
+partida  -> r5       | 32 grupos-cambio | con viejas +0.0102 (2.3 cambios) | con frescas +0.0035 (0.8) | ventaja de re-medir -0.0066 [-0.0331 a +0.0240] | en comun 0.3
+sencillo -> r1       | 68 grupos-cambio | con viejas +0.0067 (7.0 cambios) | con frescas +0.0014 (5.6) | ventaja de re-medir -0.0053 [-0.0285 a +0.0140] | en comun 3.2
+sencillo -> r3       | 64 grupos-cambio | con viejas +0.0088 (5.6 cambios) | con frescas +0.0028 (4.4) | ventaja de re-medir -0.0060 [-0.0266 a +0.0139] | en comun 2.8
+sencillo -> r5       | 58 grupos-cambio | con viejas +0.0103 (3.5 cambios) | con frescas +0.0076 (2.4) | ventaja de re-medir -0.0027 [-0.0229 a +0.0266] | en comun 1.2
+r1       -> r3       | 82 grupos-cambio | con viejas +0.0082 (4.8 cambios) | con frescas +0.0057 (5.8) | ventaja de re-medir -0.0025 [-0.0328 a +0.0199] | en comun 3.4
+r1       -> r5       | 76 grupos-cambio | con viejas +0.0103 (2.6 cambios) | con frescas +0.0106 (3.1) | ventaja de re-medir +0.0003 [-0.0337 a +0.0383] | en comun 1.5
+r3       -> r5       | 80 grupos-cambio | con viejas +0.0089 (3.3 cambios) | con frescas +0.0106 (3.2) | ventaja de re-medir +0.0018 [-0.0219 a +0.0353] | en comun 2.1

@@ -1,0 +1,350 @@
+{
+ "1": {
+  "0.0": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 151749,
+    "errores": 0,
+    "aprendidas": 2000,
+    "memoria": 2000,
+    "peor_tarea": 88,
+    "seg": 0.30738587499945424
+   },
+   "mejor": {
+    "preguntas": 130000,
+    "errores": 0,
+    "aprendidas": 2000,
+    "memoria": 2000,
+    "peor_tarea": 65,
+    "seg": 1.4678690830041887
+   }
+  },
+  "0.1": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 143870,
+    "errores": 0,
+    "aprendidas": 1826,
+    "memoria": 1826,
+    "peor_tarea": 85,
+    "seg": 0.3929638329864247
+   },
+   "mejor": {
+    "preguntas": 123846,
+    "errores": 0,
+    "aprendidas": 1826,
+    "memoria": 1826,
+    "peor_tarea": 65,
+    "seg": 1.6788308749964926
+   }
+  },
+  "0.25": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 129130,
+    "errores": 0,
+    "aprendidas": 1499,
+    "memoria": 1499,
+    "peor_tarea": 82,
+    "seg": 0.36949170799925923
+   },
+   "mejor": {
+    "preguntas": 111697,
+    "errores": 0,
+    "aprendidas": 1499,
+    "memoria": 1499,
+    "peor_tarea": 65,
+    "seg": 1.65379454199865
+   }
+  },
+  "0.5": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 107380,
+    "errores": 0,
+    "aprendidas": 1030,
+    "memoria": 1030,
+    "peor_tarea": 85,
+    "seg": 0.2693916249991162
+   },
+   "mejor": {
+    "preguntas": 93602,
+    "errores": 0,
+    "aprendidas": 1030,
+    "memoria": 1030,
+    "peor_tarea": 65,
+    "seg": 1.2430120420031017
+   }
+  },
+  "0.75": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 84058,
+    "errores": 0,
+    "aprendidas": 538,
+    "memoria": 538,
+    "peor_tarea": 82,
+    "seg": 0.15944624999247026
+   },
+   "mejor": {
+    "preguntas": 74354,
+    "errores": 0,
+    "aprendidas": 538,
+    "memoria": 538,
+    "peor_tarea": 65,
+    "seg": 0.8443318750069011
+   }
+  },
+  "0.9": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 68707,
+    "errores": 0,
+    "aprendidas": 237,
+    "memoria": 237,
+    "peor_tarea": 78,
+    "seg": 0.07976900000358
+   },
+   "mejor": {
+    "preguntas": 62344,
+    "errores": 0,
+    "aprendidas": 237,
+    "memoria": 237,
+    "peor_tarea": 65,
+    "seg": 0.5810083750111517
+   }
+  }
+ },
+ "2": {
+  "0.0": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 151788,
+    "errores": 0,
+    "aprendidas": 2000,
+    "memoria": 2000,
+    "peor_tarea": 87,
+    "seg": 0.4807553749997169
+   },
+   "mejor": {
+    "preguntas": 130000,
+    "errores": 0,
+    "aprendidas": 2000,
+    "memoria": 2000,
+    "peor_tarea": 65,
+    "seg": 2.080503083008807
+   }
+  },
+  "0.1": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 143770,
+    "errores": 0,
+    "aprendidas": 1823,
+    "memoria": 1823,
+    "peor_tarea": 88,
+    "seg": 0.43880554201314226
+   },
+   "mejor": {
+    "preguntas": 123750,
+    "errores": 0,
+    "aprendidas": 1823,
+    "memoria": 1823,
+    "peor_tarea": 65,
+    "seg": 1.9391989579889923
+   }
+  },
+  "0.25": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 130295,
+    "errores": 0,
+    "aprendidas": 1528,
+    "memoria": 1528,
+    "peor_tarea": 86,
+    "seg": 0.37237016699509695
+   },
+   "mejor": {
+    "preguntas": 112736,
+    "errores": 0,
+    "aprendidas": 1528,
+    "memoria": 1528,
+    "peor_tarea": 65,
+    "seg": 1.659678583004279
+   }
+  },
+  "0.5": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 107780,
+    "errores": 0,
+    "aprendidas": 1040,
+    "memoria": 1040,
+    "peor_tarea": 85,
+    "seg": 0.2573022500000661
+   },
+   "mejor": {
+    "preguntas": 93946,
+    "errores": 0,
+    "aprendidas": 1040,
+    "memoria": 1040,
+    "peor_tarea": 65,
+    "seg": 1.2091324590001022
+   }
+  },
+  "0.75": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 83868,
+    "errores": 0,
+    "aprendidas": 537,
+    "memoria": 537,
+    "peor_tarea": 84,
+    "seg": 0.1451857909996761
+   },
+   "mejor": {
+    "preguntas": 74242,
+    "errores": 0,
+    "aprendidas": 537,
+    "memoria": 537,
+    "peor_tarea": 65,
+    "seg": 0.8115862080012448
+   }
+  },
+  "0.9": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 68532,
+    "errores": 0,
+    "aprendidas": 230,
+    "memoria": 230,
+    "peor_tarea": 81,
+    "seg": 0.08402020898938645
+   },
+   "mejor": {
+    "preguntas": 62092,
+    "errores": 0,
+    "aprendidas": 230,
+    "memoria": 230,
+    "peor_tarea": 65,
+    "seg": 0.554548457992496
+   }
+  }
+ },
+ "3": {
+  "0.0": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 151662,
+    "errores": 0,
+    "aprendidas": 2000,
+    "memoria": 2000,
+    "peor_tarea": 84,
+    "seg": 0.4585606250038836
+   },
+   "mejor": {
+    "preguntas": 130000,
+    "errores": 0,
+    "aprendidas": 2000,
+    "memoria": 2000,
+    "peor_tarea": 65,
+    "seg": 1.9618990839953767
+   }
+  },
+  "0.1": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 144649,
+    "errores": 0,
+    "aprendidas": 1841,
+    "memoria": 1841,
+    "peor_tarea": 86,
+    "seg": 0.4302862080076011
+   },
+   "mejor": {
+    "preguntas": 124399,
+    "errores": 0,
+    "aprendidas": 1841,
+    "memoria": 1841,
+    "peor_tarea": 65,
+    "seg": 1.8459992080024676
+   }
+  },
+  "0.25": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 130875,
+    "errores": 0,
+    "aprendidas": 1542,
+    "memoria": 1542,
+    "peor_tarea": 87,
+    "seg": 0.373506667005131
+   },
+   "mejor": {
+    "preguntas": 113289,
+    "errores": 0,
+    "aprendidas": 1542,
+    "memoria": 1542,
+    "peor_tarea": 65,
+    "seg": 1.4156798330077436
+   }
+  },
+  "0.5": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 107092,
+    "errores": 0,
+    "aprendidas": 1024,
+    "memoria": 1024,
+    "peor_tarea": 84,
+    "seg": 0.20714633299212437
+   },
+   "mejor": {
+    "preguntas": 93339,
+    "errores": 0,
+    "aprendidas": 1024,
+    "memoria": 1024,
+    "peor_tarea": 65,
+    "seg": 0.946091833000537
+   }
+  },
+  "0.75": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 83535,
+    "errores": 0,
+    "aprendidas": 528,
+    "memoria": 528,
+    "peor_tarea": 83,
+    "seg": 0.10720895801205188
+   },
+   "mejor": {
+    "preguntas": 73932,
+    "errores": 0,
+    "aprendidas": 528,
+    "memoria": 528,
+    "peor_tarea": 65,
+    "seg": 0.5658389160089428
+   }
+  },
+  "0.9": {
+   "sin": 130000,
+   "original": {
+    "preguntas": 68972,
+    "errores": 0,
+    "aprendidas": 240,
+    "memoria": 240,
+    "peor_tarea": 82,
+    "seg": 0.062336832997971214
+   },
+   "mejor": {
+    "preguntas": 62573,
+    "errores": 0,
+    "aprendidas": 240,
+    "memoria": 240,
+    "peor_tarea": 65,
+    "seg": 0.3878594589914428
+   }
+  }
+ }
+}

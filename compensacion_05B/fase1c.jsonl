@@ -1,0 +1,25 @@
+{"matriz": "model.layers.12.mlp.down_proj", "b": 2, "brazo": "codec", "res": 0.08156969607913579, "cal": 0.08045663356305176, "bytes": 1167360}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 2, "brazo": "codec optima", "res": 0.07289243473764404, "cal": 0.07205927686165564, "bytes": 1167360}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 2, "brazo": "comp", "res": 0.047125417885419026, "cal": 0.03972794790067676, "bytes": 1167360}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 2, "brazo": "comp optima", "res": 0.03985352076605199, "cal": 0.03354790294956947, "bytes": 1167360}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 2, "brazo": "comp sin escala", "res": 0.0392230715034964, "cal": 0.033070613322718045, "bytes": 1157632}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 2, "brazo": "RTN mse", "res": 0.1679712893198233, "cal": 0.16739894128938798, "bytes": 1157632}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 2, "brazo": "GPTQ mse", "res": 0.08670571821446514, "cal": 0.07457790167118895, "bytes": 1157632}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 2, "brazo": "GPTQ minmax", "res": 0.20787515556293126, "cal": 0.179536533672502, "bytes": 1157632}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 3, "brazo": "codec", "res": 0.02156370935907118, "cal": 0.021183212871759186, "bytes": 1712128}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 3, "brazo": "codec optima", "res": 0.019008682099891466, "cal": 0.01874477057302633, "bytes": 1712128}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 3, "brazo": "comp", "res": 0.012274118754217522, "cal": 0.01022490752396162, "bytes": 1712128}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 3, "brazo": "comp optima", "res": 0.01023871807632802, "cal": 0.00853485119464934, "bytes": 1712128}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 3, "brazo": "comp sin escala", "res": 0.010089646825665662, "cal": 0.008421848588823536, "bytes": 1702400}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 3, "brazo": "RTN mse", "res": 0.04911982590284206, "cal": 0.049024881292387155, "bytes": 1702400}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 3, "brazo": "GPTQ mse", "res": 0.023414975179425323, "cal": 0.0197900329830928, "bytes": 1702400}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 3, "brazo": "GPTQ minmax", "res": 0.03701457472577056, "cal": 0.03130488639071376, "bytes": 1702400}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "codec", "res": 0.005590125982521969, "cal": 0.005497180324177855, "bytes": 2256896}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "codec optima", "res": 0.004910351887457943, "cal": 0.004868965972188369, "bytes": 2256896}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "comp", "res": 0.0031598423193088566, "cal": 0.0026244889652810165, "bytes": 2256896}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "comp optima", "res": 0.002642207743249335, "cal": 0.0021934025507827954, "bytes": 2256896}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "comp sin escala", "res": 0.002596299299903263, "cal": 0.0021626750493343025, "bytes": 2247168}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "RTN mse", "res": 0.013150508274029984, "cal": 0.013118079476863921, "bytes": 2247168}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "GPTQ mse", "res": 0.006416783788083504, "cal": 0.0054051272193144165, "bytes": 2247168}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "GPTQ minmax", "res": 0.007969933617590139, "cal": 0.0067251480882399945, "bytes": 2247168}
+{"matriz": "model.layers.12.mlp.down_proj", "b": 4, "brazo": "GPTQ oficial", "res": 0.010717122085984453, "cal": 0.010650446203320294, "bytes": 0}

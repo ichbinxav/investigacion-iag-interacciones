@@ -1,0 +1,30 @@
+CRITERIO (escrito el 23/12/2026 antes de medir nada propio; solo se habian leido informes, codigo y cifras publicadas)
+
+Moneda comun: operaciones = composiciones + inversiones calculadas + pasos de ejecutar la solucion. Se cuentan desde cero
+(preparacion + 50 tareas) y aparte las 11 ultimas. El tiempo es secundario: hay muchos procesos a la vez en este Mac.
+Ahorro = 100*(1 - suma(metodo)/suma(rival)); intervalo 95 % por remuestreo de MUNDOS (3000 veces), nunca de tareas sueltas.
+"Gana" solo si el intervalo no contiene 0. Con 3 tamanos se exige el mismo signo en los tres para hablar en general.
+
+REP. Con las semillas publicadas los recuentos deben salir identicos (los tiempos no se exigen).
+
+E1 (H65). 40 mundos nuevos por tamano 7,8,9: semilla 5500000+101*i. Calibracion en 10 mundos aparte, 5400000+101*i.
+  Rivales, cada uno con su mejor parametro de calibracion para coste total:
+   fijo_sr   indice fijo por anchura con tope de entradas (rejilla fina) + busqueda atras que no deshace el ultimo paso
+   todo      metodo H65 tal cual; todo_sr = el mismo con la misma mejora y profundidad calibrada (trato igual)
+   perezoso  indice hacia delante que crece mientras se resuelve (razon delante/atras calibrada)
+   factor    tabla por estabilizadores (Schreier-Sims con palabras, idea de H66-B), contando tambien sus inversiones
+  La idea H65 aguanta si todo_sr gana a fijo_sr y perezoso en total en los tres tamanos. Es la opcion a usar solo si gana a factor.
+  Se da tambien el numero de ejecuciones por solucion a partir del cual se pierde la ventaja.
+
+E2 (H66-A). Hipotesis: recorrer claves u en orden de anchura y mirar T*u es la MISMA bola que la busqueda atras desde T;
+  el ahorro de operaciones publicado (6,74/10,76/14,36 %) vendria solo de no repetir composiciones.
+  Prueba: mismas caches, 40 mundos nuevos 5600000+101*i, frente a busqueda atras sin deshacer el ultimo paso.
+  Si queda menos de 1/3 del ahorro o el intervalo toca 0 en algun tamano, la "ventaja del certificado" es de contabilidad, no de idea.
+
+E3 (recompensa). 40 repeticiones completas con mundos nuevos (entreno 5700000.., prueba 5800000..) y sorteo de exploracion nuevo.
+  El selector aporta si gana al mejor brazo fijo ELEGIDO EN ENTRENO (no en prueba) con intervalo por repeticion que excluya 0.
+
+E4 (H66-B). Motor C++ con capa NEON. Mundos nuevos 5900000.. (100 por tamano), calibracion 5950000.. (24).
+  Rival reforzado: cache plana con punteros al padre en vez de cadenas y topes de 1/16 a completo.
+  Se comprueba ademas el fallo en grupos que no son S_n ni A_n (generadores estructurados) y n>9.
+  La ventaja se mantiene si total y final ganan en los tres tamanos con el rival elegido en calibracion.

@@ -1,0 +1,4 @@
+desv. del libro 1.2441119 max 3.9492188 valores distintos 10746
+{'K': 4, 'escala': 1.2, 'teselas': 480, 'err_rel': 0.004587620031088591, 'RD_gauss': np.float64(3.884019189675642), 'bits_reservados': 3.995787045483495, 'ee': 0.00044881964566074046, 'consistente': 1.0, 's': 23.83821415901184}
+{'K': 3, 'escala': 1.2, 'teselas': 480, 'err_rel': 0.01737861894071102, 'RD_gauss': np.float64(2.9232713762091938), 'bits_reservados': 2.99768708796959, 'ee': 0.00039594264424660716, 'consistente': 1.0, 's': 23.413091897964478}
+H0 gaussiano min-max grupo 128 3.48134261562858

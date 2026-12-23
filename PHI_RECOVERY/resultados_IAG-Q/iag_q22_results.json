@@ -1,0 +1,26 @@
+[
+  {
+    "delta": 0.001,
+    "queries": 131008,
+    "errors": 0,
+    "learned": 552,
+    "memory": 552,
+    "seconds": 0.38076825500002087
+  },
+  {
+    "delta": 1e-06,
+    "queries": 175328,
+    "errors": 0,
+    "learned": 552,
+    "memory": 552,
+    "seconds": 0.384052956000005
+  },
+  {
+    "delta": 1e-09,
+    "queries": 219882,
+    "errors": 0,
+    "learned": 552,
+    "memory": 552,
+    "seconds": 0.3366354090001096
+  }
+]

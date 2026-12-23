@@ -1,0 +1,3 @@
+f 0 C 4 | minimo por enumeracion 4 | peor caso de la cancelacion, transcripciones (4, 1) | C+f 4 | atajo 3
+f 1 C 6 | minimo por enumeracion 7 | peor caso de la cancelacion, transcripciones (7, 19) | C+f 7 | atajo 7
+f 2 C 10 | minimo por enumeracion 12 | peor caso de la cancelacion, transcripciones (12, 526) | C+f 12 | atajo 11

@@ -1,0 +1,98 @@
+{
+ "rondas alfabetos (3,) f=0": {
+  "casos": 1,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (3,) f=1": {
+  "casos": 1,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (3,) f=2": {
+  "casos": 1,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (3,) f=3": {
+  "casos": 1,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (4,) f=1": {
+  "casos": 1,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (4,) f=2": {
+  "casos": 1,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (2, 3) f=0": {
+  "casos": 5,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (2, 3) f=1": {
+  "casos": 5,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (2, 3) f=2": {
+  "casos": 5,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (3, 3) f=0": {
+  "casos": 5,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (3, 3) f=1": {
+  "casos": 5,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (3, 3) f=2": {
+  "casos": 5,
+  "discrepancias": 0
+ },
+ "rondas alfabetos (2, 2, 3) f=1": {
+  "casos": 109,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (3,) f=1": {
+  "casos": 7,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (3,) f=2": {
+  "casos": 7,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (3,) f=3": {
+  "casos": 7,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (2, 3) f=1": {
+  "casos": 63,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (2, 3) f=2": {
+  "casos": 63,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (2, 3) f=3": {
+  "casos": 63,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (3, 3) f=1": {
+  "casos": 511,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (3, 3) f=2": {
+  "casos": 511,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (2, 4) f=1": {
+  "casos": 255,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (2, 4) f=2": {
+  "casos": 255,
+  "discrepancias": 0
+ },
+ "estrella alfabetos (2, 2, 3) f=1": {
+  "casos": 4095,
+  "discrepancias": 0
+ }
+}

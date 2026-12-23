@@ -1,0 +1,17 @@
+{
+ "q17 original": 0,
+ "q17 canon roto (todas las funciones en una sola clase)": 0,
+ "q18 original": 0,
+ "q18 antes de corregir con la tabla entera": {
+  "tareas": 256,
+  "propone": 255,
+  "acierta": 242,
+  "propone_algo_falso": 13
+ },
+ "q18 identify roto (siempre contesta 0)": 0,
+ "q25 original": [
+  300,
+  300
+ ],
+ "q25 nota": "'if tuple(target) in bank: continue' y despues 'target no esta en H': H son las claves de bank, asi que rechazar es seguro por construccion"
+}

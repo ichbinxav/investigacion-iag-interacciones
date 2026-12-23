@@ -1,0 +1,108 @@
+{
+  "sha256_config": "9d00b8620fbf5b0d07747617d619498a7df3758115c55d9d4eb4e078c24123ee",
+  "config": {
+    "modelo": "/Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model",
+    "ventanas": "/private/tmp/claude-501/s/042050857586/scratchpad/decisivo/ventanas/test_n512_L256.npz",
+    "sha256_tokens": "8008734be4436200f70bf322abcc98b3d61fab22d3a5fbf74fb13138e5ac709e",
+    "particion": "test",
+    "n_ventanas": 512,
+    "longitud": 256,
+    "dispositivo": "mps",
+    "dtype": "bfloat16",
+    "attn_implementation": "eager",
+    "transformacion": {
+      "tipo": "ninguna"
+    },
+    "semilla": 22,
+    "escalas_logit": [
+      0.85,
+      0.9,
+      0.95,
+      1.0,
+      1.05,
+      1.1,
+      1.15
+    ],
+    "codigo": "b39a93bbe03475949870217dfd1428c880c9c9b3ae22dddd147c4b8ced406133"
+  },
+  "codigo": {
+    "directorio": "/private/tmp/claude-501/s/042050857586/scratchpad/decisivo/banco",
+    "archivos": {
+      "__init__.py": "220e3619d875b21b155bc0fb2cadec910ea9737087a4f001e2f2b774104b1534",
+      "__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
+      "bits.py": "a97e4b11984c477ecf5185887546705eaccf97394f1716fe17c7f803ab1e1e14",
+      "cli.py": "ceab6e2ec971ce8b129e6bf1489629fa7d271f88d22e9f59dbb8eb3e7b250fc0",
+      "evaluate.py": "9c3d77e577d173ff832515b04015b4e31b7b1d9f710e9f0671b9bbdb723a2aff",
+      "hashing.py": "c5790637ebfaa7ce4d4f0db9dc19282a68cf5a36e1b80ac9a393945a43f83224",
+      "ledger.py": "543359f693b49429bd20159ca278c6670cd17ecb7137e81bf374bb174961379f",
+      "stats.py": "997a3a3cc8a1716b05d13fc2cc5283f20c3ce528971d6dea1d6277bede6b852b",
+      "transforms.py": "fb320fc5e6c56043041d69c682d04ddfc48863c2ca58a41ebbfa12299338aea2",
+      "windows.py": "457e700bfda6fd8acf5b76e36cec059b37b171362cfd315b33b9a5abaaaa953b"
+    },
+    "sha256_conjunto": "b39a93bbe03475949870217dfd1428c880c9c9b3ae22dddd147c4b8ced406133"
+  },
+  "datos": {
+    "ventanas_archivo": "/private/tmp/claude-501/s/042050857586/scratchpad/decisivo/ventanas/test_n512_L256.npz",
+    "ventanas_sha256_archivo": "610aef8c5da5ad4106df874e5ad71fc43b7fec3e63c76576699774365ce80f6b",
+    "sha256_tokens": "8008734be4436200f70bf322abcc98b3d61fab22d3a5fbf74fb13138e5ac709e",
+    "sha256_config_ventanas": "bddcc74f509ada2d7d4d5a872adb1e9e1b054765244e22fb47e0cb4352a8f33e",
+    "jsonl_sha256": "abcdf669f6a2a5534fca580ded6da2c348393b1204c9089eecef678b7b8d0230",
+    "manifest_origen": {
+      "repo": "Salesforce/wikitext",
+      "revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+      "splits": {
+        "cal": {
+          "source": "wikitext-2-raw-v1/train-00000-of-00001.parquet",
+          "sha256": "faea2e472e7f959b00cc97bc6a5652a29216dd655b27b66d45171d4c90152a06"
+        },
+        "dev": {
+          "source": "wikitext-2-raw-v1/validation-00000-of-00001.parquet",
+          "sha256": "c5ca64fd2968ddb028ebd766c2f50a648d35136723dc13aad77e9eb1dbded512"
+        },
+        "test": {
+          "source": "wikitext-2-raw-v1/test-00000-of-00001.parquet",
+          "sha256": "abcdf669f6a2a5534fca580ded6da2c348393b1204c9089eecef678b7b8d0230"
+        }
+      }
+    }
+  },
+  "modelo": {
+    "directorio": "/Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model",
+    "revision": {
+      "model": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "files": {
+        "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+        "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+        "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+        "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+      }
+    },
+    "archivos_sha256": {
+      "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+      "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+      "revision.json": "73af0729aaade954f8136b5ab064cbe4411c9b58781b2b9308a8da71ba38075c",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "entorno": {
+    "python": "3.11.17",
+    "ejecutable": "/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python",
+    "torch": "2.15.0",
+    "transformers": "5.24.1",
+    "numpy": "2.2.6",
+    "plataforma": "macOS-27.0.1-arm64-arm-64bit",
+    "maquina": "arm64",
+    "mps_disponible": true,
+    "cuda_disponible": false
+  },
+  "ledger_particiones": "/private/tmp/claude-501/s/042050857586/scratchpad/decisivo/ejecuciones/ledger_particiones.json",
+  "sha256_manifiesto": "8973644ba91c8dd82756dff565bea1b45a79db801476263be49930df387e8313"
+}

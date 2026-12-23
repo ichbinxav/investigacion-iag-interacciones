@@ -1,0 +1,20 @@
+n=12 K=4 problemas=200 repartos posibles=495 semilla=2701 pasos=1000
+  optimo                                       optimo 200/200  exceso medio   0.00 %  repartos evaluados (mediana) 495
+  individual                                   optimo 100/200  exceso medio   6.82 %  repartos evaluados (mediana) 1
+  individual + intercambios                    optimo 194/200  exceso medio   0.28 %  repartos evaluados (mediana) 33
+  voraz                                        optimo 170/200  exceso medio   2.19 %  repartos evaluados (mediana) 42
+  voraz + intercambios                         optimo 191/200  exceso medio   0.81 %  repartos evaluados (mediana) 75
+  convexa: solo redondeo                       optimo 141/200  exceso medio   1.88 %  repartos evaluados (mediana) 1
+  convexa publicada (mejor de todo lo visto)   optimo 198/200  exceso medio   0.07 %  repartos evaluados (mediana) 35
+  azar, mismos repartos                        optimo  18/200  exceso medio  30.16 %  repartos evaluados (mediana) 35
+  convexa: redondeo + intercambios             optimo 198/200  exceso medio   0.05 %  repartos evaluados (mediana) 34
+n=20 K=6 problemas=60 repartos posibles=38760 semilla=2702 pasos=600
+  optimo                                       optimo  60/60  exceso medio   0.00 %  repartos evaluados (mediana) 38760
+  individual                                   optimo  13/60  exceso medio   6.76 %  repartos evaluados (mediana) 1
+  individual + intercambios                    optimo  58/60  exceso medio   0.03 %  repartos evaluados (mediana) 169
+  voraz                                        optimo  50/60  exceso medio   0.61 %  repartos evaluados (mediana) 105
+  voraz + intercambios                         optimo  56/60  exceso medio   0.13 %  repartos evaluados (mediana) 190
+  convexa: solo redondeo                       optimo  31/60  exceso medio   1.40 %  repartos evaluados (mediana) 1
+  convexa publicada (mejor de todo lo visto)   optimo  57/60  exceso medio   0.14 %  repartos evaluados (mediana) 178
+  azar, mismos repartos                        optimo   1/60  exceso medio  29.53 %  repartos evaluados (mediana) 178
+  convexa: redondeo + intercambios             optimo  58/60  exceso medio   0.03 %  repartos evaluados (mediana) 86

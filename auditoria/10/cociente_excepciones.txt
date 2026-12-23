@@ -1,0 +1,19 @@
+mundo | dano %de transiciones | clases exacto | d: clases, % resueltas por el modelo sin BFS, % optimas, ms preparar, ms 50 tareas | BFS directa ms 50
+mapa16x64 0 | exacto 16.0 | d1: 16 cl, 100.0 %, 100.0 %, 25.7 ms, 0.04 ms, largo x1.00 ; d2: 16 cl, 100.0 %, 100.0 %, 2.3 ms, 0.02 ms, largo x1.00 ; d3: 16 cl, 100.0 %, 100.0 %, 3.0 ms, 0.02 ms, largo x1.00 | BFS 0.28
+mapa16x64 1 | exacto 1024.0 | d1: 17 cl, 100.0 %, 100.0 %, 2.1 ms, 0.03 ms, largo x1.00 ; d2: 18 cl, 100.0 %, 100.0 %, 20.7 ms, 0.03 ms, largo x1.00 ; d3: 22 cl, 100.0 %, 100.0 %, 33.6 ms, 0.04 ms, largo x1.00 | BFS 1.25
+mapa16x64 0.01 | exacto - | d1: 34 cl, 100.0 %, 100.0 %, 4.6 ms, 0.03 ms, largo x1.00 ; d2: 106 cl, 100.0 %, 100.0 %, 26.0 ms, 0.04 ms, largo x1.00 ; d3: 320 cl, 100.0 %, 100.0 %, 18.0 ms, 0.04 ms, largo x1.00 | BFS 4.36
+mapa16x64 0.05 | exacto 1024.0 | d1: 78 cl, 100.0 %, 99.0 %, 15.3 ms, 0.03 ms, largo x1.01 ; d2: 421 cl, 100.0 %, 100.0 %, 12.8 ms, 0.05 ms, largo x1.00 ; d3: 948 cl, 100.0 %, 100.0 %, 25.4 ms, 0.04 ms, largo x1.00 | BFS 0.26
+mapa16x64 0.1 | exacto - | d1: 91 cl, 100.0 %, 98.0 %, 39.5 ms, 0.06 ms, largo x1.02 ; d2: 626 cl, 100.0 %, 100.0 %, 23.6 ms, 0.07 ms, largo x1.00 ; d3: 1014 cl, 100.0 %, 100.0 %, 102.7 ms, 0.08 ms, largo x1.00 | BFS 5.05
+mapa16x64 0.3 | exacto - | d1: 150 cl, 100.0 %, 98.0 %, 3.6 ms, 0.04 ms, largo x1.05 ; d2: 1001 cl, 100.0 %, 100.0 %, 62.4 ms, 0.06 ms, largo x1.00 ; d3: 1024 cl, 100.0 %, 100.0 %, 29.9 ms, 0.06 ms, largo x1.00 | BFS 0.22
+rejilla25x64 0 | exacto 25.0 | d2: 25 cl, 100.0 %, 100.0 %, 23.4 ms, 0.05 ms, largo x1.00 ; d3: 25 cl, 100.0 %, 100.0 %, 47.1 ms, 0.06 ms, largo x1.00 ; d4: 25 cl, 100.0 %, 100.0 %, 10.5 ms, 0.03 ms, largo x1.00 | BFS 0.31
+rejilla25x64 1 | exacto 1600.0 | d2: 28 cl, 100.0 %, 100.0 %, 8.0 ms, 0.04 ms, largo x1.00 ; d3: 36 cl, 100.0 %, 100.0 %, 8.3 ms, 0.04 ms, largo x1.00 ; d4: 66 cl, 100.0 %, 100.0 %, 20.9 ms, 1.89 ms, largo x1.00 | BFS 0.23
+rejilla25x64 0.01 | exacto - | d2: 137 cl, 100.0 %, 100.0 %, 14.5 ms, 1.82 ms, largo x1.00 ; d3: 420 cl, 100.0 %, 100.0 %, 33.3 ms, 0.07 ms, largo x1.00 ; d4: 1160 cl, 100.0 %, 100.0 %, 86.6 ms, 0.08 ms, largo x1.00 | BFS 1.06
+rejilla25x64 0.05 | exacto 1600.0 | d2: 558 cl, 100.0 %, 100.0 %, 38.9 ms, 0.06 ms, largo x1.00 ; d3: 1233 cl, 100.0 %, 100.0 %, 26.2 ms, 0.05 ms, largo x1.00 ; d4: 1524 cl, 100.0 %, 100.0 %, 121.7 ms, 0.07 ms, largo x1.00 | BFS 0.23
+rejilla25x64 0.1 | exacto - | d2: 960 cl, 100.0 %, 100.0 %, 39.8 ms, 0.07 ms, largo x1.00 ; d3: 1467 cl, 100.0 %, 100.0 %, 151.0 ms, 0.08 ms, largo x1.00 ; d4: 1598 cl, 100.0 %, 100.0 %, 57.6 ms, 0.06 ms, largo x1.00 | BFS 0.32
+rejilla25x64 0.3 | exacto - | d2: 1584 cl, 100.0 %, 100.0 %, 82.2 ms, 0.07 ms, largo x1.00 ; d3: 1600 cl, 100.0 %, 100.0 %, 102.8 ms, 0.07 ms, largo x1.00 ; d4: 1600 cl, 100.0 %, 100.0 %, 80.0 ms, 0.06 ms, largo x1.00 | BFS 0.18
+rejilla225x16 0 | exacto 225.0 | d8: 132 cl, 62.7 %, 100.0 %, 90.6 ms, 131.25 ms, largo x1.00 ; d28: 225 cl, 100.0 %, 100.0 %, 323.4 ms, 0.20 ms, largo x1.00 | BFS 193.07
+rejilla225x16 1 | exacto 3600.0 | d8: 182 cl, 62.7 %, 100.0 %, 125.2 ms, 101.35 ms, largo x1.00 ; d28: 3600 cl, 100.0 %, 100.0 %, 465.0 ms, 0.32 ms, largo x1.00 | BFS 180.76
+rejilla225x16 0.01 | exacto - | d8: 3534 cl, 93.3 %, 98.0 %, 225.4 ms, 28.20 ms, largo x1.00 ; d28: 3600 cl, 100.0 %, 100.0 %, 517.0 ms, 0.27 ms, largo x1.00 | BFS 114.38
+rejilla225x16 0.05 | exacto 3600.0 | d8: 3600 cl, 100.0 %, 100.0 %, 246.0 ms, 0.28 ms, largo x1.00 ; d28: 3600 cl, 100.0 %, 100.0 %, 544.9 ms, 0.38 ms, largo x1.00 | BFS 115.35
+rejilla225x16 0.1 | exacto - | d8: 3600 cl, 100.0 %, 100.0 %, 284.7 ms, 1.17 ms, largo x1.00 ; d28: 3600 cl, 100.0 %, 100.0 %, 552.7 ms, 0.24 ms, largo x1.00 | BFS 99.55
+rejilla225x16 0.3 | exacto - | d8: 3600 cl, 100.0 %, 100.0 %, 317.2 ms, 1.80 ms, largo x1.00 ; d28: 3600 cl, 100.0 %, 100.0 %, 594.1 ms, 0.19 ms, largo x1.00 | BFS 77.85

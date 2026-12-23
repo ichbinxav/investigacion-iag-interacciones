@@ -1,0 +1,19 @@
+{
+ "prueba": "exl3_verifica",
+ "programa": "exl3_05B/verifica_x.py",
+ "sha_programa": "540de4df12ea40e5",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 11.8,
+ "error": "ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/reproducibilidad/trabajo/exl3_verifica/verifica_x.py:11: RuntimeWarning: overflow encountered in matmul\n  bt=lambda v:sum(W[l]@v[I[l]] for l in L)/3\n/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/reproducibilidad/trabajo/exl3_verifica/verifica_x.py:11: RuntimeWarning: invalid value encountered in matmul\n  bt=lambda v:sum(W[l]@v[I[l]] for l in L)/3\n",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "exl3_05B/resultados/verifica.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

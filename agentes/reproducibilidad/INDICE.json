@@ -1,0 +1,311 @@
+[
+ {
+  "prueba": "combinado_05B",
+  "apartado": "63",
+  "pregunta": "En el 0,5B, ¿se suman la mejora del vocabulario y la de las capas al mismo tamaño?",
+  "resultado": "Sí, con algo de solape. A 173,7 MB la perplejidad baja un 21,0 % [20,2; 21,7] frente al reparto actual, pero queda un 55 % peor que GPTQ oficial (459 MB) y un 87 % peor que el original.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate combinado",
+  "niveles": [
+   "combinado: IDENTICO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "zsh combinado_05B/lanzar.sh",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "R:combinado_05B/examen.en.pkl": "en disco",
+   "R:combinado_05B/noticias.zh.pkl": "en disco",
+   "R:intercambios_05B/resultados.jsonl": "en disco",
+   "S:codec/weights.py": "solo en la carpeta temporal, con copia en rescate/",
+   "S:cabeza/lib/codec.py": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ },
+ {
+  "prueba": "compensacion_05B",
+  "apartado": "67",
+  "pregunta": "¿Compensar el error al cuantizar mejora el códec y gana a GPTQ y AWQ?",
+  "resultado": "Sí en la ventana de WikiText: −12,8 % a 3 bits y −3,0 % a 4 bits frente al mismo códec sin compensar; −13,3 % frente a GPTQ oficial de 4 bits.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate compensacion compensacion_posterior",
+  "niveles": [
+   "compensacion: IDENTICO",
+   "compensacion_posterior: IDENTICO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "zsh compensacion_05B/corre.sh codec2 comp2 ... (19 brazos)",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "C:work/mac_campaign/data": "en disco",
+   "S:compensacion/lib": "solo en la carpeta temporal",
+   "S:codec/weights.py": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ },
+ {
+  "prueba": "compensacion_05B/textos_nuevos",
+  "apartado": "68, 70",
+  "pregunta": "¿Se mantiene con textos nuevos en tres idiomas y con 64 estados?",
+  "resultado": "Calibrando en tres idiomas: +2,05 % de perplejidad a 4 bits y +8,1 % a 3 bits (GPTQ propio de 4 bits: +7,3 %). Calibrando solo con WikiText empeora mucho en español y chino. «Tres bits contra cuatro» con el método de 4 estados: no cumple.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate nuevos_1 nuevos_64 nuevos_f nuevos_r",
+  "niveles": [
+   "nuevos_1: IDENTICO",
+   "nuevos_64: SIN PUBLICADO",
+   "nuevos_f: IDENTICO",
+   "nuevos_r: IDENTICO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "zsh compensacion_05B/textos_nuevos/corre.sh; corre64.sh; corre_f.sh; corre_r.sh",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "R:compensacion_05B/textos_nuevos/textos.json": "en disco",
+   "R:compensacion_05B/estados64": "en disco",
+   "S:compensacion/lib": "solo en la carpeta temporal",
+   "S:codec/weights.py": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ },
+ {
+  "prueba": "exl3_05B",
+  "apartado": "71",
+  "pregunta": "¿Nuestro método gana al formato público EXL3 con los mismos bits?",
+  "resultado": "NO GANAMOS. Error KL nuestro/EXL3: 0,969 [0,953; 0,986] a 3 bits y 1,007 [0,986; 1,029] a 4 bits; el umbral era 0,87.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate exl3 exl3_verifica",
+  "niveles": [
+   "exl3: IDENTICO",
+   "exl3_verifica: IDENTICO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "zsh exl3_05B/corre_x.sh",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "R:exl3_05B/ids_cal.npy": "en disco",
+   "R:exl3_05B/textos.json": "en disco",
+   "S:compensacion/lib": "solo en la carpeta temporal",
+   "RED: modelos EXL3 de 3 y 4 bits (revisiones e28f3a38 y 7009334d)": "hay que leerlo de internet"
+  }
+ },
+ {
+  "prueba": "intercambios_05B",
+  "apartado": "52, 56",
+  "pregunta": "¿Elegir cambios de bits midiendo el conjunto mejora a sumar efectos sueltos?",
+  "resultado": "No aquí: −0,2 % [−0,5; +0,1]. Mover los bits sí ayuda: −10,2 % [−11,2; −9,2].",
+  "repetir_analisis": "python -I agentes/reproducibilidad/independiente.py",
+  "niveles": [],
+  "nota": "El análisis va dentro del programa que usa el modelo. Se ha rehecho en independiente.py: intervalos y elección de los 12 conjuntos, iguales.",
+  "medir_otra_vez": "python -I intercambios_05B/intercambio.py --previas intercambios_05B/sondas_paso_bloque_b3_m15.jsonl",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "C:work/mac_campaign/data": "en disco",
+   "R:intercambios_05B/sondas_paso_bloque_b3_m15.jsonl": "en disco",
+   "S:codec/weights.py": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ },
+ {
+  "prueba": "rondas_05B",
+  "apartado": "69",
+  "pregunta": "¿Repetir la búsqueda en varias rondas mejora a una sola pasada?",
+  "resultado": "Sí, poco: −2,4 % [−2,8; −2,1] frente a una pasada medida y −3,3 % frente al sencillo. Sigue un 80 % peor que el original.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate rondas_resumen rondas_posterior",
+  "niveles": [
+   "rondas_resumen: SIN PUBLICADO",
+   "rondas_posterior: SIN PUBLICADO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "zsh rondas_05B/cadena.sh; zsh rondas_05B/cierre.sh",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "C:work/mac_campaign/data": "en disco",
+   "R:rondas_05B/ventanas.npz": "en disco",
+   "R:intercambios_05B/resultados.jsonl": "en disco",
+   "S:cabeza/lib/codec.py": "solo en la carpeta temporal, con copia en rescate/",
+   "S:codec/weights.py": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ },
+ {
+  "prueba": "vectores_05B",
+  "apartado": "68",
+  "pregunta": "¿Una rejilla con más estados o vectores (QuIP#, AQLM) mejora al códec con los mismos bytes?",
+  "resultado": "La rejilla de 64 estados: −23,9 % a 2 bits y −4,3 % a 3 bits. AQLM con menos bytes: +54 %, peor.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate vectores_examen vectores_fase1 vectores_diag",
+  "niveles": [
+   "vectores_examen: IDENTICO",
+   "vectores_fase1: SIN PUBLICADO",
+   "vectores_diag: SIN PUBLICADO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "zsh vectores_05B/cola1.sh; cola2.sh; cola3.sh; cola4.sh",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "C:work/mac_campaign/data": "en disco",
+   "R:vectores_05B/datos/tablas.npz": "en disco",
+   "R:vectores_05B/datos/diag.npz": "en disco",
+   "R:vectores_05B/captura.py": "FALTA"
+  }
+ },
+ {
+  "prueba": "wl27_prueba",
+  "apartado": "61",
+  "pregunta": "¿La salida WL27 del 7B conserva la calidad en textos nuevos de seis idiomas, y qué ahorra?",
+  "resultado": "Inglés +0,41 % [+0,35; +0,47]. No gana a Q5_K: empata en inglés y es peor en español, coreano, árabe e hindi. Ahorra 738 MB; la velocidad no mejora de forma clara.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate wl27",
+  "niveles": [
+   "wl27: IDENTICO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "python -I wl27_prueba/evalua.py wl27_prueba/nuevos.npy SALIDA.npz ZIP_WL27 PKG",
+  "datos": {
+   "R:wl27_prueba/nuevos.npy": "en disco",
+   "D:WeightLab_27_Qwen_GPTQ_Salida.zip": "en disco",
+   "S:wl27/pkg": "solo en la carpeta temporal",
+   "RED: Qwen2.5-7B-Instruct-GPTQ-Int4 (revision e9c932ac, por rangos)": "hay que leerlo de internet"
+  }
+ },
+ {
+  "prueba": "wl28_salida",
+  "apartado": "64, 65, 66",
+  "pregunta": "¿La nueva salida WL28 de 337 y 330 MB es más fiel que Q5_K, y fuera de los idiomas calibrados?",
+  "resultado": "Sí en KL: 0,64 y 0,71 milésimas frente a 4,29 de Q5_K. En perplejidad, +0,01 %. Fuera de los idiomas calibrados pierde en KL frente a Q5 con matriz y Q6.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate wl28_examen wl28_desarrollo1 wl28_desarrollo2 wl28_desarrollo3",
+  "niveles": [
+   "wl28_examen: IDENTICO",
+   "wl28_desarrollo1: IDENTICO",
+   "wl28_desarrollo2: IDENTICO",
+   "wl28_desarrollo3: IDENTICO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "python -I wl28_salida/medir3.py wl28_salida/examen_estados.npy wl28_salida/examen.npy wl28_salida/examen.json SALIDA.npz mps wl28_salida/mix_337.bin wl28_salida/mix_330.bin",
+  "datos": {
+   "R:wl28_salida/examen_estados.npy": "en disco",
+   "R:wl28_salida/examen.npy": "en disco",
+   "R:wl28_salida/mix_337.bin": "en disco",
+   "R:wl28_salida/mix_330.bin": "en disco",
+   "RED: Qwen2.5-7B-Instruct-GPTQ-Int4 (revision e9c932ac, por rangos)": "hay que leerlo de internet"
+  }
+ },
+ {
+  "prueba": "votos_cifar10h",
+  "apartado": "59",
+  "pregunta": "¿Cuántos encargos de etiquetado se pueden cancelar sin cambiar ninguna decisión?",
+  "resultado": "Con 5 rondas iguales, 18 de 2.571 (0,7 %; 21 de media al azar). Con 50 rondas eligiendo, 136 (5,3 %). Los 203 encargos anunciados no aparecen. Es una simulación.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate votos votos_rondas votos_eligiendo votos_unoauno votos_tandas votos_dificiles",
+  "niveles": [
+   "votos: IDENTICO",
+   "votos_rondas: IDENTICO",
+   "votos_eligiendo: IDENTICO",
+   "votos_unoauno: IDENTICO",
+   "votos_tandas: IDENTICO",
+   "votos_dificiles: IDENTICO"
+  ],
+  "nota": "Faltaba el programa que convierte el CSV público en votos.npz. Rehecho en independiente.py: resultado idéntico.",
+  "medir_otra_vez": "Es solo CPU: las mismas órdenes",
+  "datos": {
+   "S:cifar10h/votos.npz": "solo en la carpeta temporal, con copia en rescate/",
+   "M:rescate/cifar10h/votos.npz": "en disco"
+  }
+ },
+ {
+  "prueba": "tres_ideas",
+  "apartado": "62",
+  "pregunta": "¿Qué filas conviene proteger, y son correctas las tres ideas matemáticas?",
+  "resultado": "Sintético: óptimo en 77 de 80, frente a 30 de 80 de la elección individual. Con datos reales, 37 % menos error que Q5_K a 308 MB [−56; −13], con solo 240 predicciones.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate ideas_sintetico ideas_codigos",
+  "niveles": [
+   "ideas_sintetico: SIN PUBLICADO",
+   "ideas_codigos: SIN PUBLICADO"
+  ],
+  "nota": "refute_abcd.py se ejecuta por tramos con refuta_tramos.py (13 tramos, todos acaban).",
+  "medir_otra_vez": "python -I tres_ideas/logits.py ESTADOS LOGITS.npz; después rapida.py LOGITS TOKENS K",
+  "datos": {
+   "R:wl27_prueba/valida_estados.npy": "en disco",
+   "R:wl27_prueba/valida.npy": "en disco",
+   "R:tres_ideas/logits.npz": "FALTA",
+   "RED: Qwen2.5-7B-Instruct-GPTQ-Int4 (revision e9c932ac, por rangos)": "hay que leerlo de internet"
+  }
+ },
+ {
+  "prueba": "campana_4bits",
+  "apartado": "54",
+  "pregunta": "¿Cuánto empeora el códec a 2,5 bits frente a 4?",
+  "resultado": "+276,7 % de perplejidad [+267,7; +285,9]. A 4 bits ya pierde un 17,5 % frente al original y a 4,25 bits un 12,0 %.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate cuatro_bits_bytes cuatro_bits_curva cuatro_bits_curva_sin435 cuatro_bits_potencia",
+  "niveles": [
+   "cuatro_bits_bytes: IDENTICO",
+   "cuatro_bits_curva: FALLA",
+   "cuatro_bits_curva_sin435: SIN PUBLICADO",
+   "cuatro_bits_potencia: SIN PUBLICADO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "zsh campana_4bits/work/correr.sh test 2.5 15",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "C:work/mac_campaign/data": "en disco",
+   "C:outputs/Benchmarks/Mac_Qwen/WeightLab_barrido/run_model.py": "en disco",
+   "S:sensibilidad/shapes.json": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ },
+ {
+  "prueba": "codec_contra_estandar",
+  "apartado": "57",
+  "pregunta": "¿El códec gana a los formatos habituales de llama.cpp en la tabla del vocabulario?",
+  "resultado": "A bytes iguales, sí frente a k-quant. Frente a Q4_K real (4,5 bits contra 4,125) gana Q4_K: +2,2 % frente a +4,4 %. A 5 bits el códec queda en +0,91 % y Q5_K, con más bytes, en +0,48 %.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate estandar estandar_tablas",
+  "niveles": [
+   "estandar: IDENTICO",
+   "estandar_tablas: IDENTICO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "zsh SCRATCH/decisivo/todo.sh SCRATCH/decisivo/ventanas/test_n512_L256.npz",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "S:decisivo/ejecuciones": "solo en la carpeta temporal, con copia en rescate/",
+   "S:decisivo/banco/stats.py": "solo en la carpeta temporal, con copia en rescate/",
+   "S:decisivo/ventanas/test_n512_L256.npz": "solo en la carpeta temporal, con copia en rescate/",
+   "S:decisivo/correr.py": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ },
+ {
+  "prueba": "resultados_vocabulario_05B",
+  "apartado": "51",
+  "pregunta": "¿Cuántos bits necesita la tabla del vocabulario?",
+  "resultado": "Para perder menos del 1 % hacen falta 6 bits (+0,44 % en test); a 4 bits, +4,6 %. A 6 bits la rejilla ya no mejora al redondeo simple.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate vocab_rejilla vocab_proteccion vocab_curva",
+  "niveles": [
+   "vocab_rejilla: IDENTICO",
+   "vocab_proteccion: IDENTICO",
+   "vocab_curva: IDENTICO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "python -I resultados_vocabulario_05B/banco.py (banco2.py, banco3.py) con cfg_grid.json y cfg_prot.json",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "S:cabeza/lib": "solo en la carpeta temporal, con copia en rescate/",
+   "S:cabeza/cfg_grid.json": "solo en la carpeta temporal, con copia en rescate/",
+   "S:cabeza/data": "solo en la carpeta temporal",
+   "S:cabeza/analiza.py": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ },
+ {
+  "prueba": "politicas_contexto",
+  "apartado": "53",
+  "pregunta": "¿Qué forma de recortar el contexto acierta más?",
+  "resultado": "En 350 preguntas la respuesta aparece 92 veces con el contexto completo, 147 con la política I y 145 con la C. Las políticas que eligen la evidencia ya marcada ganan; las que la buscan (BM25, TF-IDF) apenas pasan de 98–120.",
+  "repetir_analisis": "python -I agentes/reproducibilidad/repite.py --rescate politicas_350 politicas_300 politicas_cruce politicas_cobertura politicas_rescore politicas_perdidasE politicas_contdiff politicas_verif2 politicas_planes politicas_verif politicas_lote",
+  "niveles": [
+   "politicas_350: IDENTICO",
+   "politicas_300: IDENTICO",
+   "politicas_cruce: IDENTICO",
+   "politicas_cobertura: SIN PUBLICADO",
+   "politicas_rescore: SIN PUBLICADO",
+   "politicas_perdidasE: SIN PUBLICADO",
+   "politicas_contdiff: SIN PUBLICADO",
+   "politicas_verif2: SIN PUBLICADO",
+   "politicas_planes: SIN PUBLICADO",
+   "politicas_verif: SIN PUBLICADO",
+   "politicas_lote: SIN PUBLICADO"
+  ],
+  "nota": "",
+  "medir_otra_vez": "python -I politicas_contexto/runner2.py",
+  "datos": {
+   "C:work/mac_campaign/model/model.safetensors": "en disco",
+   "C:work/audit_interacciones/IX_Lanzar/questions.jsonl.gz": "en disco",
+   "C:outputs/Benchmarks/Mac_Qwen/Interacciones/full.jsonl": "en disco",
+   "S:politicas/probe": "solo en la carpeta temporal, con copia en rescate/"
+  }
+ }
+]

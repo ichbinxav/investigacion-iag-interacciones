@@ -1,0 +1,1 @@
+{"acierto": 1.0, "liston": 0.19333333333333333, "seg": 6.78, "estado": "fiable", "ley": "s0' = (s0+u0)%5", "lenguaje": "enteros", "avisos": [], "errores": [], "tipo": "lineal", "k": 5, "arreglo": "fia,vigila,constante", "reloj": 30.0}

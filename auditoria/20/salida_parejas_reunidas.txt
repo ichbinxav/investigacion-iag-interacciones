@@ -1,0 +1,7 @@
+LXII test      n=2000 filas 5500-7499 parejas 1987 mezcla 1991 gana/pierde 1/5 p=0.219 ahorro 52.92% y 51.48%
+LXII frontier  n=2000 filas 7500-9499 parejas 1993 mezcla 1992 gana/pierde 3/2 p=1.000 ahorro 50.20% y 49.99%
+LXII aps       n=1076 filas 9500-10575 parejas 1068 mezcla 1070 gana/pierde 0/2 p=0.500 ahorro 52.49% y 50.47%
+LXIII          n=2000 filas 10576-12575 parejas 1997 mezcla 1990 gana/pierde 7/0 p=0.016 ahorro 49.84% y 50.01%
+filas repetidas entre tramos 0
+reunido        n=7076 filas 5500-12575 parejas 7045 mezcla 7043 gana/pierde 11/9 p=0.824 ahorro 51.21% y 50.49%
+tokens parejas contra mezcla: -1.46% [-1.86, -1.07]

@@ -1,0 +1,17 @@
+votos 514200 por imagen 50 51.42 63 | participantes 2571 parejas persona-imagen repetidas 0
+voto suelto = ganador del panel 0.9508 | = etiqueta oficial 0.9487
+D3 votos 34012 conserva 99.62 errores oficiales 95 | empates al parar, resueltos por indice de clase 0 | maximo de votos 51
+E11 votos 110000 conserva 99.56 errores oficiales 93 | empates al parar, resueltos por indice de clase 20 | maximo de votos 11
+tandas votos 47881 conserva 99.72 errores oficiales 88 | empates al parar, resueltos por indice de clase 13 | maximo de votos 20
+E20 votos 200000 conserva 99.73 errores oficiales 87 | empates al parar, resueltos por indice de clase 14 | maximo de votos 20
+  pareado D3 E11 panel solo acierta el primero 14 solo el segundo 8
+  pareado D3 E11 oficial solo acierta el primero 10 solo el segundo 12
+  pareado tandas E11 panel solo acierta el primero 22 solo el segundo 6
+  pareado tandas E11 oficial solo acierta el primero 16 solo el segundo 11
+  pareado tandas E20 panel solo acierta el primero 1 solo el segundo 2
+  pareado tandas E20 oficial solo acierta el primero 1 solo el segundo 2
+errores oficiales del panel 78 en <70 % 63
+acierto por persona: min 0.090 p1 0.798 p5 0.900 mediana 0.960 | <80 %: 26
+acierto por quintos del identificador [np.float64(0.9535), np.float64(0.949), np.float64(0.9486), np.float64(0.9493), np.float64(0.9433)]
+correlacion id-acierto -0.0490, p por permutacion 0.0110
+acierto por cuartos de la posicion en el archivo [np.float64(0.9497), np.float64(0.9487), np.float64(0.9483), np.float64(0.9482)]

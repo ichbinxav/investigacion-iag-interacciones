@@ -1,0 +1,1 @@
+{"acierto": 1.0, "liston": 0.97, "seg": 4.42, "estado": "fiable", "ley": "memoria corta: salida0 segun [salida0 de hace 1, entrada0 de ahora]", "lenguaje": "automatas", "avisos": [], "errores": [], "tipo": "oculto", "k": 4, "arreglo": "fia,vigila,constante", "reloj": 40.4}

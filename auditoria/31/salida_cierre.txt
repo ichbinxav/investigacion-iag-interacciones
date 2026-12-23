@@ -1,0 +1,9 @@
+efecto de los 5 grupos con tope {'L00.attn': np.float64(-0.0061), 'L00.mlp': np.float64(-0.0143), 'L01.attn': np.float64(-0.0089), 'L07.attn': np.float64(-0.0234), 'L20.attn': np.float64(-0.0062)}
+teselas que cambian el 5 por 4: % de pesos del grupo {'L00.attn': 43.8, 'L00.mlp': 34.6, 'L01.attn': 50.0, 'L07.attn': 6.2, 'L20.attn': 6.2}
+cota: suma de los otros 17 (los 5 con tope cuentan 0) -0.0931 real -0.1139 dif [-0.0207, -0.0356, -0.0059]
+ronda 3 {'grupo': 'L00.attn', 'paso': -1, 'vieja': 0.00149, 'nueva': 0.00149, 'ee': 0.00209, 'ronda_vieja': 2, 'motivo': 'vecino_o_repaso'}
+ronda 3 {'grupo': 'L12.attn', 'paso': -1, 'vieja': 0.00211, 'nueva': 0.00071, 'ee': 0.00191, 'ronda_vieja': 1, 'motivo': 'vecino_o_repaso'}
+ronda 3 {'grupo': 'L12.attn', 'paso': 1, 'vieja': -0.00195, 'nueva': -0.00555, 'ee': 0.00105, 'ronda_vieja': 1, 'motivo': 'vecino_o_repaso'}
+L00.attn -1 desde sencillo 0.00186 tras ronda 1 0.00149 cambio [-0.00037, -0.00372, 0.00302]
+L12.attn 1 desde sencillo -0.00195 tras ronda 1 -0.00555 cambio [-0.0036, -0.0049, -0.00224]
+particion validacion: comparaciones contra la referencia hechas 4  p unilateral ronda 5: z por ronda aceptada [(1, -11.19), (3, -4.8), (5, -2.11)]

@@ -1,0 +1,8 @@
+estable: LRU 618,451 | elegido 448,006 (-27.6 %) | GreedyDual frec*coste 469,158 (-24.1 %) | idem recordando frecuencias 460,225 (-25.6 %)
+   criterios elegidos (alfa frec, beta coste, gamma edad): [(1, 1, 0.5), (1, 1, 0.5), (1, 1, 0.5), (1, 1, 0)]
+   aprender ejecutando de nuevo cada criterio: 2,202,638 de coste -> amortiza tras 12.9 bloques de 16.000
+   aprender REPITIENDO EL REGISTRO (cada tarea se calcula una vez, luego se simula): coste extra 0 si esas 4.000 tareas habia que hacerlas; con LRU mientras tanto cuestan 155,222; simular los 16 criterios: 524 ms
+con deriva: LRU 589,995 | elegido 521,169 (-11.7 %) | GreedyDual frec*coste 507,195 (-14.0 %) | idem recordando frecuencias 505,334 (-14.3 %)
+   criterios elegidos (alfa frec, beta coste, gamma edad): [(1, 1, 0.5), (1, 1, 0.5), (1, 1, 0.5), (1, 1, 0.5)]
+   aprender ejecutando de nuevo cada criterio: 2,199,021 de coste -> amortiza tras 32.0 bloques de 16.000
+   aprender REPITIENDO EL REGISTRO (cada tarea se calcula una vez, luego se simula): coste extra 0 si esas 4.000 tareas habia que hacerlas; con LRU mientras tanto cuestan 149,298; simular los 16 criterios: 559 ms

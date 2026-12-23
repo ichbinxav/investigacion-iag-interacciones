@@ -1,0 +1,240 @@
+{
+ "henon minimos cuadrados 6 terminos": {
+  "ruido 0, n=6": {
+   "RMSE a un paso mediana [min,max]": [
+    7.972694451384283e-16,
+    3.7933734163652346e-16,
+    1.98091771515292e-13
+   ],
+   "pasos utiles prediciendo solo": 76.0,
+   "peor error de coeficiente": 1.5543122344752192e-15
+  },
+  "ruido 0, n=20": {
+   "RMSE a un paso mediana [min,max]": [
+    6.751027742845106e-16,
+    3.0078612413896415e-16,
+    3.0729976967545466e-15
+   ],
+   "pasos utiles prediciendo solo": 77.5,
+   "peor error de coeficiente": 9.71445146547012e-16
+  },
+  "ruido 0, n=100": {
+   "RMSE a un paso mediana [min,max]": [
+    6.15498447420685e-16,
+    2.101405955922644e-16,
+    1.1947198836572395e-15
+   ],
+   "pasos utiles prediciendo solo": 78.0,
+   "peor error de coeficiente": 8.881784197001252e-16
+  },
+  "ruido 0, n=500": {
+   "RMSE a un paso mediana [min,max]": [
+    6.569417680267066e-16,
+    2.2481973415940197e-16,
+    1.597458947034812e-15
+   ],
+   "pasos utiles prediciendo solo": 78.0,
+   "peor error de coeficiente": 9.276516595305896e-16
+  },
+  "ruido 1e-06, n=6": {
+   "RMSE a un paso mediana [min,max]": [
+    1.97810927565465e-06,
+    4.5581763911139883e-07,
+    0.00016804901357570168
+   ],
+   "pasos utiles prediciendo solo": 25.0,
+   "peor error de coeficiente": 4.954872858880401e-06
+  },
+  "ruido 1e-06, n=20": {
+   "RMSE a un paso mediana [min,max]": [
+    6.149750415642675e-07,
+    2.7680733914365725e-07,
+    1.7292258625308191e-06
+   ],
+   "pasos utiles prediciendo solo": 29.5,
+   "peor error de coeficiente": 1.6516403529694367e-06
+  },
+  "ruido 1e-06, n=100": {
+   "RMSE a un paso mediana [min,max]": [
+    2.3434866962819322e-07,
+    1.008212322198334e-07,
+    4.5779732030698624e-07
+   ],
+   "pasos utiles prediciendo solo": 32.0,
+   "peor error de coeficiente": 6.096864061882826e-07
+  },
+  "ruido 1e-06, n=500": {
+   "RMSE a un paso mediana [min,max]": [
+    9.888564708236079e-08,
+    4.0258040117931466e-08,
+    1.802314528081677e-07
+   ],
+   "pasos utiles prediciendo solo": 32.0,
+   "peor error de coeficiente": 2.5949642102992017e-07
+  },
+  "ruido 0.0001, n=6": {
+   "RMSE a un paso mediana [min,max]": [
+    0.0001890308863909425,
+    4.413959717727749e-05,
+    0.11354616960948072
+   ],
+   "pasos utiles prediciendo solo": 16.0,
+   "peor error de coeficiente": 0.0005891786160543706
+  },
+  "ruido 0.0001, n=20": {
+   "RMSE a un paso mediana [min,max]": [
+    5.4195983701680136e-05,
+    1.9219093193297185e-05,
+    0.00032730884621818846
+   ],
+   "pasos utiles prediciendo solo": 19.0,
+   "peor error de coeficiente": 0.00012977191133579802
+  },
+  "ruido 0.0001, n=100": {
+   "RMSE a un paso mediana [min,max]": [
+    2.387704833454053e-05,
+    1.0883248388752021e-05,
+    7.123726140956924e-05
+   ],
+   "pasos utiles prediciendo solo": 22.0,
+   "peor error de coeficiente": 6.153993334973938e-05
+  },
+  "ruido 0.0001, n=500": {
+   "RMSE a un paso mediana [min,max]": [
+    1.0588475791669336e-05,
+    4.452060129869982e-06,
+    2.0118089413642332e-05
+   ],
+   "pasos utiles prediciendo solo": 21.5,
+   "peor error de coeficiente": 2.7127729251393775e-05
+  },
+  "ruido 0.01, n=6": {
+   "RMSE a un paso mediana [min,max]": [
+    0.019914291979171994,
+    0.005583734247986056,
+    5.354393640259805
+   ],
+   "pasos utiles prediciendo solo": 6.0,
+   "peor error de coeficiente": 0.05177546101248534
+  },
+  "ruido 0.01, n=20": {
+   "RMSE a un paso mediana [min,max]": [
+    0.0058317549469101785,
+    0.0027536561350046582,
+    0.019423504348199346
+   ],
+   "pasos utiles prediciendo solo": 7.0,
+   "peor error de coeficiente": 0.015159046193311277
+  },
+  "ruido 0.01, n=100": {
+   "RMSE a un paso mediana [min,max]": [
+    0.0024448265666759026,
+    0.0009496555574887857,
+    0.005638830527979503
+   ],
+   "pasos utiles prediciendo solo": 10.0,
+   "peor error de coeficiente": 0.005578331975383211
+  },
+  "ruido 0.01, n=500": {
+   "RMSE a un paso mediana [min,max]": [
+    0.0010086079503000304,
+    0.00048144602031091475,
+    0.0018572345394704795
+   ],
+   "pasos utiles prediciendo solo": 13.0,
+   "peor error de coeficiente": 0.0023179474997580673
+  }
+ },
+ "henon rival sin ley (nucleo, 2 retardos): RMSE a un paso": {
+  "ruido 0, n=20": 0.0021418453030277473,
+  "ruido 0, n=100": 1.4217338610739404e-05,
+  "ruido 0, n=500": 9.519142819693937e-07,
+  "ruido 0.01, n=20": 0.04049701001152746,
+  "ruido 0.01, n=100": 0.005464648637193398,
+  "ruido 0.01, n=500": 0.0024435620979318504
+ },
+ "cambio 0.349247: ruido que lo explica segun n (error tipico = 0.000753)": {
+  "20": 0.002430477808534002,
+  "50": 0.003842922838731037,
+  "100": 0.005434713597686746,
+  "200": 0.007685845677462074
+ },
+ "campo": {
+  "una sola foto (32 ecuaciones, 3 incognitas): RMSE mediana [min,max]": [
+   2.9366010092279805e-16,
+   0.0,
+   1.1088846376843457e-15
+  ],
+  "peor error de coeficiente": 1.2212453270876722e-15,
+  "pasos hasta que el campo solo es la constante 1 (error<1e-2,1e-4,1e-8)": [
+   47.0,
+   102.0,
+   212.0
+  ],
+  "numero de condicion si la foto se toma en el paso t": {
+   "0": 12.801978740808176,
+   "10": 194.1381618600342,
+   "50": 49168.59340721237,
+   "100": 11057131.204782434,
+   "200": 577496898352.1047,
+   "399": 6.65160287274572e+32
+  },
+  "vecinos NO dados: % de nodos con estructura exacta, OMP simple": {
+   "ruido 0": {
+    "15": 0.0,
+    "20": 0.0,
+    "30": 0.0,
+    "50": 4.6875,
+    "100": 53.125,
+    "200": 92.1875
+   },
+   "ruido 0.01": {
+    "15": 0.0,
+    "20": 0.0,
+    "30": 0.0,
+    "50": 0.0,
+    "100": 12.5,
+    "200": 71.875
+   },
+   "ruido 0.05": {
+    "15": 0.0,
+    "20": 0.0,
+    "30": 0.0,
+    "50": 0.0,
+    "100": 0.0,
+    "200": 0.0
+   }
+  },
+  "vecinos NO dados: % de nodos con estructura exacta, OMP con marcha atras": {
+   "ruido 0": {
+    "15": 0.0,
+    "20": 0.0,
+    "30": 0.78125,
+    "50": 56.25,
+    "100": 100.0,
+    "200": 100.0
+   },
+   "ruido 0.01": {
+    "15": 0.0,
+    "20": 0.0,
+    "30": 0.78125,
+    "50": 16.40625,
+    "100": 78.90625,
+    "200": 93.75
+   },
+   "ruido 0.05": {
+    "15": 0.0,
+    "20": 0.0,
+    "30": 0.0,
+    "50": 0.0,
+    "100": 25.0,
+    "200": 63.28125
+   }
+  }
+ },
+ "PHI-136 estables, 200 pasos solos (ruido 1e-3, mio)": {
+  "error relativo mediano de la ley %": 0.04362144264022361,
+  "error relativo mediano de decir siempre el punto fijo %": 14.11192891065292,
+  "fraccion mediana de los 200 pasos ya quietos (<0,1%)": 0.9075
+ }
+}

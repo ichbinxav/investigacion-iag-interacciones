@@ -1,0 +1,9 @@
+rondas sencillo tramos de 16: -3.32 [np.float64(-3.75), np.float64(-2.9)]
+rondas una_pasada_medida tramos de 16: -2.41 [np.float64(-2.84), np.float64(-1.97)]
+retorno del exceso de perplejidad sobre el original: partida->rondas 26.4 %; en perdida 20.1 %
+{('viejas', 'control'): 1, ('viejas', 'ronda se'): 1, ('validacion', 'ronda r0'): 1, ('calibracion', 'ronda r0'): 1, ('calibracion', 'ronda r1'): 93, ('validacion', 'ronda r1'): 1, ('calibracion', 'ronda r2'): 58, ('validacion', 'ronda r2'): 1, ('calibracion', 'ronda r3'): 30, ('validacion', 'ronda r3'): 1, ('calibracion', 'ronda r4'): 16, ('calibracion', 'ronda r5'): 71, ('validacion', 'ronda r5'): 1, ('calibracion', 'ronda r6'): 29, ('calibracion', 'ronda r7'): 56, ('calibracion', 'control'): 190, ('validacion', 'control'): 4}
+1 True -0.0504 -0.0387 {'L00.mlp': -1, 'L01.mlp': -1, 'L04.mlp': -1, 'L06.attn': 1, 'L06.mlp': -1, 'L07.mlp': 1, 'L08.mlp': -1, 'L09.attn': 1, 'L10.mlp': -1, 'L17.attn': 1, 'L17.mlp': 1, 'L18.mlp': -1}
+2 False -0.007 -0.0029 {'L00.attn': -1, 'L03.attn': 1, 'L04.mlp': 1, 'L09.mlp': -1, 'L12.attn': -1, 'L13.mlp': -1, 'L16.attn': 1, 'L16.mlp': -1}
+3 True -0.0041 -0.0042 {'L00.attn': -1, 'L12.attn': 1}
+5 True -0.0029 -0.0021 {'L03.attn': 1, 'L09.mlp': -1, 'L13.mlp': -1}
+{'una_ronda_nueva': 0.76, 'una_pasada_extrapolada': 0.66, 'una_pasada_medida': 0.72}

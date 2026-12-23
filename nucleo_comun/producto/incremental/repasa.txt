@@ -1,0 +1,5 @@
+finitas True dif max 9.947598300641403e-14
+alfa 0.25 puntos 11 perezoso 10 clarividente 1
+alfa 0.1 puntos 30 perezoso 29 clarividente 1
+alfa 0.03 puntos 103 perezoso 102 clarividente 1
+alfa 0.01 puntos 313 perezoso 312 clarividente 1

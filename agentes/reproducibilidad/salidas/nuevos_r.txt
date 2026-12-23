@@ -1,0 +1,36 @@
+## examen
+tres/rot4    / tres/gptqf4  -3.37 [-3.73, -3.01] {'en': -3.4, 'es': -2.83, 'zh': -3.88}
+tres/uni4    / tres/gptqf4  -2.42 [-2.80, -2.03] {'en': -2.5, 'es': -2.28, 'zh': -2.47}
+tres/comps4  / tres/gptqf4  -4.88 [-5.23, -4.53] {'en': -4.58, 'es': -5.03, 'zh': -5.03}
+tres/comps4  / tres/rot4    -1.56 [-1.82, -1.30] {'en': -1.22, 'es': -2.26, 'zh': -1.2}
+tres/compn4  / tres/rot4    -1.30 [-1.57, -1.03] {'en': -0.84, 'es': -1.92, 'zh': -1.14}
+tres/rot4    / tres/uni4    -0.98 [-1.30, -0.66] {'en': -0.92, 'es': -0.57, 'zh': -1.45}
+tres/comps3  / tres/rot3    -7.16 [-7.64, -6.69] {'en': -6.39, 'es': -7.19, 'zh': -7.91}
+tres/rot3    / tres/gptqf4  +8.55 [+7.95, +9.15] {'en': 6.81, 'es': 9.31, 'zh': 9.55}
+wiki/rot4    / wiki/gptqf4  -7.99 [-8.53, -7.47] {'en': -4.84, 'es': -7.61, 'zh': -11.41}
+wiki/comps4  / wiki/rot4    -2.69 [-3.05, -2.33] {'en': -1.22, 'es': -3.25, 'zh': -3.58}
+tres/rot4    / wiki/orig    +3.67 [+3.41, +3.93] {'en': 2.99, 'es': 4.31, 'zh': 3.72}
+tres/uni4    / wiki/orig    +4.70 [+4.40, +5.00] {'en': 3.94, 'es': 4.91, 'zh': 5.24}
+tres/rot3    / wiki/orig    +16.46 [+15.70, +17.24] {'en': 13.87, 'es': 17.34, 'zh': 18.21}
+wiki/rot4    / wiki/orig    +6.85 [+6.42, +7.27] {'en': 3.17, 'es': 8.01, 'zh': 9.47}
+PARTE tres/rot4 de la ventaja de comps4: 69 % [64, 73]
+PARTE tres/uni4 de la ventaja de comps4: 49 % [43, 55]
+PARTE wiki/rot4 de la ventaja de comps4: 75 % [72, 78]
+## noticias
+tres/rot4    / tres/gptqf4  -4.34 [-4.88, -3.81] {'en': -3.76, 'es': -3.78, 'zh': -5.47}
+tres/uni4    / tres/gptqf4  -3.31 [-3.83, -2.79] {'en': -3.15, 'es': -2.33, 'zh': -4.45}
+tres/comps4  / tres/gptqf4  -5.93 [-6.43, -5.42] {'en': -4.7, 'es': -5.47, 'zh': -7.58}
+tres/comps4  / tres/rot4    -1.66 [-2.02, -1.28] {'en': -0.98, 'es': -1.76, 'zh': -2.23}
+tres/compn4  / tres/rot4    -1.31 [-1.71, -0.90] {'en': -1.16, 'es': -1.44, 'zh': -1.32}
+tres/rot4    / tres/uni4    -1.07 [-1.49, -0.65] {'en': -0.63, 'es': -1.49, 'zh': -1.08}
+tres/comps3  / tres/rot3    -7.65 [-8.34, -6.96] {'en': -7.25, 'es': -8.39, 'zh': -7.31}
+tres/rot3    / tres/gptqf4  +9.77 [+8.83, +10.72] {'en': 9.47, 'es': 11.02, 'zh': 8.82}
+wiki/rot4    / wiki/gptqf4  -7.21 [-7.91, -6.51] {'en': -2.88, 'es': -7.02, 'zh': -11.54}
+wiki/comps4  / wiki/rot4    -3.63 [-4.15, -3.13] {'en': -2.18, 'es': -4.55, 'zh': -4.14}
+tres/rot4    / wiki/orig    +4.19 [+3.81, +4.56] {'en': 3.89, 'es': 4.28, 'zh': 4.39}
+tres/uni4    / wiki/orig    +5.31 [+4.91, +5.71] {'en': 4.55, 'es': 5.86, 'zh': 5.52}
+tres/rot3    / wiki/orig    +19.56 [+18.47, +20.64] {'en': 18.18, 'es': 20.33, 'zh': 20.17}
+wiki/rot4    / wiki/orig    +8.47 [+7.96, +8.98] {'en': 4.3, 'es': 9.95, 'zh': 11.28}
+PARTE tres/rot4 de la ventaja de comps4: 73 % [67, 79]
+PARTE tres/uni4 de la ventaja de comps4: 55 % [49, 61]
+PARTE wiki/rot4 de la ventaja de comps4: 67 % [63, 71]

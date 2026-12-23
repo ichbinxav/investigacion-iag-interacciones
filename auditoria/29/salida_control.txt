@@ -1,0 +1,8 @@
+control reproduce la perdida guardada de mix_337: diferencia maxima 2.47955322265625e-05
+numero ajustado: WL27 +0.244 | mix_337 +0.120
+mismas posiciones, seis idiomas, en tanto por ciento:
+  WL27 con +0.244 -0.366 [-0.562, -0.171] 
+  mix_337 con el mismo -0.158 [-0.352, +0.035] 
+  mix_337 con el suyo -0.127 [-0.222, -0.032] 
+  lo que gana WL27 de mas, cada uno con el suyo -0.240 [-0.341, -0.139] 
+  WL27 corregido - mix_337 corregido +0.769 [+0.269, +1.269] | sin corregir ninguno +1.011 [+0.495, +1.531]

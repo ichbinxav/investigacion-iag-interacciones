@@ -1,0 +1,11 @@
+sin poda 1,024,000; documento 1.015.333 = -0.85 %
+cota ajustada            gen: tareas leidas   3996  actualizaciones    950,222 (-7.20 %, min 941,110 max 959,968)
+cota ajustada            dif: tareas leidas   3962  actualizaciones    919,132 (-10.24 %, min 902,844 max 931,004)
+    rival: sumas acumuladas 4,512 sumas, 46 us, exacto
+cota 3 veces holgada     gen: tareas leidas   3999  actualizaciones    995,457 (-2.79 %, min 989,431 max 1,001,806)
+cota 3 veces holgada     dif: tareas leidas   3989  actualizaciones    987,499 (-3.56 %, min 979,959 max 994,502)
+    rival: sumas acumuladas 4,512 sumas, 44 us, exacto
+cota constante = maximo  gen: tareas leidas   4000  actualizaciones  1,008,862 (-1.48 %, min 1,002,612 max 1,012,289)
+cota constante = maximo  dif: tareas leidas   3994  actualizaciones  1,004,394 (-1.91 %, min 998,601 max 1,009,739)
+    rival: sumas acumuladas 4,512 sumas, 39 us, exacto
+teorema L_diferencial >= L_generica: violaciones en 20.000 casos: 0

@@ -1,0 +1,11 @@
+sondas 74 ; costes no positivos al subir []
+voraz = publicado: True | suma -0.1378 bytes -14336 cambios 22
+exacto        | suma -0.1457 bytes -43008 cambios 28
+12 conjuntos: error medio real-suma 0.0015 max abs 0.0062 correlacion 0.444
+sencillo: suma en eleccion -0.1378 ; real en examen -0.1077 ; queda 78 %
+60 mitades al azar, media de la suma (nats): {'voraz dentro': -0.151, 'voraz fuera': -0.1037, 'exacto dentro': -0.1597, 'exacto fuera': -0.1044, 'exacto t>1 fuera': -0.1015, 'exacto t>2 fuera': -0.0946}
+exacto menos voraz fuera: -0.0007 mejor en 32 de 60
+mitad contigua voraz dentro -0.1481 fuera -0.1188
+mitad contigua exacto dentro -0.1512 fuera -0.1206
+mitad contigua voraz dentro -0.1611 fuera -0.0832
+mitad contigua exacto dentro -0.1675 fuera -0.0793

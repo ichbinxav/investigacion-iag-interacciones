@@ -1,0 +1,4 @@
+redes 200 metodo publicado 235.7 (ahorro 79.54 %)
+elige por bits/lectura 179.3 (ahorro 84.44 % frente a leerlo todo) menos publicado [-57.5; -55.4] 24.0 % menos
+perezoso en orden 193.3 (ahorro 83.22 % frente a leerlo todo) menos publicado [-43.8; -41.1] 18.0 % menos
+plan2 192.0 (ahorro 83.33 % frente a leerlo todo) menos publicado [-45.3; -42.1] 18.5 % menos

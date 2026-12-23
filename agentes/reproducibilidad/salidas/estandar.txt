@@ -1,0 +1,78 @@
+{
+ "determinismo": {
+  "max_abs_dif_nll_por_ventana": 0.0,
+  "ppl_r1": 22.19444612824988,
+  "ppl_r2": 22.19444612824988,
+  "identicas": true
+ },
+ "H1": {
+  "tipo": "cara_a_cara",
+  "control_del_contraste": "codec5",
+  "candidato_del_contraste": "kqeq5",
+  "media_log_ratio": 0.009275248150198399,
+  "pct": 0.9318396565231035,
+  "ic_log": [
+   0.005513722234339182,
+   0.013036774066057615
+  ],
+  "ic_pct": [
+   0.5528950776563679,
+   1.3122123294665222
+  ],
+  "sd_emparejada": 0.01820449475156002,
+  "correlacion": 0.9989965375760452,
+  "factor_reduccion_emparejar": 31.485983239337326,
+  "semianchura_pct": 0.24818782446844878,
+  "n_para_resolver_1pct": 52,
+  "excluye_cero": true,
+  "signo": "candidato peor",
+  "margen_a_favor_del_codec_pct": 0.9318396565231035,
+  "ic_margen_pct": [
+   0.5528950776563679,
+   1.3122123294665222
+  ],
+  "veredicto": "gana el códec"
+ },
+ "H1b": {
+  "tipo": "cara_a_cara",
+  "control_del_contraste": "codec5",
+  "candidato_del_contraste": "q5k",
+  "media_log_ratio": -0.004281466842718221,
+  "pct": -0.4272314430131652,
+  "ic_log": [
+   -0.007407308258169107,
+   -0.0011556254272673348
+  ],
+  "ic_pct": [
+   -0.7379941762731712,
+   -0.11549579493461692
+  ],
+  "sd_emparejada": 0.01577611036514026,
+  "correlacion": 0.9992405096603456,
+  "factor_reduccion_emparejar": 36.28288303906906,
+  "semianchura_pct": 0.2150452967338179,
+  "n_para_resolver_1pct": 39,
+  "excluye_cero": true,
+  "signo": "candidato mejor",
+  "margen_a_favor_del_codec_pct": -0.4272314430131652,
+  "ic_margen_pct": [
+   -0.7379941762731712,
+   -0.11549579493461692
+  ],
+  "veredicto": "gana el k-quant"
+ },
+ "H3": {
+  "definicion": "[log PPL(kq-eq b3) - log PPL(codec b3)] - [log PPL(kq-eq b5) - log PPL(codec b5)], emparejado por ventana",
+  "margen_b3_pct": 13.86950186330813,
+  "margen_b5_pct": 0.9318396565231035,
+  "did_log": 0.12060763806596225,
+  "ic_did_log": [
+   0.10854005780462878,
+   0.13239054386830695
+  ],
+  "crece_al_bajar_la_tasa": true,
+  "se_encoge_al_bajar_la_tasa": false,
+  "no_resuelto": false
+ }
+}
+escrito analisis.json

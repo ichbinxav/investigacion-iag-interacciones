@@ -1,0 +1,91 @@
+{
+ "conclusion": "**Las cifras principales de los tres trabajos se reproducen con código mío. Lo que no se sostiene es atribuir el mérito al núcleo.**\n\n**Competidor**\n- No encuentro que usara el examen para elegir.\n- Reproduzco sus cifras: V1 2,349 votos, V2 2,276, D1 740,6 tokens y D2 486,7.\n- El 31 % de V1 está inflado, porque compara con una partición mala del núcleo (3,38 votos). En los 25 repartos al azar ya guardados, el núcleo gasta 2,94 de media. La ventaja realista es del 16 al 20 %.\n- Las pruebas de riesgo son correctas en la forma, pero van muy justas en votos:\n  - V1 pasa justo en el tope (31 fallos de 31 permitidos).\n  - En V2, el examen no confirma por sí solo el 1 % (cota 1,07 %).\n  - D2 llega al 2,08 % de fallos con otra partición.\n\n**Sensores**\n- La reconstrucción es exacta, las preguntas son legales y no encuentro fugas. Total: 18.657 preguntas, frente a 19.773 de adaptive (−5,6 %).\n- **El núcleo no aporta nada:** en las siete series hace exactamente las mismas preguntas que «siempre mitad» sin núcleo.\n- Toda la ventaja viene de una serie, bike. Las otras seis juntas pierden por 57 preguntas.\n\n**Libre (dígitos)**\n- Limpia y reproducida: el núcleo gasta 19,39 píxeles de 64.\n- Empata con los rivales fijados al principio, que no tenían la mejor acción del adaptador. Contra el mejor control (R8, 17,86) pierde por un 8,6 %.\n- En 19 de 20 repartos el núcleo solo eligió un rasgo ya calculado, un umbral y una acción fija.\n\n**Dato del encargo que hay que corregir:** 22.088 no es split 2. Es la suma del mejor método fijo de cada serie. Split 2 suma 21.629.\n\n**Para el dueño:** el contrato sirve para conectar aplicaciones nuevas sin tocar el núcleo. Estas dos integraciones no demuestran que su aprendizaje aporte ahorro: en sensores es cero, y en dígitos no supera a una buena regla escrita a mano.",
+ "hallazgos": [
+  {
+   "titulo": "Sensores: el núcleo no aporta nada; todo lo hace el adaptador",
+   "detalle": "Hice un bucle propio que siempre elige «mitad», sin aprender nada. La lista completa de preguntas y respuestas coincide una por una con la del núcleo en las siete series, incluida concrete, la única donde eligió una tabla. La longitud «mitad» la calcula una regresión logística que vive en el adaptador. El veredicto «gana» vale para el predictor más la regla, no para el núcleo. El informe del agente ya lo reconoce, pero su RESULTADO.json pone «gana» sin matiz en el veredicto.",
+   "gravedad": "invalida el resultado",
+   "evidencia": "Medido: 18.657 preguntas con núcleo y 18.657 sin él; mismas preguntas en 7 de 7 series (sensores.jsonl). Según el agente, en el primer tercio y no repetido por mí, el núcleo sin predictor gasta 4.409 frente a 2.341 de adaptive."
+  },
+  {
+   "titulo": "Sensores: la ganancia depende de una sola serie",
+   "detalle": "Bike ahorra 1.173 preguntas frente a adaptive. Las otras seis juntas gastan 57 más. En air pierde por 89 (+6,4 %). Solo en bike el intervalo dado por el agente queda claramente por debajo de cero. No conviene presentarlo como una mejora general en sensores.",
+   "gravedad": "cambia un número",
+   "evidencia": "Núcleo − adaptive, medido: abalone −9, air +89, bike −1.173, concrete −2, power −19, temperaturas −2, wine 0. Total −1.116."
+  },
+  {
+   "titulo": "La cifra «split 2 = 22.088» del encargo está mal rotulada",
+   "detalle": "La columna split2 de resultados.csv suma 21.629. El 22.088 es la suma del mejor de dorfman, split y first en cada serie, elegido después de ver el resultado; en log.txt aparece como «best». Las demás cifras del encargo son correctas. No cambia el veredicto, porque 18.657 queda por debajo de ambas.",
+   "gravedad": "cambia un número",
+   "evidencia": "log.txt: «total 40556 13094 15398 24404 31521 54763 19773 best 22088». Suma de split2: 396+1585+6265+81+2410+10764+128 = 21.629. RESULTADO.json ya usa 21.629."
+  },
+  {
+   "titulo": "Sensores: reconstrucción exacta, preguntas legales y sin fugas",
+   "detalle": "Usé un oráculo propio. El adaptador solo recibía los bits que mi lógica ya había deducido; el resto valía −999. La reconstrucción coincide con los datos y todas las preguntas son intervalos seguidos de 1 a 16 dentro del examen, con coste 1. Después cambié al azar los bits desde una posición, dos veces por serie: las preguntas no cambiaron hasta la primera respuesta distinta. Volví a aprender dando solo el primer tercio y salieron las siete políticas guardadas, idénticas.",
+   "gravedad": "informativo",
+   "evidencia": "14 de 14 pruebas de fuga correctas, longitud máxima 16 y 7 de 7 políticas iguales. El mínimo (15.398) y adaptive (19.773), recalculados con mi código, coinciden con el CSV."
+  },
+  {
+   "titulo": "Sensores: el historial de desarrollo no se puede comprobar del todo",
+   "detalle": "Solo hay una versión examinada (v1), y el adaptador entregado es idéntico a ella. Los guiones de desarrollo del núcleo y su copia del adaptador llevan hora posterior al examen, y no hay huella previa que los fije. Que las 14 variantes y las 10 configuraciones se probaran solo con el primer tercio encaja con el código, pero en parte descansa en la palabra del agente.",
+   "gravedad": "menor",
+   "evidencia": "Examen de 10:19:35 a 10:20:29; desarrollo_nucleo.py y ad_sensores_desarrollo.py tienen hora 10:21:02. Sus resultados (desarrollo_nucleo.jsonl) son de las 10:19:17, antes del examen."
+  },
+  {
+   "titulo": "Libre: contra el mejor control, el núcleo pierde",
+   "detalle": "El «empata» sale de compararlo con R1-R4, que no usan la acción «todos», la mejor del adaptador. Los controles R5-R8, añadidos antes del examen, sí la usan o usan sus otras señales. R8 (acción «todos» y parar cuando la ganancia prometida es baja) gasta 17,86 frente a 19,39 del núcleo. Los rivales están bien ajustados, con una ventaja declarada: usan los 900 casos y todo el margen del 5 %. Con los 405 casos y delta/3 del núcleo, R8 sube a 19,78 y la diferencia deja de ser clara. La pérdida viene sobre todo de cómo el núcleo reparte casos y margen.",
+   "gravedad": "cambia un número",
+   "evidencia": "Recalculado en 20 repartos. Frente a R8: +1,53 píxeles [0,22; 2,84], más barato en 1 de 20. Frente a R4: −0,30 [−2,65; 2,05]. Con igual presupuesto frente a R8: −0,39 [−1,40; 0,63], más barato en 14 de 20. Los seis rivales que rehíce (R2 y R4-R8) coinciden en coste y fallos en los 20 repartos."
+  },
+  {
+   "titulo": "Libre: el núcleo se usó, pero decidió poco",
+   "detalle": "En 19 de 20 repartos eligió una regla de un rasgo con una sola acción fija; en 18 de ellas, «todos». El adaptador ya calcula la confianza, la estabilidad, la ganancia y la mejor zona. El núcleo elige cuál de esas señales usar y con qué umbral. La tabla aprendida, que sí mezcla acciones, solo salió en la semilla 0, y es el único reparto que pasa del 5 % de fallos.",
+   "gravedad": "cambia un número",
+   "evidencia": "Semilla 0, reaprendida por mí: 16,86 píxeles, 6,80 % de fallos y acciones «todos» 1.075, «fija» 245 y «par» 178. Las 19 reglas se reproducen con coste y fallos idénticos."
+  },
+  {
+   "titulo": "Libre: sin fugas y con el riesgo cumplido en conjunto",
+   "detalle": "Los grupos de modelo (500), política (900) y examen (397) no comparten imágenes en ningún reparto. Cambié por valores al azar los píxeles no leídos: respuesta, rasgos y zona elegida no variaron. Un reparto de 20 pasa del 5 % en el examen. Con 397 casos, eso puede ser azar y no prueba que se incumpla la promesa.",
+   "gravedad": "informativo",
+   "evidencia": "0 fugas en 200 subconjuntos de zonas (5 semillas por 40, con 60 imágenes cada uno). Fallos medios 3,17 %, máximo 6,80 %. Si el riesgo real fuera justo el 5 %, ver 27 o más fallos de 397 tendría una probabilidad del 6,8 %. El fallo se mide contra la respuesta del modelo completo, no contra la etiqueta real."
+  },
+  {
+   "titulo": "Competidor, votos: el 31 % de ventaja está inflado por una partición mala del núcleo",
+   "detalle": "El 2,349 frente a 3,380 es correcto, pero en esa partición el núcleo se quedó en la regla de ventaja 3. En los 25 repartos al azar ya guardados, el núcleo gasta de media 2,94 votos y a veces baja a 2,2-2,6. Frente a esa media, V1 ahorra cerca del 20 %. Con el mismo presupuesto que el núcleo ahorra un 16 %, como dice el propio competidor. Conviene contar «entre el 16 y el 20 %», no «31 %».",
+   "gravedad": "cambia un número",
+   "evidencia": "Medido: V1/núcleo 0,695 [0,688; 0,701] en el examen. rep_votos.jsonl, 25 repartos: media 2,94, de 2,22 a 3,43. Con el presupuesto del núcleo, 40 particiones: 3,36 frente a 2,84. El 20 % es deducido (2,349 / 2,94) y mezcla repartos distintos."
+  },
+  {
+   "titulo": "Competidor, votos: la prueba de V1 pasa justo en el límite",
+   "detalle": "Corregir por 15 reglas es correcto si la lista y el número de métodos están fijados de antemano. No lo estaban: ya había visto los 31 fallos, y lo confiesa. Con tres métodos en vez de dos, el tope baja a 30 y V1 no pasa. La siguiente regla (2 y 4) gastaría 2,50 votos en el examen. A su favor, el examen por sí solo respalda a V1, salvo que se corrija por haber medido seis métodos.",
+   "gravedad": "menor",
+   "evidencia": "Topes en 5.145 casos: 31 con delta 0,05/30 y 30 con 0,05/45. Examen de V1: 33 fallos de 4.855, cota al 95 % 0,908 %; corregida por seis métodos, 1,018 %. Regla 2 y 4: 2,503 votos y 30 fallos."
+  },
+  {
+   "titulo": "Competidor, V2: se reproduce y es estable en coste, pero el examen no demuestra el 1 %",
+   "detalle": "Lo reescribí desde cero y sale idéntico. Con otras tres particiones el coste apenas cambia, pero la cota del examen supera siempre el 1 %. La promesa se apoya solo en la calibración, que pasa por muy poco. Además, la forma del método se eligió mirando también los casos que calibran.",
+   "gravedad": "menor",
+   "evidencia": "Partición original: 2,276 votos, 40 fallos, cota 1,07 %; calibración con 20 fallos de 3.087, cota 0,9988 %. Otras particiones: 2,286, 2,313 y 2,304 votos, con 41, 38 y 39 fallos y cotas del 1,02 al 1,09 %."
+  },
+  {
+   "titulo": "Competidor, documentos: D1 es estable; D2 ahorra mucho pero su riesgo no lo es",
+   "detalle": "Reproduzco ambos leyendo tokens y evidencia del banco original. D1 aguanta otras particiones. D2 mantiene el ahorro, pero sus fallos varían mucho y en una partición superan el 2 % prometido. Además, D2 no compite en igualdad: usa un selector ya entrenado y las citas entre todos los documentos, también los no añadidos, algo que el adaptador del núcleo evita. El competidor avisa de lo primero, no de lo segundo.",
+   "gravedad": "cambia un número",
+   "evidencia": "D1: 740,6 tokens, cociente 0,849 [0,832; 0,868]; con otras particiones 738,6, 741,6 y 692,6, con 18, 19 y 20 fallos. D2: 486,7, cociente 0,558; con otras particiones 473,6, 453,7 y 482,1, con 26, 34 (2,08 %) y 19 fallos de 1.632. El núcleo en 40 repartos gasta de media el 79,3 % de la referencia, frente al 77,1 % de este examen: aquí no tuvo mala suerte."
+  },
+  {
+   "titulo": "Competidor: no hay señal de que eligiera con el examen",
+   "detalle": "Los ajustes son anteriores a la primera medida del examen y las huellas coinciden. Los guiones de desarrollo solo leen los casos de desarrollo. Los rasgos del examen se guardaron antes, a las 10:14, pero solo los leen los guiones finales. Que no los mirara por otra vía no se puede demostrar con archivos. Sí conocía ya los resultados del núcleo en el examen, y lo dice.",
+   "gravedad": "informativo",
+   "evidencia": "Calibraciones de 10:25:26 a 10:26:15, huellas a las 10:26:44 y primer resultado del examen a las 10:26:47. Todas las huellas de CONGELADO_FINAL.sha256 son correctas."
+  },
+  {
+   "titulo": "Tamaño de los adaptadores: los nuevos rozan o pasan el límite de la cuarta parte",
+   "detalle": "Por líneas, los dos nuevos quedan en el límite o justo por debajo del 25 % del criterio previo. Las líneas son muy largas, así que las sentencias miden mejor: el de dígitos llega al 32 % del núcleo. Ese adaptador incluye el modelo (29 sentencias) y el orden fijo (10). El de sensores incluye su propio predictor entrenado.",
+   "gravedad": "menor",
+   "evidencia": "Líneas no vacías ni de comentario / sentencias ast.stmt. nucleo.py 204 / 309; votos 16 / 26 (8 % de las sentencias); documentos 37 / 65 (21 %); selector 30 / 48 (16 %); sensores 49 / 72 (24 % de líneas, 23 % de sentencias); dígitos 51 / 98 (25 % de líneas, 32 % de sentencias)."
+  }
+ ],
+ "comprobado": "**Están las dos integraciones; no falta ninguna.**\n\n- **Votos:** código propio desde los datos originales, sin importar nada del proyecto. Incluye el reparto, la regla del núcleo, V1, V2, los topes de riesgo y las 40 particiones con el presupuesto del núcleo.\n- **Documentos:** el núcleo, el selector histórico, D1 y D2, con tokens y evidencia leídos del banco. D1 y D2 usan sus modelos guardados. En D1 rehíce el recorrido paso a paso en 200 casos y coinciden los 200. También los reentrené con otras tres particiones.\n- **Sensores:** las siete series con oráculo, deducción y bucle propios, más pruebas de fuga, reaprendizaje de las siete políticas, y adaptive y el mínimo recalculados.\n- **Dígitos:** los 20 repartos con recorrido y calibración propios para R2 y R4-R8, las 19 reglas del núcleo y la tabla de la semilla 0 reaprendida.\n- **Huellas al final:** nucleo.py empieza por e2578030f4050058. Coinciden los ocho archivos congelados, los tres de la integración libre y los del competidor.\n\n**Avisos sobre mi trabajo**\n- Medí más variantes en el examen: tres particiones extra de V2, D1 y D2, y las reglas 2/2, 2/4 y 2/5 en votos. Son descriptivas; ese examen ya no sirve para elegir entre ellas.\n- sensores.jsonl tiene líneas repetidas, porque un guion volvió a ejecutar la medida al importarla. Los totales cuentan cada serie una vez.\n- Algún cálculo pudo pasar del minuto por la carga del Mac.\n\nTodo está en \"/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/revision/verificador\" (votos.py, docs.py, sensores.py, reaprende.py, libre.py, resumen_libre.py, tabla0.py, v24.py, lineas.py y sus resultados).",
+ "no_comprobado": "- **S1 y S2 (selector) y los oráculos del competidor:** solo leí el código y los resultados guardados; no los repetí.\n- **Ventaja del 8 % de D1 con el mismo presupuesto que el núcleo:** solo comprobé que las seis cifras guardadas dan esa media. No repetí los entrenamientos.\n- **Rasgos de D2:** usé los que guardó el competidor. Leí el código y no usan la evidencia anotada, pero no los recalculé.\n- **Selector histórico:** no comprobé si se entrenó con preguntas de este examen. Afecta a D2 y a la conexión «selector».\n- **Rivales R1 y R3 de dígitos:** no los rehíce. No influyen en el veredicto, porque no son los mejores.\n- **Intervalos de sensores por bloques:** son los del agente; no los recalculé.\n- **Desarrollo de sensores:** no repetí las 14 variantes, las 10 configuraciones ni la prueba del núcleo sin predictor (4.409).\n- **Riesgo de los métodos del competidor en repartos al azar completos:** no medido. Solo cambié la partición de entrenamiento y calibración.\n- **Otros datos:** nada de esto dice qué pasaría con otras series, otros dígitos u otros paneles."
+}

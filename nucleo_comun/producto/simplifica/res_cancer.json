@@ -1,0 +1,30 @@
+{
+ "caso": "cancer de mama, mediana",
+ "pares_indistinguibles": 0,
+ "optimo_probado": true,
+ "n_ajuste": 379,
+ "n_examen": 190,
+ "d": 30,
+ "conflictos": 33258,
+ "optimo": 11,
+ "S": [
+  1,
+  6,
+  8,
+  11,
+  12,
+  13,
+  14,
+  18,
+  22,
+  24,
+  26
+ ],
+ "restricciones_usadas": 149,
+ "iteraciones": 5,
+ "voraz": 11,
+ "cota_lp_sobre_K": 9.4,
+ "examen_patron_nuevo": 59,
+ "examen_contradice": 8,
+ "segundos": 0.45
+}

@@ -1,0 +1,170 @@
+{
+ "china": {
+  "tabla": {
+   "iniciales": 117649,
+   "DD": 12984,
+   "SCOMP": 12651,
+   "llamadas": 147050,
+   "releidas": 29401
+  },
+  "iniciales_regla": 117649,
+  "simulado_DD": [
+   12992.0,
+   12991.0,
+   12991.0,
+   12980.0,
+   12986.0
+  ],
+  "simulado_SCOMP": [
+   12555.0,
+   12590.0,
+   12539.0,
+   12530.0,
+   12575.0
+  ],
+  "simulado_releidas": [
+   28525.0,
+   28551.0,
+   28782.0,
+   28500.0,
+   28561.0
+  ],
+  "bloques_s128": 4,
+  "s128_DD_y_releidas_iguales": 4,
+  "s128_SCOMP_desempate_primera_posicion": 4,
+  "s128_tabla": [
+   10.0,
+   11.0,
+   128.0
+  ],
+  "grupos_repetidos_inutiles": 28,
+  "bloques_sin_positivos": 1652,
+  "cota_inferior_sabiendo_P": 32873.8
+ },
+ "flower": {
+  "tabla": {
+   "iniciales": 17083,
+   "DD": 1038,
+   "SCOMP": 1319,
+   "llamadas": 57147,
+   "releidas": 40064
+  },
+  "iniciales_regla": 17083,
+  "simulado_DD": [
+   1038.0,
+   1038.0,
+   1038.0,
+   1038.0,
+   1038.0
+  ],
+  "simulado_SCOMP": [
+   1319.0,
+   1319.0,
+   1319.0,
+   1319.0,
+   1319.0
+  ],
+  "simulado_releidas": [
+   40064.0,
+   40064.0,
+   40064.0,
+   40064.0,
+   40064.0
+  ],
+  "bloques_s128": 2134,
+  "s128_DD_y_releidas_iguales": 2134,
+  "s128_SCOMP_desempate_primera_posicion": 2134,
+  "s128_tabla": [
+   1038.0,
+   1319.0,
+   40064.0
+  ],
+  "grupos_repetidos_inutiles": 14938,
+  "bloques_sin_positivos": 1822,
+  "cota_inferior_sabiendo_P": 11817.9
+ },
+ "jacksboro_fault_dem": {
+  "tabla": {
+   "iniciales": 13929,
+   "DD": 3773,
+   "SCOMP": 4207,
+   "llamadas": 46808,
+   "releidas": 32879
+  },
+  "iniciales_regla": 13929,
+  "simulado_DD": [
+   3766.0,
+   3760.0,
+   3773.0,
+   3763.0,
+   3760.0
+  ],
+  "simulado_SCOMP": [
+   4225.0,
+   4210.0,
+   4225.0,
+   4230.0,
+   4226.0
+  ],
+  "simulado_releidas": [
+   32249.0,
+   32419.0,
+   32660.0,
+   32643.0,
+   32562.0
+  ],
+  "bloques_s128": 583,
+  "s128_DD_y_releidas_iguales": 583,
+  "s128_SCOMP_desempate_primera_posicion": 583,
+  "s128_tabla": [
+   429.0,
+   483.0,
+   7680.0
+  ],
+  "grupos_repetidos_inutiles": 4081,
+  "bloques_sin_positivos": 751,
+  "cota_inferior_sabiendo_P": 20960.5
+ },
+ "topobathy": {
+  "tabla": {
+   "iniciales": 1594,
+   "DD": 1133,
+   "SCOMP": 1189,
+   "llamadas": 8361,
+   "releidas": 6767
+  },
+  "iniciales_regla": 1594,
+  "simulado_DD": [
+   1134.0,
+   1134.0,
+   1134.0,
+   1132.0,
+   1134.0
+  ],
+  "simulado_SCOMP": [
+   1190.0,
+   1213.0,
+   1220.0,
+   1200.0,
+   1199.0
+  ],
+  "simulado_releidas": [
+   6706.0,
+   6699.0,
+   6844.0,
+   6722.0,
+   6734.0
+  ],
+  "bloques_s128": 43,
+  "s128_DD_y_releidas_iguales": 43,
+  "s128_SCOMP_desempate_primera_posicion": 43,
+  "s128_tabla": [
+   33.0,
+   51.0,
+   2304.0
+  ],
+  "grupos_repetidos_inutiles": 301,
+  "bloques_sin_positivos": 29,
+  "cota_inferior_sabiendo_P": 3393.7
+ }
+}

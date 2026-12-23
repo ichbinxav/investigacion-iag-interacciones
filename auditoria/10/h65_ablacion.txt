@@ -1,0 +1,30 @@
+7 autor fijo 650 total 1609 final 179 pasos 265 entradas 637 
+7 autor camino_cf 650 total 1556 final 166 pasos 268 entradas 689 | ahorro total frente a fijo 3.3 [2.0, 4.8] | final 7.5 [4.6, 10.6]
+7 autor camino_ct 250 total 1880 final 334 pasos 284 entradas 320 | ahorro total frente a fijo -16.8 [-22.0, -10.9] | final -86.6 [-101.1, -72.2]
+7 autor ramas 250 total 1305 final 191 pasos 412 entradas 748 | ahorro total frente a fijo 18.9 [15.7, 22.5] | final -6.4 [-15.8, 2.5]
+7 autor fijo_ct 250 total 2296 final 454 pasos 269 entradas 247 | ahorro total frente a fijo -42.6 [-50.3, -34.8] | final -153.1 [-167.4, -138.5]
+7 xs fijo 650 total 1715 final 204 pasos 274 entradas 650 
+7 xs camino_cf 650 total 1649 final 184 pasos 277 entradas 706 | ahorro total frente a fijo 3.8 [2.6, 5.1] | final 10.1 [6.2, 14.2]
+7 xs camino_ct 250 total 2065 final 348 pasos 294 entradas 328 | ahorro total frente a fijo -20.4 [-24.2, -16.3] | final -70.2 [-82.7, -58.4]
+7 xs ramas 250 total 1412 final 204 pasos 439 entradas 809 | ahorro total frente a fijo 17.6 [14.5, 20.9] | final -0.0 [-12.6, 10.3]
+7 xs fijo_ct 250 total 2571 final 486 pasos 278 entradas 250 | ahorro total frente a fijo -49.9 [-58.4, -41.6] | final -138.0 [-155.2, -122.2]
+8 autor fijo 1600 total 4468 final 559 pasos 338 entradas 1596 
+8 autor camino_cf 1600 total 4362 final 531 pasos 341 entradas 1681 | ahorro total frente a fijo 2.4 [1.6, 3.2] | final 4.9 [3.1, 6.9]
+8 autor camino_ct 650 total 6115 final 1092 pasos 344 entradas 756 | ahorro total frente a fijo -36.9 [-45.4, -24.7] | final -95.4 [-112.3, -80.7]
+8 autor ramas 650 total 3264 final 431 pasos 573 entradas 2298 | ahorro total frente a fijo 26.9 [22.8, 32.4] | final 22.8 [14.6, 30.0]
+8 autor fijo_ct 650 total 6876 final 1352 pasos 334 entradas 650 | ahorro total frente a fijo -53.9 [-63.7, -39.7] | final -142.0 [-161.1, -124.4]
+8 xs fijo 1600 total 4008 final 519 pasos 336 entradas 1600 
+8 xs camino_cf 1600 total 3944 final 499 pasos 338 entradas 1681 | ahorro total frente a fijo 1.6 [1.1, 2.2] | final 3.9 [1.6, 6.6]
+8 xs camino_ct 650 total 5601 final 1016 pasos 341 entradas 754 | ahorro total frente a fijo -39.7 [-45.5, -33.5] | final -95.6 [-111.4, -81.0]
+8 xs ramas 650 total 3135 final 431 pasos 547 entradas 2202 | ahorro total frente a fijo 21.8 [19.3, 24.2] | final 16.9 [6.7, 26.1]
+8 xs fijo_ct 650 total 6149 final 1210 pasos 332 entradas 650 | ahorro total frente a fijo -53.4 [-59.8, -46.4] | final -133.0 [-150.6, -115.6]
+9 autor fijo 6500 total 11667 final 984 pasos 404 entradas 6500 
+9 autor camino_cf 6500 total 11626 final 972 pasos 405 entradas 6605 | ahorro total frente a fijo 0.4 [0.2, 0.6] | final 1.2 [0.1, 3.1]
+9 autor camino_ct 1600 total 19747 final 3595 pasos 411 entradas 1739 | ahorro total frente a fijo -69.3 [-74.3, -63.8] | final -265.2 [-282.5, -247.7]
+9 autor ramas 1600 total 8761 final 1075 pasos 768 entradas 6950 | ahorro total frente a fijo 24.9 [23.0, 26.8] | final -9.2 [-19.4, -0.1]
+9 autor fijo_ct 1600 total 20622 final 3882 pasos 406 entradas 1600 | ahorro total frente a fijo -76.8 [-81.6, -71.5] | final -294.3 [-308.3, -281.0]
+9 xs fijo 6500 total 11634 final 1017 pasos 404 entradas 6500 
+9 xs camino_cf 6500 total 11598 final 1009 pasos 405 entradas 6603 | ahorro total frente a fijo 0.3 [0.2, 0.5] | final 0.8 [0.1, 1.7]
+9 xs camino_ct 1600 total 19832 final 3654 pasos 411 entradas 1738 | ahorro total frente a fijo -70.5 [-76.1, -64.5] | final -259.1 [-279.3, -237.0]
+9 xs ramas 1600 total 8813 final 1031 pasos 737 entradas 7040 | ahorro total frente a fijo 24.2 [22.1, 26.4] | final -1.4 [-12.9, 9.9]
+9 xs fijo_ct 1600 total 20899 final 3965 pasos 405 entradas 1600 | ahorro total frente a fijo -79.6 [-85.8, -73.1] | final -289.8 [-303.8, -275.3]

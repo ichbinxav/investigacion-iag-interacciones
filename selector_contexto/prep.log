@@ -1,0 +1,10 @@
+3205 preguntas, 112976 frases, 118383 textos distintos
+W1223 11:31:56.023000 59322 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 23559.65it/s]
+  codificados 0 de 118383 17 s
+  codificados 25600 de 118383 28 s
+  codificados 51200 de 118383 49 s
+  codificados 76800 de 118383 78 s
+  codificados 102400 de 118383 113 s
+guardado rasgos.npz: docs 31981 frases 112976 | positivos doc 0.228 frase 0.069 | 177 s
+salida 0

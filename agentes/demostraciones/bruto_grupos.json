@@ -1,0 +1,127 @@
+{
+ "grupos m=2 f=1": {
+  "casos": 55,
+  "con_estrella": 25,
+  "con_estrella_distintos": 0,
+  "sin_estrella": 30,
+  "sin_estrella_y_coste_maximo": 24,
+  "ejemplo": [
+   [
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   3
+  ],
+  "cota_T_violada": 0,
+  "cota_T_igual": 55,
+  "ejemplo_T_no_alcanza": null
+ },
+ "grupos m=2 f=2": {
+  "casos": 55,
+  "con_estrella": 25,
+  "con_estrella_distintos": 0,
+  "sin_estrella": 30,
+  "sin_estrella_y_coste_maximo": 24,
+  "ejemplo": [
+   [
+    [
+     0,
+     1
+    ]
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   5
+  ],
+  "cota_T_violada": 0,
+  "cota_T_igual": 55,
+  "ejemplo_T_no_alcanza": null
+ },
+ "grupos m=3 f=1": {
+  "casos": 2223,
+  "con_estrella": 657,
+  "con_estrella_distintos": 0,
+  "sin_estrella": 1566,
+  "sin_estrella_y_coste_maximo": 706,
+  "ejemplo": [
+   [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   3
+  ],
+  "cota_T_violada": 0,
+  "cota_T_igual": 2109,
+  "ejemplo_T_no_alcanza": [
+   [
+    [
+     0,
+     1
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    [
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   4,
+   3
+  ]
+ }
+}

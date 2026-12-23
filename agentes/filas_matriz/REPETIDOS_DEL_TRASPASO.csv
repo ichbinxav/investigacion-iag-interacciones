@@ -1,0 +1,10 @@
+﻿Resultado ya recogido;Traspaso;Matriz
+XXX: 59.975, 62.305, 53.830 y 90.038 consultas;Traspaso, línea 1069;MATRIZ_INTERACCIONES.csv, línea 151
+XXX: 76.956 escenarios con una vía averiada;Traspaso, línea 1069;MATRIZ_INTERACCIONES.csv, línea 150
+XXX: fórmula del exceso para anchos de 3 a 10;Traspaso, línea 1061;MATRIZ_INTERACCIONES.csv, línea 312
+LII: cota con distribución Beta;Traspaso, línea 1073-1079;MATRIZ_INTERACCIONES.csv, línea 116
+LV: 97,44 frente a 151,91;Traspaso, línea 1081;MATRIZ_INTERACCIONES.csv, línea 235
+LXII: 99,53 % de evidencia en 5.076 preguntas;Traspaso, línea 1804;MATRIZ_INTERACCIONES.csv, línea 38
+LXII: 50,80 % menos de tokens;Traspaso, línea 1804;MATRIZ_INTERACCIONES.csv, línea 40
+LXII: 42,55 % menos de CPU;Traspaso, línea 1804;MATRIZ_INTERACCIONES.csv, línea 51
+LXIII: prompt corto 88,0 % y largo 57,0 % (1.408 y 912 de 1.600);Traspaso, línea 1804;MATRIZ_INTERACCIONES.csv, línea 53

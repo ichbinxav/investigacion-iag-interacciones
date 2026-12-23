@@ -1,0 +1,9 @@
+101 51 v=5e-30 bits minimos 97.33 bastan 104
+101 60 v=7.4e-20 bits minimos 63.55 bastan 70
+101 75 v=1.29e-10 bits minimos 32.85 bastan 39
+101 90 v=0.000235 bits minimos 12.05 bastan 19
+ahorro bits [0.094, 0.111, 0.082, 0.101, 0.077, 0.126, 0.104, 0.068, 0.134, 0.124] 0.10206979254828033
+techo lecturas [0.227, 0.249, 0.202, 0.237, 0.178, 0.251, 0.232, 0.189, 0.27, 0.259] 0.2295301659020943
+lecturas con pista vs rival [0.181, 0.18, 0.148, 0.173, 0.137, 0.197, 0.181, 0.146, 0.18, 0.189]
+pista=respuesta, lecturas [0.002, 0.007, 0.003, 0.003, 0.005, 0.001, 0.0, 0.002, 0.003, 0.0]
+relecturas para amortizar 320 bits de leer entera + sin contar elegir [50, 33, 43, 37, 42, 30, 39, 61, 19, 28]

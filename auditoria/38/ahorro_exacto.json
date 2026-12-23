@@ -1,0 +1,112 @@
+{
+ "full": {
+  "tokens": 3806530,
+  "comprobadas": 3205,
+  "coinciden": 3205
+ },
+ "E": {
+  "tokens": 1556151,
+  "comprobadas": 3205,
+  "coinciden": 3205
+ },
+ "B": {
+  "tokens": 1570381,
+  "comprobadas": 1562,
+  "coinciden": 1562
+ },
+ "L": {
+  "tokens": 1573659,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "A": {
+  "tokens": 1629432,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "C": {
+  "tokens": 1465875,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "D": {
+  "tokens": 1390805,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "prior": {
+  "tokens": 1825371,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "crossfit": {
+  "tokens": 1575731,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "bm25_docs": {
+  "tokens": 1044558,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "A_bm25": {
+  "tokens": 1616903,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "A_tfidf": {
+  "tokens": 1616369,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "A_rrf": {
+  "tokens": 1616557,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "B_bm25": {
+  "tokens": 1557701,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "B_tfidf": {
+  "tokens": 1557054,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "B_rrf": {
+  "tokens": 1557340,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "F": {
+  "tokens": 1436589,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "G": {
+  "tokens": 1570173,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "H": {
+  "tokens": 1605549,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "I": {
+  "tokens": 1326063,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "J": {
+  "tokens": 1474117,
+  "comprobadas": 8,
+  "coinciden": 8
+ },
+ "K": {
+  "tokens": 1576906,
+  "comprobadas": 8,
+  "coinciden": 8
+ }
+}

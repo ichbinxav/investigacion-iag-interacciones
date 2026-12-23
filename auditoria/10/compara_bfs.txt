@@ -1,0 +1,18 @@
+(0, 4, 20000) guardado: mejor rival modo 0, BFS media 264 mediana 235 max/med 2.3, autor GANA, rapido PIERDE | nuevo: rival 0, BFS media 653 mediana 431 max/med 9.6, autor GANA, rapido PIERDE
+(0, 4, 200000) guardado: mejor rival modo 0, BFS media 4914 mediana 4717 max/med 1.8, autor EMPATE, rapido PIERDE | nuevo: rival 0, BFS media 14413 mediana 13265 max/med 2.3, autor EMPATE, rapido PIERDE
+(0, 16, 20000) guardado: mejor rival modo 0, BFS media 294 mediana 241 max/med 2.6, autor GANA, rapido PIERDE | nuevo: rival 4, BFS media 429 mediana 393 max/med 2.6, autor GANA, rapido PIERDE
+(0, 16, 200000) guardado: mejor rival modo 0, BFS media 5052 mediana 4567 max/med 2.4, autor EMPATE, rapido PIERDE | nuevo: rival 0, BFS media 14936 mediana 10493 max/med 4.0, autor EMPATE, rapido EMPATE
+(0, 64, 20000) guardado: mejor rival modo 4, BFS media 341 mediana 328 max/med 1.7, autor GANA, rapido PIERDE | nuevo: rival 0, BFS media 411 mediana 414 max/med 1.5, autor GANA, rapido EMPATE
+(0, 64, 200000) guardado: mejor rival modo 2, BFS media 4851 mediana 4608 max/med 1.9, autor EMPATE, rapido EMPATE | nuevo: rival 0, BFS media 12188 mediana 7409 max/med 3.7, autor GANA, rapido EMPATE
+(0, 256, 20000) guardado: mejor rival modo 2, BFS media 638 mediana 622 max/med 1.4, autor GANA, rapido GANA | nuevo: rival 4, BFS media 631 mediana 628 max/med 1.6, autor GANA, rapido GANA
+(0, 256, 200000) guardado: mejor rival modo 2, BFS media 6989 mediana 6904 max/med 1.3, autor EMPATE, rapido EMPATE | nuevo: rival 4, BFS media 15955 mediana 11383 max/med 4.0, autor EMPATE, rapido EMPATE
+(1, 4, 20000) guardado: mejor rival modo 0, BFS media 351 mediana 307 max/med 2.7, autor GANA, rapido PIERDE | nuevo: rival 0, BFS media 497 mediana 435 max/med 2.4, autor GANA, rapido PIERDE
+(1, 4, 200000) guardado: mejor rival modo 0, BFS media 6015 mediana 5617 max/med 1.6, autor EMPATE, rapido PIERDE | nuevo: rival 4, BFS media 12941 mediana 11938 max/med 2.0, autor EMPATE, rapido PIERDE
+(1, 16, 20000) guardado: mejor rival modo 0, BFS media 384 mediana 373 max/med 2.3, autor GANA, rapido PIERDE | nuevo: rival 4, BFS media 523 mediana 528 max/med 1.5, autor GANA, rapido PIERDE
+(1, 16, 200000) guardado: mejor rival modo 0, BFS media 6093 mediana 5483 max/med 2.2, autor EMPATE, rapido EMPATE | nuevo: rival 0, BFS media 16837 mediana 13927 max/med 3.0, autor EMPATE, rapido PIERDE
+(1, 64, 20000) guardado: mejor rival modo 4, BFS media 506 mediana 483 max/med 3.0, autor GANA, rapido PIERDE | nuevo: rival 0, BFS media 617 mediana 599 max/med 1.6, autor GANA, rapido GANA
+(1, 64, 200000) guardado: mejor rival modo 2, BFS media 6021 mediana 5579 max/med 1.9, autor EMPATE, rapido EMPATE | nuevo: rival 3, BFS media 19097 mediana 16893 max/med 3.9, autor EMPATE, rapido EMPATE
+(1, 256, 20000) guardado: mejor rival modo 3, BFS media 939 mediana 864 max/med 2.2, autor GANA, rapido GANA | nuevo: rival 2, BFS media 907 mediana 899 max/med 1.8, autor GANA, rapido GANA
+(1, 256, 200000) guardado: mejor rival modo 2, BFS media 10285 mediana 9617 max/med 2.1, autor EMPATE, rapido EMPATE | nuevo: rival 4, BFS media 39883 mediana 37555 max/med 2.3, autor EMPATE, rapido EMPATE
+cociente del autor, guardado {(50, 'PIERDE'): 8, (1000, 'PIERDE'): 8, (20000, 'GANA'): 8, (200000, 'EMPATE'): 8}
+cociente del autor, nuevo    {(50, 'PIERDE'): 8, (1000, 'PIERDE'): 8, (20000, 'GANA'): 8, (200000, 'EMPATE'): 7, (200000, 'GANA'): 1}

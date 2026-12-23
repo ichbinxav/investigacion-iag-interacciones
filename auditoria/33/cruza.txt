@@ -1,0 +1,14 @@
+mismas ventanas (854, 257) True
+original (CPU aqui) / original (MPS alli)             +0.05 %  ventanas [0.0; 0.1]  bloques de 32 [0.0; 0.1]  mejor 197/512  PPL 23.86 / 23.85
+2b codec (aqui) / codec (alli): dos realizaciones     -2.52 %  ventanas [-5.9; 0.4]  bloques de 32 [-6.0; 0.7]  mejor 243/512  PPL 112.08 / 114.97
+2b codec 4 est. escala buena / codec 4 est.          -28.10 %  ventanas [-31.0; -25.5]  bloques de 32 [-31.1; -25.1]  mejor 493/512  PPL 82.67 / 114.97
+2b rej64 (escala vieja) / codec 4 est. escala buena   +3.21 %  ventanas [-0.1; 7.1]  bloques de 32 [-0.6; 7.6]  mejor 290/512  PPL 85.32 / 82.67
+2b rej256 (escala vieja) / codec 4 est. escala buena  -8.20 %  ventanas [-9.3; -7.1]  bloques de 32 [-9.6; -6.8]  mejor 382/512  PPL 75.89 / 82.67
+2b rej64 (escala vieja) / 4 est. compensado          +86.54 %  ventanas [79.1; 94.5]  bloques de 32 [78.9; 95.8]  mejor 8/512  PPL 85.32 / 45.74
+2b rej256 (escala vieja) / 4 est. compensado         +65.91 %  ventanas [61.5; 69.8]  bloques de 32 [61.4; 70.5]  mejor 9/512  PPL 75.89 / 45.74
+3b codec (aqui) / codec (alli): dos realizaciones     -1.37 %  ventanas [-1.9; -0.8]  bloques de 32 [-2.0; -0.7]  mejor 302/512  PPL 31.09 / 31.52
+3b codec 4 est. escala buena / codec 4 est.           -5.95 %  ventanas [-6.5; -5.4]  bloques de 32 [-6.7; -5.2]  mejor 414/512  PPL 29.64 / 31.52
+3b rej64 (escala vieja) / codec 4 est. escala buena   +0.38 %  ventanas [-0.2; 1.0]  bloques de 32 [-0.3; 1.0]  mejor 244/512  PPL 29.75 / 29.64
+3b rej256 (escala vieja) / codec 4 est. escala buena  -1.49 %  ventanas [-2.1; -0.9]  bloques de 32 [-2.2; -0.8]  mejor 298/512  PPL 29.20 / 29.64
+3b rej64 (escala vieja) / 4 est. compensado           +8.53 %  ventanas [7.9; 9.1]  bloques de 32 [7.7; 9.3]  mejor 49/512  PPL 29.75 / 27.42
+3b rej256 (escala vieja) / 4 est. compensado          +6.51 %  ventanas [5.9; 7.1]  bloques de 32 [5.9; 7.1]  mejor 76/512  PPL 29.20 / 27.42

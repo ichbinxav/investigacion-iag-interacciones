@@ -1,0 +1,11 @@
+error fila*bloque / FP16 por grupo, 168 matrices: mediana 1.031, p95 1.118, maximo 1.589; hasta 1,16 sale a cuenta por bytes (4^0,107)
+self_attn.q_proj     mediana 1.031 max 1.037
+self_attn.k_proj     mediana 1.031 max 1.041
+self_attn.v_proj     mediana 1.031 max 1.048
+self_attn.o_proj     mediana 1.092 max 1.589
+mlp.gate_proj        mediana 1.029 max 1.039
+mlp.up_proj          mediana 1.028 max 1.036
+mlp.down_proj        mediana 1.034 max 1.049
+peores [(1.589, 2, 'self_attn.o_proj'), (1.319, 16, 'self_attn.o_proj'), (1.304, 8, 'self_attn.o_proj'), (1.167, 19, 'self_attn.o_proj'), (1.162, 23, 'self_attn.o_proj'), (1.144, 20, 'self_attn.o_proj')]
+bytes de escalas: por grupo 5591040  fila*bloque 612096  ahorro 4978944
+internos: comps3 139776000 -> 134797056 (EXL3 135285408); comps4 184504320 -> 179525376 (EXL3 180013728)

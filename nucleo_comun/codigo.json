@@ -1,0 +1,26 @@
+{
+ "nucleo.py": {
+  "lineas": 194,
+  "caracteres": 11405,
+  "sentencias": 309,
+  "elementos": 4912
+ },
+ "ad_votos.py": {
+  "lineas": 15,
+  "caracteres": 1062,
+  "sentencias": 26,
+  "elementos": 449
+ },
+ "ad_documentos.py": {
+  "lineas": 36,
+  "caracteres": 3298,
+  "sentencias": 65,
+  "elementos": 1507
+ },
+ "ad_selector.py": {
+  "lineas": 29,
+  "caracteres": 2573,
+  "sentencias": 48,
+  "elementos": 1123
+ }
+}

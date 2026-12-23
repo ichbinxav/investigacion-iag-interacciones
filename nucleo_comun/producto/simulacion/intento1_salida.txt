@@ -1,0 +1,9 @@
+bateria {"a": 0.10041238596632651, "b": 0.002623648189823052, "vida_ajustada": [9.705342487119749, 7.5817216196562, 6.120702361398226, 2.8386300243014415], "vida_fabricante": [10.0, 8.0, 5.0, 3.0]}
+g {"g": 0.01868097332483774, "duplica_en_horas": 37.10444678160076, "historias_examen_mas_rapidas": 1}
+P1 D=1 tope=24 {"nivel_rival": 0.64, "lecturas_dia": {"fijo": 24.00233309159912, "dos": 1.674132665378066, "prop": 1.1582248150141916}, "prop_vs_dos": 0.6918352936804355, "ic": [0.6704568135509804, 0.7131535343058876], "carga_vs_dos": 0.9870849262946118, "carga_vs_fijo": 0.6331700393633564, "dos_vs_fijo_carga": 0.6414544711367381, "vida": {"fijo": 6.120473051057204, "dos": 9.541554898215853, "prop": 9.666397129610324}, "tarde": {"fijo": 0, "dos": 1, "prop": 0}, "peor_retraso_h": {"dos": 1.8359516529817483, "prop": 0.995996589306742}}
+P1 repentina D=1 {"fijo": {"tarde": 0, "de": 100, "peor_h": 0.9907986433854603}, "dos": {"tarde": 97, "de": 100, "peor_h": 23.889481230078673}, "prop": {"tarde": 97, "de": 100, "peor_h": 23.889481230078673}}
+P1 carga D=1 {"fijo": {"tarde": 0, "de": 100, "peor_h": 0.0}, "dos": {"tarde": 5, "de": 100, "peor_h": 10.0}, "prop": {"tarde": 40, "de": 100, "peor_h": 19.978321266439707}}
+time: command terminated abnormally
+real 180.59
+user 53.97
+sys 0.44

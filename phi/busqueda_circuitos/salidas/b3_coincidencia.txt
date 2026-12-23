@@ -1,0 +1,17 @@
+A* filas, 40 lotes distintos de 100: media 115389.3 sd 25930 min 77820 max 173640
+probabilidad de acertar una cifra concreta por azar ~ 1 / 5416
+semilla 99, por desempate y corte (filas | proyecciones | maximo de ambas)
+saca   -g       128904 43284 40824
+saca   +g       579792 244560 232176
+saca   fifo     576828 243300 231492
+saca   lifo     215724 57828 53880
+saca   nada     134040 45024 42396
+saca   -g fifo  130752 43404 41220
+saca   +g fifo  579792 244560 232176
+genera -g       128350 42729 40273
+genera +g       572283 240831 228447
+genera fifo     534318 229401 221138
+genera lifo     215164 57235 53284
+genera nada     133533 44547 41909
+genera -g fifo  130206 42861 40682
+genera +g fifo  572982 240573 228194

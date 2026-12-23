@@ -1,0 +1,8 @@
+no finitos 0
+0 repartos con >=50%: LP 8 LBP 8 | LBP peor que LP 3 mejor 4
+4 repartos con >=50%: LP 13 LBP 11 | LBP peor que LP 4 mejor 2
+16 repartos con >=50%: LP 15 LBP 12 | LBP peor que LP 4 mejor 2
+fin 1.1099600791931152
+todo finito True
+lecturas 28.234505862646568 productos por clase, rehaciendo 118.10385259631491 frente a 64
+lecturas 28.234505862646568 productos por clase, rehaciendo 118.10385259631491 frente a 64

@@ -1,0 +1,19 @@
+{
+ "4bits_bloque32": {
+  "palabras": 117,
+  "iguales": 0.9487179487179487,
+  "control_8bits": 1.0,
+  "bytes_rel": 0.56
+ },
+ "palabra_que_falla": {
+  "tau_necesario": 0.22129970788955688,
+  "tau": 0.21978920698165894,
+  "respuesta": 79,
+  "puesto_en_resumen": 0
+ },
+ "teorema1": {
+  "casos": 3000,
+  "violaciones": 0,
+  "exceso_max": 1
+ }
+}

@@ -1,0 +1,16 @@
+aritmetica mod 31: 930 estados, 3 operadores, distancia media 7.14
+   una direccion                             106732 evaluaciones    124.4 ms
+   dos direcciones + aprender inversos        13556 evaluaciones     15.5 ms
+   mapa unico + lecturas                       2790 evaluaciones      3.1 ms
+logica 3 bits: 40320 estados, 12 operadores, distancia media 5.99
+   una direccion                           12093837 evaluaciones   5968.4 ms
+   dos direcciones + aprender inversos       273740 evaluaciones    132.2 ms
+   mapa unico + lecturas                     483840 evaluaciones    221.7 ms
+permutaciones S7: 5040 estados, 2 operadores, distancia media 16.80
+   una direccion                             444386 evaluaciones    322.1 ms
+   dos direcciones + aprender inversos        50081 evaluaciones     39.5 ms
+   mapa unico + lecturas                      10080 evaluaciones      9.1 ms
+TOTAL una direccion                           12644955 evaluaciones   6414.9 ms
+TOTAL dos direcciones + aprender inversos       337377 evaluaciones    187.2 ms
+TOTAL mapa unico + lecturas                     496710 evaluaciones    233.8 ms
+documento: 826.836 -> 129.348 (x6,39) y 160,5 -> 32,2 ms (x4,98)

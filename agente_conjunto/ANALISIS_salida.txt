@@ -1,0 +1,61 @@
+mundos con error: {'con': 0, 'ric': 0, 'mix': 0, 'rsp': 0, 'bos': 0, 'tab': 0, 'cat': 0, 'azar': 0, 'ora': 0, 'sin_memoria': 0, 'sin_comprueba': 0, 'sin_inventa': 0, 'sin_elige': 0, 'sin_reserva': 0, 'con100': 0, 'ric100': 0, 'mix100': 0}
+
+C1 alarma en ajenos, media de 12 familias: 100.0 %  -> PASA   peor familia 100 %
+C2 falsas alarmas: 0 de 300 = 0.00 %, limite superior 1.22 %  -> PASA
+C3 conjunto 98.42 % - ric 96.69 % = +1.73 puntos [+1.23 a +2.25]   <- rival elegido en desarrollo
+C3 conjunto 98.42 % - mix 96.38 % = +2.04 puntos [+1.56 a +2.56]
+C3 conjunto 98.42 % - rsp 96.48 % = +1.94 puntos [+1.44 a +2.46]
+C3 conjunto 98.42 % - bos 88.67 % = +9.75 puntos [+8.69 a +10.81]
+C3 conjunto 98.42 % - tab 91.48 % = +6.94 puntos [+6.10 a +7.77]
+C3 conjunto 98.42 % - cat 92.83 % = +5.58 puntos [+4.67 a +6.52]
+C3 conjunto 98.42 % - azar 9.35 % = +89.06 puntos [+88.23 a +89.90]
+C3 peor caso: ric -> PASA
+
+Todos: tareas (todas | ajenos | catalogo), prediccion en acciones ajenas, alarma ajenos | catalogo, CPU media y maxima
+  con             98.42 |  97.33 |  99.50   pred_aj  91.1   alarma 100.0 |  0.0   CPU 3.76 / 16.5
+  ric             96.69 |  93.92 |  99.46   pred_aj  75.0   alarma  94.7 |  0.0   CPU 2.39 / 10.9
+  mix             96.38 |  93.29 |  99.46   pred_aj  72.9   alarma  95.3 |  0.0   CPU 1.10 / 4.6
+  rsp             96.48 |  93.54 |  99.42   pred_aj  74.1   alarma  95.0 |  0.0   CPU 1.29 / 5.6
+  bos             88.67 |  85.33 |  92.00   pred_aj  71.9   alarma  95.0 |  0.0   CPU 2.97 / 7.2
+  tab             91.48 |  86.96 |  96.00   pred_aj  69.3   alarma  96.0 |  0.0   CPU 0.21 / 0.9
+  cat             92.83 |  86.21 |  99.46   pred_aj  62.8   alarma   0.0 |  0.0   CPU 0.14 / 0.6
+  azar             9.35 |   9.83 |   8.88   pred_aj  30.0   alarma   0.0 |  0.0   CPU 0.02 / 0.1
+  ora             99.31 |  99.17 |  99.46   pred_aj  30.0   alarma   0.0 |  0.0   CPU 0.03 / 0.1
+  sin_memoria     98.44 |  97.33 |  99.54   pred_aj  91.4   alarma 100.0 |  0.0   CPU 3.85 / 16.9
+  sin_comprueba   98.25 |  97.00 |  99.50   pred_aj  90.7   alarma 100.0 |  0.0   CPU 3.10 / 17.2
+  sin_inventa     96.52 |  93.58 |  99.46   pred_aj  73.0   alarma  96.0 |  0.0   CPU 0.76 / 6.4
+  sin_elige       98.46 |  97.42 |  99.50   pred_aj  90.3   alarma 100.0 |  0.0   CPU 2.66 / 11.9
+  sin_reserva     98.19 |  96.83 |  99.54   pred_aj  90.7   alarma 100.0 |  0.0   CPU 2.85 / 13.5
+  con100          97.88 |  96.25 |  99.50   pred_aj  81.6   alarma  88.7 |  0.0   CPU 2.51 / 12.4
+  ric100          95.83 |  92.08 |  99.58   pred_aj  63.1   alarma  29.7 |  0.0   CPU 2.97 / 10.7
+  mix100          95.48 |  91.38 |  99.58   pred_aj  62.8   alarma  32.0 |  0.0   CPU 1.42 / 5.7
+
+Por familia: alarma, tareas (conjunto, rivales, techo), prediccion en ajenas (conjunto, principal)
+  F1         alarma 100.0  tareas  98.5 ric  95.5 mix  95.5 rsp  94.0 bos  88.5 tab  88.5 cat  95.5 azar   8.0 ora  99.0   pred  98.6 /  63.7
+  F10        alarma 100.0  tareas  97.5 ric  89.0 mix  85.0 rsp  85.0 bos  78.5 tab  80.5 cat  78.5 azar  12.5 ora 100.0   pred  84.4 /  56.9
+  F11        alarma 100.0  tareas  99.5 ric  99.5 mix  98.5 rsp  99.5 bos  95.5 tab  96.5 cat  94.0 azar   6.5 ora  99.5   pred 100.0 /  97.8
+  F12        alarma 100.0  tareas  99.5 ric  94.0 mix  94.0 rsp  94.5 bos  85.5 tab  85.0 cat  88.5 azar  12.5 ora  99.5   pred 100.0 /  73.4
+  F2         alarma 100.0  tareas  99.0 ric  96.5 mix  97.5 rsp  97.5 bos  85.0 tab  87.5 cat  88.5 azar  11.0 ora  99.5   pred 100.0 /  77.9
+  F3         alarma 100.0  tareas  99.0 ric 100.0 mix 100.0 rsp 100.0 bos  89.0 tab  94.0 cat  90.0 azar   9.0 ora  99.5   pred  95.9 /  94.6
+  F4         alarma 100.0  tareas  92.0 ric  89.5 mix  86.0 rsp  88.0 bos  71.5 tab  79.0 cat  83.0 azar  11.0 ora  99.0   pred  71.3 /  46.4
+  F5         alarma 100.0  tareas  99.0 ric  91.0 mix  90.0 rsp  93.5 bos  82.5 tab  85.0 cat  88.5 azar  10.0 ora  99.0   pred  99.6 /  73.6
+  F6         alarma 100.0  tareas  87.5 ric  84.0 mix  86.0 rsp  85.5 bos  78.0 tab  77.5 cat  74.5 azar   8.0 ora  98.0   pred  64.3 /  56.7
+  F7         alarma 100.0  tareas  99.5 ric 100.0 mix 100.0 rsp  99.5 bos  95.5 tab  96.5 cat  84.5 azar  11.5 ora 100.0   pred  99.5 /  96.3
+  F8         alarma 100.0  tareas  99.0 ric  92.0 mix  91.0 rsp  89.5 bos  85.5 tab  86.0 cat  88.0 azar   5.5 ora  98.5   pred  98.6 /  66.5
+  F9         alarma 100.0  tareas  98.0 ric  96.0 mix  96.0 rsp  96.0 bos  89.0 tab  87.5 cat  81.0 azar  12.5 ora  98.5   pred  81.0 /  77.6
+
+Solo mundos ajenos, tareas frente al principal: +3.42 [+2.46 a +4.42]
+S1 prediccion en acciones ajenas frente al principal: +16.1 [+14.1 a +18.1]
+S2 acciones ajenas senaladas: 594 de 600 (99.0 %); acciones normales senaladas por error en esos mundos: 0 de 1200
+S3 el conjunto menos cada version recortada (todas las tareas | tareas ajenas | prediccion en ajenas):
+  sin_memoria    -0.02 [-0.31 a +0.29] | +0.00 [-0.58 a +0.58] | -0.31 [-0.98 a +0.35]
+  sin_comprueba  +0.17 [-0.15 a +0.48] | +0.33 [-0.29 a +0.96] | +0.40 [-0.15 a +1.01]
+  sin_inventa    +1.90 [+1.37 a +2.44] | +3.75 [+2.71 a +4.79] | +18.05 [+16.02 a +20.05]
+  sin_elige      -0.04 [-0.40 a +0.33] | -0.08 [-0.83 a +0.67] | +0.72 [-0.05 a +1.47]
+  sin_reserva    +0.23 [-0.15 a +0.63] | +0.50 [-0.29 a +1.33] | +0.34 [-0.38 a +1.07]
+S4 primeros 3 mundos y ultimos 3 de cada vida (tareas): con 98.33 -> 98.54; sin_memoria 98.47 -> 98.61; ric 96.18 -> 97.50;
+S5 con 100 unidades: frente a ric100 +2.04 [+1.56 a +2.56] ; frente a mix100 +2.40 [+1.85 a +2.98]
+S6 excepciones raras, con: alarma 11 de 100, tareas 97.9 %
+S6 excepciones raras, ric: alarma 2 de 100, tareas 98.2 %
+S6 excepciones raras, mix: alarma 2 de 100, tareas 98.0 %
+S7 CPU por mundo: media 3.76 s (tope 6), maximo 16.5 s (tope 20), por encima de 20: 0

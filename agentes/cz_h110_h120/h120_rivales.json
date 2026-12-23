@@ -1,0 +1,353 @@
+{
+ "DEM": {
+  "n": 525,
+  "mejor_primero": 3946509,
+  "cota_optima": 3946509,
+  "compartido": 3931788,
+  "aprendido": 3764930,
+  "suma": 3970629,
+  "orden": 4331094,
+  "ms": {
+   "orden": 47.364,
+   "suma": 37.803,
+   "aprendido": 162.504,
+   "compartido": 33.709,
+   "todo": 2.673
+  },
+  "ms_mediana": {
+   "orden": 83.527,
+   "suma": 63.289,
+   "aprendido": 231.816,
+   "compartido": 72.143,
+   "todo": 11.932
+  }
+ },
+ "MRI": {
+  "n": 256,
+  "mejor_primero": 1042334,
+  "cota_optima": 1042334,
+  "compartido": 1040948,
+  "aprendido": 1006093,
+  "orden": 1310345,
+  "suma": 1050164,
+  "ms": {
+   "orden": 5.803,
+   "suma": 4.298,
+   "aprendido": 33.341,
+   "compartido": 5.702,
+   "todo": 1.284
+  },
+  "ms_mediana": {
+   "orden": 16.538,
+   "suma": 24.193,
+   "aprendido": 51.877,
+   "compartido": 35.547,
+   "todo": 1.342
+  }
+ },
+ "Bathy": {
+  "n": 35,
+  "mejor_primero": 318399,
+  "cota_optima": 318399,
+  "compartido": 318593,
+  "aprendido": 313303,
+  "suma": 319636,
+  "orden": 364165,
+  "ms": {
+   "orden": 1.505,
+   "suma": 1.336,
+   "aprendido": 3.606,
+   "compartido": 1.368,
+   "todo": 0.182
+  },
+  "ms_mediana": {
+   "orden": 1.548,
+   "suma": 1.473,
+   "aprendido": 6.728,
+   "compartido": 1.411,
+   "todo": 0.199
+  }
+ },
+ "Photo0": {
+  "n": 1040,
+  "mejor_primero": 7171085,
+  "cota_optima": 7171085,
+  "orden": 7901386,
+  "suma": 7208542,
+  "aprendido": 6902050,
+  "compartido": 7198208,
+  "ms": {
+   "orden": 114.094,
+   "suma": 112.812,
+   "aprendido": 391.377,
+   "compartido": 135.654,
+   "todo": 5.305
+  },
+  "ms_mediana": {
+   "orden": 144.016,
+   "suma": 145.197,
+   "aprendido": 403.374,
+   "compartido": 168.234,
+   "todo": 26.444
+  }
+ },
+ "Photo1": {
+  "n": 1040,
+  "mejor_primero": 5439424,
+  "cota_optima": 5439424,
+  "suma": 5453703,
+  "aprendido": 5059930,
+  "compartido": 5473282,
+  "orden": 7036222,
+  "ms": {
+   "orden": 96.818,
+   "suma": 42.231,
+   "aprendido": 350.94,
+   "compartido": 85.625,
+   "todo": 5.271
+  },
+  "ms_mediana": {
+   "orden": 158.081,
+   "suma": 110.446,
+   "aprendido": 396.005,
+   "compartido": 134.365,
+   "todo": 28.628
+  }
+ },
+ "Holdout": {
+  "n": 1184,
+  "mejor_primero": 9690786,
+  "cota_optima": 9690786,
+  "orden": 10865646,
+  "compartido": 9700649,
+  "aprendido": 9395688,
+  "suma": 9766520,
+  "ms": {
+   "orden": 182.575,
+   "suma": 196.609,
+   "aprendido": 482.89,
+   "compartido": 168.475,
+   "todo": 6.102
+  },
+  "ms_mediana": {
+   "orden": 231.076,
+   "suma": 242.151,
+   "aprendido": 546.606,
+   "compartido": 210.998,
+   "todo": 37.874
+  }
+ },
+ "Digits": {
+  "n": 449,
+  "mejor_primero": 3053252,
+  "cota_optima": 3053252,
+  "aprendido": 2897557,
+  "orden": 4310037,
+  "compartido": 3041627,
+  "suma": 3055123,
+  "ms": {
+   "orden": 45.966,
+   "suma": 38.957,
+   "aprendido": 164.079,
+   "compartido": 38.052,
+   "todo": 2.307
+  },
+  "ms_mediana": {
+   "orden": 101.911,
+   "suma": 77.708,
+   "aprendido": 207.583,
+   "compartido": 82.074,
+   "todo": 4.963
+  }
+ },
+ "nuevo_china_canal0": {
+  "n": 1014,
+  "mejor_primero": 7158722,
+  "cota_optima": 7158722,
+  "suma": 7194347,
+  "aprendido": 6901749,
+  "orden": 7866730,
+  "compartido": 7178578,
+  "ms": {
+   "orden": 111.525,
+   "suma": 115.331,
+   "aprendido": 388.598,
+   "compartido": 120.276,
+   "todo": 5.15
+  },
+  "ms_mediana": {
+   "orden": 175.233,
+   "suma": 172.614,
+   "aprendido": 446.882,
+   "compartido": 172.657,
+   "todo": 33.808
+  }
+ },
+ "nuevo_china_canal2": {
+  "n": 1014,
+  "mejor_primero": 7141435,
+  "cota_optima": 7141435,
+  "compartido": 7163510,
+  "orden": 7878919,
+  "aprendido": 6896715,
+  "suma": 7179387,
+  "ms": {
+   "orden": 107.291,
+   "suma": 132.086,
+   "aprendido": 374.054,
+   "compartido": 130.851,
+   "todo": 5.109
+  },
+  "ms_mediana": {
+   "orden": 157.485,
+   "suma": 148.525,
+   "aprendido": 409.554,
+   "compartido": 145.984,
+   "todo": 5.381
+  }
+ },
+ "nuevo_flor_canal0": {
+  "n": 1014,
+  "mejor_primero": 7084459,
+  "cota_optima": 7084459,
+  "aprendido": 6629983,
+  "suma": 7152339,
+  "orden": 9278852,
+  "compartido": 7147929,
+  "ms": {
+   "orden": 143.729,
+   "suma": 123.205,
+   "aprendido": 327.312,
+   "compartido": 124.723,
+   "todo": 5.09
+  },
+  "ms_mediana": {
+   "orden": 181.417,
+   "suma": 140.646,
+   "aprendido": 383.089,
+   "compartido": 147.625,
+   "todo": 5.795
+  }
+ },
+ "nuevo_flor_canal2": {
+  "n": 1014,
+  "mejor_primero": 6051666,
+  "cota_optima": 6051666,
+  "suma": 6072097,
+  "orden": 7596669,
+  "compartido": 6056237,
+  "aprendido": 5673920,
+  "ms": {
+   "orden": 129.292,
+   "suma": 131.479,
+   "aprendido": 330.969,
+   "compartido": 79.706,
+   "todo": 5.1
+  },
+  "ms_mediana": {
+   "orden": 155.048,
+   "suma": 151.732,
+   "aprendido": 374.331,
+   "compartido": 125.88,
+   "todo": 22.252
+  }
+ },
+ "nuevo_hopper_canal0": {
+  "n": 1147,
+  "mejor_primero": 9301726,
+  "cota_optima": 9301726,
+  "orden": 10453767,
+  "suma": 9368320,
+  "aprendido": 8999531,
+  "compartido": 9300171,
+  "ms": {
+   "orden": 183.559,
+   "suma": 128.638,
+   "aprendido": 418.739,
+   "compartido": 160.561,
+   "todo": 5.874
+  },
+  "ms_mediana": {
+   "orden": 233.873,
+   "suma": 179.733,
+   "aprendido": 474.424,
+   "compartido": 198.345,
+   "todo": 16.663
+  }
+ },
+ "nuevo_hopper_canal2": {
+  "n": 1147,
+  "mejor_primero": 9215391,
+  "cota_optima": 9215391,
+  "suma": 9272774,
+  "compartido": 9207506,
+  "orden": 10351853,
+  "aprendido": 8902384,
+  "ms": {
+   "orden": 163.764,
+   "suma": 183.502,
+   "aprendido": 441.475,
+   "compartido": 156.933,
+   "todo": 7.197
+  },
+  "ms_mediana": {
+   "orden": 206.928,
+   "suma": 211.391,
+   "aprendido": 473.378,
+   "compartido": 187.201,
+   "todo": 22.129
+  }
+ },
+ "TOTAL publicados": {
+  "n": 4529,
+  "orden": 36118895,
+  "suma": 30824317,
+  "aprendido": 29339551,
+  "compartido": 30705095,
+  "mejor_primero": 30661789,
+  "cota_optima": 30661789,
+  "ms": {
+   "orden": 494.12,
+   "suma": 434.05,
+   "aprendido": 1588.74,
+   "compartido": 468.59,
+   "todo": 23.12
+  },
+  "ms_mediana": {
+   "orden": 736.7,
+   "suma": 664.46,
+   "aprendido": 1843.99,
+   "compartido": 704.77,
+   "todo": 111.38
+  },
+  "ahorro_%_aprendido": 4.817,
+  "ahorro_%_mejor_primero": 0.527,
+  "ahorro_%_cota_optima": 0.527
+ },
+ "TOTAL nuevos": {
+  "n": 6350,
+  "orden": 53426790,
+  "suma": 46239264,
+  "aprendido": 44004282,
+  "compartido": 46053931,
+  "mejor_primero": 45953399,
+  "cota_optima": 45953399,
+  "ms": {
+   "orden": 839.16,
+   "suma": 814.24,
+   "aprendido": 2281.15,
+   "compartido": 773.05,
+   "todo": 33.52
+  },
+  "ms_mediana": {
+   "orden": 1109.98,
+   "suma": 1004.64,
+   "aprendido": 2561.66,
+   "compartido": 977.69,
+   "todo": 106.03
+  },
+  "ahorro_%_aprendido": 4.834,
+  "ahorro_%_mejor_primero": 0.618,
+  "ahorro_%_cota_optima": 0.618
+ }
+}

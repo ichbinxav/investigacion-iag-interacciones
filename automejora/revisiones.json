@@ -1,0 +1,565 @@
+{
+ "aviso": "Fallos que cuatro revisores encontraron en los borradores de REGLAS.md. Las reglas congeladas ya los recogen.",
+ "ronda_1": [
+  {
+   "revisor": "trampas",
+   "fallos": [
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Las cinco máquinas (Memoria) / La vida / Nivel 1",
+     "problema": "«Memoria» no está definida del todo, y el nivel 1 depende de cómo se programe. Si solo recuerda la ley exacta, es un rival de paja: por norma, la ley exacta no vuelve. Si guarda la ley entera como tabla y la prueba con otras variables y otro desplazamiento (cumple el texto: ni crea operaciones ni cambia su búsqueda), ahorra lo mismo que quien inventa. La causa es que en la vida la operación siempre sale entera, así que nunca hace falta sacarla de dentro de otra cosa.",
+     "ejemplo": "Programa tramposo/trampa.py, aprendiz ideal, 21 bibliotecas de tablas, sin ruido. Operación entera: Nueva 71,3 observaciones; «cromos» (solo guarda tablas enteras y las traslada) 6,8; con la operación bien nombrada 7,9. Los cromos ahorran un 91 % sin inventar nada. Si la operación va como pieza dentro de otra ley, en una pareja no vista: Nueva 310,5, cromos 310,5 (0 %), quien la usa como pieza 7,5 (98 %). Además, la memoria actual de conjunto.py excluye a propósito las tablas (fin_mundo) y en el ensayo sale un 5 % peor que no tener memoria.",
+     "arreglo": "En la tabla: «Memoria guarda cada ley aprendida entera, también como tabla, y la prueba con cualquier cambio de variables y desplazamiento; no la parte ni la combina». En «La vida»: «en la mitad de los usos la operación va dentro de una ley mayor; los mundos de Cerca usan solo combinaciones que no han salido en la vida»."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Niveles 1, 2 y 3",
+     "problema": "Ningún nivel del 1 al 3 exige que la ventaja venga de haber vivido. Basta con que la Inventora esté mejor programada que las otras desde el primer día. El nivel 2 y la parte de los rivales en el nivel 3 ya los gana hoy una máquina sin memoria.",
+     "ejemplo": "Ensayo, 20 mundos de 4 vidas, contando 960 si no llega: el agente SIN memoria gasta 180 de media y el rival mixto con bosque 630. Ahorra un 71 %, y entre un 50 y un 84 % en cada vida, sin conservar nada de un mundo a otro. El motivo es que trae de fábrica más tipos de ley.",
+     "arreglo": "Añadir a los niveles 1, 2 y 3: «y la Inventora de 100 mundos gana también a su propia foto de 0 mundos en los mismos mundos». Los dos rivales deben llevar el mismo aprendiz de base que la Nueva; solo cambia lo que guardan. Si no, comparar cuánto mejora cada uno desde su foto 0."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Nivel 4 (Segunda vida)",
+     "problema": "Mide mejores previos, no aprender a aprender. Con una biblioteca nueva e independiente, lo único que sirve de la vida anterior es saber qué clase de leyes esperar y con qué frecuencia. Eso lo hacen unos contadores. La condición de superar a la Memoria no protege, porque a la Memoria se le prohíbe cambiar su forma de buscar. Con tablas arbitrarias casi no hay margen: hay que ver las casillas.",
+     "ejemplo": "trampa.py, máquina «contadora»: no guarda ninguna ley ni operación, solo la frecuencia de cada clase (puesta a mano según el generador de ensayo). Con operaciones nunca vistas, en 21 casos: fórmulas de 14,9 a 7,3 observaciones (51 % menos) y con ruido de 16,7 a 8,7 (48 %). Tablas: 70,7 y 70,7 (0 %). Con mitad fórmulas y mitad tablas, el ahorro es del 7-9 % con media normal (no pasa) y del 30 % con media geométrica (pasa): lo decide una media que las reglas no fijan.",
+     "arreglo": "Dar a la Memoria esos mismos contadores (clase de ley, número de variables, ruido, frecuencia de repetición) y exigir ganarle por el 10 %. Si gana a la Nueva pero no a esa Memoria, solo se puede decir «aprende qué leyes esperar»."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Sexto universo",
+     "problema": "El sexto no es de otro tipo. La biblioteca de la vida ya contiene «mecanismos con estado oculto», y el ejemplo del sexto es «mueven algo oculto». Las reglas cuentan además al constructor los dos papeles que puede cablear a mano, y el agente actual ya trae de fábrica las familias «puerta» y «oculta». Tampoco hay cinco universos distintos antes: los 100 mundos son del mismo tipo. Y no se comprueba que ayude lo inventado y no los previos generales.",
+     "ejemplo": "Una máquina con dos líneas («prueba cada tabla guardada como condición» y «pruébala como movimiento de lo oculto») pasa el nivel 3 con memoria de cromos. En hipotesis.py, PREVIO ya reserva 0,22 a 'puerta', y existen 'oculta', 'oculta3' y 'desfase'.",
+     "arreglo": "(1) Quitar los dos ejemplos y poner: «el papel del sexto lo elige quien escribe los mundos, no sale en la vida y no se revela hasta congelar la máquina». (2) Repartir los 60 mundos con biblioteca en cinco papeles de 12, sin añadir mundos. (3) Control: pasar también el sexto con una Inventora que vivió OTRA biblioteca; el nivel 3 exige ganarle."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Segunda vida: «una biblioteca que no ha visto nunca»",
+     "problema": "Con fórmulas de 2 operaciones casi no hay bibliotecas nuevas. Quitando cambios de variables y desplazamiento quedan muy pocas, y en 100 mundos se pueden haber visto casi todas. Se pasaría el nivel 4 recordando.",
+     "ejemplo": "tramposo/clases.py: solo hay 27 clases distintas, y el generador de ensayo da 24. Dos bibliotecas sorteadas con él comparten al menos una fórmula el 32 % de las veces. El 12 % de las bibliotecas trae además una fórmula repetida dentro.",
+     "arreglo": "Añadir: «ninguna operación de la segunda biblioteca coincide con nada de la primera vida, incluidas las leyes de usar y tirar, ni cambiando variables y desplazamiento; se comprueba con un programa antes de congelar»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Qué cuenta como éxito («ahorra al menos un 10 %») y «No llegar cuenta como 960»",
+     "problema": "No se dice cómo se promedia. Con media normal, unos pocos mundos de 960 deciden el resultado. En el coste total de la vida, 960 son observaciones que nadie gastó, y los 15 mundos de usar y tirar pueden tapar el ahorro verdadero hasta hacer fallar incluso al Techo.",
+     "ejemplo": "Una máquina que gasta 150 en vez de 120 en 11 mundos (peor) y 240 en vez de 960 en uno «gana» un 17 %. Al revés: con los costes del ensayo (180 por mundo con biblioteca, cálculo equivalente a unas 125 observaciones) y suponiendo 60 en los de catálogo y 960 en los de usar y tirar, un Techo con el 30 % admitido ahorra solo un 8,3 % en la vida entera. No pasaría el nivel 1 ni teniendo la biblioteca desde el primer mundo.",
+     "arreglo": "«Ahorro = media del logaritmo del cociente de costes, mundo a mundo, promediada por vida». En el coste total, contar solo lo gastado de verdad y dar aparte los mundos no resueltos. Antes de congelar, exigir que el Techo pase también la condición de coste total."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Coste total / La vida",
+     "problema": "Hay gasto escondido. No se dice cuántas observaciones recibe cada máquina en los 100 mundos de la vida. Si recibe 480 para poder medirla y solo se le cobran las que necesitó hasta el 95 %, el resto alimenta gratis su biblioteca. Además, el cálculo solo decide en el nivel 1: en los niveles 2, 3 y 4 se puede ganar buscando a lo bruto.",
+     "ejemplo": "Si llega al 95 % con 120 y sigue hasta 480, son 360 observaciones gratis por mundo: 36.000 por vida, o 720 segundos de cálculo al cambio de las reglas. En el ensayo el cálculo ya es casi la mitad del gasto: 2,55 s, equivalentes a 128 observaciones, frente a unas 144 reales.",
+     "arreglo": "«En la vida todas reciben las mismas observaciones por mundo y se cobran todas». En los niveles 2, 3 y 4: «el coste total, con el cálculo dentro del mundo, tampoco puede ser mayor que el de la máquina con la que se compara»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "«La misma ley exacta no se repite» / Vidas sin biblioteca / Techo",
+     "problema": "Es imposible con el catálogo público, y su generador repite leyes a propósito. Contar frecuencias ya ahorra sin inventar. Entonces el control «donde nada se repite» puede dar por fuga un ahorro legítimo y tumbar a una máquina buena. Además, el Techo deja de ser un máximo, porque no lleva esas frecuencias: la «parte de lo posible» podría pasar del 100 %.",
+     "ejemplo": "Una vida usa unas 720 leyes de catálogo y solo existen 355. efectos_catalogo saca el 60 % de una bolsa de 8, así que cada una de esas sale unas 54 veces. Contarlas baja una ley de catálogo de 5,8 a 4,2 observaciones (27 %, tramposo/bolsa.py, 60 casos). El Techo depende también del peso que se dé a la biblioteca: los cromos (6,8) gastaron menos que la biblioteca completa (7,9).",
+     "arreglo": "«Ninguna ley de la biblioteca se repite exacta. Las de catálogo se sortean sin bolsa, todas igual de probables». Definir el Techo como «la Memoria con contadores más la biblioteca verdadera, con peso 0,8» y llamarlo «referencia», no «lo máximo»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Condición «no se rompe»",
+     "problema": "La condición de falsas alarmas la cumple una máquina que nunca avisa, porque en ningún sitio se exige avisar cuando toca. La de los mundos antiguos no dice respecto a qué se pierde.",
+     "ejemplo": "Responder siempre «catalogo» da un 0 % de falsas alarmas y pasa. El examen anterior lo evitaba exigiendo alarma en al menos el 50 % de los mundos con ley ajena (C1); aquí se ha perdido esa mitad.",
+     "arreglo": "Añadir «y avisa en al menos la mitad de los mundos con ley ajena», o quitar la condición de alarmas, que no hace falta para la pregunta. En la otra: «no pierde más de 2 puntos frente a su propio acierto la primera vez, con las mismas observaciones, en la media de todas las vidas»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Rivales de fuera (Stitch) / Nivel 2",
+     "problema": "Ahora mismo ese rival no se puede montar aquí, y tal como está descrito nacería perdedor: Stitch comprime programas escritos, y parte de la biblioteca son tablas y mecanismos ocultos. Tampoco se dice quién le da los programas. Al otro rival hay que inventarle una memoria, porque hoy no guarda nada.",
+     "ejemplo": "No hay paquete stitch en el entorno de Python de la prueba, tampoco está cargo para compilarlo y no se puede usar la red. En clasicos.py, fin_mundo es «pass».",
+     "arreglo": "«Stitch recibe los programas que aprende la Nueva en los mismos mundos, con cada tabla como pieza ya hecha». Si no se instala antes de congelar, escribir «compresión al estilo de Stitch, versión nuestra» y no decir en el nivel 2 «métodos conocidos»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Fotos / Coste de aprender un mundo",
+     "problema": "No se dice si la misma copia pasa por los 12 mundos seguidos. Si es así, aprende dentro de la prueba, importa el orden y la foto de 0 mundos deja de ser recién nacida. Y con unas 142 predicciones por mirada, se cruza el 95 % por suerte y hay seis miradas para lograrlo.",
+     "ejemplo": "12 mundos con dos usos cada uno son 24 usos de 6 operaciones, unos 4 por operación: la copia de 0 mundos puede formar media biblioteca durante el examen. Una máquina que de verdad acierta el 94 % pasa una mirada de 142 predicciones el 38 % de las veces, y con 1.000 el 10 %.",
+     "arreglo": "«Una copia nueva por mundo en Cerca y Sexto; en la Segunda vida, una copia seguida para los 20». «Cada mirada usa 1.000 predicciones, las mismas para todas, sobre una copia que se tira; la máquina no sabe cuándo se la mira»."
+    },
+    {
+     "gravedad": "menor",
+     "regla": "Fotos a 25 y 50 mundos",
+     "problema": "No entran en ningún criterio de éxito, así que sobran para decidir y cuestan la mitad de las pasadas de prueba. Mientras tanto, la foto que sí hace falta, la de 0, tampoco se usa.",
+     "ejemplo": "De cuatro fotos por máquina, los cuatro niveles solo miran la de 100.",
+     "arreglo": "Dejar 0 y 100 para todas. Si se quiere la curva, hacer 25 y 50 solo en la Inventora y marcarlas como descriptivas."
+    }
+   ],
+   "comprobado": [
+    "Leídos REGLAS.md, techo.py, piloto_gen.py, lee_piloto.py, CONTRATO.md, PREREGISTRO.md, mundo.py, correr.py, conjunto.py, clasicos.py y el apartado IX. De hipotesis.py y contextos.py leí partes, con líneas recortadas. No he abierto, listado ni buscado en agente_conjunto/examen ni en agente_conjunto/resultados.",
+    "Trampa de los cromos: 21 bibliotecas de tablas de 2 variables, sin ruido, una sola ley por caso. Con la operación entera ahorran un 91 % [89 a 92]; con la operación como pieza en parejas no vistas, un 0 %, frente al 98 % de quien sabe usarla como pieza.",
+    "Trampa de la contadora: 21 casos por clase, ruido 0 y 0,1. Ahorra un 51 % [38 a 61] y un 48 % [36 a 58] en fórmulas nunca vistas, y un 0 % en tablas.",
+    "Ensayo real releído: 20 mundos de 4 vidas. El agente sin memoria ya gana al rival mixto en las 4 vidas, y la memoria actual no ayuda (5 % peor de media).",
+    "Número de fórmulas de 2 operaciones realmente distintas: 27. Frecuencia con que dos bibliotecas del generador de ensayo comparten alguna: 32 %.",
+    "El tiempo de cálculo medido no parece una trampa: el mismo trabajo repetido 12 veces con el ordenador cargado varió como mucho un 10 %, igual con prioridad normal que con nice 15.",
+    "Programas y salidas en /private/tmp/claude-501/s/366774785156/scratchpad/auto/revision_reglas/tramposo/ (trampa.py, junta.py, clases.py, nivel2.py, bolsa.py, cpu.py). La primera versión de bolsa.py pasó del minuto permitido; la paré y la repetí con menos casos."
+   ],
+   "sin_comprobar": [
+    "Las trampas están medidas con el aprendiz ideal y una ley por caso, no con el agente real ni con mundos enteros de 6 acciones. En un mundo entero el ahorro será menor, porque las leyes de catálogo cuestan igual a todas.",
+    "Los cromos guardaban tablas perfectas. No he medido cuánto pierden si guardan tablas aprendidas con errores y ruido.",
+    "Los previos de la contadora los puse yo según el generador de ensayo; no los aprendió viviendo 100 mundos.",
+    "No hay ninguna medida, ni en techo.py ni en el ensayo, de operaciones con estado oculto, que son una parte de la biblioteca. No sé cuánto margen dejan ni qué significa trasladarlas a otras variables.",
+    "La cuenta del 8,3 % supone 60 observaciones en los mundos de catálogo y que los de usar y tirar no se resuelven. Si estos costaran 180 como los demás, el mismo Techo ahorraría un 11,8 %.",
+    "Que la máquina de dos líneas pase el nivel 3 es un razonamiento sobre el texto y el código; no la he programado ni hay mundos del sexto para probarla.",
+    "No he comprobado si Stitch está en otra parte del disco; solo miré el entorno de Python de la prueba, los de la carpeta entornos y si había cargo."
+   ]
+  },
+  {
+   "revisor": "estadistica",
+   "fallos": [
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Cómo se mide / Coste de aprender un mundo",
+     "problema": "El examinador enseña a la máquina mientras la mide. En agente_conjunto/comun/correr.py la fase de predicción llama a ag.observa() en cada paso, y conjunto.py se reajusta cada 30 observaciones nuevas (usa=True). Si se reutiliza ese examinador, el corte de 15 observaciones lleva hasta 100 observaciones gratis. Eso iguala a las máquinas justo donde la biblioteca debería notarse.",
+     "ejemplo": "Medido con el agente real sin memoria en 12 mundos de ensayo nuevos (dos tandas de 6), 100 predicciones. Con 15 observaciones acierta 71 % y 67 % aprendiendo en el examen, frente a 43 % y 31 % sin reajustar. Con 30: 79 % y 80 % frente a 60 % y 62 %. Con 60: +4,9 y +1,6 puntos.",
+     "arreglo": "Añadir a «Coste de aprender»: «En cada corte se predice con copias que se tiran cada 20 pasos y que no pueden reajustar sus leyes. Lo visto al predecir solo sirve para seguir lo oculto dentro de ese paseo»."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "La vida / Coste total / Nivel 1",
+     "problema": "No se dice cuántas observaciones gasta la máquina en cada mundo de la vida. Si el presupuesto es fijo, como los 300 del contrato anterior, todas gastan lo mismo. La Inventora solo suma cálculo y el ahorro en coste total no puede ser positivo.",
+     "ejemplo": "Con 300 observaciones fijas, 100 mundos son 30.000 para todas: ahorro de observaciones del 0 % aunque aprenda en 20. Nivel 1 imposible.",
+     "arreglo": "Añadir a «La vida»: «Cada mundo se corta en el primer corte en que el examinador mide el 95 %, o en 480. Solo se cobra lo observado hasta ahí; si no llega, 960. Igual para todas las máquinas»."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Nivel 1: «también en coste total» con «gana» = al menos 10 %",
+     "problema": "El 10 % en coste total casi no se puede cumplir aunque la máquina funcione. Solo 60 de los 100 mundos usan la biblioteca, y al principio de la vida aún no la tiene.",
+     "ejemplo": "Simulado: 25 % de ahorro en Cerca da entre 11 % y 14 % en el total antes de cobrar inventar, y entre 6 % y 9 % si inventar y mantener cuesta un 5 %. Con un 8 % real y 24 vidas, pasa la regla del 10 % entre el 5 % y el 16 % de las veces. Pidiendo solo intervalo por encima de cero pasa el 95, 61 o 34 % (desviación por vida 0,10, 0,15 o 0,20).",
+     "arreglo": "En el nivel 1: «en coste total, sumando toda la vida, basta con que el intervalo del ahorro esté entero por encima de cero, sin el mínimo del 10 %»."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Controles: vidas sin biblioteca, «si gana, hay una fuga»",
+     "problema": "Hay dos fallos. Primero, contradice el nivel 4: si la máquina mejora de verdad su forma de buscar, también ganará en vidas sin biblioteca y se declararía fuga. Segundo, 10 vidas no bastan: «no gana» no demuestra que no haya fuga.",
+     "ejemplo": "Con 10 vidas, 12 mundos y dispersión media, el intervalo es de ±17 %. Una fuga del 10 % salta el 24 % de las veces, una del 15 % el 50 % y una del 20 % el 76 %. Solo una del 25 % se ve con el 90 %. Sin ninguna fuga, solo el 25 % de las veces se puede descartar que haya una mayor del 10 %. Para descartarla con el 90 % harían falta más de 40 vidas (con 40 y 12 mundos se queda en el 79 %).",
+     "arreglo": "Cambiar «si gana, hay una fuga» por: «El ahorro frente a la Nueva en Cerca tiene que ser mayor que en las vidas sin biblioteca, con el intervalo del 95 % de la diferencia entera por encima de cero (t de Welch, por vidas)». Y 12 vidas en vez de 10. Con 24 y 12 vidas y un ahorro real del 25 %, pasa el 100, 91 o 67 % según la dispersión; si el ahorro es el mismo en ambas, pasa el 2-3 %."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Se comprueban en orden y se para en el primero que falle",
+     "problema": "La pregunta del usuario (apartado IX: sexto universo con menos coste que una máquina nueva y que una con memoria) queda detrás del coste total y de los rivales. Puede quedarse sin respuesta aunque la transferencia exista.",
+     "ejemplo": "Ahorro real del 25 %, 24 vidas, dispersión media: ganar en Cerca y en Sexto a Nueva y Memoria sale el 100 % de las veces; llegar al nivel 3 con la cadena del borrador, el 64 %. Con dispersión alta, 95 % frente a 45 %. Y eso suponiendo un 12,5 % de ahorro total, que es optimista.",
+     "arreglo": "Cadena única: Cerca (Nueva y Memoria), luego Sexto (Nueva y Memoria), luego Segunda vida. «Sale a cuenta» (coste total) y «supera lo conocido» (rivales) se deciden aparte y no bloquean. Cada etiqueta falsa tiene como mucho un 2,5 %; entre las tres ramas, como mucho un 7,5 %. Hay que escribirlo así."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "No llegar cuenta como 960 / «ahorra al menos un 10 %»",
+     "problema": "No se dice qué media se usa, y la conclusión cambia. Con la media aritmética deciden los pocos mundos que valen 960 y no el ahorro en los demás.",
+     "ejemplo": "20 vidas y 25 % de ahorro real. Si las dos máquinas dejan un 10 % sin aprender: geométrica 23 % (gana el 81-84 % de las veces), aritmética 13-14 % (gana el 26-34 %). Si la Nueva deja un 5 % y la Inventora un 8 %: gana 64-68 % frente a 5-12 %. Al revés, sin ahorro ninguno y con 5 % de fallos solo en la Nueva: la aritmética dice «gana» el 78-87 % y la geométrica el 31-39 %.",
+     "arreglo": "Escribir: «Ahorro = 1 − exp(media de ln coste Inventora − ln coste de la otra). Se publica al lado el porcentaje de mundos sin aprender; si la Inventora deja sin aprender más de 5 puntos más que la otra máquina, no gana». La aritmética se publica y no decide, salvo en el coste total, que es una suma por vida."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Hasta acertar el 95 %, mirando en seis cortes",
+     "problema": "Con unas 100-150 predicciones por corte y seis oportunidades, una máquina que nunca llega al 95 % puede cruzarlo por suerte. En el ensayo ya hay mundos que cruzan y vuelven a bajar.",
+     "ejemplo": "Acierto real fijo del 92 % y 140 predicciones: «llega» en algún corte el 54 % de las veces (81 % si los fallos van agrupados por paseo). Con 600 predicciones baja al 2 % (21 %). En el ensayo, vida 1 mundo 4: 96,9 % con 120 y 92,2 % con 240. La rejilla no sesga el ahorro (25 % real se ve como 25 %), pero sube la desviación por mundo de 0,55 a 0,69.",
+     "arreglo": "«Cada corte se mide con 600 predicciones (30 paseos de 20), iguales para todas las máquinas». Usar entre cortes la interpolación que ya hace lee_piloto.py: baja la desviación de 0,69 a 0,62."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Todo el intervalo del 95 % por encima de cero",
+     "problema": "Falta la unidad y el método. El remuestreo de vidas del examen anterior se queda corto con pocas vidas, y contar mundos sueltos como independientes sería peor.",
+     "ejemplo": "Sin ahorro real, dice «gana» de más por un lado (debería ser 2,5 %): remuestreo 6,4 % con 6 vidas, 5,3 % con 10 y 3,3 % con 24. Con la t por vidas, entre 2,1 % y 3,4 % en todos los tamaños.",
+     "arreglo": "«Unidad: la vida. d_v = media de la diferencia de logaritmos en los mundos de esa vida. Intervalo: media de d_v ± t(0,975; vidas − 1) · desviación/√vidas»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "«Gana» quiere decir que ahorra al menos un 10 %",
+     "problema": "La regla no demuestra un ahorro de al menos el 10 %. Demuestra que hay algún ahorro y que el valor medido pasa del 10 %.",
+     "ejemplo": "Con 24 vidas y dispersión media, un ahorro real del 8 % pasa una comparación el 30 % de las veces, y uno del 10 % justo el 47 %. Exigir el intervalo entero por encima del 10 % necesitaría 182 vidas para un ahorro real del 15 %, así que no compensa. Sin ahorro real pasa el 1,3 %; empatando con Memoria y ganando de verdad a la Nueva, también el 1,3 %.",
+     "arreglo": "Dejar la regla y añadir: «Pasar permite decir “ahorra”, y se da el intervalo. No permite decir “ahorra al menos un 10 %” salvo que el intervalo entero lo supere»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Tamaño (@@TAMANO@@)",
+     "problema": "Falta el tamaño. Vidas para que el nivel entero salga con el 90 %, con dispersión mundo/vida 0,4/0,1, 0,55/0,175 y 0,7/0,25. Una sola comparación: 15 % de ahorro 13, 29, 53; 25 % 6, 10, 16; 40 % 4, 5, 7. Cerca contra Nueva y Memoria: 15 % 18, 48, 100; 25 % 6, 12, 18; 40 % 4, 6, 8. Sexto contra dos o cuatro máquinas: casi igual. Segunda vida (Memoria mejora un 5 %): 15 % 36, 100, 160; 25 % 9, 20, 36; 40 % 5, 7, 12.",
+     "ejemplo": "Con 24 vidas y ahorro real del 25 %: Cerca y Sexto pasan el 100, 100 y 98 %, y la Segunda vida el 100, 96 y 76 %. Con ahorro real del 15 % y dispersión media, Cerca se queda en el 79 % y la Segunda vida en el 40 %. En el ensayo la desviación por mundo fue 0,24 entre dos versiones del mismo agente y 0,65 entre agente y rival, así que el rango supuesto es razonable.",
+     "arreglo": "Poner: «24 vidas con biblioteca y 12 sin ella. 12 mundos en Cerca, 12 en Sexto y 20 en la Segunda vida, cada vida con su propia segunda biblioteca. Está hecha para ver ahorros del 25 % o más. Un ahorro del 15 % puede no verse, y no pasar no demostrará que no exista». Doblar los mundos por prueba ayuda poco: la desviación por vida baja de 0,236 a 0,208."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Nivel 4: «gasta menos» y «esa mejora es mayor que la de la Memoria»",
+     "problema": "No dice si hace falta el 10 % ni si las dos frases necesitan intervalo. La segunda es una diferencia de diferencias entre cuatro máquinas y es la comparación que más vidas pide de toda la prueba.",
+     "ejemplo": "Con ahorro real del 25 % y 5 % de mejora de la Memoria: con 12 vidas pasa el 97, 70 o 44 % según la dispersión; con 24, el 100, 96 o 76 %.",
+     "arreglo": "«Las dos con el intervalo del 95 % entero por encima de cero, por vidas y sin mínimo del 10 %. La segunda es (vivida − recién nacida) de la Inventora menos (vivida − recién nacida) de la Memoria»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Falsas alarmas en como mucho el 1 % de los mundos del catálogo",
+     "problema": "Con ese número de mundos el 1 % se puede observar pero no demostrar. Además, si la máquina está justo en el 1 %, pasar es casi una moneda al aire, y esta condición tumba todos los niveles.",
+     "ejemplo": "24 vidas × 25 = 600 mundos, 6 alarmas permitidas. Pasa el 97 % si la tasa real es 0,5 %, el 61 % si es 1 % y el 4 % si es 2 % (90, 61 y 13 % si las alarmas se agrupan por vida). Con 6 de 600 el límite superior es 1,96 %. Demostrar «1 % o menos» solo admite 1 alarma, y una máquina buena del 0,5 % pasaría el 20 %; harían falta unos 2.550 mundos.",
+     "arreglo": "«Como mucho 6 alarmas en los 600 mundos de catálogo de las vidas. Se publica el límite superior. Lo que se podrá decir es “no más del 2 %”, no “menos del 1 %”»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Al repetir 10 mundos antiguos, no pierde más de 2 puntos",
+     "problema": "No dice respecto a qué ni con cuántas observaciones, ni si vale la media o el intervalo. Con la media sola, quien pierde 2 puntos de verdad pasa la mitad de las veces.",
+     "ejemplo": "En el ensayo la diferencia de acierto por mundo entre dos versiones tuvo desviación de 2,6 puntos con 60 observaciones, 2,4 con 120 y 1,0 con 240. Con 24 vidas × 10 mundos y desviación 2,5: exigiendo el intervalo, pasa el 100 % si no pierde nada, el 100 % si pierde 1 y el 3 % si pierde 2. Se puede decidir de sobra.",
+     "arreglo": "«Con 120 observaciones, el acierto de la Inventora de 100 mundos menos el de la Nueva en los mismos 10 mundos: el intervalo del 95 % por vidas tiene que quedar entero por encima de −2 puntos»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Coste total: 0,02 segundos por observación",
+     "problema": "El cálculo pesa casi tanto como observar, y los segundos medidos incluyen el arranque del programa y la carga del ordenador. Si la Nueva se arranca en cada mundo y la Inventora sigue viva, sale un ahorro falso.",
+     "ejemplo": "En el ensayo, el primer mundo de cada proceso con 120 observaciones cuesta 4,4 s de mediana y los siguientes 1,5 s: unos 3 s de más, o 150 observaciones, más que las 102 que cuesta aprender el mundo. El mismo cálculo exacto (vida 0, mundo 0, mismos aciertos) dio 10,3 s en una versión y 3,5 s en la otra: 340 observaciones de diferencia por nada.",
+     "arreglo": "«Antes de contar, cada proceso resuelve un mundo de calentamiento que no cuenta. Las máquinas de una misma vida se pasan seguidas, en orden sorteado y en las mismas condiciones». Mejor aún, cobrar operaciones contadas, como ya hace el agente con self.gas."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Un error de programa cuenta como mundo no resuelto",
+     "problema": "Es justo para la Inventora, pero si el error es de otra máquina nos regala la victoria. Y un fallo del ordenador contaría como fallo de una máquina.",
+     "ejemplo": "Sin ahorro real, un 5 % de errores en la máquina contraria da un ahorro aparente del 11,5 % y «gana» el 41 % de las veces; un 8 % de errores, 17 % y 73 %. Durante esta revisión el disco se llenó y dos programas no llegaron a arrancar; quedaban unos 700 MB libres.",
+     "arreglo": "«Un error de la Inventora cuenta como 960. Un error de otra máquina cuenta como empate en ese mundo y se publica. Un fallo del ordenador (disco, apagón) se repite con la misma semilla». Y dejar espacio en disco antes de lanzar."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Sexto universo: 12 mundos de otro tipo",
+     "problema": "Si todas las vidas usan el mismo tipo de sexto universo, hay muchas vidas pero un solo caso de «otro tipo». El intervalo no cubre la suerte de haber elegido ese tipo.",
+     "ejemplo": "Si el efecto cambia de un tipo a otro con desviación 0,2 (supuesta) y de media es cero, con un solo tipo dice «gana» el 30 % de las veces. Con 4 tipos el 13 %, y pidiendo además ahorro positivo en los 4, el 5 %.",
+     "arreglo": "«4 tipos de sexto universo, 6 vidas cada uno. Pasa si gana en el conjunto y el ahorro medido es positivo en los 4». No cuesta más cálculo."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Nivel 2: ganar al mejor rival del examen anterior",
+     "problema": "Esa comparación sobra como prueba de invención: la gana ya el agente sin memoria. Si la Inventora gana a la Nueva, ganará a este rival casi seguro. Además su coste depende del tope, porque no llega en casi la mitad de los mundos.",
+     "ejemplo": "Ensayo, 25 mundos de 5 vidas: el agente sin memoria gasta 0,37 veces lo que el rival, un ahorro del 63 % (intervalo por vidas del 43 % al 76 %). El rival no llega al 95 % con 240 en el 48 % de los mundos.",
+     "arreglo": "En el nivel 2: «decide la biblioteca hecha con Stitch, con el mismo lenguaje, planificador y catálogo que la Inventora. El rival del examen anterior se publica y no cuenta como mérito». Quitar también a los rivales del Sexto universo como condición."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Sitio para mejorar: el Techo ahorra al menos un 30 %",
+     "problema": "No dice en qué prueba. Puede haber sitio en Cerca y no en el Sexto universo, y entonces un «no transfiere» no significaría nada. Un Techo del 30 % también es justo para una prueba hecha para ver un 25 %.",
+     "ejemplo": "Con un Techo del 30 %, ahorrar un 25 % exige conseguir el 81 % de lo posible (en logaritmos); con uno del 40 %, el 56 %. Medido con 8 vidas de ensayo, un Techo real del 30 % pasa la mitad de las veces y uno del 40 % el 97 %. En el ensayo hay sitio en Cerca: con 60 observaciones las leyes del catálogo ya van al 98,9 % y lo que falta es la biblioteca (71 %).",
+     "arreglo": "«El Techo tiene que ahorrar al menos un 40 % en Cerca y un 40 % en el Sexto universo, cada uno por separado, en 8 vidas de ensayo»."
+    },
+    {
+     "gravedad": "menor",
+     "regla": "Vidas sin biblioteca: «nada se repite»",
+     "problema": "El generador público repite leyes del catálogo dentro de cada vida. Si se reutiliza, sí se repite algo y la Memoria y la Inventora ganarán sin fuga ninguna.",
+     "ejemplo": "En mundo.py, efectos_catalogo saca cada ley de una bolsa de 8 leyes de la vida con probabilidad 0,6.",
+     "arreglo": "«En las vidas sin biblioteca se usa p = 0: ninguna ley sale de la bolsa de la vida»."
+    },
+    {
+     "gravedad": "menor",
+     "regla": "Fotos con 0, 25, 50 y 100 mundos",
+     "problema": "Las fotos de 25 y 50 no entran en ninguna decisión y son la mitad del trabajo de las fotos.",
+     "ejemplo": "Para las cuatro máquinas con memoria son 4 fotos × 24 mundos = 96 mundos por máquina y vida; con solo 0 y 100 son 48. La Nueva es igual en todas las fotos y basta pasarla una vez.",
+     "arreglo": "«Las fotos de 25 y 50 se hacen solo para la Inventora y solo en Cerca, y no deciden nada»."
+    }
+   ],
+   "comprobado": [
+    "Leídos enteros REGLAS.md, techo.py, piloto_gen.py, lee_piloto.py, CONTRATO.md, PREREGISTRO.md, comun/correr.py, comun/mundo.py y agente/conjunto.py, y el apartado IX de VEINTE_PROBLEMAS_segun_ChatGPT.md. No se ha abierto ni listado agente_conjunto/examen/ ni agente_conjunto/resultados/.",
+    "REGLA DE DECISIÓN PROPUESTA. Unidad: la vida. Para cada vida, d_v = media en los mundos de la prueba de ln(coste de la Inventora) − ln(coste de la otra). Ahorro = 1 − exp(media de d_v). Intervalo = media ± t(0,975; vidas − 1) · desviación/√vidas. «Gana» = ahorro medido de al menos 10 %, límite superior de d por debajo de cero y no más de 5 puntos extra de mundos sin aprender. Un nivel pasa solo si gana todas sus comparaciones; no hace falta corregir por el número de comparaciones dentro del nivel.",
+    "CADENA PROPUESTA. 1) Cerca: gana a Nueva y Memoria, y ahorra más que en las vidas sin biblioteca (Welch). 2) Sexto: gana a Nueva y Memoria, y es positivo en los 4 tipos. 3) Segunda vida: las dos diferencias con intervalo sobre cero. Aparte y sin bloquear: «sale a cuenta» (coste total con intervalo sobre cero) y «supera lo conocido» (Stitch). No se rompe: como mucho 6 alarmas en 600 mundos e intervalo del acierto por encima de −2 puntos.",
+    "Tamaño propuesto: 24 vidas con biblioteca y 12 sin ella, 12 mundos por prueba y 20 en la Segunda vida. Con 25 % de ahorro real y dispersión media, por simulación: Cerca 100 %, contraste con vidas sin biblioteca 91 %, Sexto contra Nueva y Memoria 100 %, Segunda vida 96 %. El producto es cerca del 87 % para toda la cadena, sin contar la exigencia de los 4 tipos ni la condición de no romperse.",
+    "Potencia de una comparación, de cada nivel y de la cadena, con ahorro del 15, 25 y 40 %, desviación por mundo de 0,4 a 0,7 y entre vidas de 0,1 a 0,25 (2.500 a 20.000 repeticiones por caso, según el programa).",
+    "Error de pasar sin merecerlo, con 24 vidas y dispersión media: 0,17 % en Cerca si no ahorra frente a ninguna de las dos; 1,3 % si empata con Memoria y gana de verdad a la Nueva; 4 % si ahorra un 5 % real y 30 % si ahorra un 10 % justo (dos comparaciones).",
+    "Remuestreo de vidas frente a intervalo t, con la rejilla de cortes y el tope de 960 incluidos, de 6 a 30 vidas.",
+    "Media geométrica frente a aritmética con tope 960, con distintos porcentajes de mundos sin aprender y de errores de programa.",
+    "Falsas alarmas y 2 puntos de acierto con 12 a 40 vidas; vidas sin biblioteca con 10 a 40 vidas y 12 o 40 mundos.",
+    "Ensayo real en su estado de las 8:2x del 23-12 (25 mundos completos de 5 vidas): sin memoria 102 observaciones de media geométrica hasta el 95 %, con memoria 106, rival mixto 275. Cero errores de programa en los 265 resultados leídos.",
+    "Aprendizaje durante el examen, medido con el agente real en 12 mundos de ensayo nuevos con 15, 30 y 60 observaciones.",
+    "Programas en /private/tmp/claude-501/s/366774785156/scratchpad/auto/revision_reglas/estadistico/: pot1.py, cob.py, niveles.py, tope.py, vida_total.py, roto.py, final.py, piloto.py, piloto2.py, gratis.py. No se ha modificado nada fuera de esa carpeta."
+   ],
+   "sin_comprobar": [
+    "La dispersión real entre la Inventora y la Nueva: la Inventora no existe todavía. El rango usado es el que se pidió y solo se ha contrastado con el ensayo parcial de 5 vidas. Conviene recalcular el tamaño cuando el ensayo termine y antes de congelar.",
+    "Las simulaciones de potencia por nivel usan diferencias normales de logaritmos, sin la rejilla de cortes. La rejilla sube la desviación por mundo de 0,55 a 0,62-0,69, así que la columna de dispersión alta es la prudente.",
+    "El ahorro del Techo en el Sexto universo y en la Segunda vida: no hay ninguna medida, y en la Segunda vida el Techo definido no sirve de referencia.",
+    "Cuánto cambia el efecto de un tipo de sexto universo a otro: el 0,2 es un supuesto, no una medida.",
+    "El sobrecoste real de inventar y mantener la biblioteca: el 5 % es un supuesto.",
+    "La tasa actual de falsas alarmas del agente: no la he buscado, para no acercarme a resultados del examen en marcha.",
+    "La causa exacta de los 3 segundos de más en el primer mundo de cada proceso, y de los 10,3 s frente a 3,5 s en el mismo cálculo. El ordenador estaba muy cargado (carga media cercana a 14).",
+    "El tiempo total de ordenador que necesitan 24 + 12 vidas con todas las máquinas y las dos versiones sin una pieza.",
+    "No he leído rivales/clasicos.py más allá de lo que usa el agente, ni si la biblioteca con Stitch se puede construir con el mismo lenguaje."
+   ]
+  },
+  {
+   "revisor": "construible",
+   "fallos": [
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Cómo se mide: fotos y coste de aprender",
+     "problema": "El examen enseña a la copia. Durante las 100 predicciones ve el resultado de cada paso y vuelve a ajustar: el agente cada 30 datos y el rival cada 25. Esas 100 observaciones son gratis y no se cuentan.",
+     "ejemplo": "Medido en 17 mundos del ensayo, con el mismo agente. Con 15 observaciones acierta el 38 % si no aprende en el examen y el 69 % si aprende. Con 30, 62 % contra 81 %. El coste medio pasa de 222 a 191, y los mundos que llegan con 60 pasan de 1 a 4. En dos mundos del rival mixto, con 15 observaciones, pasa de 31 % y 44 % a 68 % y 67 %.",
+     "arreglo": "Añadir: «En el examen la copia no aprende (usa=False en todas las máquinas); solo puede seguir lo oculto del episodio en curso». El interruptor ya existe en el agente y en el rival."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Nivel 1, «sumando toda la vida, también en coste total»",
+     "problema": "No se dice cuántas observaciones gasta cada máquina en los 100 mundos de su vida. El contrato da un presupuesto fijo y el agente lo agota siempre. Entonces todas pagan lo mismo en observaciones y la Inventora solo puede perder por cálculo.",
+     "ejemplo": "El bucle de explora() es «mientras queden unidades». Con las 300 del contrato, los 100 mundos cuestan 30.000 observaciones a la Nueva, a la Memoria y a la Inventora. Nadie puede ahorrar un 10 %.",
+     "arreglo": "Añadir: «En la vida, el juez corta cada mundo en el primer punto de la rejilla en que una copia llega al 95 %, o a las 480. La máquina se queda solo con lo visto hasta ahí y paga solo eso»."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Qué cuenta como éxito: «se para en el primero que falle»",
+     "problema": "La pregunta del usuario (apartado IX) es si en el sexto universo gasta menos que una máquina nueva y que una con memoria. Con este orden puede quedar sin contestar. Si falla el nivel 2 por empatar en Cerca con un rival, el sexto universo ni se juzga. Además, el nivel 3 exige ganar a los dos rivales, cosa que el apartado IX no pide.",
+     "ejemplo": "El segundo rival es el mismo motor con otra forma de guardar operaciones, así que un empate en Cerca es posible. En ese caso saldría «no transfiere» aunque ahorrara la mitad frente a la Nueva y la Memoria.",
+     "arreglo": "Poner el sexto universo como nivel 2, solo contra la Nueva y la Memoria. «Supera lo conocido» pasa a ser una pregunta aparte, que se juzga siempre y no corta a las demás."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Rivales de fuera: biblioteca hecha con Stitch",
+     "problema": "Stitch no sirve tal cual. Solo encuentra trozos escritos exactamente igual, no trabaja con casillas sin ver y no hay notación definida para el estado oculto. Tampoco busca ni planifica: habría que ponerlo dentro de nuestro motor. Además, no está instalado.",
+     "ejemplo": "Simulé dos reconstrucciones de la misma tabla de 5x5. Con 240 observaciones por mundo (unas 37 de esa acción) salen idénticas el 0 % de las veces, porque se ve el 78 % de las casillas. Con 480 salen iguales el 6 % sin ruido y el 0,2 % con un 15 % de ruido. En el entorno de Python no está stitch_core y no hay cargo ni rustc.",
+     "arreglo": "Cambiarlo por: «Compresor estilo Stitch, programado por nosotros: el motor de la Nueva que guarda una operación cuando aparece igual en dos mundos, salvo nombres de variables y desplazamiento, y si acorta la descripción total. No cambia la búsqueda». No llamarlo Stitch en los resultados."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "La vida: «la misma ley exacta no se repite», y la máquina Memoria",
+     "problema": "Si nada exacto se repite, una máquina que solo recuerda leyes no gana nada y es la Nueva con otro nombre. Ganarle no sería ganar a una «memoria convencional», que es lo que pide el apartado IX. Además, la memoria que ya existe sí cambia la búsqueda: sube el previo de leyes y explicaciones. La regla dice que no la cambia.",
+     "ejemplo": "Ensayo con 30 mundos de 6 vidas: la Memoria cuesta 1,07 veces la Nueva, es decir, no ahorra nada. El generador del ensayo sí repite leyes del catálogo (8 leyes por vida, con probabilidad 0,6), al contrario que la regla.",
+     "arreglo": "Escribir: «Lo que no se repite son los usos de la biblioteca; las leyes del catálogo sí se repiten, como en el examen anterior. Memoria = Conjunto(memoria=True) tal como está congelado». Añadir una lista cerrada de lo que la Inventora cambia al buscar. En las vidas sin biblioteca, poner también a cero esa repetición."
+    },
+    {
+     "gravedad": "rompe la prueba",
+     "regla": "Tamaño (@@TAMANO@@)",
+     "problema": "Está vacío, y sin número de vidas no se puede congelar ni saber cuánto tarda.",
+     "ejemplo": "Entre vidas, el logaritmo del coste varía 0,13 (Memoria contra Nueva) y 0,31 (Nueva contra rival mixto). Con 20 vidas el margen sería de unos ±0,06 y ±0,14, suficiente para ver ahorros del 6 % y del 13 %. Son unas 1.220 pasadas de mundo por vida a un máximo de 9,6 s: unas 65 h de CPU, más unas 11 h para 10 vidas de control.",
+     "arreglo": "Poner: «20 vidas y 10 de control. En las de control solo corren Nueva, Memoria e Inventora. Tiempo previsto: una noche, entre 8 y 15 horas con 10 procesos»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Las cinco máquinas: rivales y Techo",
+     "problema": "De las máquinas pedidas solo existen dos: Nueva y Memoria. El rival con memoria de mundos pasados no existe. Y «el mejor rival del examen anterior» depende de un examen que el borrador promete no mirar.",
+     "ejemplo": "En clasicos.py, fin_mundo() no hace nada, nuevo_mundo() borra los datos y el catálogo se usa sin previo. Faltan por hacer: Inventora, sus dos recortes, rival con memoria, compresor, Techo y generador de mundos.",
+     "arreglo": "Nombrarlo ya: «rival mixto con pasado (ric), elegido en desarrollo, con el mismo recuento de leyes pasadas que la Memoria». Añadir que se termina y se ajusta en mundos de práctica antes de congelar."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Nivel 2: «lo hace mejor que los métodos conocidos»",
+     "problema": "Frente al rival mixto, la Nueva ya gana de sobra sin memoria ni inventos. Ganar ahí no dice nada sobre acumular conocimiento.",
+     "ejemplo": "Ensayo, 30 mundos: la Nueva cuesta 0,37 veces lo que el rival. Con 240 observaciones, el rival no llega al 95 % en 14 de 30 mundos y la Nueva en 1 de 30.",
+     "arreglo": "Añadir: «Si la Nueva ya gana a ese rival, se dirá así, y el nivel lo decide solo el rival con biblioteca»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "La vida: biblioteca oculta de 6 operaciones",
+     "problema": "Si las fórmulas ocultas ya están en el vocabulario de fábrica, la máquina no inventa nada: solo sube la prioridad de algo que ya tenía.",
+     "ejemplo": "Comprobado con 100 vidas del ensayo: 300 de 300 fórmulas de biblioteca ya están en la lista de funciones del agente (contextos.py), salvo el desplazamiento.",
+     "arreglo": "Añadir: «Al menos 4 de las 6 operaciones no están en el lenguaje de partida. Lo comprueba un programa que dice sí o no al autor de los mundos sin enseñarle la máquina. Se publican por separado las de dentro y las de fuera»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Sexto universo: «otro tipo»",
+     "problema": "No está definido y dos personas lo harían distinto. Además, el texto anuncia los dos papeles nuevos (decidir cuándo, mover algo oculto). Quien construya la máquina los programará a mano y no se medirá transferencia. Tampoco se dice cómo juntar los tipos.",
+     "ejemplo": "Hoy las condiciones visibles del agente son de una o dos variables contra valores fijos, y ninguna usa una operación guardada. Alguien tendrá que añadir ese hueco a propósito, sabiendo por estas reglas cuál es.",
+     "arreglo": "Definir: «Tres papeles que no aparecen en ninguno de los 100 mundos de la vida, 4 mundos de cada uno: decidir cuándo, mover lo oculto y un tercero que solo conoce el autor de los mundos. Decide la media de los tres papeles; se publica cada uno». Y admitir que el sexto universo sigue teniendo 5 variables, 5 valores y 6 acciones."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Nivel 3: «usa lo inventado en otro tipo de mundo»",
+     "problema": "El apartado IX pide que lo comprenda usando mecanismos que ella misma inventó. Nada en las reglas comprueba que el ahorro venga de ahí y no del cambio de búsqueda o de la memoria de leyes. El recorte «sin nombrar operaciones» vive otra vida distinta, así que no lo aclara.",
+     "ejemplo": "Una Inventora que solo aprendiera a explorar mejor pasaría el nivel 3 sin usar ni una operación guardada.",
+     "arreglo": "Añadir una copia de la foto de 100 mundos con la biblioteca borrada. Se exige que la Inventora completa le gane en el sexto universo. Son 12 pasadas más por vida, un 1 %."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Coste total: segundos de cálculo",
+     "problema": "Hoy no se puede medir como dice la regla. cpu_aprender no incluye inventar ni mantener la memoria (fin_mundo), y cpu mezcla además el examen y las tareas. Los segundos también cambian de una pasada a otra, y la primera incluye compilar.",
+     "ejemplo": "El mismo mundo y el mismo agente hasta 480 observaciones: 5,2, 6,6 y 6,9 s, un 33 % de diferencia cuando el umbral es del 10 %. La primera pasada llegó a 8,4 s con 60 observaciones, frente a 0,8 de media: son 420 observaciones de más. El precio decide el ganador: a 0,02 s, la Nueva cuesta 301 y el rival 606; a 0,002 s, 1.460 contra 986.",
+     "arreglo": "Cambiar el contrato: medir por separado explorar y cerrar, trabajo entre mundos, y examen (este no se cobra). Compilar antes de medir. Todas las máquinas de una vida corren alternadas en el mismo proceso. Decide solo el precio 0,02; los otros dos se publican."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "«Gana» = ahorra al menos un 10 %",
+     "problema": "No dice si se comparan medias normales o de proporciones, ni qué medida usa cada nivel. Con 960 para quien no llega, unos pocos mundos mandan en la media normal.",
+     "ejemplo": "Memoria contra Nueva en los mismos 30 mundos: con media normal gasta un 10 % más; con media geométrica, 0 %. Dos personas darían veredictos distintos.",
+     "arreglo": "Escribir: «Se hace la media del logaritmo del coste dentro de cada vida, se restan las dos máquinas y se remuestrean vidas. En las fotos el coste son observaciones; en la vida entera y en la segunda vida, coste total. El coste de los 100 mundos anteriores no se carga al sexto universo, pero se publica»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Segunda vida",
+     "problema": "No dice si los 20 mundos se viven seguidos, guardando lo aprendido, o si son 20 fotos sueltas. Falta la Memoria recién nacida, sin la que no se puede calcular «la mejora de la Memoria». Tampoco dice si las leyes del catálogo que se repiten son las mismas de la primera vida.",
+     "ejemplo": "Con fotos sueltas, la recién nacida nunca acumula y pierde siempre. Con mundos seguidos, las 6 operaciones viejas pueden estorbar. Son dos pruebas diferentes con el mismo texto.",
+     "arreglo": "Escribir: «Cuatro máquinas viven seguidos los mismos 20 mundos: Inventora y Memoria, vividas y recién nacidas. La biblioteca y las leyes repetidas son nuevas. Mejora = logaritmo del coste de la recién nacida menos el de la vivida. Gana si la mejora de la Inventora menos la de la Memoria tiene todo el intervalo por encima de cero»."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Contrato: qué hay que cambiar para construirla",
+     "problema": "El contrato actual no permite parar, copiar y cerrar de forma oficial, no entrega la biblioteca verdadera al Techo y no define qué es una operación con estado oculto.",
+     "ejemplo": "La copia a mitad funciona, pero para usarla hay que llamar a ajusta(), que no está en el contrato. Guardar la máquina entera en disco falla en el agente y en el rival. Además, el tope de 6 s de media por mundo no vale con 480 observaciones: la Nueva gasta 6,5 de media y 13 como máximo.",
+     "arreglo": "Añadir al contrato: (1) cierra(), que ajusta con lo visto; (2) cada vida entrega su biblioteca como tabla completa o, si hay estado oculto, como tabla de cambio, tabla de salida y número de valores ocultos, y solo la recibe el Techo; (3) tope de 10 s de media y 30 como máximo; pasarse cuenta como no resuelto."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Coste de aprender: «acertar el 95 % de las predicciones»",
+     "problema": "Con los 100 pasos del contrato (unas 140 predicciones), el corte del 95 % es casi una moneda al aire cerca del límite, y cada fallo duplica el coste.",
+     "ejemplo": "Repetí el examen 40 veces sobre la misma máquina. Con un acierto real del 94,5 % pasa el 50 % de las veces; con el 94,2 %, el 45 %. La desviación típica llega a 3 puntos.",
+     "arreglo": "Poner 500 pasos en vez de 100. Sin aprender en el examen, 100 pasos cuestan 0,04 s como media, así que cabe de sobra."
+    },
+    {
+     "gravedad": "importante",
+     "regla": "Controles: «sitio para mejorar»",
+     "problema": "No dice en qué mundos se comprueba ni quién lo hace. Si se hace con los mundos de la prueba, alguien los ve antes de congelar. Tampoco exige que haya sitio en el sexto universo.",
+     "ejemplo": "Con mundos como los del ensayo sí hay sitio en Cerca: aun acertando toda la biblioteca desde el principio, el ahorro tope es del 64 % (222 a 79 observaciones), y en 4 de 17 mundos es cero. En el sexto universo no hay ninguna medida.",
+     "arreglo": "Añadir: «Lo comprueba el autor de los mundos, con otras semillas del mismo generador, por separado en Cerca y en el sexto universo. Hace falta el 30 % en los dos»."
+    },
+    {
+     "gravedad": "menor",
+     "regla": "«No se rompe»",
+     "problema": "No se dice contra qué se comparan los 2 puntos ni con cuántas observaciones se repiten los 10 mundos antiguos.",
+     "ejemplo": "Comparar con 60 o con 240 observaciones cambia el acierto de la Nueva de 82 % a 98 %, mucho más que los 2 puntos.",
+     "arreglo": "Añadir: «Con las mismas observaciones que usó la primera vez, contra su propio acierto de entonces, en la media de los 10 mundos»."
+    },
+    {
+     "gravedad": "menor",
+     "regla": "Contrato: tareas y planificador",
+     "problema": "Sobran. Ningún nivel usa las 8 tareas por mundo, pero el programa actual las pasa siempre.",
+     "ejemplo": "Con el programa actual, examen y tareas suman unos 2,2 s por pasada. Con seis pasadas por mundo y tareas, 20 vidas pasarían de unas 65 h a unas 180 h de CPU.",
+     "arreglo": "Añadir: «En esta prueba no se pasan tareas»."
+    },
+    {
+     "gravedad": "menor",
+     "regla": "Normas: publicar y guardar",
+     "problema": "El disco está casi lleno. Guardar las fotos con los datos de todos los mundos no cabe.",
+     "ejemplo": "Quedan 676 MB libres. Los datos de un mundo de 120 observaciones ocupan 82 KB tal como los guarda el agente. Con 100 mundos, 6 máquinas, 4 fotos y 20 vidas serían unos 4 GB o más.",
+     "arreglo": "Añadir: «Las fotos se examinan en memoria y se tiran; solo se guardan los resultados y las semillas». Conviene liberar unos GB antes."
+    }
+   ],
+   "comprobado": [
+    "Parar y copiar funciona sin tocar el agente: una copia tomada a las 15, 60 y 120 observaciones da las mismas 240 predicciones de 240 que una pasada aparte con ese presupuesto, tanto en el agente como en el rival mixto. En la rejilla completa, la copia también funcionó a las 30 y 240.",
+    "La copia es barata: unos 0,02 s como media y 0,04 como máximo. Cada proceso ocupó hasta 566 MB, así que 10 a la vez caben en 24 GB.",
+    "La rejilla completa hasta 480 cuesta de media 9,6 s de CPU por mundo con copias y 12,7 s con seis pasadas separadas (Nueva, 17 mundos). Con el Mac cargado, un mundo de 16 s de CPU tardó 32 s de reloj.",
+    "El Mac tiene 10 núcleos: 4 rápidos y 6 lentos. La prueba cabe en una noche con 20 vidas y sin tareas.",
+    "En los 17 mundos, cuando la Nueva llega al 95 % total ya acierta al menos el 90 % en las leyes de la biblioteca: el corte total no esconde que no las haya aprendido.",
+    "Falsas alarmas con pocas observaciones: 0 de 36 mundos del catálogo con 60 y 0 de 36 con 120. La mayor sospecha fue 1,6 y el umbral es 3.",
+    "El punto de 15 observaciones no decide nada (la Nueva acierta el 38 %), pero mirarlo cuesta menos de 0,1 s: se puede dejar.",
+    "Comparado con el apartado IX: están la vida previa, la máquina nueva, la de memoria y el coste. Faltan una memoria convencional que de verdad sirva, la prueba de que usa lo inventado y que el sexto universo se juzgue pase lo que pase con los rivales."
+   ],
+   "sin_comprobar": [
+    "Cuánto tardan la Inventora, el Techo y los rivales con memoria: no existen todavía. Las horas suponen que tardan como la Nueva; si tardan el doble, serían unas dos noches.",
+    "Si Stitch se puede instalar en este Mac: no usé la red. Lo que digo de su funcionamiento viene de lo que sé del método, no de haberlo ejecutado; la simulación solo mide cuántas veces dos tablas salen idénticas.",
+    "El ahorro tope en el sexto universo y con operaciones de estado oculto: el ensayo solo tiene fórmulas y tablas.",
+    "La variación entre vidas en la segunda vida y en el sexto universo. Las 20 vidas salen de solo 6 vidas de ensayo con 5 mundos cada una.",
+    "La tasa real de falsas alarmas del 1 %: con 36 mundos no se puede afirmar.",
+    "No abrí ni listé agente_conjunto/examen ni agente_conjunto/resultados. Al listar la carpeta agente_conjunto vi solo sus nombres."
+   ]
+  }
+ ],
+ "ronda_2": {
+  "abiertos": [
+   {
+    "que": "[0] Memoria y operación metida dentro (paso 1)",
+    "hueco": "«En combinaciones que no ha visto» no dice combinaciones de qué. Una persona pondrá la operación sola con otras variables. Eso ya lo hace la Memoria (91 % de ahorro en la prueba del revisor), así que empata y una máquina que sí inventa suspende. Otra persona la pondrá dentro de una ley nueva: ahí la Memoria ahorra 0 % y quien usa piezas, 98 %. El veredicto depende de cómo se lea.",
+    "arreglo": "Tabla, paso 1: «12 mundos donde cada operación de su biblioteca va metida dentro de una ley mayor, junto a una pieza con la que no salió en la vida».",
+    "gravedad": "rompe la prueba"
+   },
+   {
+    "que": "[2] Segunda vida: contar no es aprender a aprender (paso 3)",
+    "hueco": "La Memoria ya cuenta «qué clases de ley salen más», pero no se dice qué es una clase. Basta con que la Inventora lleve un recuento más fino (número de variables, forma de la ley, papel, ruido, repeticiones) para mejorar más que la Memoria sin inventar nada mejor. Se diría «Inventa mejor que al nacer» y sería falso.",
+    "arreglo": "En la fila Memoria, cambiar la frase del recuento por: «Lleva los mismos recuentos que la Inventora: clase y forma de ley, número de variables, papel, ruido y cuánto se repite».",
+    "gravedad": "rompe la prueba"
+   },
+   {
+    "que": "[3] Sexto universo (paso 2)",
+    "hueco": "Quedan dos huecos. (a) El borrador anterior y la lista de fallos nombran dos papeles, «decidir cuándo» y «mover algo oculto», y nada prohíbe usarlos. Quien construya la máquina puede haberlos leído, y el agente ya trae de fábrica las familias «puerta» y «oculta». (b) No se prohíbe que en esos mundos salga también la operación en un papel viejo. Entonces la Inventora gana a las tres rivales por lo mismo que en el paso 1, sin transferir nada.",
+    "arreglo": "Tabla, paso 2: «12 mundos donde esas operaciones salen solo en un papel nuevo, que no es ninguno de los dos que nombraba el primer borrador».",
+    "gravedad": "importante"
+   },
+   {
+    "que": "[15] Vidas sin biblioteca",
+    "hueco": "La cuenta (Welch, 12 vidas) está bien, pero falta decir qué contienen esas vidas. Si alguien las hace solo con leyes del catálogo, nadie puede ahorrar allí y el control no controla nada. Una máquina que solo aprende la forma de las leyes («una tabla de dos variables más otra cosa») pasaría el paso 1 sin guardar ninguna pieza, porque ese paso no se compara con la Inventora de otra biblioteca. Tampoco se dice qué ocurre si el control falla.",
+    "arreglo": "«12 vidas iguales a las otras, con los mismos papeles y formas, pero con una operación nueva en cada uso, también en los 12 mundos de examen. Si el ahorro no es mayor con biblioteca, no se pasa el paso 1».",
+    "gravedad": "importante"
+   }
+  ],
+  "contradicciones": [
+   {
+    "donde": "Tabla de máquinas (Referencia y Memoria) contra «Tiene que haber sitio»",
+    "problema": "La Referencia es «la Memoria con la biblioteca verdadera», y la Memoria «no parte las leyes ni las combina». Entonces no puede usar la biblioteca dentro de una ley mayor ni en un papel nuevo. No ahorrará el 40 % exigido ni en el paso 1 ni en el sexto universo, y la prueba no podrá empezar. Si para arreglarlo se ponen las operaciones sueltas, vuelve el fallo [0].",
+    "arreglo": "«Es la Inventora con la biblioteca verdadera ya puesta y sin crear piezas: puede meterla dentro de otras leyes y usarla en cualquier papel».",
+    "gravedad": "rompe la prueba"
+   },
+   {
+    "donde": "«Tiene que haber sitio» contra «quien escribe los mundos no ve la máquina» y «el sexto no se revela hasta congelar la máquina»",
+    "problema": "Hay que pasar la Referencia por el sexto universo antes de congelar los mundos, pero nadie puede ver las dos cosas a la vez. Además, el 40 % se pide en conjunto. Si uno de los 4 tipos usa un papel que el lenguaje común no puede expresar, ahí nadie ahorra. La regla «positivo en los 4» suspendería entonces a una máquina que sí transfiere.",
+    "arreglo": "Añadir: «La lanza el autor de los mundos con la máquina ya congelada y sin ver su código; solo recibe el ahorro. El 40 % se exige en cada uno de los 4 tipos».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "Tabla de máquinas y frases de los pasos 1 y 2",
+    "problema": "Máquina que pasa sin sacar nada de dentro: la Memoria con una línea más, «prueba cada ley guardada entera como pieza de otra». Le basta porque en la mitad de los usos la operación sale sola. Gana a la Nueva, a la Memoria, a su recién nacida y a la de otra biblioteca. Según la tabla no es una Inventora («saca operaciones de dentro de las leyes»), pero se diría «Usa piezas que ha inventado». Unos la darían por buena y otros no.",
+    "arreglo": "Añadir bajo la tabla de máquinas: «Guardar una ley aprendida entera y usarla después como pieza de otra cuenta como inventar una pieza».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "Definición de «Gana» contra Anexo, Paso 3",
+    "problema": "El texto principal exige un ahorro medido del 10 % para ganar, y la tabla del paso 3 dice «tiene que ganar a». El anexo dice «sin mínimo del 10 %». Con un 8 % y el intervalo por encima de cero, una lectura suspende y la otra aprueba.",
+    "arreglo": "En «Gana», añadir: «En el paso 3 solo cuenta el intervalo, sin el mínimo del 10 %».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "Normas: «Un error de la Inventora cuenta como 960», y Anexo, punto 5 (tope)",
+    "problema": "La recién nacida y la de otra biblioteca también son Inventoras. Si sus errores valen 960, la nuestra gana gratis en los tres pasos: con un 5 % de errores sale un ahorro falso del 11,5 %, según la revisión anterior. Pasa lo mismo si una rival supera el tope de tiempo. Además, no se dice qué mundo se castiga cuando lo que se pasa es la media de 10 s.",
+    "arreglo": "«Un error de la Inventora vivida, o pasar de 30 s, cuenta como 960. En cualquier otra máquina, incluidas la recién nacida y la de otra biblioteca, cuenta como empate». Y quitar «10 s de media por mundo».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "Anexo, Cuentas: Paso 3 y Pasos 1 y 2 («coste total»)",
+    "problema": "No se dice si un mundo no aprendido vale 480 o 960 en el coste total, ni cómo se reparte entre los 20 mundos lo gastado entre mundos, y la cuenta va mundo a mundo. Además, el paso 3 solo mira el coste total. Una máquina que tras 100 mundos deja de intentar inventar ahorra cálculo y pasa como «Inventa mejor que al nacer».",
+    "arreglo": "«En los tres pasos, el coste total de un mundo es sus observaciones (960 si no llega) más su cálculo, en media de logaritmos. En el paso 3, lo gastado entre mundos se reparte por igual entre los 20, y los dos intervalos tienen que quedar por encima de cero también contando solo observaciones».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "«¿Sale a cuenta?» y Anexo, «contando lo gastado de verdad»",
+    "problema": "Nada impide que la máquina deje de explorar antes de las 480. Si se rinde a las 120 en los 15 mundos de usar y tirar, ahorra hasta 5.400 observaciones por vida sin inventar nada. La regla de los 5 puntos no lo ve si las otras tampoco aprenden esos mundos.",
+    "arreglo": "Añadir: «Un mundo no aprendido paga 480 observaciones aunque la máquina pare antes».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "Anexo, Cambios en el contrato, puntos 1 y 3",
+    "problema": "Para cada mirada hay que llamar a cierra() en la copia, y no se dice si ese cálculo se cobra. Cobrar los seis cierres o solo el último puede casi doblar el cálculo de quien llega tarde. Eso cambia «¿sale a cuenta?», el paso 3 y la condición de coste de los pasos 1 y 2.",
+    "arreglo": "En el punto 3, añadir: «Se cobra un solo cierre, el del corte en que acaba el mundo; los demás son examen».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "«No se rompe»: 6 falsas alarmas en 600 mundos",
+    "problema": "Puede suspender a una máquina que sí inventa por un defecto que ya traía el agente de partida, y tumba los tres pasos. Si la tasa de fábrica es del 1 %, se suspende el 39 % de las veces; si es del 2 %, el 96 %. Solo se ha medido 0 de 72, que no descarta ninguna de las dos.",
+    "arreglo": "«Como mucho 6 falsas alarmas en los 600 mundos del catálogo, o no más que la Nueva en esos mismos mundos».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "Segunda vida (tabla) y «Fotos»",
+    "problema": "No se dice si los 20 mundos usan todos la biblioteca nueva o llevan la mezcla de la vida, con solo 12 de cada 20. En el segundo caso el ahorro se diluye y puede suspender una máquina buena, porque el tamaño está calculado para un ahorro del 25 % en el conjunto. Además, «Fotos» manda una copia nueva para cada mundo, y el anexo dice que los 20 se viven seguidos.",
+    "arreglo": "Tabla: «20 mundos seguidos, todos con la biblioteca nueva, cuatro de cada papel». En «Fotos»: «En los pasos 1 y 2, una copia nueva para cada mundo».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "«La Inventora de otra vida» y «positivo en los 4»",
+    "problema": "«Biblioteca distinta» permite compartir operaciones: con el generador de ensayo, dos bibliotecas comparten alguna fórmula el 32 % de las veces. Entonces la máquina de control también ahorra y perjudica a la nuestra. Tampoco se dice frente a quién tiene que ser positivo el ahorro en los 4 tipos.",
+    "arreglo": "«…de otra vida cuya biblioteca no comparte ninguna operación». Y: «el ahorro frente a cada una de las tres tiene que ser positivo en los 4».",
+    "gravedad": "importante"
+   },
+   {
+    "donde": "Tamaño: «sale bien el 96 % de las veces o más en cada paso»",
+    "problema": "Esa cifra no cuenta el control de las vidas sin biblioteca. Lo he simulado con los mismos supuestos: con un 25 % de ahorro y variación media, ese control sale bien el 90 % de las veces, y el 68 % con variación alta. Un suspenso se leería como más serio de lo que es.",
+    "arreglo": "Cambiar «el 96 % de las veces o más en cada paso» por «cerca del 90 % en el paso 1, contando el control sin biblioteca, y el 96 % o más en los otros dos».",
+    "gravedad": "menor"
+   },
+   {
+    "donde": "«¿Supera a un método conocido?»",
+    "problema": "El Compresor es una versión hecha por nosotros, como admite la tabla. Ganarle no permite decir que se supera un método conocido.",
+    "arreglo": "«¿Supera a nuestra versión de un método conocido?»",
+    "gravedad": "menor"
+   }
+  ],
+  "cerrados": [
+   "[1] Ventaja de fábrica: cerrado. El paso 1 exige ganar a su recién nacida, el 2 a la que vivió otra biblioteca y el 3 otra vez a la recién nacida.",
+   "[12] El examen enseñaba a la máquina: cerrado, con copia que se tira y usa=False para todas.",
+   "[13] Presupuesto fijo en la vida: cerrado, porque el mundo se corta al llegar al 95 % o a las 480. Falta tapar que la máquina pare antes por su cuenta (va en la otra lista).",
+   "[14] El 10 % en coste total: cerrado. Es una pregunta aparte y basta con el intervalo.",
+   "[32] El mismo fallo que el [12], visto por otro revisor: cerrado.",
+   "[33] El mismo fallo que el [13], visto por otro revisor: cerrado.",
+   "[34] El sexto universo quedaba detrás de los rivales: cerrado. Ahora es el paso 2 y los rivales no lo frenan.",
+   "[35] Stitch no se podía montar: cerrado. Pasa a ser una versión nuestra y se dice.",
+   "[36] La Memoria no podía ganar nada: cerrado. Prueba leyes enteras con otras variables, y las leyes del catálogo salen igual de probables.",
+   "[37] Tamaño vacío: cerrado. Son 24 vidas con biblioteca y 12 sin ella, y las 50 horas son creíbles."
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+Detección real del revisor 58,4 %. Porcentaje de certificados falsos según el tipo de control (20.000 sorteos cada uno)
+  errores reales 1 %: controles reales 0.0 %, ya hallados por una persona 0.0 %, inventados 0.0 %
+  errores reales 2 %: controles reales 0.1 %, ya hallados por una persona 1.6 %, inventados 13.0 %
+  errores reales 5 %: controles reales 0.3 %, ya hallados por una persona 2.1 %, inventados 28.1 %
+  errores reales 10 %: controles reales 0.2 %, ya hallados por una persona 2.5 %, inventados 56.1 %
+  errores reales 20 %: controles reales 0.1 %, ya hallados por una persona 3.2 %, inventados 90.3 %
+PARAR (tolerancia 2 %, 60 al azar por tanda de 360): probabilidad de haber parado al acabar cada tanda
+  graves en la muestra que hacen parar tras 1..5 tandas: [6, 9, 11, 13, 15]
+  tasa real 2 %: 0.1 % 0.2 % 0.3 % 0.3 % 0.4 %
+  tasa real 3 %: 0.9 % 1.6 % 2.9 % 4.4 % 6.0 %
+  tasa real 5 %: 7.7 % 17.2 % 31.8 % 46.1 % 58.2 %
+  tasa real 8 %: 34.8 % 65.3 % 87.1 % 95.7 % 98.7 %
+  tasa real 15 %: 90.4 % 99.6 % 100.0 % 100.0 % 100.0 %

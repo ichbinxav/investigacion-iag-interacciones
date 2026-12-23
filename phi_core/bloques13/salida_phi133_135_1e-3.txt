@@ -1,0 +1,11 @@
+== ruido relativo 0.001, 144 sistemas (documento: adaptativo 14/36, azar 12/36; decir siempre lo mismo acierta 12/36)
+  regresion+BIC adaptativo       aciertos 70/144 = 17.5 de 36, tandas [18, 16, 18, 18]; por dimension [29, 18, 23] de 48; dice de mas 67, de menos 7; error mediano 0.02483 %
+  regresion+BIC al azar          aciertos 61/144 = 15.2 de 36, tandas [17, 17, 14, 13]; por dimension [23, 17, 21] de 48; dice de mas 73, de menos 10; error mediano 0.03269 %
+  RIVAL OE+BIC al azar           aciertos 124/144 = 31.0 de 36, tandas [32, 32, 28, 32]; por dimension [48, 43, 33] de 48; dice de mas 2, de menos 18; error mediano 0.02460 %
+  RIVAL OE+BIC entradas +-1      aciertos 127/144 = 31.8 de 36, tandas [34, 31, 30, 32]; por dimension [46, 44, 37] de 48; dice de mas 5, de menos 12; error mediano 0.01480 %
+  RIVAL Hankel sobre ruido       aciertos 116/144 = 29.0 de 36, tandas [31, 29, 28, 28]; por dimension [48, 42, 26] de 48; dice de mas 0, de menos 28
+  OE+BIC, datos del adaptativo   aciertos 128/144 = 32.0 de 36, tandas [34, 32, 30, 32]; por dimension [48, 44, 36] de 48; dice de mas 2, de menos 14
+  de los 96 con dimension 2-3: delta<2 (ningun metodo distingue bien) 15; delta<3 18. Error minimo de cualquier prueba entre las dos hipotesis, media de Phi(-delta/2) = 0.068
+    delta en [0,3): 18 sistemas; aciertan regresion azar 5, OE 1, Hankel 0
+    delta en [3,10): 11 sistemas; aciertan regresion azar 5, OE 9, Hankel 1
+    delta en [10,1e+99): 67 sistemas; aciertan regresion azar 28, OE 66, Hankel 67

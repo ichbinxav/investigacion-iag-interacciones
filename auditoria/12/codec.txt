@@ -1,0 +1,9 @@
+400 funciones, dos codigos cada una: vuelta exacta en las 512 entradas
+related {'cold': 17, 'memory': 14.01, 'cold2': 11.42, 'memory2': 9.28} frio nuevo - memoria publicada (-2.59, -2.75, -2.43)
+novel {'cold': 17, 'memory': 16.19, 'cold2': 11.28, 'memory2': 10.62} frio nuevo - memoria publicada (-4.91, -5.08, -4.73)
+overlap {'cold': 19.87, 'memory': 19.86, 'cold2': 16.36, 'memory2': 16.35} frio nuevo - memoria publicada (-3.5, -3.65, -3.37)
+random {'cold': 74, 'memory': 74, 'cold2': 65, 'memory2': 65} frio nuevo - memoria publicada (-9, -9, -9)
+por mundo (4 tareas) cold (127.87, 126.99, 128.72) memory+biblioteca (135.08, 134.17, 135.98) frio-memoria (-7.21, -7.51, -6.91)
+  relacionadas necesarias para amortizar 3.69
+por mundo (4 tareas) cold2 (104.06, 103.11, 105.02) memory2+biblioteca (106.76, 105.76, 107.76) frio-memoria (-2.7, -2.93, -2.47)
+  relacionadas necesarias para amortizar 2.57

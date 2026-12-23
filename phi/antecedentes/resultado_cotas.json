@@ -1,0 +1,82 @@
+[
+ {
+  "senal": 1.0,
+  "casos": 12,
+  "estrategias": 256,
+  "problemas": 400,
+  "consultas_mediana": {
+   "separadas": 400.0,
+   "dif_fija": 354.0,
+   "dif_adapt": 324.5,
+   "minimo_lp": 290.5
+  },
+  "consultas_rango": {
+   "separadas": [
+    396,
+    400
+   ],
+   "dif_fija": [
+    334,
+    362
+   ],
+   "dif_adapt": [
+    312,
+    330
+   ],
+   "minimo_lp": [
+    272,
+    299
+   ]
+  },
+  "actualizaciones_mediana": {
+   "separadas": 90047.5,
+   "dif_fija": 63590.5,
+   "dif_adapt": 41552.0
+  },
+  "ms_mediana": {
+   "todo": 0.112,
+   "separadas": 7.782,
+   "dif_adapt": 588.393
+  }
+ },
+ {
+  "senal": 0.3,
+  "casos": 12,
+  "estrategias": 256,
+  "problemas": 400,
+  "consultas_mediana": {
+   "separadas": 400.0,
+   "dif_fija": 378.5,
+   "dif_adapt": 362.0,
+   "minimo_lp": 333.0
+  },
+  "consultas_rango": {
+   "separadas": [
+    396,
+    400
+   ],
+   "dif_fija": [
+    366,
+    391
+   ],
+   "dif_adapt": [
+    348,
+    372
+   ],
+   "minimo_lp": [
+    312,
+    346
+   ]
+  },
+  "actualizaciones_mediana": {
+   "separadas": 95864.0,
+   "dif_fija": 73284.0,
+   "dif_adapt": 47133.5
+  },
+  "ms_mediana": {
+   "todo": 0.094,
+   "separadas": 6.685,
+   "dif_adapt": 500.638
+  }
+ }
+]

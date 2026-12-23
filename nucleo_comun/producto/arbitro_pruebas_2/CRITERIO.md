@@ -1,0 +1,6 @@
+# Criterio escrito antes de medir (23-12-2026)
+Se reutilizan los datos y semillas de cada trabajo; sus exámenes ya son públicos, así que todo esto es exploratorio (busca contraejemplos, no confirma métodos).
+- **P1 buscadores, margen restante.** El mínimo publicado parte de 8 dimensiones + 4 bytes de norma por vector. Se prueban arranques 2, 4, 6 y 8 y norma de 1 o 4 bytes, elegidos con consultas de ajuste. REFUTA «por esta vía no se llega al 50 %» si el nuevo mínimo <= 0,5 x el rival publicado. También se reajusta el rival con norma de 1 byte.
+- **P2 buscadores, listas.** Cota original (solo el centro más cercano) frente a cotas mejores, también exactas (todos los pares de centros, radio de lista). REFUTA «obliga a leer 78-100 %» si baja al menos 10 puntos en algún conjunto.
+- **P3 redes, rival.** Reglas SIN energía que reescalan la previsión con lo ya medido; se elige una en calibración. El ahorro publicado (45/29/23 %) queda REFUTADO en un entorno si el rival nuevo, con <=1,5 % de fallos en examen, reduce la ventaja a menos del 20 %.
+- **P4 vídeo, rival.** Sumas de bloque con corrección de luz global, umbral fijado solo con escenas vacías de ajuste. Si con <=12,8 conversiones por fotograma falla <=1 % en objetos mínimos, el fracaso de las sumas publicado se debe al umbral o a no corregir la luz. Se conserva el caso «bandas», donde se espera que fallen.

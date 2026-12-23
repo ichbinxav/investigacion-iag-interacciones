@@ -1,0 +1,1 @@
+total 21419 fallos general 0 (0.0000) OR 0 (0.0000) iguales 0 (0.0000)

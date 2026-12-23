@@ -1,0 +1,23 @@
+Cuantas (q, M, terminos<=s) dan exactamente 761 leyes:
+  q=5 M=10 s=2  techo(log_q 761)=5
+  q=20 M=40 s=1  techo(log_q 761)=3
+  q=21 M=38 s=1  techo(log_q 761)=3
+  q=3: techo(log_q 761)=7, log_q 761=6.039
+  q=4: techo(log_q 761)=5, log_q 761=4.786
+  q=5: techo(log_q 761)=5, log_q 761=4.122
+  q=6: techo(log_q 761)=4, log_q 761=3.703
+  q=7: techo(log_q 761)=4, log_q 761=3.410
+
+== 3 variables, grado<=2: 10 monomios, 761 leyes, 761 funciones distintas, 125 puntos
+ secuencial en orden de lista: media 30.816 max 51 | suma de 100 leyes: media 3081, 95% [2728,3424]  (PHI: 3020)
+ voraz 'pares': media 4.3574 max 5 sobre LAS 761, reparto {4: 489, 5: 272}; suma de 100: media 436, 95% [427,445] (PHI: 435); arbol 292 nodos 16 ms, 0.4 M lecturas de tabla
+ voraz 'minimax': media 4.6097 max 5 sobre LAS 761, reparto {4: 297, 5: 464}; suma de 100: media 461, 95% [451,471] (PHI: 435); arbol 388 nodos 18 ms, 0.4 M lecturas de tabla
+ voraz 'entropia': media 4.3574 max 5 sobre LAS 761, reparto {4: 489, 5: 272}; suma de 100: media 436, 95% [426,445] (PHI: 435); arbol 292 nodos 17 ms, 0.4 M lecturas de tabla
+ orden al azar (rival sin seleccion): media 5.309, peor 12
+
+== 2 variables, grado<=3: 10 monomios, 761 leyes, 761 funciones distintas, 25 puntos
+ secuencial en orden de lista: media 10.465 max 16 | suma de 100 leyes: media 1047, 95% [984,1108]  (PHI: 3020)
+ voraz 'pares': media 4.4100 max 5 sobre LAS 761, reparto {4: 449, 5: 312}; suma de 100: media 441, 95% [432,451] (PHI: 435); arbol 312 nodos 11 ms, 0.1 M lecturas de tabla
+ voraz 'minimax': media 4.5874 max 5 sobre LAS 761, reparto {3: 1, 4: 312, 5: 448}; suma de 100: media 459, 95% [449,468] (PHI: 435); arbol 379 nodos 15 ms, 0.1 M lecturas de tabla
+ voraz 'entropia': media 4.4100 max 5 sobre LAS 761, reparto {4: 449, 5: 312}; suma de 100: media 441, 95% [431,451] (PHI: 435); arbol 312 nodos 14 ms, 0.1 M lecturas de tabla
+ orden al azar (rival sin seleccion): media 5.529, peor 13

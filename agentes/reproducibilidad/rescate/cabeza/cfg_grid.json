@@ -1,0 +1,175 @@
+[
+ {
+  "name": "ref_bf16",
+  "reference": true,
+  "target_bits": 16.0
+ },
+ {
+  "name": "escalar_2",
+  "trellis": false,
+  "target_bits": 2,
+  "spec": [
+   [
+    0,
+    151936,
+    2
+   ]
+  ]
+ },
+ {
+  "name": "trellis_2",
+  "trellis": true,
+  "target_bits": 2,
+  "spec": [
+   [
+    0,
+    151936,
+    2
+   ]
+  ]
+ },
+ {
+  "name": "escalar_2p5",
+  "trellis": false,
+  "target_bits": 2.5,
+  "spec": [
+   [
+    0,
+    151936,
+    2.5
+   ]
+  ]
+ },
+ {
+  "name": "trellis_2p5",
+  "trellis": true,
+  "target_bits": 2.5,
+  "spec": [
+   [
+    0,
+    151936,
+    2.5
+   ]
+  ]
+ },
+ {
+  "name": "escalar_3",
+  "trellis": false,
+  "target_bits": 3,
+  "spec": [
+   [
+    0,
+    151936,
+    3
+   ]
+  ]
+ },
+ {
+  "name": "trellis_3",
+  "trellis": true,
+  "target_bits": 3,
+  "spec": [
+   [
+    0,
+    151936,
+    3
+   ]
+  ]
+ },
+ {
+  "name": "escalar_3p5",
+  "trellis": false,
+  "target_bits": 3.5,
+  "spec": [
+   [
+    0,
+    151936,
+    3.5
+   ]
+  ]
+ },
+ {
+  "name": "trellis_3p5",
+  "trellis": true,
+  "target_bits": 3.5,
+  "spec": [
+   [
+    0,
+    151936,
+    3.5
+   ]
+  ]
+ },
+ {
+  "name": "escalar_4",
+  "trellis": false,
+  "target_bits": 4,
+  "spec": [
+   [
+    0,
+    151936,
+    4
+   ]
+  ]
+ },
+ {
+  "name": "trellis_4",
+  "trellis": true,
+  "target_bits": 4,
+  "spec": [
+   [
+    0,
+    151936,
+    4
+   ]
+  ]
+ },
+ {
+  "name": "escalar_5",
+  "trellis": false,
+  "target_bits": 5,
+  "spec": [
+   [
+    0,
+    151936,
+    5
+   ]
+  ]
+ },
+ {
+  "name": "trellis_5",
+  "trellis": true,
+  "target_bits": 5,
+  "spec": [
+   [
+    0,
+    151936,
+    5
+   ]
+  ]
+ },
+ {
+  "name": "escalar_6",
+  "trellis": false,
+  "target_bits": 6,
+  "spec": [
+   [
+    0,
+    151936,
+    6
+   ]
+  ]
+ },
+ {
+  "name": "trellis_6",
+  "trellis": true,
+  "target_bits": 6,
+  "spec": [
+   [
+    0,
+    151936,
+    6
+   ]
+  ]
+ }
+]

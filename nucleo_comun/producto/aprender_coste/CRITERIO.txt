@@ -1,0 +1,6 @@
+Escrito ANTES de ejecutar prueba.py.
+A (ley de vigilancia, sintetico): exito si en todos los patrones de fallo la frecuencia de "mas de m fallos sin ver" no pasa de delta=0,05 mas 3 errores tipicos, y si en casos minusculos el minimo por enumeracion/PL coincide con la formula.
+B (inversion optima, sintetico): exito si la perdida media queda bajo la cota 2*raiz(H(s+a)D(k-1)) y sobre ella no hay ningun patron; se guarda tambien frente a auditar fijo 1 % y 5 %.
+C (digits, lecturas de pixel): ajuste en 60 % (elige pixeles, clasificadores, umbrales y C); examen en 40 % con 300 ordenes. Fallo = etiqueta distinta de la de la referencia (64 pixeles). Presupuesto m = 14 fallos sin ver en 719 casos, delta 0,05.
+  Exito: (1) P(sin ver > 14) <= 0,05+3et; (2) mas ahorro neto de lecturas que el rival "auditar los n primeros, umbral mas agresivo sin fallos, y desplegar" con la misma promesa. Si (2) falla, se dice.
+Nota previa: con ordenes al azar C no mide generalizacion a otros datos; solo un reparto ajuste/examen.

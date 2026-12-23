@@ -1,0 +1,3 @@
+n 2 d 2 reglas 30 certificado minimo -> reglas {4: 30} n^2 = 4
+n 2 d 3 reglas 81 certificado minimo -> reglas {4: 81} n^2 = 4
+n 3 d 2 reglas 39364 muestra 20 estados imprescindibles -> reglas {9: 20} n^2 = 9

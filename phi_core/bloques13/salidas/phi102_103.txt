@@ -1,0 +1,50 @@
+[103] estados de la tabla de una pareja: 930; formula (2^n-1)(2^n-2) = 930; x10 parejas = 9300
+[103] |GL(5,2)| = 9999360; las 10 tablas guardan 9300 (si se guardan por separado) o 930 (una sola, renombrando cables); preparacion 3.5 ms
+L= 6 semilla 102: distancia media 4.95; nodos IDA* 16676
+    todas       consultas  166960 (  0.00 % menos)     226.9 ms (con preparacion)
+    perezosa    consultas   38671 ( 76.84 % menos)      65.9 ms (con preparacion)
+    adaptativa  consultas   29236 ( 82.49 % menos)      54.6 ms (con preparacion)
+    filas+ad    consultas    9240 ( 94.47 % menos)      31.5 ms (con preparacion)
+    rival bidireccional sin tablas: 77415 puertas aplicadas,     33.0 ms
+L= 6 semilla 103: distancia media 4.60; nodos IDA* 10168
+    todas       consultas  101880 (  0.00 % menos)     154.6 ms (con preparacion)
+    perezosa    consultas   23346 ( 77.08 % menos)      43.6 ms (con preparacion)
+    adaptativa  consultas   17911 ( 82.42 % menos)      36.9 ms (con preparacion)
+    filas+ad    consultas    4184 ( 95.89 % menos)      15.2 ms (con preparacion)
+    rival bidireccional sin tablas: 48302 puertas aplicadas,     20.8 ms
+L= 6 semilla  42: distancia media 4.50; nodos IDA* 4082
+    todas       consultas   41020 (  0.00 % menos)      57.8 ms (con preparacion)
+    perezosa    consultas   12205 ( 70.25 % menos)      24.2 ms (con preparacion)
+    adaptativa  consultas    7680 ( 81.28 % menos)      17.3 ms (con preparacion)
+    filas+ad    consultas    2803 ( 93.17 % menos)      10.0 ms (con preparacion)
+    rival bidireccional sin tablas: 32583 puertas aplicadas,     13.3 ms
+L= 8 semilla 102: distancia media 5.40; nodos IDA* 66229
+    todas       consultas  662490 (  0.00 % menos)     953.0 ms (con preparacion)
+    perezosa    consultas  162284 ( 75.50 % menos)     269.4 ms (con preparacion)
+    adaptativa  consultas  116189 ( 82.46 % menos)     205.3 ms (con preparacion)
+    filas+ad    consultas   31081 ( 95.31 % menos)      92.6 ms (con preparacion)
+    rival bidireccional sin tablas: 214417 puertas aplicadas,     92.0 ms
+L= 8 semilla 103: distancia media 5.40; nodos IDA* 59837
+    todas       consultas  598570 (  0.00 % menos)     861.2 ms (con preparacion)
+    perezosa    consultas  156204 ( 73.90 % menos)     261.2 ms (con preparacion)
+    adaptativa  consultas  106429 ( 82.22 % menos)     187.8 ms (con preparacion)
+    filas+ad    consultas   30452 ( 94.91 % menos)      91.7 ms (con preparacion)
+    rival bidireccional sin tablas: 138430 puertas aplicadas,     54.1 ms
+L= 8 semilla  42: distancia media 5.25; nodos IDA* 35785
+    todas       consultas  358050 (  0.00 % menos)     524.5 ms (con preparacion)
+    perezosa    consultas   82852 ( 76.86 % menos)     145.8 ms (con preparacion)
+    adaptativa  consultas   62497 ( 82.55 % menos)     115.1 ms (con preparacion)
+    filas+ad    consultas   22541 ( 93.70 % menos)      70.7 ms (con preparacion)
+    rival bidireccional sin tablas: 139953 puertas aplicadas,     59.3 ms
+L=10 semilla 102: distancia media 5.85; nodos IDA* 942631
+    todas       consultas 9426510 (  0.00 % menos)   13890.4 ms (con preparacion)
+    perezosa    consultas 2462648 ( 73.88 % menos)    4100.9 ms (con preparacion)
+    adaptativa  consultas 1712288 ( 81.84 % menos)    3042.3 ms (con preparacion)
+    filas+ad    consultas  325766 ( 96.54 % menos)    1044.7 ms (con preparacion)
+    rival bidireccional sin tablas: 468370 puertas aplicadas,    204.5 ms
+L=10 semilla 103: distancia media 6.40; nodos IDA* 503716
+    todas       consultas 5037360 (  0.00 % menos)    7298.8 ms (con preparacion)
+    perezosa    consultas 1243105 ( 75.32 % menos)    2029.7 ms (con preparacion)
+    adaptativa  consultas  893602 ( 82.26 % menos)    1565.9 ms (con preparacion)
+    filas+ad    consultas  286085 ( 94.32 % menos)     836.1 ms (con preparacion)
+    rival bidireccional sin tablas: 607499 puertas aplicadas,    265.3 ms

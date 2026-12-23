@@ -1,0 +1,9 @@
+E 3205 exacta completo 116 metodo 123 +77/-70 p=0.621
+E 3205 subcadena completo 966 metodo 1334 +509/-141 p=9.66e-50
+E 3205 palabras completo 943 metodo 1302 +497/-138 p=1.74e-48
+ ahorro entrada real 0.5911890882247086 si/no en oro 270
+B 1562 exacta completo 57 metodo 55 +36/-38 p=0.908
+B 1562 subcadena completo 473 metodo 643 +228/-58 p=5.4e-25
+B 1562 palabras completo 464 metodo 626 +221/-59 p=3.35e-23
+ ahorro entrada real 0.5860186411679782 si/no en oro 135
+si/no: subcadena completo 102 primera palabra 98 E 101 96 270

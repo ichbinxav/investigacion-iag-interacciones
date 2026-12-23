@@ -1,0 +1,270 @@
+{
+ "T1_max_E_avisos_entre_cota": {
+  "(12, 0.2, 5, 0.2, 1, 1, None)": 0.5693832499200008,
+  "(9, 0.2, 5, 0.2, 0.3, 0.9, 3)": 0.3440206456465941,
+  "(9, 0.2, 5, 0.1, 0.3, 0.9, 3)": 0.2232770623613954,
+  "(12, 0.1, 8, 0.1, 1, 1, None)": 0.44685980153666716
+ },
+ "viejo r=0.01 x2": {
+  "cota_prob_avisar_alguna_vez": 0.5069995153898836,
+  "apuestas": [
+   {
+    "k": 0.1,
+    "riesgo_de_equilibrio": 0.04224350714783507,
+    "veces": 4.224350714783507,
+    "deriva": -0.055478049559967796,
+    "theta": 0.5593278543011952
+   },
+   {
+    "k": 0.2,
+    "riesgo_de_equilibrio": 0.06848893171523895,
+    "veces": 6.848893171523895,
+    "deriva": -0.15798162055378007,
+    "theta": 0.6815748378980248
+   },
+   {
+    "k": 0.4,
+    "riesgo_de_equilibrio": 0.12120400240069155,
+    "veces": 12.120400240069156,
+    "deriva": -0.4265337499585171,
+    "theta": 0.7616531232222719
+   },
+   {
+    "k": 0.7,
+    "riesgo_de_equilibrio": 0.22063939067856767,
+    "veces": 22.063939067856765,
+    "deriva": -1.0948379122630847,
+    "theta": 0.8116707368689661
+   }
+  ]
+ },
+ "viejo r=0.01 x3": {
+  "cota_prob_avisar_alguna_vez": 0.9658974699233243,
+  "apuestas": [
+   {
+    "k": 0.1,
+    "riesgo_de_equilibrio": 0.04224350714783507,
+    "veces": 4.224350714783507,
+    "deriva": -0.030536816511038553,
+    "theta": 0.27073482440996016
+   },
+   {
+    "k": 0.2,
+    "riesgo_de_equilibrio": 0.06848893171523895,
+    "veces": 6.848893171523895,
+    "deriva": -0.12540065517356525,
+    "theta": 0.4787822860584377
+   },
+   {
+    "k": 0.4,
+    "riesgo_de_equilibrio": 0.12120400240069155,
+    "veces": 12.120400240069156,
+    "deriva": -0.3843878130547804,
+    "theta": 0.6133961798975933
+   },
+   {
+    "k": 0.7,
+    "riesgo_de_equilibrio": 0.22063939067856767,
+    "veces": 22.063939067856765,
+    "deriva": -1.0402704662316593,
+    "theta": 0.6967596544399475
+   }
+  ]
+ },
+ "viejo r=0.01 x3.4424": {
+  "cota_prob_avisar_alguna_vez": 1,
+  "apuestas": [
+   {
+    "k": 0.1,
+    "riesgo_de_equilibrio": 0.04224350714783507,
+    "veces": 4.224350714783507,
+    "deriva": -0.019502815010192256,
+    "theta": 0.16546084280080364
+   },
+   {
+    "k": 0.2,
+    "riesgo_de_equilibrio": 0.06848893171523895,
+    "veces": 6.848893171523895,
+    "deriva": -0.1109868360893582,
+    "theta": 0.4061567021495371
+   },
+   {
+    "k": 0.4,
+    "riesgo_de_equilibrio": 0.12120400240069155,
+    "veces": 12.120400240069156,
+    "deriva": -0.36574245056856725,
+    "theta": 0.5611085923367923
+   },
+   {
+    "k": 0.7,
+    "riesgo_de_equilibrio": 0.22063939067856767,
+    "veces": 22.063939067856765,
+    "deriva": -1.0161298281073565,
+    "theta": 0.6567193310707199
+   }
+  ]
+ },
+ "viejo r=0.02 x2": {
+  "cota_prob_avisar_alguna_vez": 0.7496826522901162,
+  "apuestas": [
+   {
+    "k": 0.1,
+    "riesgo_de_equilibrio": 0.05603350247240992,
+    "veces": 2.801675123620496,
+    "deriva": -0.030148000995046276,
+    "theta": 0.3586082573611125
+   },
+   {
+    "k": 0.2,
+    "riesgo_de_equilibrio": 0.08573574966010984,
+    "veces": 4.286787483005492,
+    "deriva": -0.11903596389643434,
+    "theta": 0.5665374586666959
+   },
+   {
+    "k": 0.4,
+    "riesgo_de_equilibrio": 0.14445949247923082,
+    "veces": 7.222974623961541,
+    "deriva": -0.36938095578352964,
+    "theta": 0.6940700423116113
+   },
+   {
+    "k": 0.7,
+    "riesgo_de_equilibrio": 0.25251871340982457,
+    "veces": 12.625935670491229,
+    "deriva": -1.0132585735953283,
+    "theta": 0.7688788401863343
+   }
+  ]
+ },
+ "viejo r=0.02 x3": {
+  "cota_prob_avisar_alguna_vez": 1,
+  "apuestas": [
+   {
+    "k": 0.1,
+    "riesgo_de_equilibrio": 0.05603350247240992,
+    "veces": 2.801675123620496,
+    "deriva": 0.007458256336343727,
+    "theta": null
+   },
+   {
+    "k": 0.2,
+    "riesgo_de_equilibrio": 0.08573574966010984,
+    "veces": 4.286787483005492,
+    "deriva": -0.06698217018754668,
+    "theta": 0.28142697865264943
+   },
+   {
+    "k": 0.4,
+    "riesgo_de_equilibrio": 0.14445949247923082,
+    "veces": 7.222974623961541,
+    "deriva": -0.2986586217922991,
+    "theta": 0.4990141752160297
+   },
+   {
+    "k": 0.7,
+    "riesgo_de_equilibrio": 0.25251871340982457,
+    "veces": 12.625935670491229,
+    "deriva": -0.9179014582300247,
+    "theta": 0.6253572374180392
+   }
+  ]
+ },
+ "viejo r=0.02 x13.45": {
+  "cota_prob_avisar_alguna_vez": 1,
+  "apuestas": [
+   {
+    "k": 0.1,
+    "riesgo_de_equilibrio": 0.05603350247240992,
+    "veces": 2.801675123620496,
+    "deriva": 0.4004436454493693,
+    "theta": null
+   },
+   {
+    "k": 0.2,
+    "riesgo_de_equilibrio": 0.08573574966010984,
+    "veces": 4.286787483005492,
+    "deriva": 0.4769799740703295,
+    "theta": null
+   },
+   {
+    "k": 0.4,
+    "riesgo_de_equilibrio": 0.14445949247923082,
+    "veces": 7.222974623961541,
+    "deriva": 0.44038976841605987,
+    "theta": null
+   },
+   {
+    "k": 0.7,
+    "riesgo_de_equilibrio": 0.25251871340982457,
+    "veces": 12.625935670491229,
+    "deriva": 0.07858039733739952,
+    "theta": null
+   }
+  ]
+ },
+ "minimo r=0.01 x2": {
+  "KL": 0.003913619576461304,
+  "vida5pct_media_minima": 765.4633300518014,
+  "A=5000 auditorias": {
+   "mediana_minima_demostrada": 225,
+   "cusum_optimo_retraso_peor": 521.0107741519139,
+   "cusum_ARL": 5005.877800845354,
+   "techo_demostrado_nuevo": 2764.647424978779
+  },
+  "A=100000 auditorias": {
+   "mediana_minima_demostrada": 501,
+   "cusum_optimo_retraso_peor": 1222.184661759041,
+   "cusum_ARL": 100214.95444999487,
+   "techo_demostrado_nuevo": 3530.11075503058
+  }
+ },
+ "minimo r=0.01 x3": {
+  "KL": 0.013161763177772384,
+  "vida5pct_media_minima": 227.608735478024,
+  "A=5000 auditorias": {
+   "mediana_minima_demostrada": 98,
+   "cusum_optimo_retraso_peor": 227.09005886173293,
+   "cusum_ARL": 5021.073191713655,
+   "techo_demostrado_nuevo": 852.8677534234672
+  },
+  "A=100000 auditorias": {
+   "mediana_minima_demostrada": 187,
+   "cusum_optimo_retraso_peor": 446.09588037849954,
+   "cusum_ARL": 100077.37716063164,
+   "techo_demostrado_nuevo": 1080.4764889014912
+  }
+ },
+ "minimo r=0.02 x2": {
+  "KL": 0.00793137150777154,
+  "vida5pct_media_minima": 377.7067144842009,
+  "A=5000 auditorias": {
+   "mediana_minima_demostrada": 140,
+   "cusum_optimo_retraso_peor": 332.29607641403334,
+   "cusum_ARL": 5013.568302208835,
+   "techo_demostrado_nuevo": 1364.174944246218
+  },
+  "A=100000 auditorias": {
+   "mediana_minima_demostrada": 283,
+   "cusum_optimo_retraso_peor": 690.9325748031828,
+   "cusum_ARL": 100023.6950485633,
+   "techo_demostrado_nuevo": 1741.881658730419
+  }
+ },
+ "minimo r=0.02 x3": {
+  "KL": 0.0267444027035526,
+  "vida5pct_media_minima": 112.01342975425852,
+  "A=5000 auditorias": {
+   "mediana_minima_demostrada": 58,
+   "cusum_optimo_retraso_peor": 136.4808819307571,
+   "cusum_ARL": 5002.074008910137,
+   "techo_demostrado_nuevo": 419.72309185380834
+  },
+  "A=100000 auditorias": {
+   "mediana_minima_demostrada": 103,
+   "cusum_optimo_retraso_peor": 246.22682022192544,
+   "cusum_ARL": 100225.78628685174,
+   "techo_demostrado_nuevo": 531.7365216080668
+  }
+ }
+}

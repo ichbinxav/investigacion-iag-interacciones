@@ -1,0 +1,34 @@
+{
+ "pca6": {
+  "R": 1000,
+  "F": 12,
+  "bytes": 170144,
+  "recall": 0.99,
+  "consultas_con_fallo": 0.04666666666666667,
+  "recall_cambio": 0.9936666666666667
+ },
+ "pca8": {
+  "R": 500,
+  "F": 12,
+  "bytes": 120144,
+  "recall": 0.984,
+  "consultas_con_fallo": 0.08,
+  "recall_cambio": 0.9843333333333334
+ },
+ "pca12": {
+  "R": 250,
+  "F": 12,
+  "bytes": 113144,
+  "recall": 0.9863333333333333,
+  "consultas_con_fallo": 0.07,
+  "recall_cambio": 0.9816666666666667
+ },
+ "pca16": {
+  "R": 120,
+  "F": 12,
+  "bytes": 121584,
+  "recall": 0.9873333333333333,
+  "consultas_con_fallo": 0.08666666666666667,
+  "recall_cambio": 0.9766666666666667
+ }
+}

@@ -1,0 +1,14 @@
+L504 palabras añadidas: 6
+L539 GPTQ/original 20.53 AWQ 20.3
+L595 cabeza O11 sobre BF16 1.0050 %; cabeza E8 sobre GPTQ en O10 4.29 %
+L1545 suma 51.89999999999999 producto 61.531392034999996 inverso 38.09252880187376
+L1555 0,07764/0,0740 = +4.9 %
+L1752 salto 2,5->2,75 = 14.72 MiB frente a 10,96 MiB
+L1828 30,42/20,92 = +45.4 %; /21,924 = +38.8 %
+L684 factor Pythia 3119, Qwen 8.0
+L2098 minimo de la tabla: x3,3
+L2178 par 0.0312; barata/par 2.47; barata/una lectura simple 4.94
+L3026 bytes internos compn3 / GPTQ oficial: -25.2 % total -10.3 %
+L2578 154.376.903 bytes = 154.4 MB = 147.2 MiB
+L827 3,497 y 3,498 < 3,5
+L1711 Q4_K 3 + IQ3_S 21 = 24 ffn_down; bloques 2 a 23 serian 22

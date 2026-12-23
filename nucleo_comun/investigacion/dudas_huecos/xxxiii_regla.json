@@ -1,0 +1,34 @@
+{
+ "china": {
+  "bloques_tabla": 2135,
+  "bloques_regenerados": 2135,
+  "positivos": 13961,
+  "aciertos_m": 2135,
+  "aciertos_volumen": 2135,
+  "ejemplos_mal": []
+ },
+ "flower": {
+  "bloques_tabla": 2135,
+  "bloques_regenerados": 2135,
+  "positivos": 1038,
+  "aciertos_m": 2135,
+  "aciertos_volumen": 2135,
+  "ejemplos_mal": []
+ },
+ "jacksboro_fault_dem": {
+  "bloques_tabla": 1083,
+  "bloques_regenerados": 1083,
+  "positivos": 3814,
+  "aciertos_m": 1083,
+  "aciertos_volumen": 1083,
+  "ejemplos_mal": []
+ },
+ "topobathy": {
+  "bloques_tabla": 85,
+  "bloques_regenerados": 85,
+  "positivos": 1134,
+  "aciertos_m": 85,
+  "aciertos_volumen": 85,
+  "ejemplos_mal": []
+ }
+}

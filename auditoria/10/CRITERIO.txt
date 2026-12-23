@@ -1,0 +1,21 @@
+Escrito el 23/12/2026 antes de ejecutar las pruebas propias (ya leidos los informes y recalculadas las cifras guardadas).
+A (H70). Rival bidireccional. Mejora: A* con cota inferior por estados sueltos (max de distancias de cada estado a la meta).
+  Mundos nuevos 7520000+. Longitud identica tarea a tarea obligatoria. Mejora si baja el tiempo con IC95 entero > 0. Se cuentan
+  aparte las expansiones y el coste de la cota. Ademas: cuantas metas y salidas se repiten (si no hay, "cache" no se puede juzgar).
+B (H71). Cociente con excepciones: agrupar por lo visto a profundidad d=2, transicion mayoritaria por clase, planificar en pequeno,
+  comprobar ejecutando y caer a BFS si falla. Mundos nuevos 7510000+, dano 0..30 % de las transiciones. Util si con 1 cambio usa
+  menos clases que el exacto y mantiene 100 % de tareas resueltas; se dan tambien longitud y lecturas/tiempo frente a BFS directa.
+C (H72 activo). Arreglo: un "no hay camino" del modelo deja de ser respuesta; se comprueba con BFS real y el plan real aporta palabras
+  nuevas. Mejora si en rejilla 15x15 pasa del 2,5 % a >=99 % correctas; se dan las lecturas. Mismas semillas 7440000+ y otras 7540000+.
+D (H71). BFS con 20.000 y 200.000 consultas ejecutada de verdad en vez de extrapolada desde 1.000; ver que veredictos cambian.
+E (H65). Ablacion: guardar solo la ruta de la solucion frente a guardar ramas; y otro generador de azar. Mundos nuevos 5530000+.
+Lo desfavorable se escribe igual.
+ANADIDO (tras un ensayo de B con 2 semillas, 7510000-7510001, y uno de C con 4): cortar por profundidad obliga a elegir d a mano y en la
+rejilla 15x15 danada se rompe igual. Se prueba B2, "cociente tolerante": una clase solo se parte si cada parte tiene al menos m=4
+estados; los sueltos van a la parte mas parecida. Semillas nuevas 7530000+. m fijo, sin ajustar. Se cuenta como fallo quedar
+atrapado: tras un intento fallido se replanifica desde donde se ha caido, no desde el principio.
+En C se corrige mi rival "BFS con memoria" (paraba solo si la salida estaba guardada, no al topar con un camino conocido).
+ANADIDO 2 (visto B2 con m=4: bien con 1 cambio, crea clases de ruido desde el 1 %). B3: m se elige solo entre 2,4,8,16,32 por
+longitud de descripcion total (tabla de clases + a que clase va cada estado + excepciones), sin mirar tareas ni numero de copias.
+Semillas nuevas 7535000+, mismas para m=4 y elegido. Mejora si con dano 1-10 % sube el % resuelto sin BFS o el % optimo y baja el
+% sin explicar, sin empeorar con dano 0 o 1 cambio. Rival de contraste: BFS directa (tiempo).

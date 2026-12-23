@@ -1,0 +1,59 @@
+C1 {'F1': 25, 'F2': 25, 'F3': 25, 'F4': 25, 'F5': 25, 'F6': 25, 'F7': 25, 'F8': 25, 'F9': 25, 'F10': 25, 'F11': 25, 'F12': 25} C2 0 de 300
+C3 frente a ric +1.73 [+1.23 a +2.27]
+C3 frente a mix +2.04 [+1.56 a +2.54]
+C3 frente a rsp +1.94 [+1.44 a +2.46]
+C3 frente a sin_inventa +1.90 [+1.38 a +2.42]
+C3 frente a sin_memoria -0.02 [-0.31 a +0.29]
+sin inventar frente a ric (tareas): 4633 y 4641 de 4800
+tareas falladas por mundo ajeno: con 64 ric 146 de 2400
+
+Explicacion que gano por familia (acciones ajenas):
+F1 {'veces': 50}
+F2 {'mediana': 51}
+F3 {'si': 14, 'en': 10, '1': 6, '0': 3, 'min': 2, '2': 1, 'max': 1}
+F4 {'registro': 40, 'veces': 5, 'ultima': 2, '-4.9 ': 1, 'antes': 1}
+F5 {'en': 28, 'min': 8, 'lin': 7, 'suma': 6, 'prod': 5, 'max': 1, '-0.8 ': 1}
+F6 {'0': 15, '1': 13, 'lin': 7, 'cuenta': 4, 'registro': 2, '2': 2, '0.2 ': 1}
+F7 {'4': 18, '0': 14, '1': 11, '2': 7, '3': 2, 'en': 1}
+F8 {'previa': 46, 'hace': 1}
+F9 {'si': 24, 'max': 11, 'min': 7, '1': 4, '0': 4, 'suma': 1, 'en': 1}
+F10 {'modo': 32, 'prod': 7, 'max': 4, 'resta': 3, 'lin': 2, '0.1 ': 1, '-3.1 ': 1}
+F11 {'0': 11, '1': 11, '3': 11, '2': 10, '4': 8, 'en': 1}
+F12 {'apunta': 52}
+F1 28.0 v1 0.61 si ('veces%3', 0, 1)==0: (si ('veces%3', 0, 0): ('prod', 0, 1, 4) si no ('suma', 2, 4, 3)) si no ('prod', 1, 2, 1) peso [0.91, 0.09, 0.0, 0.0]
+F2 40.8 v4 1.00 ('mediana', (0, 1, 3))+3 peso [1.0, 0.0, 0.0, 0.0]
+F3 32.6 v1 0.34 si ('=', 1, 3)==0: (si ('>', 1, 3): ('lin', 1, 1, 4) si no ('lin', 1, 1, 1)) si no ('lin', 1, 1, 0) peso [0.8, 0.11, 0.04, 0.05]
+F4 28.6 v0 0.50 tabla de ('registro', 3, 0) + ('cte', 0, 0, 0) peso [0.53, 0.2, 0.1, 0.16]
+F5 49.3 v2 1.00 si ('>', 1, 2): ('min', 0, 3, 3) si no ('suma', 1, 3, 0) peso [0.91, 0.09, 0.0, 0.0]
+F6 111.9 v1 1.00 ('cuenta>=', (0, 1, 2, 3, 4), 2)+1 peso [1.0, 0.0, 0.0, 0.0]
+F7 48.6 v1 1.00 tabla (0,) resto None peso [1.0, 0.0, 0.0, 0.0]
+F8 31.7 v2 0.95 si ('previa en', (2, 5, 6)): ('min', 3, 4, 0) si no ('suma', 2, 4, 3) peso [1.0, 0.0, 0.0, 0.0]
+F9 93.4 v0 0.55 si ('>=', 0, 4)==0: (si ('en', 4, (1, 4)): ('prod', 0, 2, 2) si no ('max', 1, 3, 0)) si no ('min', 0, 1, 0) peso [0.59, 0.13, 0.19, 0.09]
+F10 0.1 
+F11 46.8 v3 0.98 tabla (4,) resto ('lin', 1, 3, 0) peso [1.0, 0.0, 0.0, 0.0]
+F12 57.2 v2 1.00 ('apunta', 3, 1)+1 peso [1.0, 0.0, 0.0, 0.0]
+
+POSTERIOR: reparto de familias hecho DESPUES de abrir, leyendo agente/contextos.py e hipotesis.py
+mecanismo ya en la biblioteca (F1 F2 F5 F8 F10 F12)
+   tareas frente a ric +5.75 [+4.17 a +7.42]
+   tareas frente a mix +6.58 [+5.00 a +8.25]
+   tareas frente a rsp +6.42 [+4.78 a +8.18]
+   tareas frente a sin_inventa +6.08 [+4.50 a +7.74]
+   prediccion en acciones ajenas: {'con': 96.9, 'ric': 68.7, 'mix': 66.3, 'rsp': 67.7, 'sin_inventa': 68.5}
+   tareas: {'con': 98.8, 'ric': 93.0, 'mix': 92.2, 'rsp': 92.3, 'ora': 99.2}
+cabe en una tabla de dos variables (F3 F7 F11)
+   tareas frente a ric -0.50 [-1.09 a +0.00]
+   tareas frente a mix -0.17 [-0.95 a +0.80]
+   tareas frente a rsp -0.33 [-0.83 a +0.00]
+   tareas frente a sin_inventa +0.33 [-0.65 a +1.42]
+   prediccion en acciones ajenas: {'con': 98.9, 'ric': 96.6, 'mix': 96.5, 'rsp': 96.6, 'sin_inventa': 95.5}
+   tareas: {'con': 99.3, 'ric': 99.8, 'mix': 99.5, 'rsp': 99.7, 'ora': 99.7}
+fuera o solo en parte (F4 F6 F9)
+   tareas frente a ric +2.67 [+0.45 a +4.88]
+   tareas frente a mix +3.17 [+1.06 a +5.30]
+   tareas frente a rsp +2.67 [-0.34 a +5.74]
+   tareas frente a sin_inventa +2.50 [-0.17 a +5.03]
+   prediccion en acciones ajenas: {'con': 75.3, 'ric': 66.2, 'mix': 63.1, 'rsp': 64.9, 'sin_inventa': 60.9}
+   tareas: {'con': 92.5, 'ric': 89.8, 'mix': 89.3, 'rsp': 89.8, 'ora': 98.5}
+alarma en ajenos, todos: {'sin_inventa': 288, 'con': 300, 'rsp': 285, 'cat': 0, 'ora': 0, 'sin_elige': 300, 'azar': 0, 'mix': 286, 'sin_memoria': 300, 'tab': 288, 'ric': 284, 'con100': 266, 'ric100': 89, 'sin_reserva': 300, 'bos': 285, 'sin_comprueba': 300, 'mix100': 96}
+excepciones raras avisadas por tipo: {'raras1': '2 de 25', 'raras2': '2 de 25', 'raras3': '5 de 25', 'raras4': '2 de 25'}

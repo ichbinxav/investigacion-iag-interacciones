@@ -1,0 +1,4 @@
+umbral fijo hybrid/0/5: 3205 3168 0.605982237849951
+puerta linear 3157 0.60471 fijo gana/pierde 25 14 p= 0.10812902140605732
+puerta tree 3151 0.60444 fijo gana/pierde 32 15 p= 0.018623836615006432
+rescate cruzado frente al fijo 3168: 3172 4 0 0.125

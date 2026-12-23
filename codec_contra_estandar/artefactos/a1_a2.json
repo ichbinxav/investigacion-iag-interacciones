@@ -1,0 +1,198 @@
+{
+ "tensor": {
+  "clave": "model.embed_tokens.weight",
+  "forma": [
+   151936,
+   896
+  ],
+  "dtype": "torch.bfloat16",
+  "hay_lm_head": false,
+  "n_tensores": 290,
+  "parametros": 136134656
+ },
+ "A1_verificacion_codec": {
+  "b2": {
+   "bytes_por_grupo": 34,
+   "bits_por_peso": 2.125,
+   "max_abs_dif_codificador_vs_decodificador_independiente": 9.507971299171913e-09,
+   "error_relativo_frobenius_en_el_corte": 0.29569748154661407,
+   "segundos_por_Mpeso": 1.3931947546001744
+  },
+  "b3": {
+   "bytes_por_grupo": 50,
+   "bits_por_peso": 3.125,
+   "max_abs_dif_codificador_vs_decodificador_independiente": 1.0916387793713511e-08,
+   "error_relativo_frobenius_en_el_corte": 0.15230137837460317,
+   "segundos_por_Mpeso": 1.1262383460969305
+  },
+  "b4": {
+   "bytes_por_grupo": 66,
+   "bits_por_peso": 4.125,
+   "max_abs_dif_codificador_vs_decodificador_independiente": 1.1206431338450784e-08,
+   "error_relativo_frobenius_en_el_corte": 0.07765278184291882,
+   "segundos_por_Mpeso": 1.2170410156227274
+  },
+  "b5": {
+   "bytes_por_grupo": 82,
+   "bits_por_peso": 5.125,
+   "max_abs_dif_codificador_vs_decodificador_independiente": 8.51932213663531e-09,
+   "error_relativo_frobenius_en_el_corte": 0.039531235011455314,
+   "segundos_por_Mpeso": 1.3934508161540793
+  }
+ },
+ "A1_veredicto": false,
+ "A2_geometrias": {
+  "q2k": {
+   "brazo": "q2k",
+   "nota": "Q2_K reimplementado (make_qkx2 con parametros de Q2_K)",
+   "periodo": 256,
+   "pesos": 136134656,
+   "bytes_tensor": 44669184.0,
+   "bits_por_peso": 2.625,
+   "error_relativo_frobenius": 0.2895102113095027,
+   "suma_cuadrados_error": 2653.4504272312124,
+   "suma_cuadrados_pesos": 31657.980389352993,
+   "segundos": 67.4547096660026
+  },
+  "q2k_fila": {
+   "brazo": "q2k_fila",
+   "nota": "Q2_K con superbloque 224 alineado a la fila",
+   "periodo": 224,
+   "pesos": 136134656,
+   "bytes_tensor": 44973056.0,
+   "bits_por_peso": 2.642857142857143,
+   "error_relativo_frobenius": 0.28926944929060106,
+   "suma_cuadrados_error": 2649.0389459277685,
+   "suma_cuadrados_pesos": 31657.980389353,
+   "segundos": 74.79779783299819
+  },
+  "q3k": {
+   "brazo": "q3k",
+   "nota": "Q3_K reimplementado (make_qx_quants reconstruido)",
+   "periodo": 256,
+   "pesos": 136134656,
+   "bytes_tensor": 58495360.0,
+   "bits_por_peso": 3.4375,
+   "error_relativo_frobenius": 0.15592754805679604,
+   "suma_cuadrados_error": 769.7131480915249,
+   "suma_cuadrados_pesos": 31657.980389352993,
+   "segundos": 54.814435457999934
+  },
+  "q3k_fila": {
+   "brazo": "q3k_fila",
+   "nota": "Q3_K con superbloque 224 alineado a la fila",
+   "periodo": 224,
+   "pesos": 136134656,
+   "bytes_tensor": 58647296.0,
+   "bits_por_peso": 3.4464285714285716,
+   "error_relativo_frobenius": 0.15590329664903207,
+   "suma_cuadrados_error": 769.4737397760836,
+   "suma_cuadrados_pesos": 31657.980389353,
+   "segundos": 53.33565291599734
+  },
+  "q4k": {
+   "brazo": "q4k",
+   "nota": "Q4_K de llama.cpp (wl.py, make_qkx2 validado)",
+   "periodo": 256,
+   "pesos": 136134656,
+   "bytes_tensor": 76575744.0,
+   "bits_por_peso": 4.5,
+   "error_relativo_frobenius": 0.07308146266646769,
+   "suma_cuadrados_error": 169.08211333311087,
+   "suma_cuadrados_pesos": 31657.980389352993,
+   "segundos": 97.68483895900135
+  },
+  "q4k_fila": {
+   "brazo": "q4k_fila",
+   "nota": "Q4_K con superbloque 224 alineado a la fila",
+   "periodo": 224,
+   "pesos": 136134656,
+   "bytes_tensor": 76879616.0,
+   "bits_por_peso": 4.517857142857143,
+   "error_relativo_frobenius": 0.07301805766388648,
+   "suma_cuadrados_error": 168.78885151657448,
+   "suma_cuadrados_pesos": 31657.980389353,
+   "segundos": 214.6764306670011
+  },
+  "q5k": {
+   "brazo": "q5k",
+   "nota": "Q5_K de llama.cpp (wl.py, make_qkx2 validado)",
+   "periodo": 256,
+   "pesos": 136134656,
+   "bytes_tensor": 93592576.0,
+   "bits_por_peso": 5.5,
+   "error_relativo_frobenius": 0.036569239444463136,
+   "suma_cuadrados_error": 42.336510756434315,
+   "suma_cuadrados_pesos": 31657.980389352993,
+   "segundos": 248.1869927910011
+  },
+  "q5k_fila": {
+   "brazo": "q5k_fila",
+   "nota": "Q5_K con superbloque 224 alineado a la fila",
+   "periodo": 224,
+   "pesos": 136134656,
+   "bytes_tensor": 93896448.0,
+   "bits_por_peso": 5.517857142857143,
+   "error_relativo_frobenius": 0.036490387995959446,
+   "suma_cuadrados_error": 42.15413364423049,
+   "suma_cuadrados_pesos": 31657.980389353,
+   "segundos": 141.04372208399946
+  },
+  "q6k": {
+   "brazo": "q6k",
+   "nota": "Q6_K reimplementado (make_qx_quants reconstruido)",
+   "periodo": 256,
+   "pesos": 136134656,
+   "bytes_tensor": 111672960.0,
+   "bits_por_peso": 6.5625,
+   "error_relativo_frobenius": 0.01818373998612508,
+   "suma_cuadrados_error": 10.467660559267088,
+   "suma_cuadrados_pesos": 31657.980389352993,
+   "segundos": 58.12287062500036
+  },
+  "q6k_fila": {
+   "brazo": "q6k_fila",
+   "nota": "Q6_K con superbloque 224 alineado a la fila",
+   "periodo": 224,
+   "pesos": 136134656,
+   "bytes_tensor": 111824896.0,
+   "bits_por_peso": 6.571428571428571,
+   "error_relativo_frobenius": 0.01817549777454414,
+   "suma_cuadrados_error": 10.458173278908026,
+   "suma_cuadrados_pesos": 31657.980389353,
+   "segundos": 63.67352100000062
+  }
+ },
+ "A2_eleccion": {
+  "q2k": {
+   "aplanado_256": 0.2895102113095027,
+   "alineado_fila_224": 0.28926944929060106,
+   "elegido": "q2k_fila",
+   "regla": "el que da MENOR error de Frobenius al control (le favorece)"
+  },
+  "q3k": {
+   "aplanado_256": 0.15592754805679604,
+   "alineado_fila_224": 0.15590329664903207,
+   "elegido": "q3k_fila",
+   "regla": "el que da MENOR error de Frobenius al control (le favorece)"
+  },
+  "q4k": {
+   "aplanado_256": 0.07308146266646769,
+   "alineado_fila_224": 0.07301805766388648,
+   "elegido": "q4k_fila",
+   "regla": "el que da MENOR error de Frobenius al control (le favorece)"
+  },
+  "q5k": {
+   "aplanado_256": 0.036569239444463136,
+   "alineado_fila_224": 0.036490387995959446,
+   "elegido": "q5k_fila",
+   "regla": "el que da MENOR error de Frobenius al control (le favorece)"
+  },
+  "q6k": {
+   "aplanado_256": 0.01818373998612508,
+   "alineado_fila_224": 0.01817549777454414,
+   "elegido": "q6k_fila",
+   "regla": "el que da MENOR error de Frobenius al control (le favorece)"
+  }
+ }
+}

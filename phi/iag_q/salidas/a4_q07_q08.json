@@ -1,0 +1,155 @@
+{
+ "teoria": {
+  "certificado_A_optimo": 0.9999999999999997,
+  "filas": 540,
+  "mudas": 108,
+  "rango_qr": 15,
+  "traza_QR15": 31.875,
+  "traza_todas": 35.859374999999964,
+  "traza_utiles": 28.687500000000018,
+  "traza_A_optimo": 28.124999999999996,
+  "traza_agrupado_A_optimo": 9.562500000000002
+ },
+ "ensayos": [
+  {
+   "disparos_por_fila": 1000,
+   "t": 0.05,
+   "ensayos": 400,
+   "mediana": {
+    "QR15": 0.4677,
+    "todas540": 0.5247,
+    "utiles": 0.4504,
+    "A_optimo": 0.4609,
+    "agrupado": 0.2687
+   },
+   "aciertos_soporte": {
+    "QR15": 349,
+    "todas540": 327,
+    "utiles": 364,
+    "A_optimo": 364,
+    "agrupado": 400
+   },
+   "QR_gana_a_todas_en_semillas": 5,
+   "razon_QR_todas_por_semilla": [
+    0.858,
+    0.835,
+    0.935,
+    0.867,
+    0.924
+   ],
+   "QR_mejor_que_todas_pareado": 0.68
+  },
+  {
+   "disparos_por_fila": 10000,
+   "t": 0.05,
+   "ensayos": 400,
+   "mediana": {
+    "QR15": 0.1515,
+    "todas540": 0.1632,
+    "utiles": 0.1435,
+    "A_optimo": 0.1426,
+    "agrupado": 0.0816
+   },
+   "aciertos_soporte": {
+    "QR15": 400,
+    "todas540": 400,
+    "utiles": 400,
+    "A_optimo": 400,
+    "agrupado": 400
+   },
+   "QR_gana_a_todas_en_semillas": 5,
+   "razon_QR_todas_por_semilla": [
+    0.942,
+    0.877,
+    0.905,
+    0.88,
+    0.959
+   ],
+   "QR_mejor_que_todas_pareado": 0.615
+  },
+  {
+   "disparos_por_fila": 100000,
+   "t": 0.05,
+   "ensayos": 400,
+   "mediana": {
+    "QR15": 0.0493,
+    "todas540": 0.0513,
+    "utiles": 0.0464,
+    "A_optimo": 0.0464,
+    "agrupado": 0.0269
+   },
+   "aciertos_soporte": {
+    "QR15": 400,
+    "todas540": 400,
+    "utiles": 400,
+    "A_optimo": 400,
+    "agrupado": 400
+   },
+   "QR_gana_a_todas_en_semillas": 4,
+   "razon_QR_todas_por_semilla": [
+    0.923,
+    1.013,
+    0.991,
+    0.951,
+    0.912
+   ],
+   "QR_mejor_que_todas_pareado": 0.552
+  },
+  {
+   "disparos_por_fila": 1000,
+   "t": 0.2,
+   "ensayos": 400,
+   "mediana": {
+    "QR15": 0.1299,
+    "todas540": 0.1376,
+    "utiles": 0.126,
+    "A_optimo": 0.1235,
+    "agrupado": 0.0877
+   },
+   "aciertos_soporte": {
+    "QR15": 400,
+    "todas540": 400,
+    "utiles": 400,
+    "A_optimo": 400,
+    "agrupado": 400
+   },
+   "QR_gana_a_todas_en_semillas": 5,
+   "razon_QR_todas_por_semilla": [
+    0.956,
+    0.871,
+    0.986,
+    0.93,
+    0.95
+   ],
+   "QR_mejor_que_todas_pareado": 0.542
+  },
+  {
+   "disparos_por_fila": 10000,
+   "t": 0.1,
+   "ensayos": 400,
+   "mediana": {
+    "QR15": 0.0764,
+    "todas540": 0.0843,
+    "utiles": 0.0737,
+    "A_optimo": 0.0728,
+    "agrupado": 0.045
+   },
+   "aciertos_soporte": {
+    "QR15": 400,
+    "todas540": 400,
+    "utiles": 400,
+    "A_optimo": 400,
+    "agrupado": 400
+   },
+   "QR_gana_a_todas_en_semillas": 5,
+   "razon_QR_todas_por_semilla": [
+    0.872,
+    0.881,
+    0.898,
+    0.947,
+    0.886
+   ],
+   "QR_mejor_que_todas_pareado": 0.637
+  }
+ ]
+}

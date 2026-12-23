@@ -1,0 +1,10 @@
+{
+  "candidate": "('xor', ('and', 0, 1), ('or', 2, 3))",
+  "test_nodes_before": 900,
+  "test_nodes_after": 307,
+  "errors": 0,
+  "checks": 1600,
+  "discovery_seconds": 0.0035364350001145795,
+  "control_nodes_before": 700,
+  "control_nodes_after": 707
+}

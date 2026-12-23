@@ -1,0 +1,23 @@
+--- Orbitas 11: modelos completos entre 2,5 y 3,483 bits
+[('2.6', 25.09, 19.9), ('2.7', 24.99, 19.5), ('2.8', 24.89, 19.0), ('2.9', 24.26, 16.0), ('3.0', 24.26, 16.0), ('3.1', 23.65, 13.0), ('3.2', 23.2, 10.9), ('3.3', 22.86, 9.3), ('3.4', 22.77, 8.9)]
+--- Orbitas 12: orden por error local frente a orden por perplejidad
+{'main': 8, 'extra': 8}
+main orden mejor a peor ['F', 'C', 'G', 'S', 'P'] rho -1.0
+  F-GPTQ [np.float64(-1.826), np.float64(-6.05), np.float64(3.398)]  F-P [np.float64(-2.025), np.float64(-2.774), np.float64(-1.242)]  F-G [np.float64(-0.884), np.float64(-1.78), np.float64(0.035)]
+extra orden mejor a peor ['F', 'C', 'P', 'S', 'G'] rho -0.6
+  F-GPTQ [np.float64(0.136), np.float64(-2.596), np.float64(2.737)]  F-P [np.float64(-0.645), np.float64(-3.389), np.float64(2.093)]  F-G [np.float64(-1.093), np.float64(-2.817), np.float64(0.759)]
+juntos rho -0.9 F-GPTQ [np.float64(-0.85), np.float64(-3.524), np.float64(2.051)] F-P [np.float64(-1.337), np.float64(-2.741), np.float64(0.164)]
+--- Paquete CPU: IQ4_NL (0) frente a IQ4_NL ajustado (2), por ventana
+2-0 [np.float64(0.096), np.float64(-0.772), np.float64(0.998)] mejora en 5 de 8;  K-0 [np.float64(0.63), np.float64(-1.235), np.float64(2.895)]
+--- Orbitas 10: cancelacion
+none productos negativos: 28 bloques 24 ; sin el bloque 0 24 de 27; error baja al cruzar 1
+acc productos negativos: 28 bloques 24 ; sin el bloque 0 24 de 27; error baja al cruzar 1
+local productos negativos: 28 bloques 22 ; sin el bloque 0 22 de 27; error baja al cruzar 0
+error final frente a sin corregir: acumulado -2.49%, incremental 14.74%
+windows_main.csv {'acc': 30.155, 'body': 28.911, 'direct': 29.521, 'head': 21.816, 'local': 30.58, 'matched': 21.924, 'nominal': 20.919, 'none': 30.42, 'patch': 29.296}
+   acc - none [np.float64(-0.87), np.float64(-2.067), np.float64(0.597)]
+   local - none [np.float64(0.528), np.float64(-0.542), np.float64(1.482)]
+   none - GPTQ [np.float64(45.414), np.float64(32.503), np.float64(59.545)]  none - GPTQ con vocabulario E8 [np.float64(38.754), np.float64(27.606), np.float64(50.413)]
+windows_extra.csv {'acc': 25.118, 'direct': 24.431, 'early': 25.306, 'late': 25.648, 'local': 26.005, 'matched': 20.255, 'none': 25.834, 'patch': 24.418}
+   acc - none [np.float64(-2.769), np.float64(-4.669), np.float64(-0.839)]
+   local - none [np.float64(0.662), np.float64(-0.818), np.float64(2.148)]

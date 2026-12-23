@@ -1,0 +1,65 @@
+{
+ "n": 300,
+ "m2": {
+  "bits": 2.536,
+  "ic_por_texto": [
+   2.492,
+   2.578
+  ],
+  "p90": 3.007,
+  "mal": 0,
+  "a16": 78,
+  "violaciones": 0,
+  "quedan_media": [
+   86032.1,
+   5510.5,
+   47.6,
+   4.8,
+   2.0,
+   1.4
+  ]
+ },
+ "m3": {
+  "bits": 2.513,
+  "ic_por_texto": [
+   2.487,
+   2.537
+  ],
+  "p90": 2.871,
+  "mal": 0,
+  "a16": 56,
+  "violaciones": 0,
+  "quedan_media": [
+   24697.6,
+   307.0,
+   9.0,
+   2.6,
+   1.6,
+   1.3
+  ]
+ },
+ "r3niv": {
+  "repaso1": {
+   "aciertos": 227,
+   "bits": 1.933
+  },
+  "repaso4": {
+   "aciertos": 293,
+   "bits": 1.934
+  },
+  "repaso16": {
+   "aciertos": 300,
+   "bits": 1.935
+  },
+  "repaso64": {
+   "aciertos": 300,
+   "bits": 1.94
+  },
+  "repaso256": {
+   "aciertos": 300,
+   "bits": 1.96
+  },
+  "peor_puesto": 11
+ },
+ "textos": 300
+}

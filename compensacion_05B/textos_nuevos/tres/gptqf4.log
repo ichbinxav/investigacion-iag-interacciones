@@ -1,0 +1,28 @@
+[turno] empieza 15:44:28
+gptqf4 capa 0 20 s huella 1487 MB, maxima 1487 MB
+gptqf4 capa 1 39 s huella 1477 MB, maxima 1495 MB
+gptqf4 capa 2 59 s huella 1468 MB, maxima 1495 MB
+gptqf4 capa 3 77 s huella 1508 MB, maxima 1598 MB
+gptqf4 capa 4 96 s huella 1566 MB, maxima 1598 MB
+gptqf4 capa 5 115 s huella 1558 MB, maxima 1694 MB
+gptqf4 capa 6 134 s huella 1399 MB, maxima 1694 MB
+gptqf4 capa 7 153 s huella 1579 MB, maxima 1694 MB
+gptqf4 capa 8 171 s huella 1536 MB, maxima 1694 MB
+gptqf4 capa 9 190 s huella 1572 MB, maxima 1694 MB
+gptqf4 capa 10 208 s huella 1564 MB, maxima 1697 MB
+gptqf4 capa 11 227 s huella 1524 MB, maxima 1697 MB
+gptqf4 capa 12 246 s huella 1478 MB, maxima 1697 MB
+gptqf4 capa 13 265 s huella 1553 MB, maxima 1697 MB
+gptqf4 capa 14 284 s huella 1584 MB, maxima 1697 MB
+gptqf4 capa 15 303 s huella 1587 MB, maxima 1697 MB
+gptqf4 capa 16 322 s huella 1642 MB, maxima 1697 MB
+gptqf4 capa 17 341 s huella 1588 MB, maxima 1731 MB
+gptqf4 capa 18 360 s huella 1646 MB, maxima 1733 MB
+gptqf4 capa 19 379 s huella 1642 MB, maxima 1733 MB
+gptqf4 capa 20 398 s huella 1642 MB, maxima 1751 MB
+gptqf4 capa 21 417 s huella 1667 MB, maxima 1770 MB
+gptqf4 capa 22 436 s huella 1661 MB, maxima 1770 MB
+gptqf4 capa 23 455 s huella 1647 MB, maxima 1774 MB
+gptqf4 ensayo (cal reservada) PPL 16.2134 480 s huella 1111 MB, maxima 1774 MB
+gptqf4 {'diag': 17, 'corte': 149, 'propio': 2} FIN bytes 187231744 t 582 huella 1227 MB, maxima 1774 MB
+[turno] acaba 15:54:11 codigo 0

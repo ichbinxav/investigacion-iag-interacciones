@@ -1,0 +1,52 @@
+semilla 1 carga 0.178
+sin_ahorro             E=2.3043 vs umbral  -76.4%  vs simbolos  -29.8% dano=0.000% peor=0.00% +20%:0.000% 
+solo_simbolos          E=1.7758 vs umbral  -36.0%  vs simbolos    0.0% dano=0.000% peor=0.00% +20%:0.000% 
+oraculo                E=1.2749 vs umbral    2.4%  vs simbolos   28.2% dano=0.000% peor=0.00% +20%:0.000% 
+umbral_unico           E=1.3060 vs umbral    0.0%  vs simbolos   26.5% dano=0.091% peor=0.64% +20%:0.111% [0.35, 0.8]
+umbral_por_sitio       E=1.3000 vs umbral    0.5%  vs simbolos   26.8% dano=0.133% peor=0.94% +20%:0.190% 
+margen_5_unico         E=1.3000 vs umbral    0.5%  vs simbolos   26.8% dano=0.072% peor=0.69% +20%:0.091% [1.2, 1.0]
+margen_5_por_sitio     E=1.2936 vs umbral    0.9%  vs simbolos   27.1% dano=0.132% peor=1.04% +20%:0.209% 
+margen_15_unico        E=1.3191 vs umbral   -1.0%  vs simbolos   25.7% dano=0.066% peor=0.60% +20%:0.076% [1.35, 1.0]
+margen_15_por_sitio    E=1.3047 vs umbral    0.1%  vs simbolos   26.5% dano=0.163% peor=1.24% +20%:0.243% 
+margen_60_unico        E=1.3671 vs umbral   -4.7%  vs simbolos   23.0% dano=0.091% peor=0.94% +20%:0.101% [1.75, 1.0]
+margen_60_por_sitio    E=1.3351 vs umbral   -2.2%  vs simbolos   24.8% dano=0.255% peor=1.88% +20%:0.445% 
+semilla 2 carga 0.188
+sin_ahorro             E=2.3132 vs umbral  -73.4%  vs simbolos  -29.1% dano=0.000% peor=0.00% +20%:0.000% 
+solo_simbolos          E=1.7922 vs umbral  -34.3%  vs simbolos    0.0% dano=0.000% peor=0.00% +20%:0.000% 
+oraculo                E=1.3017 vs umbral    2.4%  vs simbolos   27.4% dano=0.000% peor=0.00% +20%:0.000% 
+umbral_unico           E=1.3340 vs umbral    0.0%  vs simbolos   25.6% dano=0.081% peor=0.50% +20%:0.094% [0.35, 0.8]
+umbral_por_sitio       E=1.3264 vs umbral    0.6%  vs simbolos   26.0% dano=0.129% peor=0.84% +20%:0.167% 
+margen_5_unico         E=1.3267 vs umbral    0.5%  vs simbolos   26.0% dano=0.057% peor=0.45% +20%:0.069% [1.2, 1.0]
+margen_5_por_sitio     E=1.3198 vs umbral    1.1%  vs simbolos   26.4% dano=0.134% peor=0.69% +20%:0.192% 
+margen_15_unico        E=1.3452 vs umbral   -0.8%  vs simbolos   24.9% dano=0.051% peor=0.45% +20%:0.057% [1.35, 1.0]
+margen_15_por_sitio    E=1.3309 vs umbral    0.2%  vs simbolos   25.7% dano=0.162% peor=1.14% +20%:0.246% 
+margen_60_unico        E=1.3918 vs umbral   -4.3%  vs simbolos   22.3% dano=0.064% peor=1.04% +20%:0.085% [1.75, 1.0]
+margen_60_por_sitio    E=1.3585 vs umbral   -1.8%  vs simbolos   24.2% dano=0.268% peor=1.84% +20%:0.445% 
+semilla 3 carga 0.191
+sin_ahorro             E=2.3157 vs umbral  -72.7%  vs simbolos  -28.9% dano=0.000% peor=0.00% +20%:0.000% 
+solo_simbolos          E=1.7970 vs umbral  -34.0%  vs simbolos    0.0% dano=0.000% peor=0.00% +20%:0.000% 
+oraculo                E=1.3073 vs umbral    2.5%  vs simbolos   27.3% dano=0.000% peor=0.00% +20%:0.000% 
+umbral_unico           E=1.3407 vs umbral    0.0%  vs simbolos   25.4% dano=0.079% peor=0.60% +20%:0.091% [0.35, 0.8]
+umbral_por_sitio       E=1.3334 vs umbral    0.5%  vs simbolos   25.8% dano=0.134% peor=0.89% +20%:0.165% 
+margen_5_unico         E=1.3339 vs umbral    0.5%  vs simbolos   25.8% dano=0.058% peor=0.45% +20%:0.074% [1.2, 1.0]
+margen_5_por_sitio     E=1.3263 vs umbral    1.1%  vs simbolos   26.2% dano=0.122% peor=0.74% +20%:0.187% 
+margen_15_unico        E=1.3533 vs umbral   -0.9%  vs simbolos   24.7% dano=0.045% peor=0.50% +20%:0.056% [1.35, 1.0]
+margen_15_por_sitio    E=1.3373 vs umbral    0.3%  vs simbolos   25.6% dano=0.172% peor=1.14% +20%:0.251% 
+margen_60_unico        E=1.4014 vs umbral   -4.5%  vs simbolos   22.0% dano=0.069% peor=0.79% +20%:0.077% [1.75, 1.0]
+margen_60_por_sitio    E=1.3680 vs umbral   -2.0%  vs simbolos   23.9% dano=0.273% peor=1.79% +20%:0.428% 
+baliza
+1 20 ligero 36.1
+1 40 ligero 30.55
+1 80 profundo 15.75
+1 160 profundo 8.38
+1 320 profundo 4.69
+1 640 profundo 2.84
+1 1280 profundo 1.92
+2 20 micro 5.92
+2 40 micro 5.71
+2 80 micro 5.61
+2 160 micro 5.55
+2 320 micro 5.53
+2 640 micro 5.51
+2 1280 ligero 2.96
+segundos 52.3

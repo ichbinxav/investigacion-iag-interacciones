@@ -1,0 +1,4 @@
+{"matriz": "L0.q_proj", "min_rel": 0.0017, "negativos": 0, "tal cual": [0.981, 0.639], "suelo |min|": [0.981, 0.639], "suma |min|": [0.957, 0.61], "suma 1%": [0.852, 0.494], "dif_logdet_fit_res_bits": 0.0301}
+{"matriz": "L12.v_proj", "min_rel": 0.0051, "negativos": 0, "tal cual": [0.409, 0.377], "suelo |min|": [0.409, 0.377], "suma |min|": [0.373, 0.336], "suma 1%": [0.34, 0.302], "dif_logdet_fit_res_bits": 0.02842}
+{"matriz": "L23.o_proj", "min_rel": -0.00119, "negativos": 2, "tal cual": [0.845, 0.867], "suelo |min|": [0.845, 0.867], "suma |min|": [0.825, 0.836], "suma 1%": [0.688, 0.665], "dif_logdet_fit_res_bits": 0.08562}
+{"matriz": "L23.up_proj", "min_rel": 0.0, "negativos": 0, "tal cual": [0.469, 0.483], "suelo |min|": [0.469, 0.483], "suma |min|": [0.469, 0.483], "suma 1%": [0.428, 0.441], "dif_logdet_fit_res_bits": 0.06315}

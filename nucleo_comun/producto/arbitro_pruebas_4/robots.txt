@@ -1,0 +1,58 @@
+{
+ "libres": 447,
+ "k": {
+  "adelantada d-r": 0.7,
+  "adelantada franja": 0.7
+ },
+ "avance d-r": {
+  "consultas_todos": 22220,
+  "consultas_libres": 5943,
+  "dice_libre_y_choca": 0,
+  "dice_choca_y_libre": 9,
+  "sin_resolver": 1258
+ },
+ "mitades d-r": {
+  "consultas_todos": 11187,
+  "consultas_libres": 4102,
+  "dice_libre_y_choca": 0,
+  "dice_choca_y_libre": 22,
+  "sin_resolver": 0
+ },
+ "avance franja": {
+  "consultas_todos": 10008,
+  "consultas_libres": 3595,
+  "dice_libre_y_choca": 0,
+  "dice_choca_y_libre": 13,
+  "sin_resolver": 0
+ },
+ "mitades franja": {
+  "consultas_todos": 7943,
+  "consultas_libres": 2485,
+  "dice_libre_y_choca": 0,
+  "dice_choca_y_libre": 9,
+  "sin_resolver": 0
+ },
+ "adelantada d-r": {
+  "consultas_todos": 13083,
+  "consultas_libres": 4348,
+  "dice_libre_y_choca": 0,
+  "dice_choca_y_libre": 22,
+  "sin_resolver": 46
+ },
+ "adelantada franja": {
+  "consultas_todos": 8090,
+  "consultas_libres": 2705,
+  "dice_libre_y_choca": 0,
+  "dice_choca_y_libre": 11,
+  "sin_resolver": 0
+ },
+ "minimo_demostrable_libres": 1743
+}
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/arbitro_pruebas_4/robots_copia.py:58: RuntimeWarning: divide by zero encountered in matmul
+  q=P-[x,0]; b=q@U.T; c=(q**2).sum(1)[:,None]-r[:,None]**2; D=b*b-c
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/arbitro_pruebas_4/robots_copia.py:58: RuntimeWarning: overflow encountered in matmul
+  q=P-[x,0]; b=q@U.T; c=(q**2).sum(1)[:,None]-r[:,None]**2; D=b*b-c
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/arbitro_pruebas_4/robots_copia.py:58: RuntimeWarning: invalid value encountered in matmul
+  q=P-[x,0]; b=q@U.T; c=(q**2).sum(1)[:,None]-r[:,None]**2; D=b*b-c
+ajuste [6, 6, 4] 26.808239936828613
+salida 142

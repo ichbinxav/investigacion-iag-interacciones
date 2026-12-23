@@ -1,0 +1,23 @@
+{"p0": 0.02, "p1": 0.05, "fijo": 386, "fijo_inevitable": [379.1946194202803, 336.8485093157125, 257.9364491363905], "dos_etapas": [284.9318057780289, 343.3751305962611, 278.325381667532], "dos_diseno": [197, 455, 4, 9, 15], "wald_1": {"casos": [219.79186589585856, 285.39386363767994, 165.33828714314853], "riesgos": [0.049929710002338895, 0.049986604865074113], "maximo": 750}, "wald_25": {"casos": [222.3402459713125, 294.2337419499079, 176.28377470807672], "riesgos": [0.04955146004957073, 0.04978611579613079], "maximo": 750}, "suelo": [218.23302806058766, null, 162.79132105918], "ahorro_25": [0.21967207078130557, 0.12651018540166303, 0.31656120994802806]}
+{"p0": 0.1, "p1": 0.15, "fijo": 474, "fijo_inevitable": [460.86522410485213, 447.4495957513654, 392.00517165793235], "dos_etapas": [342.1657816349171, 419.6916267291242, 341.55055021476403], "dos_diseno": [238, 558, 25, 34, 69], "wald_1": {"casos": [245.15187042237372, 359.3763202345419, 218.44872912562514], "riesgos": [0.049861038495826175, 0.0499646584054837], "maximo": 925}, "wald_25": {"casos": [250.64014754997493, 366.8671679139941, 227.5467069557728], "riesgos": [0.04931406524246358, 0.04975333882962307], "maximo": 925}, "suelo": [243.20668949522957, null, 216.58931688689748], "ahorro_25": [0.26748914998928175, 0.1258649338010832, 0.33378322238774494]}
+{"p0": 0.01, "p1": 0.03, "fijo": 521, "fijo_inevitable": [514.2415187466418, 446.475968164262, 330.19050850516174], "dos_etapas": [375.4961807060491, 434.33264115917575, 353.7027230756114], "dos_diseno": [284, 598, 3, 7, 11], "wald_1": {"casos": [288.86586772487334, 360.7376800452334, 204.9651995403504], "riesgos": [0.04983678921702269, 0.049988160811233584], "maximo": 1025}, "wald_25": {"casos": [296.00098766153224, 376.3679722586132, 217.8364236454167], "riesgos": [0.049344722451591175, 0.04750228284892244], "maximo": 1025}, "suelo": [287.4598990676996, null, 201.3404317838748], "ahorro_25": [0.21170706156062968, 0.1334568563529156, 0.34027048617597877]}
+{'sector': 'Evaluacion y aceptacion de IA', 'media': 3.0, 'primero': 0.36635, 'top3': 0.6357, 'fuera10': 0.04375}
+{'sector': 'Telemetria y registros', 'media': 2.75, 'primero': 0.1729, 'top3': 0.4422, 'fuera10': 0.122}
+{'sector': 'Revision documental legal', 'media': 2.5, 'primero': 0.11085, 'top3': 0.3317, 'fuera10': 0.2214}
+{'sector': 'Inferencia de IA', 'media': 2.5, 'primero': 0.07475, 'top3': 0.27605, 'fuera10': 0.25935}
+{'sector': 'Prueba de chips', 'media': 2.5, 'primero': 0.06585, 'top3': 0.25965, 'fuera10': 0.23895}
+{'sector': 'Pruebas de software', 'media': 2.25, 'primero': 0.0449, 'top3': 0.1864, 'fuera10': 0.36595}
+{'sector': 'Inspeccion industrial', 'media': 2.25, 'primero': 0.0358, 'top3': 0.16715, 'fuera10': 0.3649}
+{'sector': 'Almacenamiento', 'media': 2.25, 'primero': 0.0454, 'top3': 0.1621, 'fuera10': 0.4071}
+{'sector': 'Bases de datos', 'media': 2.25, 'primero': 0.02775, 'top3': 0.142, 'fuera10': 0.3993}
+{'sector': 'Laboratorio', 'media': 2.0, 'primero': 0.0266, 'top3': 0.1079, 'fuera10': 0.5382}
+{'sector': 'Busqueda y contexto para IA', 'media': 2.0, 'primero': 0.0092, 'top3': 0.0682, 'fuera10': 0.5379}
+{'sector': 'Sensores con bateria', 'media': 2.0, 'primero': 0.00515, 'top3': 0.0554, 'fuera10': 0.56765}
+{'sector': 'Entrenamiento de IA', 'media': 1.75, 'primero': 0.00415, 'top3': 0.0368, 'fuera10': 0.68085}
+{'sector': 'Climatizacion', 'media': 1.75, 'primero': 0.00285, 'top3': 0.02895, 'fuera10': 0.69885}
+{'sector': 'Camaras', 'media': 1.75, 'primero': 0.00285, 'top3': 0.0284, 'fuera10': 0.70165}
+{'sector': 'Simulacion de ingenieria', 'media': 1.75, 'primero': 0.0012, 'top3': 0.0214, 'fuera10': 0.69675}
+{'sector': 'Redes moviles', 'media': 1.75, 'primero': 0.0011, 'top3': 0.0191, 'fuera10': 0.7039}
+{'sector': 'Motores y bombas', 'media': 1.5, 'primero': 0.0013, 'top3': 0.01285, 'fuera10': 0.8182}
+{'sector': 'Iluminacion', 'media': 1.5, 'primero': 0.0004, 'top3': 0.0092, 'fuera10': 0.8163}
+{'sector': 'Robots y vehiculos', 'media': 1.5, 'primero': 0.00065, 'top3': 0.00885, 'fuera10': 0.81705}

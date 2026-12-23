@@ -1,0 +1,35 @@
+PROTOCOLO.md: OK
+datos.py: OK
+preparar.py: OK
+comun.py: OK
+magro.py: OK
+rondas.py: OK
+congelar.py: OK
+examen.py: OK
+lanzar.sh: OK
+cadena.sh: OK
+ventanas.npz: OK
+mps/plan.json: OK
+mps/escalas.npz: OK
+[turno] empieza 12:48:28
+[12:49:08] viejas partida PPL 41.9141 bytes 185250503 13.69 s 1.5 GB
+[12:49:22] memoria 1.65 GB: por encima del tope, paro
+       54.18 real        60.81 user         1.28 sys
+          1669365760  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              168401  page reclaims
+                 150  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  20  voluntary context switches
+               62065  involuntary context switches
+        478438992336  instructions retired
+        141700659370  cycles elapsed
+          1647151840  peak memory footprint
+[turno] acaba 12:49:22 codigo 3

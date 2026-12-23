@@ -1,0 +1,46 @@
+seq_final.json related todo invented 71.47 base 18.88 dif (52.59, 49.09, 56.12)
+seq_final.json related list invented 76.21 base 26.23 dif (49.98, 45.21, 54.95)
+seq_final.json related bits invented 66.79 base 11.62 dif (55.17, 50.29, 60.17)
+seq_final.json shifted todo invented 14.36 base 19.06 dif (-4.7, -5.84, -3.58)
+seq_final.json shifted list invented 19.77 base 26.84 dif (-7.07, -9.12, -5.06)
+seq_final.json shifted bits invented 9.17 base 11.58 dif (-2.42, -3.46, -1.46)
+seq_final.json random todo invented 28.67 base 41.77 dif (-13.1, -14.35, -11.9)
+seq_final.json random list invented 30.58 base 45.54 dif (-14.96, -16.79, -13.17)
+seq_final.json random bits invented 26.75 base 38.0 dif (-11.25, -12.71, -9.79)
+seq_final.json related todo invented 71.47 large_cache 51.41 dif (20.06, 15.56, 24.31)
+seq_final.json related list invented 76.21 large_cache 66.81 dif (9.41, 3.76, 15.17)
+seq_final.json related bits invented 66.79 large_cache 36.21 dif (30.58, 25.08, 36.12)
+seq_final.json shifted todo invented 14.36 large_cache 50.3 dif (-35.93, -38.34, -33.51)
+seq_final.json shifted list invented 19.77 large_cache 66.26 dif (-46.49, -49.3, -43.7)
+seq_final.json shifted bits invented 9.17 large_cache 34.96 dif (-25.79, -28.12, -23.38)
+seq_final.json random todo invented 28.67 large_cache 80.96 dif (-52.29, -54.08, -50.52)
+seq_final.json random list invented 30.58 large_cache 89.83 dif (-59.25, -61.33, -57.08)
+seq_final.json random bits invented 26.75 large_cache 72.08 dif (-45.33, -47.38, -43.38)
+join_final.json related todo join_memory 99.44 join_base 74.61 dif (24.83, 19.93, 30.17)
+join_final.json related list join_memory 99.55 join_base 85.38 dif (14.17, 9.71, 19.0)
+join_final.json related bits join_memory 99.33 join_base 63.89 dif (35.44, 28.33, 42.67)
+join_final.json shifted todo join_memory 57.97 join_base 68.62 dif (-10.65, -13.88, -7.66)
+join_final.json shifted list join_memory 70.06 join_base 82.29 dif (-12.23, -16.24, -8.31)
+join_final.json shifted bits join_memory 46.22 join_base 55.33 dif (-9.11, -14.22, -4.44)
+join_final.json random todo join_memory 88.67 join_base 100.0 dif (-11.33, -13.11, -9.61)
+join_final.json random list join_memory 91.0 join_base 100.0 dif (-9.0, -11.11, -6.89)
+join_final.json random bits join_memory 86.33 join_base 100.0 dif (-13.67, -16.44, -11.11)
+join_wide.json related todo wide_union 99.75 wide_cold 84.23 dif (15.51, 11.21, 20.14)
+join_wide.json related list wide_union 99.83 wide_cold 89.42 dif (10.41, 6.12, 14.85)
+join_wide.json related bits wide_union 99.67 wide_cold 79.17 dif (20.5, 13.33, 27.67)
+join_wide.json shifted todo wide_union 82.07 wide_cold 88.89 dif (-6.82, -10.52, -3.35)
+join_wide.json shifted list wide_union 90.31 wide_cold 94.56 dif (-4.25, -6.97, -1.87)
+join_wide.json shifted bits wide_union 74.0 wide_cold 83.33 dif (-9.33, -15.83, -3.0)
+join_wide.json random todo wide_union 100.0 wide_cold 100.0 dif (0.0, 0.0, 0.0)
+join_wide.json random list wide_union 100.0 wide_cold 100.0 dif (0.0, 0.0, 0.0)
+join_wide.json random bits wide_union 100.0 wide_cold 100.0 dif (0.0, 0.0, 0.0)
+H99 random related 400 frio 57.6 reuso 10.81 ahorro % 81.23 aciertos 332
+H99 random shifted 200 frio 56.62 reuso 58.66 ahorro % -3.6 aciertos 16
+H99 modular related 400 frio 43.3 reuso 14.97 ahorro % 65.42 aciertos 231
+H99 modular shifted 200 frio 55.63 reuso 57.03 ahorro % -2.51 aciertos 19
+H99 pattern related 400 frio 50.49 reuso 26.3 ahorro % 47.91 aciertos 242
+H99 pattern shifted 200 frio 56.45 reuso 58.43 ahorro % -3.5 aciertos 11
+H99 total por mundo: frio 6 314.3333333333333 reuso 6 + inicial 235.88333333333333 frio 6 + inicial 364.69
+ ahorro cargando inicial solo al reuso (24.96, 21.76, 27.99) a los dos (35.32, 32.39, 38.1)
+H95 4 tareas/mundo: frio 127.87 memoria 124.06 biblioteca 11.02 frio-(mem+bib) (-7.21, -7.51, -6.91)
+ solo relacionada, tareas para amortizar 3.6856187290969897

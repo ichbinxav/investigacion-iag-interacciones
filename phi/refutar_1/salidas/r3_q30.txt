@@ -1,0 +1,7 @@
+compilados los dos: regla 82.94 us por caso; Gauss 4.51 us por caso; razon 18.4
+volteos de entrenamiento 118670
+semilla 30 (base, elegida, Gauss): (5, 56, 100)
+30 semillas nuevas 200-229: elegida [3, 4, 5, 6, 11, 11, 13, 13, 14, 14, 16, 16, 17, 17, 17, 20, 20, 22, 22, 22, 23, 37, 38, 40, 42, 47, 48, 54, 60, 61] media 24.433333333333334 | base media 6.266666666666667 | >=56: 2 | Gauss 100/100 en 31 de 31 | gana la base como elegida 0
+        7.75 real         7.09 user         0.19 sys
+           150618112  maximum resident set size
+            96273008  peak memory footprint

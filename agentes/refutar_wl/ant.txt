@@ -1,0 +1,36 @@
+MLP / comprimidos 0.8769230769230769
+--- 3
+exl3 igual tam {'q12': 0.872, 'up6': 0.766, 'o0': 1.03} media 0.883 ponderada por pesos 0.786 | err sin corregir {'q12': 0.986, 'up6': 0.885, 'o0': 1.165}
+fila +0 igual tam {'q12': 0.887, 'up6': 0.878, 'o0': 0.924} media 0.896 ponderada por pesos 0.881 | err sin corregir {'q12': 1.029, 'up6': 1.018, 'o0': 1.072}
+fila +2 igual tam {'q12': 0.878, 'up6': 0.875, 'o0': 0.872} media 0.875 ponderada por pesos 0.875 | err sin corregir {'q12': 1.019, 'up6': 1.015, 'o0': 1.011}
+fila256 +2 igual tam {'q12': 0.847, 'up6': 0.865, 'o0': 0.838} media 0.850 ponderada por pesos 0.862 | err sin corregir {'q12': 0.983, 'up6': 1.003, 'o0': 0.973}
+doble256 +2 igual tam {'q12': 0.847, 'up6': 0.843, 'o0': 0.805} media 0.831 ponderada por pesos 0.841 | err sin corregir {'q12': 0.982, 'up6': 0.978, 'o0': 0.934}
+   comps / rival imitado {'q12': 1.147, 'up6': 1.305, 'o0': 0.971} media 1.133 ponderada 1.272
+   fila +2 / rival imitado {'q12': 1.008, 'up6': 1.142, 'o0': 0.847} media 0.991 ponderada 1.113
+   fila256 +2 / rival imitado {'q12': 0.972, 'up6': 1.128, 'o0': 0.814} media 0.963 ponderada 1.096
+   doble256 +2 / rival imitado {'q12': 0.971, 'up6': 1.101, 'o0': 0.782} media 0.942 ponderada 1.070
+--- 4
+exl3 igual tam {'q12': 0.863, 'up6': 0.769, 'o0': 1.035} media 0.882 ponderada por pesos 0.789 | err sin corregir {'q12': 0.977, 'up6': 0.888, 'o0': 1.171}
+fila +0 igual tam {'q12': 0.884, 'up6': 0.885, 'o0': 0.913} media 0.894 ponderada por pesos 0.887 | err sin corregir {'q12': 1.025, 'up6': 1.027, 'o0': 1.059}
+fila +2 igual tam {'q12': 0.881, 'up6': 0.886, 'o0': 0.868} media 0.878 ponderada por pesos 0.885 | err sin corregir {'q12': 1.022, 'up6': 1.028, 'o0': 1.007}
+fila256 +2 igual tam {'q12': 0.836, 'up6': 0.867, 'o0': 0.872} media 0.858 ponderada por pesos 0.866 | err sin corregir {'q12': 0.97, 'up6': 1.006, 'o0': 1.012}
+doble256 +2 igual tam {'q12': 0.845, 'up6': 0.851, 'o0': 0.815} media 0.837 ponderada por pesos 0.848 | err sin corregir {'q12': 0.98, 'up6': 0.987, 'o0': 0.945}
+   comps / rival imitado {'q12': 1.159, 'up6': 1.3, 'o0': 0.966} media 1.133 ponderada 1.268
+   fila +2 / rival imitado {'q12': 1.021, 'up6': 1.152, 'o0': 0.839} media 0.996 ponderada 1.121
+   fila256 +2 / rival imitado {'q12': 0.969, 'up6': 1.128, 'o0': 0.843} media 0.973 ponderada 1.097
+   doble256 +2 / rival imitado {'q12': 0.979, 'up6': 1.106, 'o0': 0.787} media 0.948 ponderada 1.075
+pesos 357826560
+3 bits extra 0.1004 razon igual tam 1.111 bytes extra 3.32%
+   proyeccion con error +1.5%: KL/EXL3 = 0.984  y a igual tamano 0.969
+   proyeccion con error +4.0%: KL/EXL3 = 1.008  y a igual tamano 0.993
+   proyeccion con error +2.8%: KL/EXL3 = 0.996  y a igual tamano 0.981
+   subida medida fila+0 / comps q12 1.0288 fila+2 1.0188
+   subida medida fila+0 / comps up6 1.0182 fila+2 1.0152
+   subida medida fila+0 / comps o0 1.0717 fila+2 1.0111
+4 bits extra 0.1004 razon igual tam 1.155 bytes extra 2.49%
+   proyeccion con error +1.5%: KL/EXL3 = 1.022  y a igual tamano 1.007
+   proyeccion con error +4.0%: KL/EXL3 = 1.047  y a igual tamano 1.032
+   proyeccion con error +2.8%: KL/EXL3 = 1.035  y a igual tamano 1.020
+   subida medida fila+0 / comps q12 1.0248 fila+2 1.0224
+   subida medida fila+0 / comps up6 1.0268 fila+2 1.028
+   subida medida fila+0 / comps o0 1.0586 fila+2 1.0065

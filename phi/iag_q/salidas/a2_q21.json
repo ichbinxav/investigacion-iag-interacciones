@@ -1,0 +1,296 @@
+{
+ "42": [
+  {
+   "q": 4,
+   "preguntas": 341864,
+   "errores": 22,
+   "aprendidas": 4951,
+   "memoria": 504,
+   "seg": 1.5163239169924054
+  },
+  {
+   "q": 8,
+   "preguntas": 216776,
+   "errores": 152,
+   "aprendidas": 2684,
+   "memoria": 369,
+   "seg": 1.0898774579982273
+  },
+  {
+   "q": 12,
+   "preguntas": 115688,
+   "errores": 26,
+   "aprendidas": 792,
+   "memoria": 515,
+   "seg": 1.5163103749946458
+  },
+  {
+   "q": 16,
+   "preguntas": 118920,
+   "errores": 3,
+   "aprendidas": 530,
+   "memoria": 511,
+   "seg": 1.9043369169958169
+  },
+  {
+   "q": 24,
+   "preguntas": 159688,
+   "errores": 0,
+   "aprendidas": 542,
+   "memoria": 542,
+   "seg": 1.882739374996163
+  }
+ ],
+ "1": [
+  {
+   "q": 4,
+   "preguntas": 341928,
+   "errores": 15,
+   "aprendidas": 4952,
+   "memoria": 517,
+   "seg": 1.7809530829981668
+  },
+  {
+   "q": 8,
+   "preguntas": 224968,
+   "errores": 165,
+   "aprendidas": 2812,
+   "memoria": 385,
+   "seg": 1.320392042005551
+  },
+  {
+   "q": 12,
+   "preguntas": 112936,
+   "errores": 25,
+   "aprendidas": 749,
+   "memoria": 475,
+   "seg": 1.3762303750118008
+  },
+  {
+   "q": 16,
+   "preguntas": 121544,
+   "errores": 1,
+   "aprendidas": 571,
+   "memoria": 545,
+   "seg": 1.9172293750016252
+  },
+  {
+   "q": 24,
+   "preguntas": 160136,
+   "errores": 0,
+   "aprendidas": 549,
+   "memoria": 549,
+   "seg": 1.832772500012652
+  }
+ ],
+ "2": [
+  {
+   "q": 4,
+   "preguntas": 342440,
+   "errores": 18,
+   "aprendidas": 4960,
+   "memoria": 527,
+   "seg": 1.994465791998664
+  },
+  {
+   "q": 8,
+   "preguntas": 218312,
+   "errores": 154,
+   "aprendidas": 2708,
+   "memoria": 387,
+   "seg": 1.7956730829901062
+  },
+  {
+   "q": 12,
+   "preguntas": 115176,
+   "errores": 32,
+   "aprendidas": 784,
+   "memoria": 515,
+   "seg": 1.943115834001219
+  },
+  {
+   "q": 16,
+   "preguntas": 120776,
+   "errores": 2,
+   "aprendidas": 559,
+   "memoria": 535,
+   "seg": 1.8114291250094539
+  },
+  {
+   "q": 24,
+   "preguntas": 160904,
+   "errores": 0,
+   "aprendidas": 561,
+   "memoria": 561,
+   "seg": 1.7088369580014842
+  }
+ ],
+ "3": [
+  {
+   "q": 4,
+   "preguntas": 341864,
+   "errores": 27,
+   "aprendidas": 4951,
+   "memoria": 493,
+   "seg": 1.591771624996909
+  },
+  {
+   "q": 8,
+   "preguntas": 214280,
+   "errores": 139,
+   "aprendidas": 2645,
+   "memoria": 355,
+   "seg": 1.1986565410043113
+  },
+  {
+   "q": 12,
+   "preguntas": 118184,
+   "errores": 32,
+   "aprendidas": 831,
+   "memoria": 502,
+   "seg": 1.529572833009297
+  },
+  {
+   "q": 16,
+   "preguntas": 120776,
+   "errores": 3,
+   "aprendidas": 559,
+   "memoria": 537,
+   "seg": 1.4583978750015376
+  },
+  {
+   "q": 24,
+   "preguntas": 159304,
+   "errores": 0,
+   "aprendidas": 536,
+   "memoria": 536,
+   "seg": 1.5482530830049654
+  }
+ ],
+ "4": [
+  {
+   "q": 4,
+   "preguntas": 342504,
+   "errores": 20,
+   "aprendidas": 4961,
+   "memoria": 559,
+   "seg": 1.947906041998067
+  },
+  {
+   "q": 8,
+   "preguntas": 217928,
+   "errores": 167,
+   "aprendidas": 2702,
+   "memoria": 359,
+   "seg": 1.342107999997097
+  },
+  {
+   "q": 12,
+   "preguntas": 114728,
+   "errores": 27,
+   "aprendidas": 777,
+   "memoria": 512,
+   "seg": 1.4005987499986077
+  },
+  {
+   "q": 16,
+   "preguntas": 118216,
+   "errores": 1,
+   "aprendidas": 519,
+   "memoria": 505,
+   "seg": 1.3476536249945639
+  },
+  {
+   "q": 24,
+   "preguntas": 157576,
+   "errores": 0,
+   "aprendidas": 509,
+   "memoria": 509,
+   "seg": 1.5553489999874728
+  }
+ ],
+ "5": [
+  {
+   "q": 4,
+   "preguntas": 342248,
+   "errores": 25,
+   "aprendidas": 4957,
+   "memoria": 522,
+   "seg": 1.4490621659933822
+  },
+  {
+   "q": 8,
+   "preguntas": 215560,
+   "errores": 162,
+   "aprendidas": 2665,
+   "memoria": 350,
+   "seg": 1.6021458330069436
+  },
+  {
+   "q": 12,
+   "preguntas": 113128,
+   "errores": 28,
+   "aprendidas": 752,
+   "memoria": 480,
+   "seg": 1.820060750003904
+  },
+  {
+   "q": 16,
+   "preguntas": 118984,
+   "errores": 1,
+   "aprendidas": 531,
+   "memoria": 512,
+   "seg": 1.9081996669992805
+  },
+  {
+   "q": 24,
+   "preguntas": 157128,
+   "errores": 0,
+   "aprendidas": 502,
+   "memoria": 502,
+   "seg": 1.426351625006646
+  }
+ ],
+ "6": [
+  {
+   "q": 4,
+   "preguntas": 341864,
+   "errores": 23,
+   "aprendidas": 4951,
+   "memoria": 541,
+   "seg": 1.6433092920051422
+  },
+  {
+   "q": 8,
+   "preguntas": 215688,
+   "errores": 155,
+   "aprendidas": 2667,
+   "memoria": 359,
+   "seg": 0.9896367920009652
+  },
+  {
+   "q": 12,
+   "preguntas": 113384,
+   "errores": 33,
+   "aprendidas": 756,
+   "memoria": 492,
+   "seg": 1.720117625009152
+  },
+  {
+   "q": 16,
+   "preguntas": 116872,
+   "errores": 0,
+   "aprendidas": 498,
+   "memoria": 485,
+   "seg": 1.3829930830106605
+  },
+  {
+   "q": 24,
+   "preguntas": 159304,
+   "errores": 0,
+   "aprendidas": 536,
+   "memoria": 536,
+   "seg": 1.4346502499975031
+  }
+ ]
+}

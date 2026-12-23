@@ -1,0 +1,4 @@
+{"multiclase": {"incumplimientos": 0, "peor_uso_de_la_cota": 0.26788051818592407}, "inferior_por_conjunto": {"etiquetas": 4888, "incumplimientos": 0}, "lecturas_exactas_d8": {"incumplimientos": 0}, "tabla": [[0.5, 1000, 0.0, 35.3], [0.5, 1000000, 0.0, 75.1], [0.2, 1000, 35.3, 165.1], [0.2, 1000000, 75.1, 414.6], [0.1, 1000, 138.0, 464.6], [0.1, 1000000, 337.6, 1468.4], [0.05, 1000, 432.0, 967.2], [0.05, 1000000, 1334.8, 5086.4]]}
+real 0.97
+user 0.31
+sys 0.02

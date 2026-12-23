@@ -1,0 +1,2 @@
+cd /private/tmp/claude-501/s/042050857586/scratchpad/vectores; PY=/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python
+for c in "1,2 mlp" "12,13 mlp" "1,2,12,13 o_proj" "1,2,12,13 q_proj"; do for a in codec_b2 rej64_b2 aqlm_b2 aqlmr_b2; do while ! [ -e ../GPU_LIBRE_AGENTES ]; do sleep 15; done; $PY -I diagnostico.py $a cal 4000 64 cpu ${=c} 2>&1 | grep -E "ppl|Error" | cut -c1-60,150-300; done; done

@@ -1,0 +1,70 @@
+
+== IAG l.99: dos estimulos separan las 2.632 leyes
+leyes 2632 firmas distintas 2632
+
+== IAG l.46 y l.33: puerta doble con n=4 (afecta a p=1/16 de los estados)
+4 lecturas: se escapa 1 accion defectuosa 77.2 %; las 4 de un mundo a la vez 35.6 %
+8 lecturas: se escapa 1 accion defectuosa 59.7 %; las 4 de un mundo a la vez 12.7 %
+16 lecturas: se escapa 1 accion defectuosa 35.6 %; las 4 de un mundo a la vez 1.6 %
+32 lecturas: se escapa 1 accion defectuosa 12.7 %; las 4 de un mundo a la vez 0.0 %
+48 lecturas: se escapa 1 accion defectuosa 4.5 %; las 4 de un mundo a la vez 0.0 %
+64 lecturas: se escapa 1 accion defectuosa 1.6 %; las 4 de un mundo a la vez 0.0 %
+minimo para <5 %: 47  3/p = 48
+
+== IAG l.33: 16 lecturas y 5 %
+p minima 17.1 %
+
+== IAG l.85: 168 matrices de 3 bits, Gauss
+matrices 168 optimo 579
+dos pasadas un orden 684 | seis ordenes 585
+Jordan un orden 684 | seis ordenes 579
+dos pasadas o Jordan, seis ordenes 579
+
+== IAG l.130: reparar 64 coeficientes con 7 preguntas (SECDED)
+columnas 64 | un cambio: sindromes distintos 64 | dos cambios 2016 confundidos con 0 o 1 cambio: 0 | minimo log2(65) -> 7
+tres cambios confundidos con uno: 100 % (por eso las 5 de comprobacion)
+
+== INV l.24-29: 26-2raiz57
+peor reparto (2, 3, 3) t 5.274917217635376 (3+r57)/2 5.274917217635375 32-4t 10.900331129458497 26-2r57 10.9003311294585
+el signo no empeora: |autovalor| <= radio espectral del grafo sin signos (Perron-Frobenius)
+
+== INV l.34: minimo P + suma techo(L/B), fuerza bruta (n<=7)
+casos 1016 fallos 0
+
+== INV l.37, 35, 80-84, 105
+[168, 20160, 9999360, 20158709760] 19773/15398 +28.4 % 92,69: 92.69 3,74: 3.74 435/500: 13 [299, 2995, 29956]
+
+== INV l.22: G por programa propio frente a la formula (regla de la derecha)
+casos 80 fallos 0
+
+== IAG l.66-67: leyes nuevas, recuento de los jsonl
+3240 ['s', 'tipo', 'n', 'eps', 'techo', 'info', 'est', 'acc', 'p', 'ev', 'modelo']
+   cat {'catalogo': 270}
+   sinley {'catalogo': 270}
+   obs_tabla {'ley_observable': 270}
+   obs_puerta {'ley_observable': 268, 'catalogo': 2}
+   oc_despl {'oculta': 245, 'catalogo': 25}
+   oc_period {'oculta': 270}
+   oc_leyes {'oculta': 266, 'catalogo': 4}
+   oc_empujada {'oculta': 254, 'catalogo': 13, 'mezcla_sin_memoria': 3}
+   oc_iid {'mezcla_sin_memoria': 243, 'catalogo': 23, 'oculta': 4}
+   ruido_sesgado {'catalogo': 270}
+   trampa_suma4 {'catalogo': 270}
+   trampa_retardo {'catalogo': 270}
+ocultas propuestas 781 de 810 | falsas alarmas 0 de 810 | trampas detectadas 0 de 540
+
+== IAG l.55: H65 frente al indice fijo
+7 elementos: ahorro 21.5 % gana 40 de 40
+8 elementos: ahorro 23.9 % gana 40 de 40
+9 elementos: ahorro 28.7 % gana 40 de 40
+
+== INV: filas citadas = fila de la hoja de calculo (cabecera=1)
+252 LIX La vía con abstención no acepta soportes falsos en la simulación, pero con 15 cambios se a
+255 LX La regla escalonada no falló ni se abstuvo en la simulación; la media de 78 lecturas depen
+306 XXVIII Teorema: para ventanas OR y AND de cualquier n y w, el menor exceso máximo sobre el certif
+308 XXVIII Conjetura para umbrales intermedios: R = d(1+q)+min(d,max(0,r-2)). Ajusta todos los casos 
+312 XXX La fórmula del peor exceso de la regla de la derecha queda demostrada para todo n con anch
+315 XXXI La fórmula del exceso de la regla de ventanas se amplía a ancho 11.
+328 LIII La misma matriz de 56 sumas de L admite un umbral suficiente menor; mínimo exacto del auto
+333 LIX Extensión con extremos recortados y diseño óptimo de niveles en [80,120]: el radio óptimo 
+formulas 1-70 presentes una vez: True

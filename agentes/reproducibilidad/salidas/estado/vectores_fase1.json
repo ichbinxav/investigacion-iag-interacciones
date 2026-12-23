@@ -1,0 +1,17 @@
+{
+ "prueba": "vectores_fase1",
+ "programa": "vectores_05B/resumen1.py",
+ "sha_programa": "10687eddbb376f37",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.3,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

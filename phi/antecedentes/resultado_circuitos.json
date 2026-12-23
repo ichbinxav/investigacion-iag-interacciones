@@ -1,0 +1,67 @@
+{
+ "3": {
+  "matrices": 168,
+  "por_distancia": [
+   1,
+   6,
+   24,
+   51,
+   60,
+   24,
+   2
+  ],
+  "suma_optima": 579,
+  "maximo": 6,
+  "formula_3_n_menos_1": 6,
+  "transiciones": 1008,
+  "publicado_f1": 6,
+  "publicado_f2": null,
+  "gauss_suma": 684,
+  "gauss_swap": 812
+ },
+ "4": {
+  "matrices": 20160,
+  "por_distancia": [
+   1,
+   12,
+   96,
+   542,
+   2058,
+   5316,
+   7530,
+   4058,
+   541,
+   6
+  ],
+  "suma_optima": 114610,
+  "maximo": 9,
+  "formula_3_n_menos_1": 9,
+  "transiciones": 241920,
+  "publicado_f1": 12,
+  "publicado_f2": 96,
+  "gauss_suma": 153984,
+  "gauss_swap": 178752
+ },
+ "extra": {
+  "bola_8bits_radio3": [
+   1,
+   56,
+   1904,
+   50316
+  ],
+  "total": 52277,
+  "formula_publicada": [
+   1,
+   56,
+   1904,
+   50316
+  ],
+  "total_formula": 52277,
+  "orden_GL8": 5348063769211699200,
+  "fraccion_maxima_a_distancia_10_o_menos": 0.057744287966470347,
+  "pares_columnas_4bits": 210,
+  "proyecciones_4bits": 6,
+  "pares_columnas_5bits": 930,
+  "diez_proyecciones_5bits": 9300
+ }
+}

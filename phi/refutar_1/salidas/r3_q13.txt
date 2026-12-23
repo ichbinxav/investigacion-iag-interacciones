@@ -1,0 +1,5 @@
+arbol optimo: media 9.886898096304591 peor 11 hipotesis 893 1.5 s
+orden natural 12.752519596864502 | al azar media 12.006229936543486 min 11.243001119820828 | mejor orden fijo encontrado (np.float64(11.063829787234043), [15, 5, 11, 8, 12, 9, 2, 1, 14, 7, 4, 3, 6, 10, 13, 0])
+       27.14 real        26.77 user         0.27 sys
+           363282432  maximum resident set size
+           309822208  peak memory footprint

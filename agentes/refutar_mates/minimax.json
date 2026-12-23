@@ -1,0 +1,90 @@
+{
+ "rondas_completo": [
+  40,
+  0
+ ],
+ "rondas_S": {
+  "con_estrella": 340,
+  "distintos": 0,
+  "superan": 0
+ },
+ "estrella_f0": {
+  "conj": 255,
+  "equivalencia_falla": 28,
+  "superan": 0,
+  "ej": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    1
+   ]
+  ]
+ },
+ "estrella_f1": {
+  "conj": 255,
+  "equivalencia_falla": 0,
+  "superan": 0,
+  "ej": null
+ },
+ "estrella_f2": {
+  "conj": 255,
+  "equivalencia_falla": 0,
+  "superan": 0,
+  "ej": null
+ },
+ "estrella_3x3": [
+  1022,
+  0
+ ],
+ "costes_completo": {
+  "n": 213,
+  "distintos": 0,
+  "ingenua_falla": 96
+ },
+ "costes_S": {
+  "n": 1020,
+  "superan": 0,
+  "con_estrella_distintos": 0,
+  "sin_estrella_alcanzan": 68
+ },
+ "caso_122": [
+  11,
+  11,
+  false
+ ],
+ "grupo_00_11": [
+  1,
+  3,
+  5
+ ],
+ "cota_T_ej": 4,
+ "azar_f0": {
+  "conjuntos_donde_baja_la_media": 36,
+  "ej": [
+   "8/3",
+   3
+  ],
+  "con_estrella": 0
+ },
+ "seg": 2
+}

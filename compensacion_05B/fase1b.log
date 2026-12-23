@@ -1,0 +1,9 @@
+0.self_attn.o_proj 2 {'codec actual': 0.02413, 'codec cuarta': 0.01761, 'codec optima': 0.01781, 'codec ninguna': 0.02703, 'comp actual': 0.00599, 'comp cuarta': 0.00412, 'comp optima': 0.00376, 'comp ninguna': 0.00353}
+0.self_attn.o_proj 3 {'codec actual': 0.00527, 'codec cuarta': 0.00434, 'codec optima': 0.00404, 'codec ninguna': 0.00636, 'comp actual': 0.0015, 'comp cuarta': 0.001, 'comp optima': 0.00092, 'comp ninguna': 0.00085}
+0.self_attn.o_proj 4 {'codec actual': 0.00136, 'codec cuarta': 0.00106, 'codec optima': 0.0011, 'codec ninguna': 0.00161, 'comp actual': 0.00038, 'comp cuarta': 0.00026, 'comp optima': 0.00023, 'comp ninguna': 0.00022}
+12.self_attn.q_proj 2 {'codec actual': 0.04513, 'codec cuarta': 0.03689, 'codec optima': 0.03613, 'codec ninguna': 0.06039, 'comp actual': 0.02605, 'comp cuarta': 0.01825, 'comp optima': 0.01802, 'comp ninguna': 0.01648}
+12.self_attn.q_proj 3 {'codec actual': 0.01132, 'codec cuarta': 0.00909, 'codec optima': 0.00878, 'codec ninguna': 0.01624, 'comp actual': 0.00682, 'comp cuarta': 0.00461, 'comp optima': 0.00459, 'comp ninguna': 0.00415}
+12.self_attn.q_proj 4 {'codec actual': 0.00288, 'codec cuarta': 0.00227, 'codec optima': 0.00224, 'codec ninguna': 0.00402, 'comp actual': 0.00175, 'comp cuarta': 0.00118, 'comp optima': 0.00118, 'comp ninguna': 0.00107}
+6.mlp.up_proj 2 {'codec actual': 0.0793, 'codec cuarta': 0.07893, 'codec optima': 0.07803, 'codec ninguna': 0.11602, 'comp actual': 0.05897, 'comp cuarta': 0.05703, 'comp optima': 0.05708, 'comp ninguna': 0.05685}
+6.mlp.up_proj 3 {'codec actual': 0.02106, 'codec cuarta': 0.02079, 'codec optima': 0.02056, 'codec ninguna': 0.03126, 'comp actual': 0.01544, 'comp cuarta': 0.01487, 'comp optima': 0.01492, 'comp ninguna': 0.01493}
+6.mlp.up_proj 4 {'codec actual': 0.00546, 'codec cuarta': 0.0054, 'codec optima': 0.00535, 'codec ninguna': 0.0082, 'comp actual': 0.00399, 'comp cuarta': 0.00385, 'comp optima': 0.00386, 'comp ninguna': 0.00385}

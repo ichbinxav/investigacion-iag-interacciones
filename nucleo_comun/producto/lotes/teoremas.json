@@ -1,0 +1,90 @@
+{
+ "casos": 375,
+ "violaciones": {
+  "a": 0,
+  "b": 0,
+  "c1": 0,
+  "c2": 0,
+  "d": 0,
+  "e": 0
+ },
+ "peor_razon": {
+  "B2": {
+   "emparejar": 1,
+   "plan": 1
+  },
+  "B3": {
+   "emparejar": 1.45,
+   "plan": 1.2916666666666667
+  },
+  "B4": {
+   "emparejar": 2.0,
+   "plan": 1.2857142857142858
+  }
+ },
+ "contiguas": 150,
+ "contiguas_en_que_cortar_no_es_optimo": 9,
+ "cota_sobre_optimo": {
+  "azar|B2": [
+   0.944,
+   0.875
+  ],
+  "azar|B3": [
+   0.816,
+   0.745
+  ],
+  "azar|B4": [
+   0.826,
+   0.75
+  ],
+  "azar_denso|B2": [
+   0.937,
+   0.87
+  ],
+  "azar_denso|B3": [
+   0.857,
+   0.765
+  ],
+  "azar_denso|B4": [
+   0.892,
+   0.769
+  ],
+  "aristas|B2": [
+   0.975,
+   0.897
+  ],
+  "aristas|B3": [
+   0.863,
+   0.767
+  ],
+  "aristas|B4": [
+   0.851,
+   0.722
+  ],
+  "ventanas|B2": [
+   0.966,
+   0.889
+  ],
+  "ventanas|B3": [
+   0.938,
+   0.833
+  ],
+  "ventanas|B4": [
+   0.93,
+   0.791
+  ],
+  "prefijos|B2": [
+   1.0,
+   1.0
+  ],
+  "prefijos|B3": [
+   1.0,
+   1.0
+  ],
+  "prefijos|B4": [
+   1.0,
+   1.0
+  ]
+ },
+ "veces_gana_cota_consulta": 129
+}

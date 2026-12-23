@@ -1,0 +1,74 @@
+desarrollo.jsonl {'pruebas': 59, 'descartadas': 20, 'seg': 0.08795154099880165, 'rho_dep': 4.544724190829115, 'rho_graba': 7.4569098227645405, 'entradas': 5675, 'sucias': 20} cambios 8 errores 0
+todos 8 ejecuciones {'todo': 472, 'archivo': 184, 'funcion': 29, 'linea': 15, 'valores': 21} 
+  ms {'todo': 508.1, 'archivo': 139.0, 'funcion': 27.8, 'linea': 7.4, 'valores': 21.3} repeticion 18.3 
+  valores+rep / funcion: sin registro 1.421; con registro 1.398 
+  puerta ms {'funcion': 21.3, 'valores': 33.0, 'linea': 4.0} escapan {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0} malas 6
+neutros 4 ejecuciones {'todo': 236, 'archivo': 110, 'funcion': 5, 'linea': 5, 'valores': 3} 
+  ms {'todo': 255.5, 'archivo': 80.4, 'funcion': 3.8, 'linea': 3.8, 'valores': 2.4} repeticion 1.7 
+  valores+rep / funcion: sin registro 1.087; con registro 1.156 
+  puerta ms {'funcion': 3.8, 'valores': 4.1, 'linea': 3.8} escapan {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0} malas 0
+posible fallo 4 ejecuciones {'todo': 236, 'archivo': 74, 'funcion': 24, 'linea': 10, 'valores': 18} 
+  ms {'todo': 252.6, 'archivo': 58.7, 'funcion': 24.1, 'linea': 3.6, 'valores': 18.8} repeticion 16.6 
+  valores+rep / funcion: sin registro 1.473; con registro 1.436 
+  puerta ms {'funcion': 17.6, 'valores': 28.9, 'linea': 0.2} escapan {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0} malas 6
+con suspenso 3 ejecuciones {'todo': 177, 'archivo': 54, 'funcion': 13, 'linea': 10, 'valores': 13} 
+  ms {'todo': 188.8, 'archivo': 40.9, 'funcion': 6.9, 'linea': 3.6, 'valores': 6.9} repeticion 0.1 
+  valores+rep / funcion: sin registro 1.019; con registro 1.645 
+  puerta ms {'funcion': 0.4, 'valores': 0.5, 'linea': 0.2} escapan {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0} malas 6
+gana/pierde por cambio (sin registro): 1 7
+factor_.is_abundant gira {'todo': 59, 'archivo': 30, 'funcion': 1, 'linea': 1, 'valores': 0} 0 0.05 0.00 0.11 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_._divisor_sigma comp {'todo': 59, 'archivo': 30, 'funcion': 4, 'linea': 4, 'valores': 4} 4 0.09 0.09 0.11 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+primetest.is_gaussian_prime gira {'todo': 59, 'archivo': 20, 'funcion': 1, 'linea': 1, 'valores': 1} 0 0.60 0.60 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+primetest.mr comp {'todo': 59, 'archivo': 20, 'funcion': 5, 'linea': 5, 'valores': 5} 1 3.29 3.29 0.01 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.pollard_pm1 gira {'todo': 59, 'archivo': 30, 'funcion': 2, 'linea': 2, 'valores': 1} 0 2.47 1.19 0.77 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+digits.digits const {'todo': 59, 'archivo': 4, 'funcion': 4, 'linea': 1, 'valores': 4} 1 3.51 3.51 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.antidivisor_count gira {'todo': 59, 'archivo': 30, 'funcion': 1, 'linea': 1, 'valores': 1} 0 0.64 0.64 0.78 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+primetest.isprime const {'todo': 59, 'archivo': 20, 'funcion': 11, 'linea': 0, 'valores': 5} 0 17.17 11.94 16.47 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+examen.jsonl {'pruebas': 60, 'descartadas': 19, 'seg': 0.18076928999835218, 'rho_dep': 3.8261027633876283, 'rho_graba': 7.5419841889004555, 'entradas': 8665, 'sucias': 22} cambios 30 errores 0
+todos 30 ejecuciones {'todo': 1800, 'archivo': 567, 'funcion': 100, 'linea': 50, 'valores': 90} 
+  ms {'todo': 3876.9, 'archivo': 1520.2, 'funcion': 491.7, 'linea': 433.0, 'valores': 488.7} repeticion 2.7 
+  valores+rep / funcion: sin registro 0.999; con registro 1.960 
+  puerta ms {'funcion': 457.7, 'valores': 457.4, 'linea': 399.1} escapan {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0} malas 11
+neutros 15 ejecuciones {'todo': 900, 'archivo': 316, 'funcion': 76, 'linea': 34, 'valores': 68} 
+  ms {'todo': 1882.9, 'archivo': 750.2, 'funcion': 172.8, 'linea': 120.1, 'valores': 170.2} repeticion 2.0 
+  valores+rep / funcion: sin registro 0.997; con registro 1.944 
+  puerta ms {'funcion': 172.8, 'valores': 172.2, 'linea': 120.1} escapan {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0} malas 0
+posible fallo 15 ejecuciones {'todo': 900, 'archivo': 251, 'funcion': 24, 'linea': 16, 'valores': 22} 
+  ms {'todo': 1993.9, 'archivo': 770.0, 'funcion': 318.9, 'linea': 312.9, 'valores': 318.5} repeticion 0.6 
+  valores+rep / funcion: sin registro 1.001; con registro 1.969 
+  puerta ms {'funcion': 284.9, 'valores': 285.1, 'linea': 279.0} escapan {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0} malas 11
+con suspenso 9 ejecuciones {'todo': 540, 'archivo': 134, 'funcion': 12, 'linea': 11, 'valores': 12} 
+  ms {'todo': 1355.3, 'archivo': 495.2, 'funcion': 248.1, 'linea': 248.0, 'valores': 248.1} repeticion 0.1 
+  valores+rep / funcion: sin registro 1.000; con registro 1.971 
+  puerta ms {'funcion': 214.1, 'valores': 214.2, 'linea': 214.1} escapan {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0} malas 11
+gana/pierde por cambio (sin registro): 2 28
+factor_.divisor_count ramas {'todo': 60, 'archivo': 31, 'funcion': 5, 'linea': 5, 'valores': 2} 0 2.47 0.39 1.19 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.factorrat const {'todo': 60, 'archivo': 31, 'funcion': 1, 'linea': 1, 'valores': 1} 1 0.71 0.71 0.01 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.factorint gira {'todo': 60, 'archivo': 31, 'funcion': 25, 'linea': 0, 'valores': 25} 0 20.32 20.32 0.09 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_._perfect_power const {'todo': 60, 'archivo': 31, 'funcion': 2, 'linea': 0, 'valores': 2} 0 2.41 2.41 0.01 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+primetest.is_extra_strong_lucas_prp gira {'todo': 60, 'archivo': 20, 'funcion': 1, 'linea': 1, 'valores': 0} 0 0.04 0.00 0.09 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+egyptian_fraction.egypt_golomb const {'todo': 60, 'archivo': 2, 'funcion': 2, 'linea': 2, 'valores': 2} 2 34.06 34.06 0.01 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+generate.prime gira {'todo': 60, 'archivo': 11, 'funcion': 1, 'linea': 0, 'valores': 0} 0 0.06 0.00 0.04 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+generate.randprime comp {'todo': 60, 'archivo': 11, 'funcion': 1, 'linea': 1, 'valores': 1} 1 0.08 0.08 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+egyptian_fraction.egypt_greedy ramas {'todo': 60, 'archivo': 2, 'funcion': 2, 'linea': 2, 'valores': 2} 0 35.71 35.71 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.find_first_n_carmichaels const {'todo': 60, 'archivo': 31, 'funcion': 1, 'linea': 1, 'valores': 1} 1 212.92 212.92 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_._divisors ramas {'todo': 60, 'archivo': 31, 'funcion': 6, 'linea': 0, 'valores': 6} 0 1.02 1.02 0.02 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+egyptian_fraction.egypt_harmonic comp {'todo': 60, 'archivo': 2, 'funcion': 2, 'linea': 2, 'valores': 2} 0 31.36 31.36 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+egyptian_fraction.egypt_graham_jewett gira {'todo': 60, 'archivo': 2, 'funcion': 2, 'linea': 2, 'valores': 2} 0 34.28 34.28 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.proper_divisor_count const {'todo': 60, 'archivo': 31, 'funcion': 2, 'linea': 0, 'valores': 1} 0 0.58 0.20 0.45 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.smoothness_p ramas {'todo': 60, 'archivo': 31, 'funcion': 2, 'linea': 2, 'valores': 2} 0 1.70 1.70 0.02 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_._check_termination comp {'todo': 60, 'archivo': 31, 'funcion': 3, 'linea': 0, 'valores': 3} 0 2.90 2.90 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.is_perfect gira {'todo': 60, 'archivo': 31, 'funcion': 3, 'linea': 0, 'valores': 3} 0 0.12 0.12 0.02 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+primetest.is_fermat_pseudoprime const {'todo': 60, 'archivo': 20, 'funcion': 1, 'linea': 1, 'valores': 0} 0 0.01 0.00 0.04 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.drm gira {'todo': 60, 'archivo': 31, 'funcion': 1, 'linea': 1, 'valores': 1} 0 0.03 0.03 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.is_amicable signo {'todo': 60, 'archivo': 31, 'funcion': 1, 'linea': 1, 'valores': 1} 1 0.02 0.02 0.08 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_._factorint_small gira {'todo': 60, 'archivo': 31, 'funcion': 23, 'linea': 16, 'valores': 23} 0 74.95 74.95 0.02 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+egyptian_fraction.egyptian_fraction comp {'todo': 60, 'archivo': 2, 'funcion': 2, 'linea': 2, 'valores': 2} 0 33.52 33.52 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+generate.primorial ramas {'todo': 60, 'archivo': 11, 'funcion': 1, 'linea': 1, 'valores': 0} 0 0.05 0.00 0.10 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+primetest.proth_test comp {'todo': 60, 'archivo': 20, 'funcion': 1, 'linea': 1, 'valores': 1} 1 0.03 0.03 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+factor_.smoothness gira {'todo': 60, 'archivo': 31, 'funcion': 2, 'linea': 2, 'valores': 2} 0 1.67 1.67 0.02 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+modular.crt comp {'todo': 60, 'archivo': 2, 'funcion': 2, 'linea': 1, 'valores': 2} 1 0.27 0.27 0.01 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+modular.symmetric_residue gira {'todo': 60, 'archivo': 2, 'funcion': 1, 'linea': 1, 'valores': 0} 0 0.13 0.00 0.15 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+multinomial.binomial_coefficients const {'todo': 60, 'archivo': 3, 'funcion': 2, 'linea': 2, 'valores': 2} 2 0.02 0.02 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+primetest._lucas_lehmer_primality_test gira {'todo': 60, 'archivo': 20, 'funcion': 1, 'linea': 1, 'valores': 0} 0 0.28 0.00 0.28 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}
+multinomial.multinomial_coefficients comp {'todo': 60, 'archivo': 3, 'funcion': 1, 'linea': 1, 'valores': 1} 1 0.01 0.01 0.00 {'archivo': 0, 'funcion': 0, 'linea': 0, 'valores': 0, 'sucio': 0}

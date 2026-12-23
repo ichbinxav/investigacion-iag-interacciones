@@ -1,0 +1,22 @@
+{
+ "prueba": "cuatro_bits_potencia",
+ "programa": "campana_4bits/work/potencia.py",
+ "sha_programa": "d1bbc38b47eb0831",
+ "rutas_cambiadas": [
+  [
+   "/private/tmp/claude-501/s/042050857586/scratchpad/cuatro_bits",
+   1
+  ]
+ ],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.3,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

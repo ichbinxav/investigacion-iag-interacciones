@@ -1,0 +1,50 @@
+GL(3,2): 168 matrices, transiciones 1008, optimo total 579, media 3.4464, max 6, por distancia [1, 6, 24, 51, 60, 24, 2]
+   gratis ligera dos 415 2.470 
+   gratis ligera jordan 418 2.488 
+   gratis primera jordan 428 2.548 
+   gratis primera dos 428 2.548 
+   gratis ultima jordan 428 2.548 
+   gratis ultima dos 428 2.548 
+   swap2 primera jordan 684 4.071 
+   swap2 primera dos 684 4.071 
+   swap2 ultima jordan 684 4.071 
+   swap2 ultima dos 684 4.071 
+   swap2 ligera jordan 684 4.071 
+   swap2 ligera dos 684 4.071 
+   suma primera jordan 684 4.071 
+   suma primera dos 684 4.071 
+   suma ultima jordan 684 4.071 
+   suma ultima dos 684 4.071 
+   suma ligera jordan 684 4.071 
+   suma ligera dos 684 4.071 
+   swap3 ligera dos 802 4.774 
+   swap3 ligera jordan 805 4.792 
+   swap3 primera jordan 812 4.833 <<< 812
+   swap3 primera dos 812 4.833 <<< 812
+   swap3 ultima jordan 812 4.833 <<< 812
+   swap3 ultima dos 812 4.833 <<< 812
+GL(4,2): 20160 matrices, transiciones 241920, optimo total 114610, media 5.6850, max 9, por distancia [1, 12, 96, 542, 2058, 5316, 7530, 4058, 541, 6]
+   gratis ligera dos 99725 4.947 
+   gratis ligera jordan 101395 5.030 
+   gratis primera jordan 104448 5.181 
+   gratis primera dos 104448 5.181 
+   gratis ultima jordan 104448 5.181 
+   gratis ultima dos 104448 5.181 
+   swap2 primera jordan 153984 7.638 
+   swap2 primera dos 153984 7.638 
+   swap2 ultima jordan 153984 7.638 
+   swap2 ultima dos 153984 7.638 
+   swap2 ligera jordan 153984 7.638 
+   swap2 ligera dos 153984 7.638 
+   suma primera jordan 153984 7.638 
+   suma primera dos 153984 7.638 
+   suma ultima jordan 153984 7.638 
+   suma ultima dos 153984 7.638 
+   suma ligera jordan 153984 7.638 
+   suma ligera dos 153984 7.638 
+   swap3 ligera dos 174596 8.661 
+   swap3 ligera jordan 176266 8.743 
+   swap3 primera jordan 178752 8.867 
+   swap3 primera dos 178752 8.867 
+   swap3 ultima jordan 178752 8.867 
+   swap3 ultima dos 178752 8.867 

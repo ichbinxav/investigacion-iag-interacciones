@@ -1,0 +1,88 @@
+{
+  "directorio": "/Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model",
+  "parametros_denominador": 494032768,
+  "conteo_parametros": {
+    "parametros_totales": 494032768,
+    "parametros_elegibles_2d_mult128": 493961216,
+    "parametros_no_elegibles": 71552,
+    "n_tensores": 290,
+    "parametros_por_dtype": {
+      "BF16": 494032768
+    },
+    "bytes_de_cabecera_safetensors": 32288,
+    "embeddings_atados": true,
+    "nota_atado": "tie_word_embeddings=true: lm_head comparte tensor con embed_tokens y se cuenta una sola vez, igual que en model.parameters()"
+  },
+  "n_archivos": 8,
+  "bytes_totales": 999587102,
+  "bits_por_parametro": {
+    "todo": 16.18657168910707,
+    "tensores_y_su_indice": 16.000522847909554,
+    "tensores_tokenizador_y_config": 16.186559463197387
+  },
+  "bytes_por_categoria": {
+    "configuracion": 901,
+    "procedencia_y_metadatos": 755,
+    "tensores": 988097824,
+    "tokenizador": 11487622
+  },
+  "bits_por_parametro_por_categoria": {
+    "configuracion": 1.4590125325452096e-05,
+    "procedencia_y_metadatos": 1.2225909678930447e-05,
+    "tensores": 16.000522847909554,
+    "tokenizador": 0.18602202516250907
+  },
+  "archivos": [
+    {
+      "ruta": "config.json",
+      "bytes": 659,
+      "categoria": "configuracion"
+    },
+    {
+      "ruta": "generation_config.json",
+      "bytes": 242,
+      "categoria": "configuracion"
+    },
+    {
+      "ruta": "merges.txt",
+      "bytes": 1671839,
+      "categoria": "tokenizador"
+    },
+    {
+      "ruta": "model.safetensors",
+      "bytes": 988097824,
+      "categoria": "tensores"
+    },
+    {
+      "ruta": "revision.json",
+      "bytes": 755,
+      "categoria": "procedencia_y_metadatos"
+    },
+    {
+      "ruta": "tokenizer.json",
+      "bytes": 7031645,
+      "categoria": "tokenizador"
+    },
+    {
+      "ruta": "tokenizer_config.json",
+      "bytes": 7305,
+      "categoria": "tokenizador"
+    },
+    {
+      "ruta": "vocab.json",
+      "bytes": 2776833,
+      "categoria": "tokenizador"
+    }
+  ],
+  "declaracion": {
+    "numerador": "suma de los tamanos en disco de TODOS los archivos regulares del directorio, recursivamente. Incluye las cabeceras de los contenedores (las de safetensors van dentro del tamano del propio .safetensors), el tokenizador completo, los archivos de configuracion, los indices de tensores, las escalas y correcciones que esten almacenadas como tensores, y los archivos de procedencia. Se excluye unicamente .DS_Store, que es basura del sistema de archivos.",
+    "denominador": "numero de parametros del modelo de referencia sin cuantizar, leido de las cabeceras safetensors sin cargar pesos. Los tensores atados se cuentan una sola vez.",
+    "ambitos": {
+      "todo": "cifra de titular; es la que debe citarse",
+      "tensores_y_su_indice": "solo los contenedores de pesos y su indice",
+      "tensores_tokenizador_y_config": "lo minimo para servir el modelo, sin procedencia"
+    },
+    "no_incluye": "el codigo del decodificador o del nucleo de inferencia, que no esta en el directorio. Si una representacion necesita un decodificador propio que el control no necesita, esa asimetria debe declararse aparte: este contador no puede verla.",
+    "cautela": "bits/parametro de un directorio es el tamano de la representacion almacenada. No es huella de memoria al servir, ni velocidad, ni energia."
+  }
+}

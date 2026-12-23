@@ -1,0 +1,9 @@
+{"fmt": "mix", "base_MB": 5.8, "huella_carga_MB": 338.7, "huella_uso_MB": 369.7, "pico_MB": 369.7, "ultimo_ms_gpu": 4.89}
+{"fmt": "q5", "base_MB": 5.5, "huella_carga_MB": 374.8, "huella_uso_MB": 405.8, "pico_MB": 405.8, "ultimo_ms_gpu": 4.29}
+{"fmt": "q6", "base_MB": 5.4, "huella_carga_MB": 447.3, "huella_uso_MB": 478.2, "pico_MB": 478.2, "ultimo_ms_gpu": 5.25}
+{"fmt": "mix", "base_MB": 5.4, "huella_carga_MB": 338.7, "huella_uso_MB": 369.8, "pico_MB": 369.8, "ultimo_ms_gpu": 4.14}
+{"fmt": "q5", "base_MB": 5.4, "huella_carga_MB": 374.9, "huella_uso_MB": 405.9, "pico_MB": 405.9, "ultimo_ms_gpu": 6.00}
+{"fmt": "q6", "base_MB": 5.3, "huella_carga_MB": 447.3, "huella_uso_MB": 478.3, "pico_MB": 478.3, "ultimo_ms_gpu": 7.39}
+{"fmt": "mix", "base_MB": 5.4, "huella_carga_MB": 338.8, "huella_uso_MB": 369.8, "pico_MB": 369.8, "ultimo_ms_gpu": 4.14}
+{"fmt": "q5", "base_MB": 5.4, "huella_carga_MB": 374.9, "huella_uso_MB": 405.9, "pico_MB": 405.9, "ultimo_ms_gpu": 4.02}
+{"fmt": "q6", "base_MB": 5.4, "huella_carga_MB": 447.3, "huella_uso_MB": 478.3, "pico_MB": 478.3, "ultimo_ms_gpu": 6.13}

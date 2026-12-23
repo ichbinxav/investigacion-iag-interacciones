@@ -1,0 +1,25 @@
+CRITERIO h74 — escrito antes de medir (23/12/2026)
+Ya visto al escribirlo: los CSV publicados, recalculados sin ejecutar nada. No he visto ninguna medida mia.
+
+A. REPETICION (semillas del autor). Longitudes, clases y recuentos: igualdad exacta. Tiempos: solo signo del ahorro.
+   A1 fastquot (v1 y CSR), A2 learn, A3 goal, A4 irreversible, A5 quotient, A6 transfer, A7 realdata, A8 shorten.
+   Sospecha a comprobar: report.txt (60,32 % y 64,82 %) sale del rival lento v1 y no del CSV con CSR.
+B. COCIENTE CONTRA RIVALES (semillas nuevas 7400000-7400039, 5 repeticiones, mediana por mundo, bootstrap por mundo 3000).
+   Rivales: BFS directa; politica completa compacta en el espacio original (1 byte por estado y meta); la misma a demanda;
+   y, a favor del autor, cociente con refinamiento mas rapido y politica compacta a demanda.
+   Numero de consultas Q = 50, 1000, 20000, 200000.
+   Mundos: los dos del autor (x4..x256) y uno mio dificil: rejilla 15x15 con metas de una sola casilla, x16.
+   El cociente GANA en una celda si el IC95 del ahorro frente al MEJOR rival sin cociente queda entero por encima de 0.
+   PIERDE si queda entero por debajo. Si no, EMPATE.
+C. FRAGILIDAD (semillas 7410000-7410029): se cambian m = 0,1,2,5,10,50 transiciones fisicas al azar y se cuentan clases.
+   FRAGIL si con m=1 la mediana de clases crece x5 o mas.
+D. IRREVERSIBLE (semillas 7420000-7420039, tres familias del autor y una mia: rejilla 7x7 con paseos de 8-14 pasos,
+   20 mundos). Rivales: BFS adelante que mira la meta al generar; antichain adelante; bidireccional; bidireccional con antichains.
+   Longitud por tarea identica obligatoria. La dominancia inversa es UTIL si gana en tiempo total a todos (IC95 entero > 0).
+E. TRANSFERENCIA (semillas 7430000-7430099). Rival 1: BFS directa por tarea. Rival 2 (idea mia): plan antiguo elegido por firma
+   observable de profundidad 2 y comprobado ejecutandolo; si falla, BFS. Se cuenta exito y optimalidad en pares alterados.
+F. COMPRESION DE RUTAS (semillas nuevas 7401000-7401029). Rivales: indice BFS de 3000 estados mas busqueda inversa, y grupo completo (optimo).
+   El modo 42 es UTIL en un tamano si no es peor a la vez en longitud y en tiempo total que alguno de los rivales.
+G. APRENDIZAJE ACTIVO tipo L* (semillas 7440000-7440029): numero de transiciones consultadas para 50 tareas frente a las 4n
+   que lee el cociente, con % de planes correctos y optimos.
+Los resultados desfavorables se publican igual.

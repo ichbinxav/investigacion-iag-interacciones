@@ -1,0 +1,2 @@
+calendario D=1 {"propuesta": {"lecturas": 149044.0, "ahorro_propuesta": 0.0, "tarde": 0}, "tabla16": {"lecturas": 156922.0, "ahorro_propuesta": 0.050203285708823486, "tarde": 0}, "dos": {"lecturas": 214062.0, "ahorro_propuesta": 0.3037344320804253, "tarde": 0}, "tres": {"lecturas": 163437.0, "ahorro_propuesta": 0.08806451415530148, "tarde": 0}, "umbral_tres": [0.65, 0.93]}
+salida 0

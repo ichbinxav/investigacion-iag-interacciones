@@ -1,0 +1,58 @@
+mundos 3240 semillas 30
+
+C1 falsas alarmas
+  certificado        0/810 = 0.00 % IC95 [0.00, 0.45] {'cat': 0, 'sinley': 0, 'ruido_sesgado': 0}
+  mdl_ampliado       0/810 = 0.00 % IC95 [0.00, 0.45] {'cat': 0, 'sinley': 0, 'ruido_sesgado': 0}
+  residuo_permutado  13/810 = 1.60 % IC95 [0.86, 2.73] {'cat': 6, 'sinley': 3, 'ruido_sesgado': 4}
+  mdl_completo       225/810 = 27.78 % IC95 [24.72, 31.00] {'cat': 0, 'sinley': 0, 'ruido_sesgado': 225}
+  bondad_mdl         23/810 = 2.84 % IC95 [1.81, 4.23] {'cat': 16, 'sinley': 1, 'ruido_sesgado': 6}
+  arbol              6/810 = 0.74 % IC95 [0.27, 1.61] {'cat': 0, 'sinley': 6, 'ruido_sesgado': 0}
+  arbol_pasado       4/810 = 0.49 % IC95 [0.13, 1.26] {'cat': 0, 'sinley': 4, 'ruido_sesgado': 0}
+  tabla_completa     4/810 = 0.49 % IC95 [0.13, 1.26] {'cat': 0, 'sinley': 4, 'ruido_sesgado': 0}
+  evidencia maxima en mundos nulos -11.48 nats (umbral 4.61)
+
+C2 variable oculta afirmada / cualquier alarma
+  certificado        96.4 % / 96.4 %
+  mdl_ampliado       99.5 % / 99.5 %
+  residuo_permutado  76.2 % / 92.8 %
+  mdl_completo       99.6 % / 99.6 %
+  bondad_mdl         0.0 % / 31.1 %
+  arbol              0.0 % / 9.5 %
+  arbol_pasado       0.0 % / 61.6 %
+  tabla_completa     0.0 % / 1.6 %
+
+C3-C4 diferencia de acierto en ocultas, certificado menos rival
+  mdl_ampliado       -0.78 puntos [-1.09, -0.49] | acierto rival 0.790
+  residuo_permutado  +5.83 puntos [+5.09, +6.60] | acierto rival 0.724
+  mdl_completo       -0.78 puntos [-1.07, -0.51] | acierto rival 0.790
+  bondad_mdl         +33.04 puntos [+32.34, +33.76] | acierto rival 0.451
+  arbol              +39.46 puntos [+38.80, +40.17] | acierto rival 0.387
+  arbol_pasado       +17.41 puntos [+16.82, +18.02] | acierto rival 0.608
+  tabla_completa     +52.57 puntos [+52.05, +53.10] | acierto rival 0.256
+  solo_catalogo      +33.12 puntos [+32.40, +33.85] | acierto rival 0.451
+  acierto certificado 0.782
+  tope realista (filtro con leyes verdaderas) en despl+leyes 0.760; certificado 0.740; mdl_ampliado 0.752; mdl_completo 0.752
+
+Por n y ruido (oc_despl+oc_period+oc_leyes): % oculta certificado / mdl_completo ; acierto
+  n= 150 ruido=0.05   98.9 / 100.0 ; 0.884 / 0.887
+  n= 150 ruido=0.15   91.1 /  97.8 ; 0.779 / 0.800
+  n= 150 ruido=0.30   77.8 /  98.9 ; 0.613 / 0.659
+  n= 400 ruido=0.05  100.0 / 100.0 ; 0.898 / 0.898
+  n= 400 ruido=0.15  100.0 / 100.0 ; 0.808 / 0.808
+  n= 400 ruido=0.30  100.0 / 100.0 ; 0.678 / 0.678
+  n=1000 ruido=0.05  100.0 / 100.0 ; 0.891 / 0.891
+  n=1000 ruido=0.15  100.0 / 100.0 ; 0.806 / 0.806
+  n=1000 ruido=0.30  100.0 / 100.0 ; 0.680 / 0.680
+
+Recuperacion por el certificado cuando dice oculta
+  oc_despl     245 mundos; juego de leyes exacto 99.2 %; valor oculto acertado 96.9 % de los pasos
+  oc_period    270 mundos; juego de leyes exacto 100.0 %; valor oculto acertado 100.0 % de los pasos
+  oc_leyes     266 mundos; juego de leyes exacto 97.7 %; valor oculto acertado 94.2 % de los pasos
+  oc_empujada  254 mundos; juego de leyes exacto 98.0 %; valor oculto acertado 90.6 % de los pasos
+
+C5 variable oculta con memoria afirmada en falso
+  obs_tabla       {'certificado': 0, 'mdl_ampliado': 0, 'residuo_permutado': 0, 'mdl_completo': 0} de 270
+  obs_puerta      {'certificado': 0, 'mdl_ampliado': 0, 'residuo_permutado': 0, 'mdl_completo': 0} de 270
+  oc_iid          {'certificado': 4, 'mdl_ampliado': 4, 'residuo_permutado': 3, 'mdl_completo': 266} de 270
+  trampa_suma4    {'certificado': 0, 'mdl_ampliado': 0, 'residuo_permutado': 0, 'mdl_completo': 0} de 270
+  trampa_retardo  {'certificado': 0, 'mdl_ampliado': 8, 'residuo_permutado': 6, 'mdl_completo': 6} de 270

@@ -1,0 +1,4 @@
+dos modelos con la misma cache, original : B contesta: modelo A
+dos modelos con la misma cache, corregido: rechazado: hay que decir que modelo es: entra en la clave de la cache | con nombre: B contesta: modelo B
+respuesta "yes" con margen 99 y umbral 1: expanded llamadas 2
+pruebas originales: 8 fallos 0

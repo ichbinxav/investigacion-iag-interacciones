@@ -1,0 +1,52 @@
+orig       715653120   988065536 16.0000 bpp  PPL 24.388  | ensayo 20.396
+codec2      95539200   367951616 2.1360 bpp  PPL 116.979 +379.65% [365.48, 396.11] bloques [361.35, 399.86] | ensayo 102.838
+comp2       95539200   367951616 2.1360 bpp  PPL 46.526 +90.77% [87.10, 94.88] bloques [86.37, 95.66] | ensayo 40.701
+codec3     140267520   412679936 3.1360 bpp  PPL 32.167 +31.89% [31.22, 32.59] bloques [30.95, 32.88] | ensayo 26.825
+comp3      140267520   412679936 3.1360 bpp  PPL 28.052 +15.02% [14.56, 15.49] bloques [14.42, 15.62] | ensayo 23.616
+rtn3       139776000   412188416 3.1250 bpp  PPL 849.914 +3384.95% [3286.21, 3485.56] bloques [3222.21, 3559.18] | ensayo 820.372
+gptq3      139776000   412188416 3.1250 bpp  PPL 38.888 +59.45% [58.01, 60.90] bloques [57.44, 61.56] | ensayo 33.001
+codec4     184995840   457408256 4.1360 bpp  PPL 25.959 +6.44% [6.21, 6.67] bloques [6.16, 6.74] | ensayo 21.654
+comp4      184995840   457408256 4.1360 bpp  PPL 25.188 +3.28% [3.11, 3.45] bloques [3.08, 3.49] | ensayo 21.076
+rtn4       184504320   456916736 4.1250 bpp  PPL 34.257 +40.47% [39.68, 41.27] bloques [39.40, 41.58] | ensayo 28.705
+gptq4      184504320   456916736 4.1250 bpp  PPL 26.992 +10.68% [10.34, 11.02] bloques [10.27, 11.14] | ensayo 22.566
+gptq_of    186885120   459297536 4.1782 bpp  PPL 29.037 +19.06% [18.60, 19.53] bloques [18.51, 19.66] | ensayo 24.06
+awq_of     185902080   458314496 4.1562 bpp  PPL 28.972 +18.80% [18.35, 19.25] bloques [18.26, 19.37] | ensayo 24.325
+codecq2     95539200   367951616 2.1360 bpp  PPL 83.630 +242.91% [238.14, 247.76] bloques [235.54, 250.77] | ensayo 71.126
+codecq3    140267520   412679936 3.1360 bpp  PPL 30.283 +24.17% [23.62, 24.72] bloques [23.49, 24.87] | ensayo 25.208
+codecq4    184995840   457408256 4.1360 bpp  PPL 25.559 +4.80% [4.59, 5.01] bloques [4.57, 5.02] | ensayo 21.397
+compn2      95047680   367460096 2.1250 bpp  PPL 39.360 +61.39% [59.71, 63.19] bloques [58.99, 63.96] | ensayo 33.853
+compn3     139776000   412188416 3.1250 bpp  PPL 26.921 +10.38% [10.02, 10.76] bloques [9.85, 10.87] | ensayo 22.687
+compn4     184504320   456916736 4.1250 bpp  PPL 24.965 +2.37% [2.22, 2.52] bloques [2.18, 2.55] | ensayo 20.937
+comp2 vs codec2      -60.23% [-61.59, -58.94] bloques [-61.74, -58.69] mejora 845/854
+comp3 vs codec3      -12.79% [-13.18, -12.40] bloques [-13.32, -12.29] mejora 830/854
+comp4 vs codec4      -2.97% [-3.20, -2.73] bloques [-3.27, -2.67] mejora 690/854
+gptq3 vs rtn3        -95.42% [-95.54, -95.31] bloques [-95.61, -95.23] mejora 854/854
+gptq4 vs rtn4        -21.21% [-21.59, -20.83] bloques [-21.72, -20.68] mejora 854/854
+codec3 vs rtn3       -96.22% [-96.32, -96.11] bloques [-96.38, -96.04] mejora 854/854
+codec4 vs rtn4       -24.22% [-24.62, -23.82] bloques [-24.75, -23.70] mejora 854/854
+comp3 vs gptq3       -27.86% [-28.38, -27.35] bloques [-28.57, -27.17] mejora 854/854
+comp4 vs gptq4       -6.68% [-6.96, -6.41] bloques [-7.01, -6.39] mejora 815/854
+codec3 vs gptq3      -17.28% [-17.92, -16.65] bloques [-18.18, -16.38] mejora 825/854
+codec4 vs gptq4      -3.83% [-4.13, -3.53] bloques [-4.21, -3.48] mejora 678/854
+comp4 vs gptq_of     -13.25% [-13.58, -12.92] bloques [-13.67, -12.86] mejora 850/854
+comp4 vs awq_of      -13.06% [-13.39, -12.73] bloques [-13.47, -12.67] mejora 850/854
+codec4 vs gptq_of    -10.60% [-10.92, -10.28] bloques [-10.96, -10.26] mejora 840/854
+codec4 vs awq_of     -10.40% [-10.75, -10.06] bloques [-10.81, -10.00] mejora 827/854
+gptq4 vs gptq_of     -7.04% [-7.39, -6.69] bloques [-7.45, -6.62] mejora 779/854
+comp3 vs gptq_of     -3.39% [-3.81, -2.97] bloques [-3.88, -2.95] mejora 617/854
+comp3 vs awq_of      -3.18% [-3.55, -2.80] bloques [-3.64, -2.75] mejora 619/854
+codecq2 vs codec2    -28.51% [-30.68, -26.57] bloques [-30.88, -26.15] mejora 824/854
+codecq3 vs codec3    -5.86% [-6.30, -5.41] bloques [-6.41, -5.32] mejora 690/854
+codecq4 vs codec4    -1.54% [-1.79, -1.29] bloques [-1.83, -1.28] mejora 567/854
+compn2 vs comp2      -15.40% [-16.97, -13.96] bloques [-17.04, -13.98] mejora 819/854
+compn3 vs comp3      -4.03% [-4.37, -3.69] bloques [-4.42, -3.68] mejora 672/854
+compn4 vs comp4      -0.89% [-1.07, -0.70] bloques [-1.11, -0.68] mejora 532/854
+compn2 vs codec2     -66.35% [-67.40, -65.41] bloques [-67.51, -65.23] mejora 853/854
+compn3 vs codec3     -16.31% [-16.70, -15.92] bloques [-16.84, -15.85] mejora 850/854
+compn4 vs codec4     -3.83% [-4.05, -3.60] bloques [-4.09, -3.58] mejora 757/854
+compn3 vs gptq3      -30.77% [-31.30, -30.23] bloques [-31.51, -30.10] mejora 854/854
+compn4 vs gptq4      -7.51% [-7.79, -7.23] bloques [-7.88, -7.19] mejora 825/854
+compn4 vs gptq_of    -14.02% [-14.35, -13.69] bloques [-14.43, -13.65] mejora 853/854
+compn4 vs awq_of     -13.83% [-14.16, -13.50] bloques [-14.24, -13.44] mejora 852/854
+compn3 vs gptq_of    -7.29% [-7.66, -6.91] bloques [-7.80, -6.87] mejora 762/854
+compn3 vs awq_of     -7.08% [-7.45, -6.71] bloques [-7.61, -6.62] mejora 764/854

@@ -1,0 +1,4 @@
+16430 programas; 158 registros; 256 casos de suficiencia; 1008 de minimalidad; contradicciones: 0
+sin vaciar: f en pA True | f en pB False
+vaciando: f en pB True
+tras romper f fallan de verdad ['pB'] ; seleccion con registro sucio ejecuta ['pA']

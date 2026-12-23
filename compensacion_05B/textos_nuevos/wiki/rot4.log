@@ -1,0 +1,30 @@
+[turno] empieza 17:19:48
+rot4 capa 0 8 s huella 1125 MB, maxima 1193 MB
+rot4 capa 1 15 s huella 1125 MB, maxima 1226 MB
+rot4 capa 2 22 s huella 1135 MB, maxima 1236 MB
+rot4 capa 3 30 s huella 1179 MB, maxima 1247 MB
+rot4 capa 4 38 s huella 1158 MB, maxima 1257 MB
+rot4 capa 5 46 s huella 1167 MB, maxima 1268 MB
+2026-12-22 17:20:42.451 Python[28180:886721] Error creating directory 
+ The volume ‚ÄúMacintosh HD‚Äù is out of space. You can‚Äôt save the file ‚Äúmpsgraph-28180-2026-12-22_17_20_42-3152165644‚Äù because the volume ‚ÄúMacintosh HD‚Äù is out of space.
+rot4 capa 6 55 s huella 1177 MB, maxima 1277 MB
+rot4 capa 7 63 s huella 1187 MB, maxima 1287 MB
+rot4 capa 8 70 s huella 1198 MB, maxima 1298 MB
+rot4 capa 9 77 s huella 1209 MB, maxima 1308 MB
+rot4 capa 10 86 s huella 1250 MB, maxima 1319 MB
+rot4 capa 11 94 s huella 1228 MB, maxima 1328 MB
+rot4 capa 12 102 s huella 1241 MB, maxima 1338 MB
+rot4 capa 13 110 s huella 1250 MB, maxima 1351 MB
+rot4 capa 14 118 s huella 1259 MB, maxima 1360 MB
+rot4 capa 15 126 s huella 1269 MB, maxima 1369 MB
+rot4 capa 16 133 s huella 1314 MB, maxima 1380 MB
+rot4 capa 17 141 s huella 1291 MB, maxima 1392 MB
+rot4 capa 18 148 s huella 1332 MB, maxima 1401 MB
+rot4 capa 19 155 s huella 1308 MB, maxima 1406 MB
+rot4 capa 20 163 s huella 1366 MB, maxima 1418 MB
+rot4 capa 21 171 s huella 1350 MB, maxima 1448 MB
+rot4 capa 22 178 s huella 1390 MB, maxima 1459 MB
+rot4 capa 23 185 s huella 1367 MB, maxima 1468 MB
+rot4 ensayo (cal reservada) PPL 21.2100 216 s huella 957 MB, maxima 1468 MB
+rot4 {} FIN bytes 184504320 t 343 huella 1107 MB, maxima 1468 MB
+[turno] acaba 17:25:32 codigo 0

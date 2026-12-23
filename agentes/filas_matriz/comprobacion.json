@@ -1,0 +1,38 @@
+{
+ "filas": 199,
+ "Estado": {
+  "documentado": 184,
+  "reproducido": 15
+ },
+ "Respaldo": {
+  "simulacion": 131,
+  "demostracion": 54,
+  "retrospectivo": 14
+ },
+ "Signo": {
+  "favorable": 48,
+  "neutral": 103,
+  "desfavorable": 48
+ },
+ "Tipo": {
+  "experimento": 136,
+  "matematica": 53,
+  "algoritmo": 6,
+  "economia": 4
+ },
+ "División": {
+  "1. IA": 112,
+  "Fundamentos comunes": 57,
+  "4. Sensores y telemetría": 23,
+  "2. Imagen y fotónica": 7
+ },
+ "aritmetica_comprobada": 133,
+ "aritmetica_mala": [],
+ "cifras_sin_localizar": [],
+ "cruces": {
+  "misma idea": 32,
+  "concuerda": 32
+ },
+ "filas_con_cruce": 55,
+ "cruces_en_top10_automatico": 13
+}

@@ -1,0 +1,9 @@
+radio compartido 4 evaluaciones 32823 (bola 96 ) distancia total 416
+radio compartido 5 evaluaciones 14841 (bola 234 ) distancia total 416
+radio compartido 6 evaluaciones 6847 (bola 543 ) distancia total 416
+radio compartido 7 evaluaciones 3814 (bola 1218 ) distancia total 416
+radio compartido 8 evaluaciones 3660 (bola 2664 ) distancia total 416
+radio compartido 9 evaluaciones 6057 (bola 5721 ) distancia total 416
+        0.14 real         0.12 user         0.01 sys
+            26361856  maximum resident set size
+            17449416  peak memory footprint

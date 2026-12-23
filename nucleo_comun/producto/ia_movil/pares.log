@@ -1,0 +1,5 @@
+  h=Hi[k]*hs[k]; a=U.T@h; hr=h-U@a; q=np.abs(hr).max()/127; ac=a*cs; g=np.abs(ac).max()/32767
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/ia_movil/mide.py:8: RuntimeWarning: invalid value encountered in matmul
+  h=Hi[k]*hs[k]; a=U.T@h; hr=h-U@a; q=np.abs(hr).max()/127; ac=a*cs; g=np.abs(ac).max()/32767
+pares 5777 273.85552620887756
+s 273.85557293891907

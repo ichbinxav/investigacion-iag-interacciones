@@ -1,0 +1,13 @@
+v1  2026-12-22 08:13:13. Paró por memoria (2,71 GB). Dejó UNA medida: partida en las 152 ventanas ya gastadas (mediciones_v1_descartada.jsonl). No se usa.
+v2  2026-12-22 09:14:21. Corrección de memoria (franjas del vocabulario, Qwen2 sin transformers). Algoritmo, ventanas y criterios sin cambios.
+v2b Solo cambia una frase de PROTOCOLO.md: decía «sin medir nada» y no era cierto. Código idéntico a v2.
+2026-12-22 09:14:34
+v2 también paró por memoria (1,52 GB) en la misma comprobación.
+v3  Memoria por debajo de 1,5 GB (pico 1,43), 64 ventanas de calibración en vez de 128, sin +3 en redes internas, fases seguidas en un proceso.
+v3 paró por memoria (1,65 GB) en la misma comprobación: solo había medido la partida y el sencillo, o parte, en ventanas ya gastadas.
+v4  Escritura por tensor entero, sin copias ni codificación anticipada. Algoritmo, ventanas y criterios como en v3.
+Ninguna medida de calibración, validación ni examen es anterior a v4. 2026-12-22 12:51:15
+2026-12-22 15:01:06 Decidido antes del examen: la variante por tensor NO se ejecuta (unos 5-6 turnos más de GPU compartida).
+b54a9d14ac8f13748670dc8f1e1a3afdb3aa314c3b0821b56f6d0dd4e87e1e96  brazos.json
+651be8b32f7f02c0780702c1739fa83b5de78724b400aa620ed588d124d7f8ae  examen.py
+repartos congelados 2026-12-22 15:32:08

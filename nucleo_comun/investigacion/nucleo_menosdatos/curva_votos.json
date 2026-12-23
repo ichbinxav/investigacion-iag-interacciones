@@ -1,0 +1,416 @@
+{
+ "app": "votos",
+ "desarrollo": 5145,
+ "familias": 14,
+ "riesgo": 0.01,
+ "segundos_carga": 8.84597110748291,
+ "mismas_particiones": {
+  "0": {
+   "reparto como el núcleo, sin tabla": [
+    3.4436528497409324,
+    0.0025906735751295338,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "A elige una, S con todo delta": [
+    2.2260362694300517,
+    0.007124352331606218,
+    [
+     "voto",
+     0,
+     1
+    ],
+    2.0
+   ],
+   "todas las familias, todos los casos": [
+    3.4436528497409324,
+    0.0025906735751295338,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "mitad de delta a la propuesta, resto a las demás": [
+    3.4436528497409324,
+    0.0025906735751295338,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "P* sin tabla (1/4 propuesta, 1/4 resto, 1/2 sin usar)": [
+    3.4436528497409324,
+    0.0025906735751295338,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "solo la familia propuesta, todos los casos": [
+    3.4436528497409324,
+    0.0025906735751295338,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ]
+  },
+  "1": {
+   "reparto como el núcleo, sin tabla": [
+    3.3724093264248705,
+    0.003238341968911917,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "A elige una, S con todo delta": [
+    3.3724093264248705,
+    0.003238341968911917,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "todas las familias, todos los casos": [
+    3.3724093264248705,
+    0.003238341968911917,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "mitad de delta a la propuesta, resto a las demás": [
+    3.3724093264248705,
+    0.003238341968911917,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "P* sin tabla (1/4 propuesta, 1/4 resto, 1/2 sin usar)": [
+    3.3724093264248705,
+    0.003238341968911917,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ],
+   "solo la familia propuesta, todos los casos": [
+    3.3724093264248705,
+    0.003238341968911917,
+    [
+     "voto",
+     0,
+     1
+    ],
+    3.0
+   ]
+  }
+ },
+ "curva": {
+  "300": {
+   "reparto como el núcleo, sin tabla": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "A elige una, S con todo delta": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "todas las familias, todos los casos": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "mitad de delta a la propuesta, resto a las demás": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "P* sin tabla (1/4 propuesta, 1/4 resto, 1/2 sin usar)": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "solo la familia propuesta, todos los casos": {
+    "coste_medio": 0.10264946506745849,
+    "error": 0.009986611609548625,
+    "tasa": 0.0027966976264189886,
+    "tasa_poblacion": 0.0026336248785228376,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   }
+  },
+  "500": {
+   "reparto como el núcleo, sin tabla": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "A elige una, S con todo delta": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "todas las familias, todos los casos": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "mitad de delta a la propuesta, resto a las demás": {
+    "coste_medio": 0.12071786160558284,
+    "error": 0.011057235771690675,
+    "tasa": 0.002163616792249731,
+    "tasa_poblacion": 0.0019533527696793005,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "P* sin tabla (1/4 propuesta, 1/4 resto, 1/2 sin usar)": {
+    "coste_medio": 0.12071786160558284,
+    "error": 0.011057235771690675,
+    "tasa": 0.002163616792249731,
+    "tasa_poblacion": 0.0019533527696793005,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "solo la familia propuesta, todos los casos": {
+    "coste_medio": 0.07999670704877755,
+    "error": 0.00721792102417209,
+    "tasa": 0.003918191603875134,
+    "tasa_poblacion": 0.0036929057337220608,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   }
+  },
+  "900": {
+   "reparto como el núcleo, sin tabla": {
+    "coste_medio": 1.0,
+    "error": 0.0,
+    "tasa": 0.0,
+    "tasa_poblacion": 0.0,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 20,
+    "rep": 20
+   },
+   "A elige una, S con todo delta": {
+    "coste_medio": 0.12435954592014986,
+    "error": 0.008076400191785146,
+    "tasa": 0.0018138987043580684,
+    "tasa_poblacion": 0.0016618075801749272,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "todas las familias, todos los casos": {
+    "coste_medio": 0.11649948088900768,
+    "error": 0.006492330631699968,
+    "tasa": 0.0018374558303886923,
+    "tasa_poblacion": 0.0016812439261418856,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "mitad de delta a la propuesta, resto a las demás": {
+    "coste_medio": 0.07329731394245839,
+    "error": 0.003636474841393427,
+    "tasa": 0.0037455830388692566,
+    "tasa_poblacion": 0.0035471331389698734,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "P* sin tabla (1/4 propuesta, 1/4 resto, 1/2 sin usar)": {
+    "coste_medio": 0.0870190822616863,
+    "error": 0.005063427060058453,
+    "tasa": 0.002850412249705536,
+    "tasa_poblacion": 0.0026919339164237117,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "solo la familia propuesta, todos los casos": {
+    "coste_medio": 0.07329731394245839,
+    "error": 0.003636474841393427,
+    "tasa": 0.0037455830388692566,
+    "tasa_poblacion": 0.0035471331389698734,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   }
+  },
+  "1800": {
+   "reparto como el núcleo, sin tabla": {
+    "coste_medio": 0.09482203617562245,
+    "error": 0.006183342564162952,
+    "tasa": 0.002750373692077728,
+    "tasa_poblacion": 0.002585034013605442,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "A elige una, S con todo delta": {
+    "coste_medio": 0.08350472073673273,
+    "error": 0.005070171660969054,
+    "tasa": 0.003094170403587444,
+    "tasa_poblacion": 0.0029931972789115644,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "todas las familias, todos los casos": {
+    "coste_medio": 0.07665709256491479,
+    "error": 0.0024934818103576313,
+    "tasa": 0.0031240657698056802,
+    "tasa_poblacion": 0.0030612244897959178,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "mitad de delta a la propuesta, resto a las demás": {
+    "coste_medio": 0.06754152772000287,
+    "error": 0.001068555031177792,
+    "tasa": 0.0033632286995515697,
+    "tasa_poblacion": 0.0034499514091350823,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "P* sin tabla (1/4 propuesta, 1/4 resto, 1/2 sin usar)": {
+    "coste_medio": 0.07097608157955858,
+    "error": 0.002036478978638331,
+    "tasa": 0.003303437967115097,
+    "tasa_poblacion": 0.003304178814382896,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "solo la familia propuesta, todos los casos": {
+    "coste_medio": 0.06292727916246497,
+    "error": 0.0024036579749822005,
+    "tasa": 0.004349775784753364,
+    "tasa_poblacion": 0.004305150631681244,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   }
+  },
+  "3600": {
+   "reparto como el núcleo, sin tabla": {
+    "coste_medio": 0.0686217096587188,
+    "error": 0.0027446607411131937,
+    "tasa": 0.00372168284789644,
+    "tasa_poblacion": 0.0035762876579203116,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "A elige una, S con todo delta": {
+    "coste_medio": 0.06290615426633749,
+    "error": 0.0018738501029141406,
+    "tasa": 0.004207119741100323,
+    "tasa_poblacion": 0.0041399416909620994,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "todas las familias, todos los casos": {
+    "coste_medio": 0.06634337119691104,
+    "error": 0.00015332098220887484,
+    "tasa": 0.0036245954692556634,
+    "tasa_poblacion": 0.003498542274052478,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "mitad de delta a la propuesta, resto a las demás": {
+    "coste_medio": 0.06518283448014744,
+    "error": 0.0010801581847027786,
+    "tasa": 0.003915857605177994,
+    "tasa_poblacion": 0.003712342079689019,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "P* sin tabla (1/4 propuesta, 1/4 resto, 1/2 sin usar)": {
+    "coste_medio": 0.06634337119691104,
+    "error": 0.00015332098220887484,
+    "tasa": 0.0036245954692556634,
+    "tasa_poblacion": 0.003498542274052478,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   },
+   "solo la familia propuesta, todos los casos": {
+    "coste_medio": 0.06518283448014744,
+    "error": 0.0010801581847027786,
+    "tasa": 0.003915857605177994,
+    "tasa_poblacion": 0.003712342079689019,
+    "incumplen_en_poblacion": 0,
+    "sin_ahorro": 0,
+    "rep": 20
+   }
+  }
+ },
+ "segundos": 34.978607177734375
+}

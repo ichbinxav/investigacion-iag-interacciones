@@ -1,0 +1,17 @@
+% de avisos (300 pasos), y error/ruido de la ley elegida
+                                           entrada ±1,5: ruido 1 %, 5 % | entrada ±0,3: ruido 1 %
+  (control) ley correcta                      5 % (x1.0)     0 % (x1.0)     2 % (x1.0)
+  (en el diccionario) producto x*u          100 % (x13.9)   100 % (x3.0)   100 % (x1.2)
+  entrada anterior 0,2*u(t-1)               100 % (x2.1)    98 % (x1.1)     8 % (x1.0)
+  retardo 6: 0,2*x(t-5)                     100 % (x21.3)   100 % (x4.4)   100 % (x4.8)
+  coseno del previo 0,2*cos(3 previo)        12 % (x14.1)     8 % (x3.0)   100 % (x2.2)
+  entrada saturada 0,2*sen(3u)                2 % (x13.8)     2 % (x2.9)     0 % (x1.1)
+  ciclo de 12 pasos, 0,1                     10 % (x7.1)     8 % (x1.7)   100 % (x6.8)
+  triple producto 0,15*x*previo*u           100 % (x21.7)    98 % (x4.5)     2 % (x1.0)
+  salto raro: +0,3 si x>1,5                 100 % (x4.3)   100 % (x1.3)     2 % (x1.0)
+  producto con retardo 0,15*x(t-2)*u        100 % (x14.0)   100 % (x3.0)   100 % (x1.2)
+falsos avisos con la ley correcta y ruido raro (entrada ±1,5, ruido 5 %):
+  normal: 0.0 %
+  t3: 1.2 %
+  correlado: 2.5 %
+  crece con |x|: 23.8 %

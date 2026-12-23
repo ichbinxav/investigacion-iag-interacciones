@@ -1,0 +1,33 @@
+{
+  "hypotheses": 128,
+  "queries": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "primitive": "XOR(x,AND(XOR(x,y),XOR(x,z)))",
+  "expanded_cost": 4,
+  "transfer": [
+    {
+      "task": "vote",
+      "correct": 8,
+      "total": 8
+    },
+    {
+      "task": "median",
+      "correct": 8,
+      "total": 8
+    },
+    {
+      "task": "carry",
+      "correct": 8,
+      "total": 8
+    }
+  ],
+  "retained": 128,
+  "total_old": 128
+}

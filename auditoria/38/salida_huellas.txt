@@ -1,0 +1,16 @@
+<class 'dict'> ['algorithm', 'snapshot_at_local', 'scope', 'files']
+240 bad ['README.md', 'Reports/dashboard/index.html'] mis []
+no listados Counter({'Benchmarks/Mac_Qwen': 361, 'Reproducibility/SHA256SUMS.json': 1})
+json embebido == status: True
+json embebido == status: False
+{'audit_kind': 'static_archive_inventory_and_crc', 'audit_local_date': '2026-12-22', 'timezone': 'Europe/Paris', 'scientific_experiments_executed': False, 'models_extracted': False, 'archive_count': 32, 'limits': 'dict2', 'archives': 'list32', 'observations': 'list0', 'summary': 'dict8', 'historical_mapping': 'list22', 'wl1_identity': 'dict4', 'scientific_execution_in_this_audit': 'dict4', 'python_ast': 'dict2', 'source_context': 'dict4', 'pending_library_zip_downloads_at_audit': 'list22', 'cross_version_dependencies': 'list9', 'selected_archived_result_evidence': 'list6'}
+awq 730652248 {'qweight': 178913280, 'qzeros': 1397760, 'lm_head': 272269312, 'embed': 272269312, 'weight': 87808, 'scales': 5591040, 'bias': 55296} bpw 11.831640252656277 sin lm_head duplicado 7.422713078011862
+  solo matrices cuantizadas: params 357826560 bpw 4.15625
+gptq 459383592 {'g_idx': 983040, 'qweight': 178913280, 'qzeros': 1397760, 'embed': 272269312, 'weight': 87808, 'scales': 5591040, 'bias': 55296} bpw 7.438916958641901 sin lm_head duplicado 7.438916958641901
+  solo matrices cuantizadas: params 357826560 bpw 4.178228021978022
+ id="status-data" type="application/json" 27236 True {'schema_version': 2, 'updated_at_local': '2026-12-22T02:16:53.447947+01:00', 'timezone': 'Europe/Paris', 'summary': 'Preparación local y auditorías completadas parcialmente; ejecución remota bloqueada. Investigación integral no completada.', 'campaign_state': 'blocked_for_remote_execution', 'slurm'
+ id="scope-data" type="application/json" 161 False {'bits': [8, 6, 5, 4, 3.75, 3.5, 3.25, 3, 2.875, 2.75, 2.625, 2.5, 2.375, 2.25, 2, 1.75, 1.5], 'savings': [50, 55, 60, 62.5, 65, 67.5, 70, 72.5, 75, 80, 85, 90]}
+manif 2610 disco 2610 extra [] faltan [] bytes 4435775979
+tamanos distintos [] huellas revisadas 2555 85686985 malas []
+copia vs vivo distinto tamano [] no en vivo []
+{'zip_bytes': 1326392806, 'expanded_bytes': 1468799636, 'entries': 2993, 'text_bytes_extracted': 8229610, 'text_files_extracted': 1667, 'crc_passed': 32, 'unsafe_paths': 0, 'python_imports': ['adaptive', 'adjunct12', 'analysis4', 'analyze', 'analyze11', 'apply6', 'argparse', 'ast', 'attention7', 'attest12', 'autovalidate', 'awfetch', 'bank', 'blocks', 'body', 'body16', 'body19', 'body20', 'bound12', 'budget', 'buffer12', 'build', 'bypass', 'certificate', 'choose12', 'code19', 'code20', 'codec', 'collections', 'common', 'compare', 'concurrent', 'contextlib', 'contrast11', 'contrast_check', 'cop

@@ -1,0 +1,14 @@
+A para n=127, no se usa: 0.427710434013972
+brecha<=5%: XLIV primer f 14 brecha 4.7917 | f=13: 5.1248 | f=12: 5.5076
+brecha<=5%: n=127 (no se usa) primer f 13 brecha 4.833 | f=13: 4.833 | f=12: 5.1929
+brecha<=5%: impreso 0,42084 primer f 13 brecha 4.8829 | f=13: 4.8829 | f=12: 5.2468
+A minima para f=13: 0.40476190476190477
+sobrecoste sobre certificado <=5% desde f = 22
+borde k=1 n 2 w 2 G 1 cota G/2 0.5 valor con azar 0.5 1/2
+borde k=1 n 3 w 2 G 1 cota G/2 0.5 valor con azar 0.6 3/5
+borde k=1 n 4 w 2 G 1 cota G/2 0.5 valor con azar 0.666667 2/3
+borde k=1 n 5 w 2 G 2 cota G/2 1.0 valor con azar 1.023256 44/43
+borde k=1 n 3 w 3 G 2 cota G/2 1.0 valor con azar 1.0 1
+borde k=1 n 4 w 3 G 2 cota G/2 1.0 valor con azar 1.142857 8/7
+borde k=1 n 5 w 3 G 2 cota G/2 1.0 valor con azar 1.206897 35/29
+B(24,0) 0.000771939754486084 B(27,1) 0.0007568597793579102

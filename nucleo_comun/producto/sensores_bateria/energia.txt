@@ -1,0 +1,38 @@
+__TEXT	__DATA	__OBJC	others	dec	hex
+52	0	0	32	84	54	adaptador.o
+66	0	0	0	66	42	tabla.o
+RESULTADO lecturas (suma de examen)
+10 fijo 1209600 rival 221697 nuestra 165632 frente a fijo 86.3%  frente a rival 25.3%
+60 fijo 201600 rival 102337 nuestra 90464 frente a fijo 55.1%  frente a rival 11.6%
+300 fijo 40320 rival 33351 nuestra 32632 frente a fijo 19.1%  frente a rival 2.2%
+reposo 8 vigilancia 0.56 autodescarga 9.13 uA
+uA medios; q=uC por lectura (2,12 = solo chip SHT4x; 20 y 100 = supuesto con procesador)
+2.12 10 10 min 50.54 50.37 50.36 fijo 0.4% rival 0.0%
+2.12 10 20 min 34.22 34.05 34.04 fijo 0.5% rival 0.0%
+2.12 10 60 min 23.34 23.17 23.16 fijo 0.8% rival 0.0%
+2.12 60 10 min 50.36 50.35 50.34 fijo 0.0% rival 0.0%
+2.12 60 20 min 34.04 34.03 34.02 fijo 0.1% rival 0.0%
+2.12 60 60 min 23.16 23.15 23.14 fijo 0.1% rival 0.0%
+2.12 300 10 min 50.33 50.33 50.33 fijo 0.0% rival 0.0%
+2.12 300 20 min 34.01 34.01 34.01 fijo 0.0% rival 0.0%
+2.12 300 60 min 23.13 23.13 23.13 fijo 0.0% rival 0.0%
+20 10 10 min 52.33 50.69 50.60 fijo 3.3% rival 0.2%
+20 10 20 min 36.01 34.37 34.28 fijo 4.8% rival 0.3%
+20 10 60 min 25.13 23.49 23.40 fijo 6.9% rival 0.4%
+20 60 10 min 50.66 50.50 50.48 fijo 0.4% rival 0.0%
+20 60 20 min 34.34 34.18 34.16 fijo 0.5% rival 0.1%
+20 60 60 min 23.46 23.30 23.28 fijo 0.8% rival 0.1%
+20 300 10 min 50.39 50.38 50.38 fijo 0.0% rival 0.0%
+20 300 20 min 34.07 34.06 34.06 fijo 0.0% rival 0.0%
+20 300 60 min 23.19 23.18 23.18 fijo 0.1% rival 0.0%
+100 10 10 min 60.33 52.16 51.70 fijo 14.3% rival 0.9%
+100 10 20 min 44.01 35.84 35.38 fijo 19.6% rival 1.3%
+100 10 60 min 33.13 24.96 24.50 fijo 26.1% rival 1.9%
+100 60 10 min 51.99 51.17 51.08 fijo 1.8% rival 0.2%
+100 60 20 min 35.67 34.85 34.76 fijo 2.6% rival 0.3%
+100 60 60 min 24.79 23.97 23.88 fijo 3.7% rival 0.4%
+100 300 10 min 50.66 50.60 50.60 fijo 0.1% rival 0.0%
+100 300 20 min 34.34 34.28 34.28 fijo 0.2% rival 0.0%
+100 300 60 min 23.46 23.40 23.40 fijo 0.3% rival 0.0%
+latido: 10->20 min 32.4% 10->60 min 54.0% 20->60 32.0% cota sin leer ni enviar frente a 20 min 48.0%
+C: promesa excesiva 0 de 900; pérdida máxima s 7.2 media 2.9

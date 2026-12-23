@@ -1,0 +1,10 @@
+[turno] empieza 08:58:22
+importado                          huella 0.171 asignada 0.000 driver 0.000
+plan                               huella 0.176 asignada 0.000 driver 0.000
+W1222 08:58:25.453000 57882 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+modelo cargado                     huella 1.434 asignada 1.007 driver 1.091
+sincronizado y vacio               huella 1.434 asignada 1.007 driver 1.091
+estados ocultos                    huella 1.448 asignada 1.009 driver 1.091
+ventana 0 L=64 0.114s              huella 2.522 asignada 1.009 driver 2.165
+tope: paro
+[turno] acaba 08:58:27 codigo 0

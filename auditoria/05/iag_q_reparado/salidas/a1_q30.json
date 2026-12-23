@@ -1,0 +1,344 @@
+{
+ "30": {
+  "semilla": 30,
+  "pesos": [
+   0.0049027558482142115,
+   0.023909629329020462,
+   1.2835510601610145,
+   0.550203383317674
+  ],
+  "entren": [
+   15,
+   76.5,
+   2.8
+  ],
+  "volteos_entrenamiento": 118670,
+  "seg_entrenamiento": 2.8579437079897616,
+  "base": [
+   5,
+   142.97,
+   10.23
+  ],
+  "elegida": [
+   56,
+   93.39,
+   4.18
+  ],
+  "a_mano": [
+   49,
+   105.52,
+   4.85
+  ],
+  "walk": 33,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 168.09,
+  "rango_medio": 23.95,
+  "solucion_unica": 95,
+  "ms_regla": 2.37566042895196,
+  "ms_gauss": 0.178872480901191
+ },
+ "1": {
+  "semilla": 1,
+  "pesos": [
+   1.0274711844640154,
+   -0.7456417670501453,
+   0.3454037583852819,
+   0.8367613578639328
+  ],
+  "entren": [
+   3,
+   131.3,
+   7.9
+  ],
+  "volteos_entrenamiento": 120298,
+  "seg_entrenamiento": 2.3056217090052087,
+  "base": [
+   9,
+   137.43,
+   9.55
+  ],
+  "elegida": [
+   12,
+   133.49,
+   8.15
+  ],
+  "a_mano": [
+   61,
+   91.67,
+   3.78
+  ],
+  "walk": 32,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 168.21,
+  "rango_medio": 23.92,
+  "solucion_unica": 92,
+  "ms_regla": 3.602161589078605,
+  "ms_gauss": 0.1662712899269536
+ },
+ "2": {
+  "semilla": 2,
+  "pesos": [
+   1.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "entren": [
+   3,
+   129.1,
+   8.85
+  ],
+  "volteos_entrenamiento": 121039,
+  "seg_entrenamiento": 2.571097957988968,
+  "base": [
+   8,
+   138.75,
+   9.7
+  ],
+  "elegida": [
+   8,
+   138.75,
+   9.7
+  ],
+  "a_mano": [
+   57,
+   95.92,
+   4.0
+  ],
+  "walk": 29,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 168.29,
+  "rango_medio": 23.97,
+  "solucion_unica": 97,
+  "ms_regla": 2.563362449145643,
+  "ms_gauss": 0.1465363200986758
+ },
+ "3": {
+  "semilla": 3,
+  "pesos": [
+   0.34920975718766617,
+   -0.6342420049732301,
+   1.369444379657038,
+   1.555397541284287
+  ],
+  "entren": [
+   5,
+   125.25,
+   7.45
+  ],
+  "volteos_entrenamiento": 121298,
+  "seg_entrenamiento": 2.3644902910018573,
+  "base": [
+   7,
+   140.06,
+   10.06
+  ],
+  "elegida": [
+   21,
+   123.56,
+   6.82
+  ],
+  "a_mano": [
+   49,
+   98.33,
+   5.07
+  ],
+  "walk": 32,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 167.98,
+  "rango_medio": 23.92,
+  "solucion_unica": 92,
+  "ms_regla": 2.518475810356904,
+  "ms_gauss": 0.15600539074512199
+ },
+ "4": {
+  "semilla": 4,
+  "pesos": [
+   0.7691262843346012,
+   -0.7083328440800994,
+   -0.8685996873231878,
+   1.3456489219066627
+  ],
+  "entren": [
+   4,
+   123.55,
+   6.85
+  ],
+  "volteos_entrenamiento": 121056,
+  "seg_entrenamiento": 3.1871001249965047,
+  "base": [
+   7,
+   140.22,
+   9.99
+  ],
+  "elegida": [
+   28,
+   118.29,
+   6.21
+  ],
+  "a_mano": [
+   57,
+   99.65,
+   4.1
+  ],
+  "walk": 41,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 166.68,
+  "rango_medio": 23.94,
+  "solucion_unica": 94,
+  "ms_regla": 2.614728729095077,
+  "ms_gauss": 0.16914328953134827
+ },
+ "5": {
+  "semilla": 5,
+  "pesos": [
+   0.1726521026623402,
+   -0.4870496026858682,
+   0.46339490964573826,
+   1.2396983357408062
+  ],
+  "entren": [
+   6,
+   120.0,
+   6.4
+  ],
+  "volteos_entrenamiento": 120424,
+  "seg_entrenamiento": 3.0927738750033313,
+  "base": [
+   9,
+   137.48,
+   9.79
+  ],
+  "elegida": [
+   25,
+   122.08,
+   7.07
+  ],
+  "a_mano": [
+   57,
+   93.77,
+   3.89
+  ],
+  "walk": 28,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 167.97,
+  "rango_medio": 23.96,
+  "solucion_unica": 96,
+  "ms_regla": 2.5744628900429234,
+  "ms_gauss": 0.15143584925681353
+ },
+ "6": {
+  "semilla": 6,
+  "pesos": [
+   0.11221153459056883,
+   -0.028963500949461984,
+   -0.3966476332702856,
+   0.19531225828789495
+  ],
+  "entren": [
+   7,
+   105.9,
+   6.6
+  ],
+  "volteos_entrenamiento": 118645,
+  "seg_entrenamiento": 2.7209234579931945,
+  "base": [
+   6,
+   141.54,
+   9.72
+  ],
+  "elegida": [
+   29,
+   120.02,
+   8.51
+  ],
+  "a_mano": [
+   76,
+   78.52,
+   2.21
+  ],
+  "walk": 30,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 167.66,
+  "rango_medio": 23.97,
+  "solucion_unica": 97,
+  "ms_regla": 2.879676240409026,
+  "ms_gauss": 0.16068207944044843
+ },
+ "7": {
+  "semilla": 7,
+  "pesos": [
+   1.0,
+   -1.0,
+   0.0,
+   0.0
+  ],
+  "entren": [
+   2,
+   136.1,
+   9.65
+  ],
+  "volteos_entrenamiento": 122031,
+  "seg_entrenamiento": 2.408445875000325,
+  "base": [
+   7,
+   140.23,
+   9.87
+  ],
+  "elegida": [
+   7,
+   140.23,
+   9.87
+  ],
+  "a_mano": [
+   49,
+   110.38,
+   4.97
+  ],
+  "walk": 28,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 165.22,
+  "rango_medio": 23.98,
+  "solucion_unica": 98,
+  "ms_regla": 2.5812487993971445,
+  "ms_gauss": 0.1674470595025923
+ },
+ "8": {
+  "semilla": 8,
+  "pesos": [
+   3.2189540031470187,
+   -1.3057018499704685,
+   0.8145345533981107,
+   1.3850764400986162
+  ],
+  "entren": [
+   2,
+   135.85,
+   9.65
+  ],
+  "volteos_entrenamiento": 121515,
+  "seg_entrenamiento": 2.3024987499957206,
+  "base": [
+   10,
+   135.96,
+   9.44
+  ],
+  "elegida": [
+   12,
+   133.28,
+   9.31
+  ],
+  "a_mano": [
+   60,
+   87.75,
+   3.83
+  ],
+  "walk": 38,
+  "gauss_resueltas": 100,
+  "gauss_sumas_filas": 168.04,
+  "rango_medio": 23.95,
+  "solucion_unica": 95,
+  "ms_regla": 2.5509020600293297,
+  "ms_gauss": 0.14114329853327945
+ }
+}

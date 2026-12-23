@@ -1,0 +1,128 @@
+{
+ "biblioteca": {
+  "tareas": 1014,
+  "activo": {
+   "preguntas": 3258,
+   "media": 3.213,
+   "ic95": [
+    3.143,
+    3.287
+   ],
+   "bits": 8623,
+   "exactas": 1014
+  },
+  "corto": {
+   "preguntas": 5994,
+   "media": 5.911,
+   "ic95": [
+    5.823,
+    5.993
+   ],
+   "bits": 11560,
+   "exactas": 1014
+  },
+  "az20": {
+   "preguntas": 1036,
+   "media": 1.022,
+   "ic95": [
+    1.012,
+    1.035
+   ],
+   "bits": 20720,
+   "exactas": 1014
+  },
+  "az40": {
+   "preguntas": 1015,
+   "media": 1.001,
+   "ic95": [
+    1.0,
+    1.004
+   ],
+   "bits": 40600,
+   "exactas": 1014
+  },
+  "az80": {
+   "preguntas": 1015,
+   "media": 1.001,
+   "ic95": [
+    1.0,
+    1.004
+   ],
+   "bits": 81200,
+   "exactas": 1014
+  },
+  "fija40": {
+   "preguntas": 1014,
+   "media": 1.0,
+   "ic95": [
+    1.0,
+    1.0
+   ],
+   "bits": 40560,
+   "exactas": 1014
+  }
+ },
+ "nuevas": {
+  "tareas": 300,
+  "activo": {
+   "preguntas": 731,
+   "media": 2.437,
+   "ic95": [
+    2.313,
+    2.557
+   ],
+   "bits": 1791,
+   "exactas": 300
+  },
+  "corto": {
+   "preguntas": 1266,
+   "media": 4.22,
+   "ic95": [
+    4.037,
+    4.403
+   ],
+   "bits": 2296,
+   "exactas": 300
+  },
+  "az20": {
+   "preguntas": 327,
+   "media": 1.09,
+   "ic95": [
+    1.023,
+    1.217
+   ],
+   "bits": 6540,
+   "exactas": 300
+  },
+  "az40": {
+   "preguntas": 307,
+   "media": 1.023,
+   "ic95": [
+    1.0,
+    1.057
+   ],
+   "bits": 12280,
+   "exactas": 300
+  },
+  "az80": {
+   "preguntas": 301,
+   "media": 1.003,
+   "ic95": [
+    1.0,
+    1.01
+   ],
+   "bits": 24080,
+   "exactas": 300
+  },
+  "fija40": {
+   "preguntas": 309,
+   "media": 1.03,
+   "ic95": [
+    1.003,
+    1.077
+   ],
+   "bits": 12360,
+   "exactas": 300
+  }
+ }
+}

@@ -1,0 +1,94 @@
+0.self_attn.o_proj 2 codec                      res 0.02413 cal 0.02405 plano 0.31627 215040 0.5
+0.self_attn.o_proj 2 comp                       res 0.00599 cal 0.00517 plano 0.54543 215040 0.8
+0.self_attn.o_proj 2 comp solo entre grupos     res 0.01096 cal 0.01019 plano 0.48011 215040 0.6
+0.self_attn.o_proj 2 comp sin escala            res 0.00353 cal 0.00313 plano 0.16978 213248 0.7
+0.self_attn.o_proj 2 comp amort .001            res 0.00650 cal 0.00553 plano 0.71787 215040 0.7
+0.self_attn.o_proj 2 comp amort .05             res 0.00611 cal 0.00527 plano 0.45858 215040 0.7
+0.self_attn.o_proj 2 RTN minmax                 res 0.11355 cal 0.11234 plano 0.34308 213248 0.1
+0.self_attn.o_proj 2 RTN mse                    res 0.15180 cal 0.14977 plano 0.16603 213248 0.1
+0.self_attn.o_proj 2 GPTQ minmax                res 0.02415 cal 0.02157 plano 0.76096 213248 0.1
+0.self_attn.o_proj 2 GPTQ mse                   res 0.01330 cal 0.01156 plano 0.35043 213248 0.2
+0.self_attn.o_proj 3 codec                      res 0.00527 cal 0.00533 plano 0.08851 315392 0.6
+0.self_attn.o_proj 3 comp                       res 0.00150 cal 0.00128 plano 0.14645 315392 0.7
+0.self_attn.o_proj 3 comp solo entre grupos     res 0.00280 cal 0.00261 plano 0.13295 315392 0.6
+0.self_attn.o_proj 3 comp sin escala            res 0.00085 cal 0.00076 plano 0.04522 313600 0.6
+0.self_attn.o_proj 3 comp amort .001            res 0.00150 cal 0.00128 plano 0.18274 315392 0.7
+0.self_attn.o_proj 3 comp amort .05             res 0.00155 cal 0.00134 plano 0.12350 315392 1.0
+0.self_attn.o_proj 3 RTN minmax                 res 0.01857 cal 0.01834 plano 0.07111 313600 0.1
+0.self_attn.o_proj 3 RTN mse                    res 0.02627 cal 0.02617 plano 0.04690 313600 0.1
+0.self_attn.o_proj 3 GPTQ minmax                res 0.00381 cal 0.00337 plano 0.13940 313600 0.1
+0.self_attn.o_proj 3 GPTQ mse                   res 0.00281 cal 0.00244 plano 0.09780 313600 0.3
+0.self_attn.o_proj 4 codec                      res 0.00136 cal 0.00135 plano 0.02325 415744 0.9
+0.self_attn.o_proj 4 comp                       res 0.00038 cal 0.00033 plano 0.03892 415744 1.0
+0.self_attn.o_proj 4 comp solo entre grupos     res 0.00072 cal 0.00066 plano 0.03494 415744 1.2
+0.self_attn.o_proj 4 comp sin escala            res 0.00022 cal 0.00019 plano 0.01191 413952 0.4
+0.self_attn.o_proj 4 comp amort .001            res 0.00038 cal 0.00032 plano 0.04763 415744 0.7
+0.self_attn.o_proj 4 comp amort .05             res 0.00040 cal 0.00035 plano 0.03281 415744 0.4
+0.self_attn.o_proj 4 RTN minmax                 res 0.00494 cal 0.00495 plano 0.01564 413952 0.1
+0.self_attn.o_proj 4 RTN mse                    res 0.00549 cal 0.00547 plano 0.01295 413952 0.1
+0.self_attn.o_proj 4 GPTQ minmax                res 0.00080 cal 0.00070 plano 0.03022 413952 0.1
+0.self_attn.o_proj 4 GPTQ mse                   res 0.00069 cal 0.00060 plano 0.02641 413952 0.4
+0.self_attn.o_proj 4 GPTQ oficial               res 0.00110 cal 0.00106 plano 0.02929 417088 0
+12.self_attn.q_proj 2 codec                      res 0.04513 cal 0.04464 plano 0.29931 215040 0.8
+12.self_attn.q_proj 2 comp                       res 0.02605 cal 0.02391 plano 0.34622 215040 0.6
+12.self_attn.q_proj 2 comp solo entre grupos     res 0.02834 cal 0.02634 plano 0.36481 215040 0.9
+12.self_attn.q_proj 2 comp sin escala            res 0.01648 cal 0.01514 plano 0.15835 213248 0.8
+12.self_attn.q_proj 2 comp amort .001            res 0.02617 cal 0.02399 plano 0.35126 215040 0.6
+12.self_attn.q_proj 2 comp amort .05             res 0.02605 cal 0.02404 plano 0.33954 215040 0.7
+12.self_attn.q_proj 2 RTN minmax                 res 0.22530 cal 0.22556 plano 0.33602 213248 0.0
+12.self_attn.q_proj 2 RTN mse                    res 0.13260 cal 0.13368 plano 0.15543 213248 0.1
+12.self_attn.q_proj 2 GPTQ minmax                res 0.11039 cal 0.10225 plano 0.64375 213248 0.1
+12.self_attn.q_proj 2 GPTQ mse                   res 0.04642 cal 0.04319 plano 0.26389 213248 0.2
+12.self_attn.q_proj 3 codec                      res 0.01132 cal 0.01125 plano 0.08386 315392 0.5
+12.self_attn.q_proj 3 comp                       res 0.00682 cal 0.00623 plano 0.09598 315392 0.7
+12.self_attn.q_proj 3 comp solo entre grupos     res 0.00740 cal 0.00687 plano 0.10142 315392 0.5
+12.self_attn.q_proj 3 comp sin escala            res 0.00415 cal 0.00381 plano 0.04311 313600 0.6
+12.self_attn.q_proj 3 comp amort .001            res 0.00682 cal 0.00622 plano 0.09699 315392 0.6
+12.self_attn.q_proj 3 comp amort .05             res 0.00681 cal 0.00624 plano 0.09354 315392 0.5
+12.self_attn.q_proj 3 RTN minmax                 res 0.04421 cal 0.04398 plano 0.06610 313600 0.0
+12.self_attn.q_proj 3 RTN mse                    res 0.03850 cal 0.03874 plano 0.04330 313600 0.1
+12.self_attn.q_proj 3 GPTQ minmax                res 0.01872 cal 0.01718 plano 0.11575 313600 0.1
+12.self_attn.q_proj 3 GPTQ mse                   res 0.01139 cal 0.01051 plano 0.07482 313600 0.1
+12.self_attn.q_proj 4 codec                      res 0.00288 cal 0.00287 plano 0.02167 415744 0.4
+12.self_attn.q_proj 4 comp                       res 0.00175 cal 0.00160 plano 0.02490 415744 0.5
+12.self_attn.q_proj 4 comp solo entre grupos     res 0.00190 cal 0.00176 plano 0.02621 415744 0.4
+12.self_attn.q_proj 4 comp sin escala            res 0.00107 cal 0.00098 plano 0.01135 413952 0.6
+12.self_attn.q_proj 4 comp amort .001            res 0.00176 cal 0.00160 plano 0.02530 415744 0.6
+12.self_attn.q_proj 4 comp amort .05             res 0.00175 cal 0.00161 plano 0.02437 415744 0.5
+12.self_attn.q_proj 4 RTN minmax                 res 0.00978 cal 0.00980 plano 0.01446 413952 0.0
+12.self_attn.q_proj 4 RTN mse                    res 0.00954 cal 0.00953 plano 0.01197 413952 0.1
+12.self_attn.q_proj 4 GPTQ minmax                res 0.00396 cal 0.00363 plano 0.02487 413952 0.1
+12.self_attn.q_proj 4 GPTQ mse                   res 0.00299 cal 0.00274 plano 0.02079 413952 0.1
+12.self_attn.q_proj 4 GPTQ oficial               res 0.00592 cal 0.00589 plano 0.02337 417088 0
+6.mlp.up_proj 2 codec                      res 0.07930 cal 0.07950 plano 0.09673 1159424 1.8
+6.mlp.up_proj 2 comp                       res 0.05897 cal 0.04870 plano 0.16556 1159424 1.9
+6.mlp.up_proj 2 comp solo entre grupos     res 0.06186 cal 0.05293 plano 0.11950 1159424 1.8
+6.mlp.up_proj 2 comp sin escala            res 0.05685 cal 0.04699 plano 0.11680 1157632 1.8
+6.mlp.up_proj 2 comp amort .001            res 0.05945 cal 0.04902 plano 0.28581 1159424 1.8
+6.mlp.up_proj 2 comp amort .05             res 0.05832 cal 0.04873 plano 0.13040 1159424 1.7
+6.mlp.up_proj 2 RTN minmax                 res 0.33485 cal 0.33149 plano 0.32219 1157632 0.1
+6.mlp.up_proj 2 RTN mse                    res 0.17756 cal 0.17619 plano 0.15346 1157632 0.3
+6.mlp.up_proj 2 GPTQ minmax                res 0.23628 cal 0.19390 plano 0.45229 1157632 0.2
+6.mlp.up_proj 2 GPTQ mse                   res 0.10725 cal 0.08876 plano 0.20027 1157632 0.6
+6.mlp.up_proj 3 codec                      res 0.02106 cal 0.02110 plano 0.02584 1704192 2.1
+6.mlp.up_proj 3 comp                       res 0.01544 cal 0.01263 plano 0.05039 1704192 2.2
+6.mlp.up_proj 3 comp solo entre grupos     res 0.01623 cal 0.01375 plano 0.03204 1704192 2.2
+6.mlp.up_proj 3 comp sin escala            res 0.01493 cal 0.01219 plano 0.03151 1702400 2.3
+6.mlp.up_proj 3 comp amort .001            res 0.01552 cal 0.01267 plano 0.12275 1704192 2.3
+6.mlp.up_proj 3 comp amort .05             res 0.01534 cal 0.01267 plano 0.03589 1704192 2.4
+6.mlp.up_proj 3 RTN minmax                 res 0.07953 cal 0.07809 plano 0.06321 1702400 0.3
+6.mlp.up_proj 3 RTN mse                    res 0.05677 cal 0.05573 plano 0.04219 1702400 0.7
+6.mlp.up_proj 3 GPTQ minmax                res 0.04458 cal 0.03588 plano 0.08654 1702400 0.3
+6.mlp.up_proj 3 GPTQ mse                   res 0.02914 cal 0.02374 plano 0.05675 1702400 0.7
+6.mlp.up_proj 4 codec                      res 0.00546 cal 0.00547 plano 0.00670 2248960 3.0
+6.mlp.up_proj 4 comp                       res 0.00399 cal 0.00326 plano 0.01402 2248960 3.3
+6.mlp.up_proj 4 comp solo entre grupos     res 0.00421 cal 0.00355 plano 0.00833 2248960 2.8
+6.mlp.up_proj 4 comp sin escala            res 0.00385 cal 0.00314 plano 0.00824 2247168 2.8
+6.mlp.up_proj 4 comp amort .001            res 0.00401 cal 0.00326 plano 0.03898 2248960 2.9
+6.mlp.up_proj 4 comp amort .05             res 0.00396 cal 0.00327 plano 0.00949 2248960 3.0
+6.mlp.up_proj 4 RTN minmax                 res 0.01902 cal 0.01864 plano 0.01401 2247168 0.2
+6.mlp.up_proj 4 RTN mse                    res 0.01574 cal 0.01545 plano 0.01161 2247168 0.3
+6.mlp.up_proj 4 GPTQ minmax                res 0.00981 cal 0.00787 plano 0.01912 2247168 0.2
+6.mlp.up_proj 4 GPTQ mse                   res 0.00804 cal 0.00650 plano 0.01579 2247168 0.8
+6.mlp.up_proj 4 GPTQ oficial               res 0.01381 cal 0.01362 plano 0.01758 2264192 0
+memoria maxima MB 449.875

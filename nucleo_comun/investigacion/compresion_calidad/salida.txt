@@ -1,0 +1,97 @@
+## 1. Minimos
+margen 0.0198 {0.1: 14, 0.2: 29, 1.0: 150, 21.1: 3191}
+margen 0.01 {0.1: 29, 0.2: 59, 1.0: 299, 21.1: 6320}
+margen 0.005 {0.1: 59, 0.2: 119, 1.0: 598, 21.1: 12641}
+cola 0.1 documentos con 0,1,2,3 fallos [29, 46, 61, 76]
+cola 0.05 documentos con 0,1,2,3 fallos [59, 93, 124, 153]
+cola 0.02 documentos con 0,1,2,3 fallos [149, 236, 313, 386]
+cola 0.01 documentos con 0,1,2,3 fallos [299, 473, 628, 773]
+## 2. Falso aprobado EXACTO de la apuesta: x en {0,U} o {-.05,U}, media justo M
+0.0 [(14, 0), (20, 0), (40, 0.0001), (59, 0.0003), (124, 0.0018), (200, 0.0013)]
+-0.05 [(14, 0.0002), (20, 0.0006), (40, 0.0015), (59, 0.0018), (124, 0.0016), (200, 0.0017)]
+## 3. Muestreo de idiomas: P(pasan todos | b malos de N), prueba por idioma con falso aprobado .05 (y perfecta)
+29 malos 1 idiomas a probar 29 perfecta 28
+29 malos 2 idiomas a probar 24 perfecta 23
+29 malos 3 idiomas a probar 19 perfecta 18
+29 malos 5 idiomas a probar 13 perfecta 13
+100 malos 1 idiomas a probar 100 perfecta 95
+100 malos 2 idiomas a probar 82 perfecta 78
+100 malos 3 idiomas a probar 66 perfecta 63
+100 malos 5 idiomas a probar 47 perfecta 45
+infinita: fraccion mala descartable con K=6,11,29,59 [0.414, 0.251, 0.103, 0.052]
+
+## WL28 7B | idioma metodo n media sd cota_recortada peores>U cota_cola pasa_media
+en      mix_337   39 +0.0010 0.0035  +0.0121   0  0.074  si
+es      mix_337   39 +0.0004 0.0020  +0.0115   0  0.074  si
+zh      mix_337   38 +0.0008 0.0032  +0.0121   0  0.076  si
+ko      mix_337   40 -0.0008 0.0025  +0.0102   0  0.072  si
+ar      mix_337   40 -0.0012 0.0022  +0.0098   0  0.072  si
+hi      mix_337   40 +0.0000 0.0012  +0.0109   0  0.072  si
+fr      mix_337   20 +0.0011 0.0044  +0.0215   0  0.139  no
+de      mix_337   20 +0.0012 0.0039  +0.0216   0  0.139  no
+ja      mix_337   17 -0.0008 0.0025  +0.0231   0  0.162  no
+ru      mix_337   11 +0.0019 0.0039  +0.0354   0  0.238  no
+codigo  mix_337   20 +0.0016 0.0029  +0.0218   0  0.139  no
+en      q5im      39 +0.0002 0.0034  +0.0113   0  0.074  si
+es      q5im      39 +0.0019 0.0037  +0.0129   0  0.074  si
+zh      q5im      38 +0.0015 0.0038  +0.0128   0  0.076  si
+ko      q5im      40 +0.0020 0.0032  +0.0127   0  0.072  si
+ar      q5im      40 -0.0004 0.0029  +0.0105   0  0.072  si
+hi      q5im      40 +0.0015 0.0024  +0.0122   0  0.072  si
+fr      q5im      20 +0.0007 0.0045  +0.0212   0  0.139  no
+de      q5im      20 +0.0011 0.0040  +0.0215   0  0.139  no
+ja      q5im      17 +0.0018 0.0032  +0.0251   0  0.162  no
+ru      q5im      11 +0.0012 0.0021  +0.0349   0  0.238  no
+codigo  q5im      20 +0.0013 0.0032  +0.0216   0  0.139  no
+en      q4im      39 +0.0025 0.0058  +0.0135   0  0.074  si
+es      q4im      39 +0.0004 0.0062  +0.0117   0  0.074  si
+zh      q4im      38 +0.0016 0.0076  +0.0131   0  0.076  si
+ko      q4im      40 +0.0039 0.0072  +0.0146   0  0.072  si
+ar      q4im      40 +0.0033 0.0056  +0.0139   0  0.072  si
+hi      q4im      40 +0.0023 0.0065  +0.0131   0  0.072  si
+fr      q4im      20 +0.0026 0.0070  +0.0228   0  0.139  no
+de      q4im      20 +0.0035 0.0072  +0.0235   0  0.139  no
+ja      q4im      17 +0.0018 0.0036  +0.0251   0  0.162  no
+ru      q4im      11 +0.0030 0.0052  +0.0362   0  0.238  no
+codigo  q4im      20 +0.0033 0.0054  +0.0233   0  0.139  no
+KL x1000 por idioma: media, max doc, n
+mix_337 {'en': (np.float64(1.0), np.float64(1.32)), 'es': (np.float64(0.61), np.float64(1.09)), 'zh': (np.float64(0.91), np.float64(1.44)), 'ko': (np.float64(0.53), np.float64(0.82)), 'ar': (np.float64(0.52), np.float64(0.77)), 'hi': (np.float64(0.24), np.float64(0.56)), 'fr': (np.float64(1.28), np.float64(1.52)), 'de': (np.float64(1.42), np.float64(1.92)), 'ja': (np.float64(1.41), np.float64(2.05)), 'ru': (np.float64(2.17), np.float64(2.85)), 'codigo': (np.float64(1.23), np.float64(1.95))}
+q5im {'en': (np.float64(1.43), np.float64(2.01)), 'es': (np.float64(1.41), np.float64(1.77)), 'zh': (np.float64(1.49), np.float64(1.92)), 'ko': (np.float64(1.21), np.float64(1.5)), 'ar': (np.float64(1.1), np.float64(1.35)), 'hi': (np.float64(0.79), np.float64(0.97)), 'fr': (np.float64(1.36), np.float64(1.83)), 'de': (np.float64(1.38), np.float64(1.75)), 'ja': (np.float64(1.37), np.float64(1.75)), 'ru': (np.float64(0.97), np.float64(1.29)), 'codigo': (np.float64(1.04), np.float64(1.4))}
+fichas por documento -> sd entre documentos de la diferencia (mix_337 / q4im)
+32 [0.0096, 0.0189]
+64 [0.0064, 0.0125]
+128 [0.0043, 0.0089]
+256 [0.003, 0.0061]
+<class 'list'> {'idioma': 'en', 'pageid': 85109013, 'revid': 1392797671, 'creado': '2026-12-22T05:39:09Z', 'titulo': 'Manjusha Rampalli', 'sha256': '849c84035c9b66c4a5591ce9e2fc24bab0ae9a81e1378fed8e2e3073ce57e16d'}
+
+## WL27 7B | idioma metodo n media sd cota_recortada peores>U cota_cola pasa_media
+en      wl27     200 +0.0041 0.0044  +0.0063   0  0.015  si
+es      wl27     100 +0.0075 0.0055  +0.0118   0  0.030  si
+zh      wl27      25 +0.0085 0.0088  +0.0242   0  0.113  no
+ko      wl27      25 +0.0120 0.0099  +0.0273   0  0.113  no
+ar      wl27      25 +0.0151 0.0093  +0.0297   0  0.113  no
+hi      wl27      25 +0.0027 0.0049  +0.0192   0  0.113  si
+en      int4     200 +0.0328 0.0129  +0.0355   0  0.015  no
+es      int4     100 +0.0185 0.0095  +0.0227   0  0.030  no
+zh      int4      25 +0.0260 0.0173  +0.0400   0  0.113  no
+ko      int4      25 +0.0159 0.0097  +0.0305   0  0.113  no
+ar      int4      25 +0.0246 0.0125  +0.0381   0  0.113  no
+hi      int4      25 +0.0044 0.0064  +0.0206   0  0.113  no
+en      q5k      200 +0.0047 0.0056  +0.0070   0  0.015  si
+es      q5k      100 +0.0042 0.0046  +0.0085   0  0.030  si
+zh      q5k       25 +0.0049 0.0059  +0.0210   0  0.113  no
+ko      q5k       25 +0.0002 0.0052  +0.0170   0  0.113  si
+ar      q5k       25 +0.0074 0.0048  +0.0231   0  0.113  no
+hi      q5k       25 -0.0005 0.0025  +0.0164   0  0.113  si
+
+## 0,5B Wikipedia | idioma metodo n media sd cota_recortada peores>U cota_cola pasa_media
+en      gptq      60 +0.1488 0.0428  +0.0998  53  0.944  no
+es      gptq      60 +0.1996 0.0494  +0.0999  60  1.000  no
+zh      gptq      60 +0.2113 0.0550  +0.0999  60  1.000  no
+en      ambos     60 +0.4837 0.0887  +0.0999  60  1.000  no
+es      ambos     60 +0.6783 0.0925  +0.0999  60  1.000  no
+zh      ambos     60 +0.7173 0.1264  +0.0999  60  1.000  no
+
+## Potencia descriptiva: P(pasa la media) remuestreando ingles de WL27
+wl27 {14: 0.0, 25: 0.265, 40: 1.0, 59: 1.0, 93: 1.0, 124: 1.0, 200: 1.0}
+int4 {14: 0.0, 25: 0.0, 40: 0.0, 59: 0.0, 93: 0.0, 124: 0.0, 200: 0.0}

@@ -1,0 +1,13 @@
+Escrito antes de medir en las semillas de examen (23-12-2026).
+Pregunta: la memoria de COGNITION_01 no ayudo a la busqueda bidireccional con presupuesto 200. Es la memoria o la forma de usarla?
+Brazo nuevo (piezas): se guarda como pieza solo la solucion que las piezas no supieron componer (hasta 16, las menos usadas salen).
+Orden en cada tarea: 1) dos piezas por los dos extremos; 2) 64 candidatos de bidireccional sin memoria; 3) dos piezas y una operacion suelta; 4) seguir la bidireccional donde iba.
+Donde va la operacion suelta (delante, en medio, detras) no se le dice: empieza en orden al azar y prueba antes lo que mas veces funciono.
+Hubo dos versiones en desarrollo; la primera probaba 'detras' antes, que es como el generador la pone, y se cambio por eso (+18,33 y +16,53 puntos).
+Freno: si las ultimas 4 tareas no salieron con piezas, se salta la etapa 3.
+Controles: bidi (sin memoria); mixto (el de memoria.py); piezas_azar (mismo codigo, piezas al azar del mismo largo); piezas_ajenas (piezas aprendidas en otro mundo del mismo dominio, fijas).
+Desarrollo: semillas 6000-6004. Examen: 7000-7019, una sola vez, 3 dominios.
+Medida principal: aciertos en transferencia+novedad, piezas - bidi, presupuesto 200, intervalo del 95 % por mundo. La memoria aporta si queda entero por encima de 0
+y ademas piezas - piezas_azar queda entero por encima de 0.
+Descriptivo: 100, 500 y 2000; transferencia y novedad por separado; errores; trabajo de construir piezas aparte.
+Aviso: las tareas de transferencia son por construccion dos piezas ya vistas (mas una operacion la mitad de las veces). Es el caso mas favorable posible para una memoria de piezas.

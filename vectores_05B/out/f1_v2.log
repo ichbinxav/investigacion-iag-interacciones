@@ -1,0 +1,59 @@
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:13: RuntimeWarning: divide by zero encountered in matmul
+  Hr=cargaH('res'); den=float(((W@Hr)*W).sum()); w2=float((W**2).sum())
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:13: RuntimeWarning: overflow encountered in matmul
+  Hr=cargaH('res'); den=float(((W@Hr)*W).sum()); w2=float((W**2).sum())
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:13: RuntimeWarning: invalid value encountered in matmul
+  Hr=cargaH('res'); den=float(((W@Hr)*W).sum()); w2=float((W**2).sum())
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:18: RuntimeWarning: divide by zero encountered in matmul
+  E=W-Y;r=dict(matriz=corta(n),forma=[R,C],b=b,metodo=met,bytes=int(by),bits_peso=by*8/(R*C),limite_codec=cont,limite_codec_diag=cont+2*C,err_rel=float(np.sqrt((E**2).sum()/w2)),ecm_rel=float((E**2).sum()/w2),pond_res=float(((E@Hr)*E).sum()/den),seg=round(time.time()-t0,1),**k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:18: RuntimeWarning: overflow encountered in matmul
+  E=W-Y;r=dict(matriz=corta(n),forma=[R,C],b=b,metodo=met,bytes=int(by),bits_peso=by*8/(R*C),limite_codec=cont,limite_codec_diag=cont+2*C,err_rel=float(np.sqrt((E**2).sum()/w2)),ecm_rel=float((E**2).sum()/w2),pond_res=float(((E@Hr)*E).sum()/den),seg=round(time.time()-t0,1),**k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:18: RuntimeWarning: invalid value encountered in matmul
+  E=W-Y;r=dict(matriz=corta(n),forma=[R,C],b=b,metodo=met,bytes=int(by),bits_peso=by*8/(R*C),limite_codec=cont,limite_codec_diag=cont+2*C,err_rel=float(np.sqrt((E**2).sum()/w2)),ecm_rel=float((E**2).sum()/w2),pond_res=float(((E@Hr)*E).sum()/den),seg=round(time.time()-t0,1),**k)
+L12.v_proj     b2 codec actual                             bytes     30464 (2.125) ecm 0.08708 pond 0.09266 0.0s
+L12.v_proj     b2 codec actual + diag                      bytes     32256 (2.250) ecm 0.25483 pond 0.05575 0.0s
+L12.v_proj     b2 rejilla 4 est. r=1 tabla aprendida + diag bytes     32256 (2.250) ecm 0.24866 pond 0.05398 0.0s
+L12.v_proj     b2 rejilla 8 est. r=1 tabla aprendida + diag bytes     32256 (2.250) ecm 0.23276 pond 0.05047 0.0s
+L12.v_proj     b2 rejilla 16 est. r=1 tabla aprendida + diag bytes     32256 (2.250) ecm 0.22762 pond 0.04916 0.0s
+L12.v_proj     b2 rejilla 64 est. r=1 tabla aprendida + diag bytes     32256 (2.250) ecm 0.21534 pond 0.04721 0.0s
+L12.v_proj     b2 rejilla 256 est. r=1 tabla aprendida + diag bytes     32256 (2.250) ecm 0.20702 pond 0.04520 0.1s
+L12.v_proj     b2 rejilla 64 est. r=2 tabla aprendida + diag bytes     32256 (2.250) ecm 0.23218 pond 0.05084 0.2s
+L12.v_proj     b2 TCQ 8 est. tabla actual + diag           bytes     32256 (2.250) ecm 0.24704 pond 0.05373 0.0s
+L12.v_proj     b2 TCQ 16 est. tabla actual + diag          bytes     32256 (2.250) ecm 0.24317 pond 0.05320 0.0s
+L12.v_proj     b2 TCQ 64 est. tabla actual + diag          bytes     32256 (2.250) ecm 0.23795 pond 0.05173 0.0s
+L12.v_proj     b2 E8P en contenedor del codec + diag       bytes     32256 (2.250) ecm 0.25935 pond 0.05747 0.1s
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:22: RuntimeWarning: divide by zero encountered in matmul
+  U,Q=mt.rota2(R,C);Z=vq.f4(U@WW@Q.T);s=float(Z.std());return vq.f4(U.T@(q(Z/s)*s)@Q)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:22: RuntimeWarning: overflow encountered in matmul
+  U,Q=mt.rota2(R,C);Z=vq.f4(U@WW@Q.T);s=float(Z.std());return vq.f4(U.T@(q(Z/s)*s)@Q)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:22: RuntimeWarning: invalid value encountered in matmul
+  U,Q=mt.rota2(R,C);Z=vq.f4(U@WW@Q.T);s=float(Z.std());return vq.f4(U.T@(q(Z/s)*s)@Q)
+L12.v_proj     b2 QuIP# E8P: Hadamard doble, escala unica  bytes     28676 (2.000) ecm 0.09147 pond 0.08967 0.0s
+L12.v_proj     b2 QuIP# E8P doble + diag                   bytes     30468 (2.125) ecm 0.26776 pond 0.06028 0.0s
+L12.v_proj     b2 rejilla 64 est. doble, escala unica + diag bytes     30468 (2.125) ecm 0.22028 pond 0.04749 0.0s
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: divide by zero encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: overflow encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: invalid value encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+L12.v_proj     b2 AQLM 2x256 propio (peso diagonal)        bytes     37120 (2.589) ecm 0.14089 pond 0.03757 6.7s
+L12.v_proj     b2 AQLM 2x256 compartido por 24 capas       bytes     29269 (2.042) ecm 0.16634 pond 0.04961 160.2s
+      169.57 real       445.05 user         3.84 sys
+           637878272  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               48914  page reclaims
+                  73  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   8  voluntary context switches
+              343073  involuntary context switches
+       2188471062557  instructions retired
+        738910443112  cycles elapsed
+           578111048  peak memory footprint

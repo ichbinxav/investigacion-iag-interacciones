@@ -1,0 +1,200 @@
+{
+ "b": 0.2,
+ "sigma": 0.01,
+ "tabla": [
+  {
+   "limite": 0.5,
+   "rival": "cubica",
+   "pasivo_normal_0_3": 601594,
+   "solo_extremos": null,
+   "azar_uniforme": 276113495,
+   "t_optimo": 104522360,
+   "puntos_optimos": [
+    0.154,
+    0.4,
+    0.5
+   ],
+   "pesos": [
+    0.41,
+    0.398,
+    0.192
+   ]
+  },
+  {
+   "limite": 0.5,
+   "rival": "racional",
+   "pasivo_normal_0_3": 168456,
+   "solo_extremos": null,
+   "azar_uniforme": 54485548,
+   "t_optimo": 20625714,
+   "puntos_optimos": [
+    0.153,
+    0.403,
+    0.5
+   ],
+   "pesos": [
+    0.398,
+    0.401,
+    0.201
+   ]
+  },
+  {
+   "limite": 1.0,
+   "rival": "cubica",
+   "pasivo_normal_0_3": 601594,
+   "solo_extremos": null,
+   "azar_uniforme": 285716,
+   "t_optimo": 108444,
+   "puntos_optimos": [
+    0.307,
+    0.807,
+    1.0
+   ],
+   "pesos": [
+    0.403,
+    0.399,
+    0.198
+   ]
+  },
+  {
+   "limite": 1.0,
+   "rival": "racional",
+   "pasivo_normal_0_3": 168456,
+   "solo_extremos": null,
+   "azar_uniforme": 69473,
+   "t_optimo": 26608,
+   "puntos_optimos": [
+    0.297,
+    0.796,
+    1.0
+   ],
+   "pesos": [
+    0.396,
+    0.402,
+    0.202
+   ]
+  },
+  {
+   "limite": 2.0,
+   "rival": "cubica",
+   "pasivo_normal_0_3": 601594,
+   "solo_extremos": null,
+   "azar_uniforme": 353,
+   "t_optimo": 137,
+   "puntos_optimos": [
+    0.608,
+    1.607,
+    2.0
+   ],
+   "pesos": [
+    0.409,
+    0.396,
+    0.194
+   ]
+  },
+  {
+   "limite": 2.0,
+   "rival": "racional",
+   "pasivo_normal_0_3": 168456,
+   "solo_extremos": null,
+   "azar_uniforme": 187,
+   "t_optimo": 76,
+   "puntos_optimos": [
+    0.532,
+    1.52,
+    2.0
+   ],
+   "pesos": [
+    0.396,
+    0.403,
+    0.201
+   ]
+  },
+  {
+   "limite": 3.0,
+   "rival": "cubica",
+   "pasivo_normal_0_3": 601594,
+   "solo_extremos": null,
+   "azar_uniforme": 10,
+   "t_optimo": 4,
+   "puntos_optimos": [
+    0.889,
+    2.385,
+    3.0
+   ],
+   "pesos": [
+    0.423,
+    0.391,
+    0.186
+   ]
+  },
+  {
+   "limite": 3.0,
+   "rival": "racional",
+   "pasivo_normal_0_3": 168456,
+   "solo_extremos": null,
+   "azar_uniforme": 17,
+   "t_optimo": 8,
+   "puntos_optimos": [
+    0.671,
+    2.059,
+    3.0
+   ],
+   "pesos": [
+    0.427,
+    0.397,
+    0.177
+   ]
+  }
+ ],
+ "simulacion": [
+  {
+   "limite": 2.0,
+   "experimentos": 40,
+   "modo": "pasivo",
+   "acierto": 0.509
+  },
+  {
+   "limite": 2.0,
+   "experimentos": 40,
+   "modo": "extremos",
+   "acierto": 0.5
+  },
+  {
+   "limite": 2.0,
+   "experimentos": 40,
+   "modo": "azar",
+   "acierto": 0.716
+  },
+  {
+   "limite": 2.0,
+   "experimentos": 40,
+   "modo": "t_optimo",
+   "acierto": 0.851
+  },
+  {
+   "limite": 3.0,
+   "experimentos": 12,
+   "modo": "pasivo",
+   "acierto": 0.491
+  },
+  {
+   "limite": 3.0,
+   "experimentos": 12,
+   "modo": "extremos",
+   "acierto": 0.5
+  },
+  {
+   "limite": 3.0,
+   "experimentos": 12,
+   "modo": "azar",
+   "acierto": 0.941
+  },
+  {
+   "limite": 3.0,
+   "experimentos": 12,
+   "modo": "t_optimo",
+   "acierto": 0.999
+  }
+ ]
+}

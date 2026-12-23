@@ -1,0 +1,8 @@
+batch8: answer iguales 50/64  input iguales 64  output iguales 56  EM discrepantes 0
+    'Based on the provided context, Jean-Rodolphe Perronet lived longer th || 'Based on the information provided, Jean-Rodolphe Perronet lived longe
+    'Length of War has the director who died first, Gonzalo Martínez Orteg || 'The film that has the director who died first is "I Sette dell\' Orsa
+    'The director of the film "Sju svarta be-hå" (which translates to "The || 'The director of the film "Sju svarta be-hå" (which translates to "The
+batch16: answer iguales 47/64  input iguales 64  output iguales 54  EM discrepantes 0
+    'Claude Harmon Sr. was born on July 14, 1916.' || 'Claude Harmon Sr. was born in Savannah, Georgia.'
+    'Based on the provided context, Jean-Rodolphe Perronet lived longer th || 'Based on the information provided, Jean-Rodolphe Perronet lived longe
+    'Length of War has the director who died first, Gonzalo Martínez Orteg || 'The film that has the director who died first is "I Sette dell\' Orsa

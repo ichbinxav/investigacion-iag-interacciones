@@ -1,0 +1,46 @@
+{
+ "china": {
+  "bloques": 2135,
+  "releidas_tabla": 29401,
+  "esperadas_H2": 29527.2,
+  "z": -1.16,
+  "bloques_con_releidas_menor_que_P": 0,
+  "bloques_P_positivo_y_DD_sin_error": 151,
+  "de_ellos_con_cero_releidas": 0,
+  "llamadas_mejor_ms_sabiendo_P": 38236.4,
+  "cota_mejorada": 32873.8
+ },
+ "flower": {
+  "bloques": 2135,
+  "releidas_tabla": 40064,
+  "esperadas_H2": 40064.0,
+  "z": -8.5,
+  "bloques_con_releidas_menor_que_P": 0,
+  "bloques_P_positivo_y_DD_sin_error": 0,
+  "de_ellos_con_cero_releidas": 0,
+  "llamadas_mejor_ms_sabiendo_P": 12855.9,
+  "cota_mejorada": 11817.9
+ },
+ "jacksboro_fault_dem": {
+  "bloques": 1083,
+  "releidas_tabla": 32879,
+  "esperadas_H2": 32473.6,
+  "z": 1.47,
+  "bloques_con_releidas_menor_que_P": 0,
+  "bloques_P_positivo_y_DD_sin_error": 18,
+  "de_ellos_con_cero_releidas": 0,
+  "llamadas_mejor_ms_sabiendo_P": 24730.7,
+  "cota_mejorada": 20960.5
+ },
+ "topobathy": {
+  "bloques": 85,
+  "releidas_tabla": 6767,
+  "esperadas_H2": 6754.3,
+  "z": 0.14,
+  "bloques_con_releidas_menor_que_P": 0,
+  "bloques_P_positivo_y_DD_sin_error": 1,
+  "de_ellos_con_cero_releidas": 0,
+  "llamadas_mejor_ms_sabiendo_P": 4214.1,
+  "cota_mejorada": 3393.7
+ }
+}

@@ -1,0 +1,24 @@
+== PHI-59/61: 42 afines mod 7 y 28 'logicas'
+   afines mod 7: 42 funciones, 1764 composiciones, cerrada True, coordenadas minimas 7 -> (2, (0, 1))
+   4! permutaciones + 4 constantes: 28 funciones, 784 composiciones, cerrada True, coordenadas minimas 4 -> (3, (0, 1, 2))
+   suma de composiciones 2548 (documento 2.548)
+   la tabla de decodificacion sobra: f(3)=f(0)^f(1)^f(2) en las 28: True ; afin: f(x)=u+(v-u)x
+== PHI-62/64: (u,v)*(s,t)=(u+(v-u)s, u+(v-u)t)
+   p=5: 625 composiciones, formula correcta True
+   p=2: 16 composiciones, formula correcta True
+== PHI-56/58: certificar 'para todo x' en n=101 cuesta 101 (documento 103,0 por funcion: 2 mas que mirar la tabla)
+   con 10 comprobaciones al azar se detecta 1 punto cambiado el 10 % de las veces; 10 puntos cambiados el 67 %
+   con 50 comprobaciones al azar se detecta 1 punto cambiado el 50 % de las veces; 10 puntos cambiados el 100 %
+   con 100: 99 % / 100 %
+== PHI-65/76: busqueda enumerativa mod 7 con {x+1,2x,x^2}; macros del documento {x+2,4x^2}. TODAS las funciones alcanzables, sin elegir tareas
+   funciones alcanzables 9436; agotar el espacio cuesta 28308 evaluaciones sin macros y 47180 con macros (+67 %)
+   todas (9435): sin macros 11,115; con macros 17,144 (+54 %); protegido 4:1 13,894 (+25 %); 1:1 21,980 (+98 %); eleccion perfecta 10,990 (-1 %); longitud 11.96->9.24
+   se acortan 2 pasos o mas (8380): sin macros 12,187; con macros 18,431 (+51 %); protegido 4:1 15,234 (+25 %); 1:1 24,093 (+98 %); eleccion perfecta 12,046 (-1 %); longitud 12.43->9.48
+   se acortan 1 (947): sin macros 2,838; con macros 7,474 (+163 %); protegido 4:1 3,547 (+25 %); 1:1 5,675 (+100 %); eleccion perfecta 2,838 (-0 %); longitud 8.54->7.54
+   no se acortan (108): sin macros 512; con macros 2,080 (+306 %); protegido 4:1 640 (+25 %); 1:1 1,024 (+100 %); eleccion perfecta 512 (+0 %); longitud 5.48->5.48
+   regla: con 3 operadores y 2 macros compensa si longitud nueva/vieja < ln3/ln5 = 0.683
+   distancia 1-3 (32): sin macros 18; con macros 27 (+52 %); protegido 4:1 22 (+25 %); 1:1 32 (+83 %); eleccion perfecta 16 (-9 %); longitud 2.53->2.22
+   distancia 4-6 (250): sin macros 237; con macros 395 (+67 %); protegido 4:1 296 (+25 %); 1:1 444 (+88 %); eleccion perfecta 222 (-6 %); longitud 5.38->4.34
+   distancia 7-9 (1370): sin macros 1,607; con macros 2,680 (+67 %); protegido 4:1 2,008 (+25 %); 1:1 3,111 (+94 %); eleccion perfecta 1,555 (-3 %); longitud 8.32->6.60
+   distancia 10-99 (7783): sin macros 13,184; con macros 20,298 (+54 %); protegido 4:1 16,480 (+25 %); 1:1 26,084 (+98 %); eleccion perfecta 13,042 (-1 %); longitud 12.85->9.89
+   cota r:1 del documento: 4:1 -> como mucho +25 %. PHI-71/73 +24,75 % y PHI-74/76 +24,96 % (la agotan: las macros casi nunca encuentran antes la solucion). En tiempo PHI-75: +25,8 %, por encima de la cota (coordinacion).

@@ -1,0 +1,22 @@
+{
+ "prueba": "cuatro_bits_curva_sin435",
+ "programa": "campana_4bits/work/curva.py",
+ "sha_programa": "20e8df440143a51e",
+ "rutas_cambiadas": [
+  [
+   "/private/tmp/claude-501/s/042050857586/scratchpad/cuatro_bits",
+   1
+  ]
+ ],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.2,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

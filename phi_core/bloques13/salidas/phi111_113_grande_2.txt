@@ -1,0 +1,8 @@
+permutaciones S8 (3 gen.): 3 operadores, conjunto 8, distancia media 16.20; aprender inversos cuesta 24
+    una direccion                               4914090 evaluaciones    4140.0 ms
+    reversible (aprender + bidireccional)        271809 evaluaciones     225.1 ms
+    rival mapa (una anchura por inicio)        12096000 evaluaciones    9768.3 ms
+TOTAL una direccion                               4914090 evaluaciones (  0.00 % menos)    4140.0 ms
+TOTAL reversible (aprender + bidireccional)        271809 evaluaciones ( 94.47 % menos)     225.1 ms
+TOTAL rival mapa (una anchura por inicio)        12096000 evaluaciones (-146.15 % menos)    9768.3 ms
+documento: 826.836 -> 129.348 evaluaciones (-84,36 %), 160,5 -> 32,2 ms

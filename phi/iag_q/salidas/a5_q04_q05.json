@@ -1,0 +1,117 @@
+{
+ "q04": [
+  {
+   "semilla": 42,
+   "estados_vistos": 64,
+   "candidatos": 1,
+   "segundos": 0.03974720799305942,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 1,
+   "estados_vistos": 63,
+   "candidatos": 1,
+   "segundos": 0.03816045900748577,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 2,
+   "estados_vistos": 62,
+   "candidatos": 1,
+   "segundos": 0.03222670800460037,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 3,
+   "estados_vistos": 62,
+   "candidatos": 1,
+   "segundos": 0.030819166990113445,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 4,
+   "estados_vistos": 62,
+   "candidatos": 1,
+   "segundos": 0.03687329200329259,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 5,
+   "estados_vistos": 63,
+   "candidatos": 1,
+   "segundos": 0.032034541000030003,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 6,
+   "estados_vistos": 63,
+   "candidatos": 1,
+   "segundos": 0.02607887500198558,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 7,
+   "estados_vistos": 63,
+   "candidatos": 1,
+   "segundos": 0.030454417006694712,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 8,
+   "estados_vistos": 61,
+   "candidatos": 1,
+   "segundos": 0.0345403749961406,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  },
+  {
+   "semilla": 9,
+   "estados_vistos": 64,
+   "candidatos": 1,
+   "segundos": 0.03131483300239779,
+   "encontrado": true,
+   "son_las_verdaderas": true,
+   "grado": 3,
+   "errores_en_5000": 0
+  }
+ ],
+ "q05": {
+  "voraz_media": 7.55,
+  "histograma": {
+   "6": 31,
+   "7": 5,
+   "8": 42,
+   "9": 22
+  },
+  "optimo_media": 6.0,
+  "cota": "6 = log2(64)",
+  "ms_voraz": 0.38989496024441905,
+  "ms_exacto": 15.627229590609204
+ }
+}

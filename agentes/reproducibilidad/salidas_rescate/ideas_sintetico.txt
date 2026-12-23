@@ -1,0 +1,4 @@
+optimo: individual 30 convexa redondeada 77 convexa+intercambios 77 de 80
+cotas validas: convexa 80 recta 80
+brecha media hasta el optimo: convexa 0.0117 recta 0.0227 | optimo medio 0.0460 | convexa mejor en 80
+exceso individual 0.0043 redondeada 0.0001

@@ -1,0 +1,23 @@
+maquinas {'compacto': (1000, 361903), 'compacto-azar': (1000, 350607), 'anterior': (1000, 1298121), 'TTT:Wp+:azar': (1000, 331931), 'TTT:Wp:azar': (1000, 332964), 'TTT:Wp:lex': (1000, 348515), 'TTT:HSI+:azar': (1000, 341984), 'TTT:HSI:azar': (1000, 342818), 'TTT:W:azar': (1000, 367014), 'L*:Wp:azar': (1000, 351612), 'L*:HSI:azar': (1000, 360937), 'L*:W:azar': (1000, 383479), 'TTT:H+:azar': (1000, 329632)}
+compacto TTT:Wp+:azar 1.0903 [1.0592 1.1226] 160 25 815 media geom 1.15
+compacto-azar TTT:Wp+:azar 1.0563 [1.0316 1.0785] 154 25 821 media geom 1.125
+compacto TTT:Wp:lex 1.0384 [1.0172 1.0582] 194 24 782 media geom 1.107
+compacto L*:HSI:azar 1.0027 [0.9732 1.0319] 215 423 362 media geom 1.021
+compacto TTT:W:azar 0.9861 [0.9533 1.0199] 279 27 694 media geom 1.077
+compacto-azar L*:HSI:azar 0.9714 [0.9482 0.9927] 217 496 287 media geom 0.999
+compacto-azar TTT:HSI:azar 1.0227 [0.9975 1.0471] 157 24 819 media geom 1.108
+tamaño {3: (212, 1.054), 4: (216, 1.063), 5: (209, 1.157), 6: (212, 1.284), 7: (151, 1.152)}
+leyes 3240 Counter({91001: 1080, 91002: 1080, 91000: 1080}) 3240
+certificado FA 0 oculta 781 acc 78.18 trampas alarma 0 oculta falsa en trampas 0 empujada acc 67.8 sesgado acc 83.55
+mdl_ampliado FA 0 oculta 806 acc 78.96 trampas alarma 9 oculta falsa en trampas 8 empujada acc 68.3 sesgado acc 83.55
+residuo_permutado FA 13 oculta 617 acc 72.35 trampas alarma 88 oculta falsa en trampas 6 empujada acc 57.2 sesgado acc 83.55
+mdl_completo FA 225 oculta 807 acc 78.96 trampas alarma 9 oculta falsa en trampas 6 empujada acc 68.3 sesgado acc 83.55
+bondad_mdl FA 23 oculta 0 acc 45.14 trampas alarma 20 oculta falsa en trampas 0 empujada acc 47.5 sesgado acc 83.55
+arbol FA 6 oculta 0 acc 38.72 trampas alarma 94 oculta falsa en trampas 0 empujada acc 39.8 sesgado acc 76.0
+arbol_pasado FA 4 oculta 0 acc 60.76 trampas alarma 37 oculta falsa en trampas 0 empujada acc 46.3 sesgado acc 82.26
+tabla_completa FA 4 oculta 0 acc 25.61 trampas alarma 159 oculta falsa en trampas 0 empujada acc 27.3 sesgado acc 32.11
+solo_catalogo FA 0 oculta 0 acc 45.06 trampas alarma 0 oculta falsa en trampas 0 empujada acc 47.3 sesgado acc 83.55
+dif iguales 781 cert mejor 2 peor 27 -0.7820987654320986
+trampa_suma4 por n arbol {150: 5, 400: 4, 1000: 76}
+trampa_suma4 por n arbol_pasado {150: 6, 400: 5, 1000: 16}
+trampa_suma4 por n tabla_completa {150: 10, 400: 54, 1000: 90}

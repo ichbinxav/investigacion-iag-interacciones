@@ -1,0 +1,25 @@
+C <= C_base+B: violaciones con pasos unitarios 0; con pasos indivisibles de 7 37124; si verificar cuesta 3 y no se cuenta en B 43630 (de 50000)
+intercalacion r:1, exacto: coste <= C_base + piso((C_base-1)/r) y tambien <= (r+1)*C_exp. Peor cociente visto: {1: 1.992, 2: 1.496, 4: 1.248, 8: 1.124}
+
+PHI-71-73 y 74-76: ¿gano alguna vez la rama experimental?
+  PHI-71-73 (4:1): sobrecoste 17804 = 24.75% de la base; tope teorico 25 % = 17986.2; hueco 182.2 en 300 problemas = 0.608 por problema
+     solo por redondeo (la rama experimental no gana nunca) se espera 0.375 a 0.625 por problema; aunque todo el hueco fuesen victorias, ahorrarian <= 146 pasos (0.20%)
+     si empezase el experimento, tope 18211: las victorias ahorrarian <= 326 pasos (0.45%)
+  PHI-74-76 (si 4:1): sobrecoste 19569 = 24.96% de la base; tope teorico 25 % = 19602.0; hueco 33.0 en 90 problemas = 0.367 por problema
+     solo por redondeo (la rama experimental no gana nunca) se espera 0.375 a 0.625 por problema; aunque todo el hueco fuesen victorias, ahorrarian <= 26 pasos (0.03%)
+     si empezase el experimento, tope 19670: las victorias ahorrarian <= 80 pasos (0.10%)
+  simulacion con 300 costes al azar y sin ninguna victoria: hueco medio 187.6, 95% [178.7,197.0] (PHI: 182.2)
+
+Rentabilidad N(S-A) > D+V
+  PHI-65-67: 11 problemas, ahorro 1119-556 = 563 (51.2 por problema), aprendizaje 856-556 = 300 -> rentable desde el problema 6
+  PHI-41-42: expansiones 2790 -> 5580: S-A < 0, no hay N que lo amortice en busqueda
+  PHI-79-81: ahorro 47602 por 16000 peticiones (12.9%); aprendizaje 1528267 -> hacen falta 513,682 peticiones (32.1 evaluaciones como esa)
+  PHI-82-84: 4167467 -> 3217644 = -22.79%; aun asi, con el ahorro de PHI-79-81 harian falta 68 evaluaciones iguales
+  PHI-85-87: 256*4000 = 1024000; 1024000/2008 = 510 veces menos consultas, pero 265 -> 397 ms = +50% de tiempo
+  PHI-88-91: 1015333 actualizaciones; si son 256*4000 el ahorro es 0.85%; si son 256*8000, 50.42% (el documento no lo aclara)
+  PHI-92-94: 256*400 = 102400; 53553/249 = 215.1 y 28993/221 = 131.2 estrategias vivas por consulta; consultas 221 frente a 249 fijas = -11.2%
+
+Sumas sufijo C(a,b) = C_base + suma_{x>=a,y>=b} n_xy*D(x,y)
+  N=4000, K=256: ingenuo Python O(NK) 38.914 ms; vectorizado O(NK) 4.024 ms; producto de matrices O(NK) 1.182 ms; sufijo Python 0.392 ms; sufijo numpy 0.023 ms
+  N=64000, K=256: vectorizado O(NK) 66.719 ms; producto de matrices O(NK) 33.134 ms; sufijo Python 5.413 ms; sufijo numpy 0.238 ms
+  cache de 2 huecos, secuencia 012 repetida: sin guardar 24 fallos; guardar solo i ahorra {0: 7, 1: 7, 2: 7}; la formula aditiva predice 3 fallos al guardar los tres, la realidad son 24

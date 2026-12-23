@@ -1,0 +1,6 @@
+{"b": 2, "metodo": "EXL3 emulado, tesela 256", "ecm": 0.06813616305589676, "escala": 1.24, "bits_hasta_limite": 0.0623}
+{"b": 2, "metodo": "64 estados, 128, escala fija", "ecm": 0.07732183072467645, "escala": 1.0, "bits_hasta_limite": 0.1535}
+{"b": 3, "metodo": "EXL3 emulado, tesela 256", "ecm": 0.017303885892033577, "escala": 1.15, "bits_hasta_limite": 0.0736}
+{"b": 3, "metodo": "64 estados, 128, escala fija", "ecm": 0.019887177519500254, "escala": 0.94, "bits_hasta_limite": 0.174}
+{"b": 4, "metodo": "EXL3 emulado, tesela 256", "ecm": 0.004494822584092617, "escala": 1.15, "bits_hasta_limite": 0.1012}
+{"b": 4, "metodo": "64 estados, 128, escala fija", "ecm": 0.005086893868787835, "escala": 0.94, "bits_hasta_limite": 0.1905}

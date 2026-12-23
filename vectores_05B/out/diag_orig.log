@@ -1,0 +1,7 @@
+W1222 14:13:49.811000 99309 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+original ventanas 64 sha 6afe6b5fee05
+capa 5 6 s (codificar 0 )
+capa 11 11 s (codificar 0 )
+capa 17 16 s (codificar 0 )
+capa 23 22 s (codificar 0 )
+{'brazo': 'original', 'split': 'cal', 'ini': 4000, 'n': 64, 'sha': '6afe6b5fee056a34bce32e9dbfcaff19dd9d616d34dd1ff1a255c7f72b80ccfc', 'ppl': 29.55201184118217, 'bytes_capas': 715794432, 'seg': 32, 'MB': 2212}

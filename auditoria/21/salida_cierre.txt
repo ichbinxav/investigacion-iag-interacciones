@@ -1,0 +1,11 @@
+parejas a cero 0%: original correcto 96/96 (se para 0), corregido 96/96
+parejas a cero 30%: original correcto 92/96 (se para 4), corregido 96/96
+parejas a cero 60%: original correcto 67/96 (se para 29), corregido 96/96
+parejas a cero 90%: original correcto 0/96 (se para 96), corregido 96/96
+empate w=10, costes 5 y 5 (lambda=1): flow64 da set() ; TEORIA dice el mayor optimo; corregido [Fraction(1, 1), Fraction(1, 1)]
+n=10: corregido 0.5 ms CPU, 2 cortes; enumeracion original 0.6 ms
+n=15: corregido 13.0 ms CPU, 8 cortes; enumeracion original 36.4 ms
+n=20: corregido 5.2 ms CPU, 4 cortes; enumeracion original 2^20 conjuntos, no se ejecuta
+n=30: corregido 29.9 ms CPU, 12 cortes; enumeracion original 2^30 conjuntos, no se ejecuta
+n=50: corregido 57.8 ms CPU, 8 cortes; enumeracion original 2^50 conjuntos, no se ejecuta
+n=80: corregido 51.6 ms CPU, 3 cortes; enumeracion original 2^80 conjuntos, no se ejecuta

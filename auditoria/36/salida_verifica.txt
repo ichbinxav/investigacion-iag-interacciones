@@ -1,0 +1,37 @@
+1. DATOS
+  articulos {'cal': 620, 'dev': 60, 'test': 62} | titulos comunes cal-test 0 cal-dev 0
+  parrafos largos comunes cal-test 0 cal-dev 0
+  huellas: campana dev/test True True | vocab dev/test True True
+  articulos que tocan las ventanas (por su centro): campana dev 3, test 7; vocab dev 33, test 61
+  test de vocab = 99.9 % de todo el test
+2. CAMPANA 4 BITS (intervalo publicado, por ventanas, frente al remuestreo de articulos enteros)
+  PRINCIPAL 2,5 / 4                           +276.688 %  ventanas [+267.689;+285.906]  articulos [+266.511;+293.958]  ancho x1.51
+  b4.25-m31 / bf16                             +11.965 %  ventanas [+11.182;+12.753]  articulos [+10.866;+13.196]  ancho x1.48
+  b4-m31 / bf16                                +17.513 %  ventanas [+16.498;+18.537]  articulos [+15.518;+19.803]  ancho x2.10
+  b2.5-m15 / bf16                             +342.657 %  ventanas [+332.345;+353.215]  articulos [+333.945;+361.855]  ancho x1.34
+  4,25 / 4                                      -4.722 %  ventanas [-5.289;-4.150]  articulos [-5.912;-3.373]  ancho x2.23
+3. VOCABULARIO
+  test trellis_6 / bf16                         +0.439 %  ventanas [+0.403;+0.475]  articulos [+0.386;+0.490]  ancho x1.44
+  test trellis_5 / bf16                         +1.023 %  ventanas [+0.965;+1.081]  articulos [+0.951;+1.102]  ancho x1.31
+  test trellis_4 / bf16                         +4.559 %  ventanas [+4.438;+4.681]  articulos [+4.360;+4.757]  ancho x1.63
+  test trellis_3 / bf16                        +14.629 %  ventanas [+14.347;+14.912]  articulos [+14.130;+15.111]  ancho x1.74
+  test prot_cabeza_frec / bf16                  +1.080 %  ventanas [+1.007;+1.153]  articulos [+0.951;+1.208]  ancho x1.76
+  test frecuencia 3 / uniforme 5                +0.056 %  ventanas [-0.031;+0.144]  articulos [-0.077;+0.188]  ancho x1.52
+4. MAPA DE ANCHURAS NO CONTADO
+  filas vistas en calibracion 40273 | bytes declarados 53177600 iguales a uniforme: True
+  mapa: 2 bits/fila = 37984 bytes (+0.071 %); entropia = 33468 bytes
+5. ANCHURA MEDIA DE LA TABLA Y DEL CUERPO EN LA CAMPANA
+  b2.5-m15   bytes 154376903 (cuadra)  tabla 2.084 bits, 37655221 bytes | cuerpo 2.210 bits, 104579762 bytes
+  b4-m31     bytes 247006635 (cuadra)  tabla 3.987 bits, 70040245 bytes | cuerpo 3.524 bits, 163371698 bytes
+  b4.25-m31  bytes 262444459 (cuadra)  tabla 3.997 bits, 70197941 bytes | cuerpo 3.866 bits, 178651826 bytes
+6. PREDICTOR DEL DANO POR FRECUENCIA (se ajusta solo con los puntos uniformes de dev)
+  dev  prot_cola_id             medido +0.5269  predicho +0.5325
+  dev  prot_cabeza_id           medido +0.0739  predicho +0.0654
+  dev  prot_cabeza_id_fuerte    medido +0.0623  predicho +0.0483
+  dev  prot_cabeza_frec         medido +0.0107  predicho +0.0103
+  dev  prot_cola_frec           medido +0.5833  predicho +0.5849
+  test prot_cola_id             medido +0.5296  predicho +0.5306
+  test prot_cabeza_id           medido +0.0741  predicho +0.0662
+  test prot_cabeza_id_fuerte    medido +0.0616  predicho +0.0512
+  test prot_cabeza_frec         medido +0.0107  predicho +0.0113
+  test prot_cola_frec           medido +0.5895  predicho +0.5843

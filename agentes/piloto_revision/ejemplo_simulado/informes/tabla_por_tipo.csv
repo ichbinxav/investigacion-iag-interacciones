@@ -1,0 +1,5 @@
+﻿tipo;coste;revisados;errores;al_azar;errores_al_azar;tasa_minima;tasa_maxima;propuesta
+baja;20.0;56;0;0;0;0.0 %;100.0 %;siempre persona (ya decidido)
+consulta;1.0;186;6;173;4;0.8 %;5.2 %;por riesgo y muestra
+devolucion;3.0;127;1;54;0;0.0 %;5.4 %;por riesgo y muestra
+direccion;2.5;131;8;73;1;0.1 %;6.3 %;por riesgo y muestra

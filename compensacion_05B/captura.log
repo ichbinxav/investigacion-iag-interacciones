@@ -1,0 +1,26 @@
+guardada 0 self_attn.o_proj
+0 64.6
+1 59.3
+2 52.0
+3 56.9
+4 55.8
+5 48.3
+guardada 6 mlp.up_proj
+6 58.7
+7 42.1
+8 73.2
+9 59.8
+10 71.3
+11 63.1
+guardada 12 self_attn.q_proj
+Traceback (most recent call last):
+  File "/private/tmp/claude-501/s/042050857586/scratchpad/compensacion/captura.py", line 18, in <module>
+    guarda(i,'mlp.up_proj',lambda j:M.e_mlp(G(j),w),M.D);guarda(i,'mlp.down_proj',lambda j:M.e_down(M.e_mlp(G(j),w),w),4864)
+                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/claude-501/s/042050857586/scratchpad/compensacion/captura.py", line 12, in guarda
+    np.save(f'/private/tmp/claude-501/s/042050857586/scratchpad/compensacion/capt/{i}_{m}_{nom}.npy',(H/((b-a)*512)).cpu().numpy())
+  File "/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/numpy/lib/_npyio_impl.py", line 581, in save
+    format.write_array(fid, arr, allow_pickle=allow_pickle,
+  File "/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/numpy/lib/format.py", line 754, in write_array
+    array.tofile(fp)
+OSError: 23658496 requested and 0 written

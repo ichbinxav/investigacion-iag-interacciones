@@ -1,0 +1,19 @@
+{
+  "hypotheses": 893,
+  "levels": [
+    0,
+    6,
+    4,
+    18,
+    42,
+    84,
+    324,
+    415
+  ],
+  "adaptive_mean": 9.928331466965286,
+  "fixed_mean": 12.752519596864502,
+  "adaptive_max": 12,
+  "fixed_max": 16,
+  "out_of_grammar_false_certificates": 100,
+  "out_of_grammar_tests": 100
+}

@@ -1,0 +1,51 @@
+{
+ "valladolid_unidades": 122400,
+ "valladolid_eur_unidad_media": 3.00827614379085,
+ "valladolid_eur_unidad_si_solo_altas_techo": 5.789512578616352,
+ "valladolid_eur_ano": 184106.5,
+ "moncloa_baja_recalculada": 0.532809345818736,
+ "moncloa_eur_palabra_estimado": 0.02990016,
+ "moncloa_eur_palabra_por_volumen": 0.029924754953076123,
+ "a2i_ejemplo3_total": 12200.0,
+ "a2i_ejemplo3_por_pagina": 0.061,
+ "rev_humano_entre_ia": 7.96,
+ "rev_humano_usd_hora_audio": 119.4,
+ "congreso_castellano_eur_hora": 99.0,
+ "congreso_cooficiales_eur_hora": 171.0,
+ "prolific_usd_hora_recomendada": 17.136,
+ "prolific_usd_hora_minima": 11.424,
+ "12oct_baja": 0.3059037900874636,
+ "alcorcon_baja": 0.3696275071633238,
+ "SUPUESTO_ingreso_anual_por_contrato": {
+  "Valladolid": {
+   "ahorro10_cobro20": 3682,
+   "ahorro30_cobro20": 11046,
+   "ahorro50_cobro20": 18411
+  },
+  "PuertaDeHierro": {
+   "ahorro10_cobro20": 5481,
+   "ahorro30_cobro20": 16444,
+   "ahorro50_cobro20": 27407
+  },
+  "PrincipeAsturias": {
+   "ahorro10_cobro20": 2537,
+   "ahorro30_cobro20": 7611,
+   "ahorro50_cobro20": 12685
+  },
+  "12Octubre": {
+   "ahorro10_cobro20": 1143,
+   "ahorro30_cobro20": 3428,
+   "ahorro50_cobro20": 5714
+  },
+  "Alcorcon": {
+   "ahorro10_cobro20": 440,
+   "ahorro30_cobro20": 1320,
+   "ahorro50_cobro20": 2200
+  },
+  "Moncloa_cooficiales": {
+   "ahorro10_cobro20": 5740,
+   "ahorro30_cobro20": 17219,
+   "ahorro50_cobro20": 28698
+  }
+ }
+}

@@ -1,0 +1,12 @@
+2Wiki promete 0.010 | antes: falla 0.0130 (1.30 veces) ahorro 0.628 | recalibrado: falla 0.0089 (0.89) ahorro 0.578
+2Wiki promete 0.015 | antes: falla 0.0226 (1.50 veces) ahorro 0.670 | recalibrado: falla 0.0127 (0.85) ahorro 0.623
+2Wiki promete 0.020 | antes: falla 0.0229 (1.14 veces) ahorro 0.671 | recalibrado: falla 0.0154 (0.77) ahorro 0.637
+2Wiki promete 0.030 | antes: falla 0.0427 (1.42 veces) ahorro 0.705 | recalibrado: falla 0.0226 (0.75) ahorro 0.670
+2Wiki promete 0.050 | antes: falla 0.0501 (1.00 veces) ahorro 0.715 | recalibrado: falla 0.0454 (0.91) ahorro 0.708
+2Wiki promete 0.080 | antes: falla 0.0980 (1.23 veces) ahorro 0.761 | recalibrado: falla 0.0702 (0.88) ahorro 0.737
+Hotpot promete 0.010 | antes: falla 0.0093 (0.93 veces) ahorro 0.580 | recalibrado: falla 0.0082 (0.82) ahorro 0.575
+Hotpot promete 0.015 | antes: falla 0.0141 (0.94 veces) ahorro 0.600 | recalibrado: falla 0.0121 (0.80) ahorro 0.589
+Hotpot promete 0.020 | antes: falla 0.0140 (0.70 veces) ahorro 0.600 | recalibrado: falla 0.0141 (0.70) ahorro 0.598
+Hotpot promete 0.030 | antes: falla 0.0299 (1.00 veces) ahorro 0.624 | recalibrado: falla 0.0224 (0.75) ahorro 0.611
+Hotpot promete 0.050 | antes: falla 0.0422 (0.84 veces) ahorro 0.639 | recalibrado: falla 0.0423 (0.85) ahorro 0.639
+Hotpot promete 0.080 | antes: falla 0.0847 (1.06 veces) ahorro 0.683 | recalibrado: falla 0.0657 (0.82) ahorro 0.665

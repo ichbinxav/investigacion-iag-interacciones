@@ -1,0 +1,14 @@
+juegos iguales/distintos 26 1118
+coste igual: formula=V True | inf=V 24
+inf<=V True | inf==V 819 | V<=bloq 1118
+n=w: inf==V 303 de 303
+dual True | max razon/(max(k,m)) 1.0
+inf /V media,max,min 0.9587837381409142 1.0 0.5
+bloq /V media,max,min 1.472768208909427 6.0 1.0
+pre /V media,max,min 1.1028379930456906 2.25 1.0
+der /V media,max,min 1.199748570965555 6.0 1.0
+der<=bloq 1095 | pre<der 429 | pre==V 683
+inf<V {'n': 5, 'w': 3, 'k': 2, 'c': [4, 6, 4, 2, 1], 'V': 5, 'inf': 4, 'bloq': 7, 'pre': 6, 'der': 6, 'razon': 1.5454545454545454, 'dual_ok': True}
+inf<V {'n': 6, 'w': 4, 'k': 2, 'c': [2, 4, 6, 1, 5, 2], 'V': 10, 'inf': 9, 'bloq': 13, 'pre': 12, 'der': 10, 'razon': 2.5, 'dual_ok': True}
+inf<V {'n': 7, 'w': 4, 'k': 2, 'c': [4, 4, 5, 2, 3, 2, 6], 'V': 9, 'inf': 8, 'bloq': 17, 'pre': 13, 'der': 12, 'razon': 2.2222222222222223, 'dual_ok': True}
+inf<V {'n': 5, 'w': 4, 'k': 3, 'c': [4, 5, 6, 1, 2], 'V': 11, 'inf': 9, 'bloq': 11, 'pre': 11, 'der': 11, 'razon': 2.5714285714285716, 'dual_ok': True}

@@ -1,0 +1,154 @@
+{
+ "limite": {
+  "campo d=3": [
+   "error KeyError (0, 1, 1, 0, 0, 1, 0, 0)"
+  ],
+  "campo d=4": [
+   "error KeyError (1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0)"
+  ],
+  "campo d=5": [
+   39,
+   5999,
+   true
+  ],
+  "campo d=6": [
+   39,
+   6059,
+   true
+  ],
+  "esquina d=3": [
+   "error KeyError (1, 1, 1, 1, 1, 1, 1, 1, 0, 0)"
+  ],
+  "esquina d=4": [
+   "error KeyError (1, 1, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0)"
+  ],
+  "esquina d=5": [
+   "error KeyError (1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 0, 1, 1, 0, 1, 1)"
+  ],
+  "esquina d=6": [
+   45,
+   8401,
+   true
+  ],
+  "mayoria_de_7 d=5": [
+   "error KeyError (0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0)"
+  ],
+  "mayoria_de_7 d=6": [
+   "error KeyError (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1,"
+  ],
+  "mayoria_de_7 d=7": [
+   139,
+   124949,
+   true
+  ]
+ },
+ "familias": {
+  "Estrella_4_2": {
+   "p": 4,
+   "q": 2,
+   "rho": 2.0,
+   "p_q": 2.0,
+   "r_probados": 5,
+   "distintos": 0
+  },
+  "Estrella_5_3": {
+   "p": 5,
+   "q": 3,
+   "rho": 1.666667,
+   "p_q": 1.666667,
+   "r_probados": 7,
+   "distintos": 0
+  },
+  "Estrella_6_3": {
+   "p": 6,
+   "q": 3,
+   "rho": 2.0,
+   "p_q": 2.0,
+   "r_probados": 7,
+   "distintos": 0
+  },
+  "Estrella_6_4": {
+   "p": 6,
+   "q": 4,
+   "rho": 1.5,
+   "p_q": 1.5,
+   "r_probados": 9,
+   "distintos": 0
+  },
+  "Plano_2": {
+   "p": 7,
+   "q": 3,
+   "rho": 2.333333,
+   "p_q": 2.333333,
+   "r_probados": 7,
+   "distintos": 0
+  },
+  "Plano_3": {
+   "p": 13,
+   "q": 4,
+   "rho": 3.25,
+   "p_q": 3.25,
+   "r_probados": 9,
+   "distintos": 0
+  },
+  "Fano_complementario": {
+   "p": 7,
+   "q": 4,
+   "rho": 1.75,
+   "p_q": 1.75,
+   "r_probados": 9,
+   "distintos": 0
+  },
+  "Irregular_7A": {
+   "p": 23,
+   "q": 12,
+   "rho": 1.916667,
+   "p_q": 1.916667,
+   "r_probados": 25,
+   "distintos": 0
+  },
+  "Irregular_7B": {
+   "p": 22,
+   "q": 12,
+   "rho": 1.833333,
+   "p_q": 1.833333,
+   "r_probados": 25,
+   "distintos": 0
+  },
+  "Irregular_8A": {
+   "p": 33,
+   "q": 13,
+   "rho": 2.538462,
+   "p_q": 2.538462,
+   "r_probados": 27,
+   "distintos": 0
+  },
+  "Irregular_8B": {
+   "p": 35,
+   "q": 17,
+   "rho": 2.058824,
+   "p_q": 2.058824,
+   "r_probados": 35,
+   "distintos": 0
+  }
+ },
+ "resumen": {
+  "comparaciones": 165,
+  "distintas": 0,
+  "mutaciones_rechazadas": 77
+ },
+ "B_r15_r16": [
+  31,
+  34,
+  [
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17,
+   17
+  ]
+ ]
+}

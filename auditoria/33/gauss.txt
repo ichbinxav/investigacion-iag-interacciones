@@ -1,0 +1,12 @@
+b2_v6_r1 original ECM 0.072624 bytes/grupo 34 lectura dif max 2.1e-06
+b2_v6_r1 nueva FP16 ECM 0.072422 bytes/grupo 34 lectura dif max 2.1e-06
+  cambio -0.28 % +- 0.03 (EE)
+b2_v8_r1 original ECM 0.070108 bytes/grupo 34 lectura dif max 1.9e-06
+b2_v8_r1 nueva FP16 ECM 0.069720 bytes/grupo 34 lectura dif max 1.9e-06
+  cambio -0.55 % +- 0.03 (EE)
+b3_v6_r1 original ECM 0.018606 bytes/grupo 50 lectura dif max 1.9e-06
+b3_v6_r1 nueva FP16 ECM 0.018386 bytes/grupo 50 lectura dif max 1.9e-06
+  cambio -1.19 % +- 0.04 (EE)
+b3_v8_r1 original ECM 0.018487 bytes/grupo 50 lectura dif max 1.9e-06
+b3_v8_r1 nueva FP16 ECM 0.017912 bytes/grupo 50 lectura dif max 2.1e-06
+  cambio -3.11 % +- 0.05 (EE)

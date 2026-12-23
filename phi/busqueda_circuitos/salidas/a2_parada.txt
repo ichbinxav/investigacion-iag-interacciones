@@ -1,0 +1,6 @@
+exacto sobre los 930: longitud 0.3422544080604534  generaciones hasta hallar 0.27241491604440315  nodos sacados 0.0
+medias 6.83010752688172 4.49247311827957 gen 941.0376344086021 1197.3903225806453
+N 50 ahorro longitud 2,5/50/97,5 %: (31.4, 34.2, 36.75)  expansiones de mas: (9.43, 27.41, 47.57)
+N 100 ahorro longitud 2,5/50/97,5 %: (32.23, 34.21, 36.0)  expansiones de mas: (14.09, 27.36, 41.94)
+N 200 ahorro longitud 2,5/50/97,5 %: (32.92, 34.23, 35.52)  expansiones de mas: (18.19, 27.33, 37.16)
+forma cerrada ax+b: instrucciones medias 1.9344086021505376 para 200 problemas 386.8817204301075

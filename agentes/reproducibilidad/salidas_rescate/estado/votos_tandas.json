@@ -1,0 +1,22 @@
+{
+ "prueba": "votos_tandas",
+ "programa": "votos_cifar10h/posterior.py",
+ "sha_programa": "62ce991f856a5d62",
+ "rutas_cambiadas": [],
+ "args": [
+  "M/rescate/cifar10h/votos.npz",
+  "tandas"
+ ],
+ "codigo": 0,
+ "segundos": 16.8,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "votos_cifar10h/post_tandas.log",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

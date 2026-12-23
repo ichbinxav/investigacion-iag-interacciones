@@ -1,0 +1,38 @@
+{
+  "circuits": {
+    "states": 168,
+    "total_gates": 579,
+    "max_gates": 6,
+    "seconds": 0.0008734599998660997
+  },
+  "differential": {
+    "queries": 125,
+    "full_queries": 128,
+    "survivors": 1,
+    "optimal_cost": -62,
+    "seconds": 0.007854048999888619
+  },
+  "active": {
+    "trials": 100,
+    "queries": 300,
+    "max_queries": 3,
+    "hypotheses": 125,
+    "seconds": 0.04368840699999055
+  },
+  "hidden": {
+    "features": [
+      "x",
+      "lag",
+      "sin",
+      "input"
+    ],
+    "coefficients": [
+      0.39999999999999875,
+      0.1500000000000002,
+      0.20000000000000123,
+      0.999999999999999
+    ],
+    "test_rmse": 3.1290482992911876e-16,
+    "seconds": 0.011740881000150694
+  }
+}

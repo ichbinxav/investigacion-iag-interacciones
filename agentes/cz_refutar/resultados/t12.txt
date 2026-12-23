@@ -1,0 +1,3 @@
+grupo supuesto <= 4 mundos 200 frio 30.23 transferencia+aprendizaje 24.84 conjunto 21.66 dif -3.18 [-3.76; -2.60] gana/empata/pierde 153 8 39
+grupo supuesto <= 5 mundos 200 frio 30.23 transferencia+aprendizaje 24.84 conjunto 26.20 dif 1.36 [0.96; 1.78] gana/empata/pierde 56 26 118
+grupo supuesto <= 6 mundos 200 frio 30.23 transferencia+aprendizaje 24.84 conjunto 26.75 dif 1.92 [1.51; 2.33] gana/empata/pierde 38 26 136

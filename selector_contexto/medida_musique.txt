@@ -1,0 +1,65 @@
+comprobacion: FUERTE viejo repite sus puntuaciones, diferencia maxima 3.0e-08
+comprobacion: PUENTE viejo repite sus puntuaciones, diferencia maxima 3.0e-08
+MuSiQue: entrenar 1000, calibrar 500, medir 1488 | parrafos por pregunta 20.0, necesarios 2.34 | saltos [2155, 658, 187]
+
+== A. SIN ADAPTAR: buscador viejo y umbral viejo (calibrado en los bancos anteriores)
+  VIEJO-FUERTE  alfa 2%: fallos reales 6.0% (limite 3.1%), tokens 90.8% del total
+  VIEJO-FUERTE  alfa 5%: fallos reales 11.7% (limite 6.9%), tokens 84.4% del total
+  VIEJO-PUENTE  alfa 2%: fallos reales 10.4% (limite 3.1%), tokens 80.7% del total
+  VIEJO-PUENTE  alfa 5%: fallos reales 25.1% (limite 6.9%), tokens 59.6% del total
+
+== B. READAPTAR SOLO EL UMBRAL con n preguntas nuevas (buscador viejo PUENTE, regla UMBRAL)
+  n= 50 alfa 2%: fallos 0.1% (limite 5.8%) ok, tokens 99.9%
+  n= 50 alfa 5%: fallos 0.9% (limite 9.1%) ok, tokens 97.9%
+  n=100 alfa 2%: fallos 0.9% (limite 4.7%) ok, tokens 97.9%
+  n=100 alfa 5%: fallos 1.7% (limite 9.0%) ok, tokens 95.2%
+  n=200 alfa 2%: fallos 0.9% (limite 4.0%) ok, tokens 97.9%
+  n=200 alfa 5%: fallos 3.5% (limite 7.9%) ok, tokens 92.5%
+  n=500 alfa 2%: fallos 1.2% (limite 3.3%) ok, tokens 97.0%
+  n=500 alfa 5%: fallos 4.4% (limite 6.9%) ok, tokens 90.8%
+
+== C. TODOS LOS BUSCADORES, calibrados con las 500 nuevas
+  buscador      regla   alfa |  fallos    limite |   tokens
+  BM25          UMBRAL    2% |    0.0%  3.3% ok |   100.0%
+  BM25          FIJO      2% |    0.0%  3.3% ok |   100.0%
+  BM25          UMBRAL    5% |    0.0%  6.9% ok |   100.0%
+  BM25          FIJO      5% |    0.0%  6.9% ok |   100.0%
+  DENSO         UMBRAL    2% |    1.9%  3.3% ok |    96.1%
+  DENSO         FIJO      2% |    0.0%  3.3% ok |   100.0%
+  DENSO         UMBRAL    5% |    4.5%  6.9% ok |    91.7%
+  DENSO         FIJO      5% |    0.0%  6.9% ok |   100.0%
+  VIEJO-FUERTE  UMBRAL    2% |    2.0%  3.3% ok |    95.7%
+  VIEJO-FUERTE  FIJO      2% |    0.0%  3.3% ok |   100.0%
+  VIEJO-FUERTE  UMBRAL    5% |    5.7%  6.9% ok |    91.2%
+  VIEJO-FUERTE  FIJO      5% |    3.8%  6.9% ok |    95.6%
+  NUEVO-FUERTE  UMBRAL    2% |    2.4%  3.3% ok |    87.6%
+  NUEVO-FUERTE  FIJO      2% |    0.8%  3.3% ok |    96.1%
+  NUEVO-FUERTE  UMBRAL    5% |    5.6%  6.9% ok |    77.4%
+  NUEVO-FUERTE  FIJO      5% |    4.4%  6.9% ok |    83.3%
+  VIEJO-PUENTE  UMBRAL    2% |    1.2%  3.3% ok |    97.0%
+  VIEJO-PUENTE  FIJO      2% |    0.0%  3.3% ok |   100.0%
+  VIEJO-PUENTE  UMBRAL    5% |    4.4%  6.9% ok |    90.8%
+  VIEJO-PUENTE  FIJO      5% |    2.4%  6.9% ok |    95.9%
+  NUEVO-PUENTE  UMBRAL    2% |    0.9%  3.3% ok |    92.5%
+  NUEVO-PUENTE  FIJO      2% |    0.9%  3.3% ok |    96.1%
+  NUEVO-PUENTE  UMBRAL    5% |    4.7%  6.9% ok |    78.0%
+  NUEVO-PUENTE  FIJO      5% |    3.9%  6.9% ok |    82.7%
+
+== D. A IGUAL FRACCION REAL DE FALLOS (5 %): UMBRAL frente a FIJO mezclado, ajustados en la mitad de medir
+  NUEVO-PUENTE  UMBRAL 77.3% de tokens (fallos 5.0%) | FIJO mezclado k=14/15 77.8% (fallos 5.0%) | UMBRAL frente a el: -0.6% [-1.5 a +0.3]
+  NUEVO-FUERTE  UMBRAL 79.1% de tokens (fallos 5.0%) | FIJO mezclado k=15/16 81.6% (fallos 4.9%) | UMBRAL frente a el: -3.1% [-4.0 a -2.2]
+  VIEJO-PUENTE  UMBRAL 89.5% de tokens (fallos 5.0%) | FIJO mezclado k=17/18 90.6% (fallos 4.8%) | UMBRAL frente a el: -1.2% [-1.8 a -0.6]
+  DENSO         UMBRAL 91.3% de tokens (fallos 5.0%) | FIJO mezclado k=19/20 96.0% (fallos 4.7%) | UMBRAL frente a el: -4.9% [-5.8 a -4.1]
+
+== E. LO APRENDIDO SE REUTILIZA? VIEJO-PUENTE recalibrado con 500 frente a NUEVO-PUENTE, UMBRAL
+  alfa 2%: el viejo manda +4.8% [+4.3 a +5.2] respecto al nuevo
+  alfa 5%: el viejo manda +16.4% [+15.5 a +17.3] respecto al nuevo
+
+== Segundo salto: NUEVO-PUENTE frente a NUEVO-FUERTE, UMBRAL
+  alfa 2%: +5.7% [+5.2 a +6.2]
+  alfa 5%: +0.7% [+0.0 a +1.4]
+
+== Por numero de saltos, NUEVO-PUENTE UMBRAL alfa 5 % (descriptivo)
+  2 saltos: 1058 preguntas, fallos 2.6%, tokens 77.6%
+  3 saltos:  321 preguntas, fallos 10.3%, tokens 78.5%
+  4 saltos:  109 preguntas, fallos 8.3%, tokens 80.0%

@@ -1,0 +1,17 @@
+A) GL(3,2): 168 matrices, optimo 579
+   solo A           1 orden    total 684  sobre el optimo +18.13 %
+   solo A           6 ordenes  total 579  sobre el optimo +0.00 %
+   A y traspuesta   1 orden    total 628  sobre el optimo +8.46 %
+   A y traspuesta   6 ordenes  total 579  sobre el optimo +0.00 %
+   las 4 formas     1 orden    total 593  sobre el optimo +2.42 %
+   las 4 formas     6 ordenes  total 579  sobre el optimo +0.00 %
+A) GL(4,2): 20160 matrices, optimo 114610
+   solo A           1 orden    total 153984  sobre el optimo +34.35 %
+   solo A           24 ordenes total 119250  sobre el optimo +4.05 %
+   A y traspuesta   1 orden    total 140538  sobre el optimo +22.62 %
+   A y traspuesta   24 ordenes total 117338  sobre el optimo +2.38 %
+   las 4 formas     1 orden    total 128670  sobre el optimo +12.27 %
+   las 4 formas     24 ordenes total 116858  sobre el optimo +1.96 %
+B) las 5 preguntas fijas del informe: siempre 5.0000 ; con parada, su mejor orden 4.5887 = 459 por 100 leyes
+   mejor plan fijo con parada en 397 intentos: media 4.5191, largo 5, preguntas [(3, 4, 3), (1, 1, 0), (1, 0, 4), (4, 1, 1), (1, 4, 2)]
+   arbol adaptativo voraz 4.3574 -> ahorro frente a este rival 3.6 % (frente a 5 fijas 12.9 %)

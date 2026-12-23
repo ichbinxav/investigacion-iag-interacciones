@@ -1,0 +1,1 @@
+{"acierto": 1.0, "liston": 0.5866666666666667, "seg": 3.89, "estado": "fiable", "ley": "x0+ = -1.618*sen(1.4*x0 + 1.39*u0) -0.04801*x0*u0 -0.7107*sen(2.7*x0 + 2.71*u0 + 0.362) +2.257*tanh(2.83*x0 + 2.83*u0) (ruido 0.54); x1+ = +7*1 (ruido 1e-09)", "lenguaje": "continuo", "avisos": [], "errores": [], "tipo": "mixta", "k": 5, "arreglo": "", "reloj": 36.2}

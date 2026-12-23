@@ -1,0 +1,9 @@
+1) plan fijo del informe, parando al quedar una: media 4.6045, reparto {4: 301, 5: 460} -> arbol adaptativo (4.3574) ahorra 5.4 %
+1) plan fijo el encontrado, parando al quedar una: media 4.5191, reparto {3: 1, 4: 364, 5: 396} -> arbol adaptativo (4.3574) ahorra 3.6 %
+2) preguntas / preguntas sin memoria (65 por tarea), delta 1e-3, 2.000 tareas, 3 semillas nuevas
+   repeticion 0%: programa Q22 1.166 [1.166-1.167]  rival 1.000 [0.999-1.000]  leyes falsas aceptadas 3 y 4 de 6000
+   repeticion 10%: programa Q22 1.093 [1.091-1.096]  rival 0.940 [0.938-0.943]  leyes falsas aceptadas 7 y 4 de 6000
+   repeticion 20%: programa Q22 1.004 [0.998-1.013]  rival 0.864 [0.859-0.872]  leyes falsas aceptadas 3 y 2 de 6000
+   repeticion 30%: programa Q22 0.930 [0.919-0.940]  rival 0.800 [0.789-0.809]  leyes falsas aceptadas 4 y 2 de 6000
+   repeticion 50%: programa Q22 0.757 [0.736-0.768]  rival 0.651 [0.633-0.660]  leyes falsas aceptadas 1 y 1 de 6000
+   repeticion 90%: programa Q22 0.388 [0.382-0.398]  rival 0.341 [0.337-0.348]  leyes falsas aceptadas 0 y 0 de 6000

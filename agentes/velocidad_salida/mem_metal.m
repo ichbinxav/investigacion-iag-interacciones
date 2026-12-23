@@ -1,0 +1,15 @@
+// Memoria de la capa en GPU sin torch: lee los bytes por la entrada a un MTLBuffer del tamano justo, ejecuta 1 entrada y mira la huella del proceso.
+// uso: mem_metal mix|q5|q6 nucleo2.metal [pasadas] < bytes
+#import <Metal/Metal.h>
+#import <libproc.h>
+#import <unistd.h>
+static double MB(int pico){ rusage_info_current u; proc_pid_rusage(getpid(),RUSAGE_INFO_CURRENT,(rusage_info_t*)&u); return (pico?u.ri_lifetime_max_phys_footprint:u.ri_phys_footprint)/1e6; }
+int main(int c,char**v){ @autoreleasepool{ const uint32_t V=152064,W=3584; int mix=!strcmp(v[1],"mix"),q5=!strcmp(v[1],"q5"); size_t n=mix?337341872:V*(size_t)(q5?2464:2940);
+ id<MTLDevice> d=MTLCreateSystemDefaultDevice(); id<MTLCommandQueue> Q=[d newCommandQueue]; NSError*e=nil; id<MTLLibrary> L=[d newLibraryWithSource:[NSString stringWithContentsOfFile:@(v[2]) encoding:NSUTF8StringEncoding error:nil] options:nil error:&e]; if(!L){ NSLog(@"%@",e); return 1; }
+ id<MTLComputePipelineState> (^pipe)(NSString*)=^(NSString*s){ return [d newComputePipelineStateWithFunction:[L newFunctionWithName:s] error:nil]; }; id<MTLComputePipelineState> p1=pipe(mix?@"m4_1":q5?@"q5_1":@"q6_1"),p2=mix?pipe(@"m6_1"):nil;
+ id<MTLBuffer> x=[d newBufferWithLength:W*4 options:0],bs=[d newBufferWithLength:112*4 options:0],y=[d newBufferWithLength:V*4 options:0]; float*X=x.contents,*B=bs.contents; for(uint32_t i=0;i<W;i++){ X[i]=sinf(i); B[i/32]+=X[i]; } double m0=MB(0);
+ id<MTLBuffer> D=[d newBufferWithLength:n options:MTLResourceStorageModeShared]; uint8_t*b=D.contents; size_t a=0; ssize_t k; while(a<n&&(k=read(0,b+a,n-a))>0)a+=k; if(a!=n)return 2;
+ id<MTLBuffer> t[2]={nil,nil}; uint32_t N[2]={V,0}; if(mix){ N[1]=0; for(uint32_t r=0;r<V;r++)N[1]+=b[32+r/8]>>(r%8)&1; N[0]=V-N[1]; for(int j=0;j<2;j++)t[j]=[d newBufferWithLength:8*N[j] options:0]; uint32_t o=32+V/8,i[2]={0,0}; for(uint32_t r=0;r<V;r++){ int j=b[32+r/8]>>(r%8)&1; uint32_t*q=(uint32_t*)t[j].contents+2*i[j]++; q[0]=r; q[1]=o; o+=j?2940:2016; } }
+ double m1=MB(0),g=0; int Z=c>3?atoi(v[3]):5; double*H=calloc(Z,8); for(int z=0;z<Z;z++){ id<MTLCommandBuffer> C=[Q commandBuffer]; id<MTLComputeCommandEncoder> E=[C computeCommandEncoder]; for(int j=0;j<1+mix;j++){ [E setComputePipelineState:j?p2:p1]; [E setBuffer:y offset:0 atIndex:0]; [E setBuffer:x offset:0 atIndex:1]; [E setBuffer:bs offset:0 atIndex:2]; [E setBuffer:D offset:0 atIndex:3]; if(mix)[E setBuffer:t[j] offset:0 atIndex:4]; [E dispatchThreads:MTLSizeMake(N[j],1,1) threadsPerThreadgroup:MTLSizeMake((j?p2:p1).maxTotalThreadsPerThreadgroup,1,1)]; } [E endEncoding]; [C commit]; [C waitUntilCompleted]; if(C.error){ NSLog(@"%@",C.error); return 3; } H[z]=g=1e3*(C.GPUEndTime-C.GPUStartTime); }
+ if(c>3){ printf("{\"fmt\": \"%s\", \"ms\": [",v[1]); for(int z=0;z<Z;z++)printf("%s%.3f",z?", ":"",H[z]); double l; getloadavg(&l,1); printf("], \"carga\": %.1f}\n",l); return 0; }
+ printf("{\"fmt\": \"%s\", \"base_MB\": %.1f, \"huella_carga_MB\": %.1f, \"huella_uso_MB\": %.1f, \"pico_MB\": %.1f, \"ultimo_ms_gpu\": %.2f}\n",v[1],m0,m1-m0,MB(0)-m0,MB(1)-m0,g); } return 0; }

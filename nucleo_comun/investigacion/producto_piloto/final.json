@@ -1,0 +1,94 @@
+{
+ "alarma_320": {
+  "para_con": 7,
+  "salta": {
+   "0.0025": 0.0,
+   "0.01": 0.044,
+   "0.02": 0.458,
+   "0.0344": 0.925,
+   "0.05": 0.997,
+   "0.1": 1.0
+  }
+ },
+ "pares_modos": {
+  "A neto .254 pide .10 tau 0.1": 5,
+  "A neto .254 pide .10 tau 0.2": 15,
+  "A neto .254 pide .10 tau 0.3": 31,
+  "A neto .254 pide .20 tau 0.1": 26,
+  "A neto .254 pide .20 tau 0.2": 98,
+  "A neto .254 pide .20 tau 0.3": 219,
+  "B neto .342 pide .20 tau 0.1": 6,
+  "B neto .342 pide .20 tau 0.2": 16,
+  "B neto .342 pide .20 tau 0.3": 33
+ },
+ "neto_sin_gestion": {
+  "A": 0.3539,
+  "B": 0.442
+ },
+ "ensayo": {
+  "A banco": {
+   "calidad": 1.0,
+   "dinero": 0.92,
+   "dinero_t": 0.919,
+   "vivo": 1.0,
+   "todo": 0.92,
+   "neto": 0.255
+  },
+  "A ruido .3": {
+   "calidad": 1.0,
+   "dinero": 0.675,
+   "dinero_t": 0.675,
+   "vivo": 1.0,
+   "todo": 0.675,
+   "neto": 0.252
+  },
+  "A sin ahorro suficiente": {
+   "calidad": 1.0,
+   "dinero": 0.047,
+   "dinero_t": 0.047,
+   "vivo": 1.0,
+   "todo": 0.047,
+   "neto": 0.1
+  },
+  "A dificiles": {
+   "calidad": 1.0,
+   "dinero": 0.001,
+   "dinero_t": 0.001,
+   "vivo": 1.0,
+   "todo": 0.001,
+   "neto": 0.035
+  },
+  "B banco": {
+   "calidad": 0.998,
+   "dinero": 0.908,
+   "dinero_t": 0.909,
+   "vivo": 1.0,
+   "todo": 0.906,
+   "neto": 0.341
+  },
+  "B sin ahorro suficiente": {
+   "calidad": 1.0,
+   "dinero": 0.045,
+   "dinero_t": 0.045,
+   "vivo": 1.0,
+   "todo": 0.045,
+   "neto": 0.198
+  },
+  "B dificiles": {
+   "calidad": 0.001,
+   "dinero": 0.005,
+   "dinero_t": 0.005,
+   "vivo": 0.593,
+   "todo": 0.0,
+   "neto": 0.15
+  },
+  "B fallos en el limite": {
+   "calidad": 0.031,
+   "dinero": 0.9,
+   "dinero_t": 0.899,
+   "vivo": 0.956,
+   "todo": 0.025,
+   "neto": 0.34
+  }
+ }
+}

@@ -1,0 +1,6 @@
+des selector tamaño (353.699, 0.0) (343.909, 0.0197) fijos [ 341.8  375.6  412.5  428.2  498.5 1131.2] [70 39 25 19  8  0]
+des documentos orden enlace (405.601, 0.0) (379.414, 0.0184) solo evidencia 315.7
+des votos (1.13, 0.0) (1.055, 0.0093)
+exa selector tamaño (373.537, 0.0) (366.477, 0.0196) fijos [ 366.   402.   440.9  456.4  526.7 1139.3] [51 23 12 10  4  0]
+exa documentos orden enlace (425.719, 0.0) (397.556, 0.0196) solo evidencia 326.5
+exa votos (1.104, 0.0) (1.037, 0.0097)

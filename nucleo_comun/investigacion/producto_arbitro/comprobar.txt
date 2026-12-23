@@ -1,0 +1,19 @@
+n1200/6 {0.0025: 0.9667, 0.01: 0.0451} alarma 0.0438
+riesgo 0.01 0.5 n exacto 2546 c 17
+riesgo 0.01 0.25 n exacto 913 c 4
+riesgo 0.02 0.5 n exacto 1271 c 17
+riesgo 0.02 0.25 n exacto 456 c 4
+riesgo 0.05 0.5 n exacto 506 c 17
+riesgo 0.05 0.25 n exacto 181 c 4
+coste {(0.25, 0.03): 807, (0.25, 0.05): 291, (0.25, 0.1): 73, (0.35, 0.03): 1582, (0.35, 0.05): 570, (0.35, 0.1): 142}
+galaxy {'ids': ((46569,), '<U19'), 'votos': ((46569, 3), 'int16'), 'aviso': ((46569,), 'bool')}
+ids ['J103438.28-005109.6' 'J103649.87-003753.2' 'J103601.86-003748.4'
+ 'J103609.37-001213.7']
+votos [[19 15  5]
+ [31 14  4]
+ [40  8  8]
+ [34  7  3]]
+aviso [False False False False]
+musique todas 9901 {'2': 0.718, '3': 0.222, '4': 0.06} elegidas 1707 {'2': 0.777, '3': 0.199, '4': 0.025}
+una mitad al azar de desarrollo comparte subpregunta con la otra 0.933 4902
+de las elegidas, comparten con esa media mitad 0.863

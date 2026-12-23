@@ -1,0 +1,44 @@
+[
+  {
+    "noise": 0.1,
+    "budget": 32,
+    "worlds": 500,
+    "passive_correct": 251,
+    "active_correct": 481
+  },
+  {
+    "noise": 0.1,
+    "budget": 128,
+    "worlds": 500,
+    "passive_correct": 260,
+    "active_correct": 500
+  },
+  {
+    "noise": 0.25,
+    "budget": 32,
+    "worlds": 500,
+    "passive_correct": 243,
+    "active_correct": 411
+  },
+  {
+    "noise": 0.25,
+    "budget": 128,
+    "worlds": 500,
+    "passive_correct": 276,
+    "active_correct": 483
+  },
+  {
+    "noise": 0.4,
+    "budget": 32,
+    "worlds": 500,
+    "passive_correct": 228,
+    "active_correct": 321
+  },
+  {
+    "noise": 0.4,
+    "budget": 128,
+    "worlds": 500,
+    "passive_correct": 237,
+    "active_correct": 379
+  }
+]

@@ -1,0 +1,8 @@
+sparse patron 5238 ahorro 24.22%
+sparse vacio 5368 ahorro 22.34%
+fair patron 6728 ahorro 2.66%
+fair vacio 6695 ahorro 3.14%
+dense patron 5214 ahorro 24.57%
+dense vacio 5325 ahorro 22.96%
+blocks patron 5248 ahorro 24.07%
+blocks vacio 5385 ahorro 22.09%

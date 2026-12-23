@@ -1,0 +1,16 @@
+PROTOCOLO.md: OK
+datos.py: OK
+preparar.py: OK
+comun.py: OK
+magro.py: OK
+rondas.py: OK
+congelar.py: OK
+examen.py: OK
+lanzar.sh: OK
+cadena.sh: OK
+ventanas.npz: OK
+mps/plan.json: OK
+mps/escalas.npz: OK
+[turno] empieza 09:15:38
+[09:16:29] memoria 1.52 GB: por encima del tope, paro
+[turno] acaba 09:16:29 codigo 3

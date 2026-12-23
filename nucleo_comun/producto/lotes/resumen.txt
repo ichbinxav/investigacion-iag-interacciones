@@ -1,0 +1,12 @@
+ventanas 4 lecturas menos que el mejor rival 0.0 de 4800; ms extra 238; ms por lectura para compensar nunca | frente a sueltas: us por lectura 96; cortar 6
+ventanas 8 lecturas menos que el mejor rival 0.0 de 4800; ms extra 201; ms por lectura para compensar nunca | frente a sueltas: us por lectura 71; cortar 3
+ventanas media de la familia 1.0000
+prefijos 4 lecturas menos que el mejor rival 3.8 de 540; ms extra 304; ms por lectura para compensar 80.0 | frente a sueltas: us por lectura 1451; cortar 23
+prefijos 8 lecturas menos que el mejor rival 1.8 de 540; ms extra 301; ms por lectura para compensar 167.4 | frente a sueltas: us por lectura 1248; cortar 33
+prefijos media de la familia 0.9899
+temas 4 lecturas menos que el mejor rival 32.2 de 2739; ms extra 771; ms por lectura para compensar 23.9 | frente a sueltas: us por lectura 675; cortar 13
+temas 8 lecturas menos que el mejor rival 40.7 de 2739; ms extra 762; ms por lectura para compensar 18.7 | frente a sueltas: us por lectura 499; cortar 12
+temas media de la familia 0.9704
+azar 4 lecturas menos que el mejor rival 70.7 de 2513; ms extra 568; ms por lectura para compensar 8.0 | frente a sueltas: us por lectura 1459; cortar 50
+azar 8 lecturas menos que el mejor rival 47.0 de 2513; ms extra 509; ms por lectura para compensar 10.8 | frente a sueltas: us por lectura 884; cortar 44
+azar media de la familia 0.9709

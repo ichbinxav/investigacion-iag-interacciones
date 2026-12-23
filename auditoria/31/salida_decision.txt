@@ -1,0 +1,31 @@
+=== mitad y mitad: efecto (suma) en la mitad NO usada para elegir
+partida +-1 | completa en la mitad que elige -0.1923 | {'completa': (np.float64(-0.1674), 'gana 0%'), 'media ee': (np.float64(-0.1635), 'gana 28%'), 'prudente 1ee': (np.float64(-0.1546), 'gana 10%'), 'prudente 2ee': (np.float64(-0.1318), 'gana 0%'), 'encogida': (np.float64(-0.1659), 'gana 22%')}
+partida multinivel | completa en la mitad que elige -0.1982 | {'completa': (np.float64(-0.1813), 'gana 0%'), 'media ee': (np.float64(-0.1747), 'gana 17%'), 'prudente 1ee': (np.float64(-0.1674), 'gana 8%'), 'prudente 2ee': (np.float64(-0.1379), 'gana 0%'), 'encogida': (np.float64(-0.1806), 'gana 27%')}
+sencillo +-1 | completa en la mitad que elige -0.0615 | {'completa': (np.float64(-0.0433), 'gana 0%'), 'media ee': (np.float64(-0.0418), 'gana 23%'), 'prudente 1ee': (np.float64(-0.0355), 'gana 17%'), 'prudente 2ee': (np.float64(-0.0162), 'gana 3%'), 'encogida': (np.float64(-0.0439), 'gana 33%')}
+tras ronda 1 | completa en la mitad que elige -0.0126 | {'completa': (np.float64(0.0073), 'gana 0%'), 'media ee': (np.float64(0.0028), 'gana 78%'), 'prudente 1ee': (np.float64(0.0008), 'gana 73%'), 'prudente 2ee': (np.float64(0.0002), 'gana 75%'), 'encogida': (np.float64(0.0085), 'gana 27%')}
+=== cuantas ventanas hacen falta (partida +-1; eleccion completa, examen en otras 32)
+4 ventanas -0.1102 desv 0.0295
+8 ventanas -0.1463 desv 0.0243
+16 ventanas -0.1554 desv 0.0233
+32 ventanas -0.1742 desv 0.0174
+=== predictor del efecto conjunto: ajuste en controles, examen en rondas
+r1 completa n 21 suma -0.0573 real -0.0385 {'suma': -0.0573, 'suma x 0.732': -0.042, 'suma + 3.91e-05 n^2': -0.0401, 'suma + 1.41e-03 n': -0.0277, 'suma + 0.39 (suma|d|)^2': -0.0436}
+r1 prudente n 12 suma -0.0504 real -0.0387 {'suma': -0.0504, 'suma x 0.732': -0.0369, 'suma + 3.91e-05 n^2': -0.0448, 'suma + 1.41e-03 n': -0.0334, 'suma + 0.39 (suma|d|)^2': -0.0449}
+r2 completa n 8 suma -0.0087 real -0.0029 {'suma': -0.0087, 'suma x 0.732': -0.0064, 'suma + 3.91e-05 n^2': -0.0062, 'suma + 1.41e-03 n': 0.0026, 'suma + 0.39 (suma|d|)^2': -0.0072}
+r3 prudente n 2 suma -0.0041 real -0.0042 {'suma': -0.0041, 'suma x 0.732': -0.003, 'suma + 3.91e-05 n^2': -0.0039, 'suma + 1.41e-03 n': -0.0012, 'suma + 0.39 (suma|d|)^2': -0.004}
+r4 completa n 6 suma -0.0017 real 0.003 {'suma': -0.0017, 'suma x 0.732': -0.0012, 'suma + 3.91e-05 n^2': -0.0003, 'suma + 1.41e-03 n': 0.0068, 'suma + 0.39 (suma|d|)^2': -0.0002}
+r5 completa n 5 suma -0.0044 real -0.002 {'suma': -0.0044, 'suma x 0.732': -0.0032, 'suma + 3.91e-05 n^2': -0.0034, 'suma + 1.41e-03 n': 0.0027, 'suma + 0.39 (suma|d|)^2': -0.0043}
+r5 prudente n 3 suma -0.0029 real -0.0021 {'suma': -0.0029, 'suma x 0.732': -0.0021, 'suma + 3.91e-05 n^2': -0.0025, 'suma + 1.41e-03 n': 0.0014, 'suma + 0.39 (suma|d|)^2': -0.0028}
+r7 completa n 2 suma -0.0007 real 0.0 {'suma': -0.0007, 'suma x 0.732': -0.0005, 'suma + 3.91e-05 n^2': -0.0005, 'suma + 1.41e-03 n': 0.0022, 'suma + 0.39 (suma|d|)^2': -0.0007}
+suma error abs medio 0.00563 sin ronda 1 0.00241 sesgo -0.0056
+suma x 0.732 error abs medio 0.002 sin ronda 1 0.00178 sesgo -0.00126
+suma + 3.91e-05 n^2 error abs medio 0.00212 sin ronda 1 0.00154 sesgo -0.00205
+suma + 1.41e-03 n error abs medio 0.00481 sin ronda 1 0.00375 sesgo 0.00481
+suma + 0.39 (suma|d|)^2 error abs medio 0.00286 sin ronda 1 0.00191 sesgo -0.00282
+=== volver a medir solo lo tocado: misma eleccion?
+tras ronda 1 completa {'todo': (8, -0.00868, 'igual'), 'solo tocados': (9, -0.00165, 'distinta'), 'nada': (13, 0.11441, 'distinta')} medidas todo 86 tocados 18
+tras ronda 1 prudente {'todo': (2, -0.00406, 'igual'), 'solo tocados': (0, 0, 'distinta'), 'nada': (8, 0.10937, 'distinta')} medidas todo 86 tocados 18
+tras ronda 3 completa {'todo': (5, -0.00438, 'igual'), 'solo tocados': (6, -0.00167, 'distinta'), 'nada': (8, 0.02538, 'distinta')} medidas todo 86 tocados 4
+tras ronda 3 prudente {'todo': (3, -0.00286, 'igual'), 'solo tocados': (0, 0, 'distinta'), 'nada': (2, 0.02885, 'distinta')} medidas todo 86 tocados 4
+tras ronda 5 completa {'todo': (2, -0.00067, 'igual'), 'solo tocados': (2, -0.00046, 'distinta'), 'nada': (4, 0.00238, 'distinta')} medidas todo 84 tocados 4
+tras ronda 5 prudente {'todo': (0, 0, 'igual'), 'solo tocados': (0, 0, 'igual'), 'nada': (0, 0, 'igual')} medidas todo 84 tocados 4

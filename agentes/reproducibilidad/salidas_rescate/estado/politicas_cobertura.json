@@ -1,0 +1,17 @@
+{
+ "prueba": "politicas_cobertura",
+ "programa": "politicas_contexto/cobertura.py",
+ "sha_programa": "f60cb99e4b17377e",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 1.9,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+[
+ {
+  "sector": "Evaluacion y aceptacion de IA",
+  "media": 3.0,
+  "primero": 0.36635,
+  "top3": 0.6357,
+  "fuera10": 0.04375
+ },
+ {
+  "sector": "Telemetria y registros",
+  "media": 2.75,
+  "primero": 0.1729,
+  "top3": 0.4422,
+  "fuera10": 0.122
+ },
+ {
+  "sector": "Revision documental legal",
+  "media": 2.5,
+  "primero": 0.11085,
+  "top3": 0.3317,
+  "fuera10": 0.2214
+ },
+ {
+  "sector": "Inferencia de IA",
+  "media": 2.5,
+  "primero": 0.07475,
+  "top3": 0.27605,
+  "fuera10": 0.25935
+ },
+ {
+  "sector": "Prueba de chips",
+  "media": 2.5,
+  "primero": 0.06585,
+  "top3": 0.25965,
+  "fuera10": 0.23895
+ },
+ {
+  "sector": "Pruebas de software",
+  "media": 2.25,
+  "primero": 0.0449,
+  "top3": 0.1864,
+  "fuera10": 0.36595
+ },
+ {
+  "sector": "Inspeccion industrial",
+  "media": 2.25,
+  "primero": 0.0358,
+  "top3": 0.16715,
+  "fuera10": 0.3649
+ },
+ {
+  "sector": "Almacenamiento",
+  "media": 2.25,
+  "primero": 0.0454,
+  "top3": 0.1621,
+  "fuera10": 0.4071
+ },
+ {
+  "sector": "Bases de datos",
+  "media": 2.25,
+  "primero": 0.02775,
+  "top3": 0.142,
+  "fuera10": 0.3993
+ },
+ {
+  "sector": "Laboratorio",
+  "media": 2.0,
+  "primero": 0.0266,
+  "top3": 0.1079,
+  "fuera10": 0.5382
+ },
+ {
+  "sector": "Busqueda y contexto para IA",
+  "media": 2.0,
+  "primero": 0.0092,
+  "top3": 0.0682,
+  "fuera10": 0.5379
+ },
+ {
+  "sector": "Sensores con bateria",
+  "media": 2.0,
+  "primero": 0.00515,
+  "top3": 0.0554,
+  "fuera10": 0.56765
+ },
+ {
+  "sector": "Entrenamiento de IA",
+  "media": 1.75,
+  "primero": 0.00415,
+  "top3": 0.0368,
+  "fuera10": 0.68085
+ },
+ {
+  "sector": "Climatizacion",
+  "media": 1.75,
+  "primero": 0.00285,
+  "top3": 0.02895,
+  "fuera10": 0.69885
+ },
+ {
+  "sector": "Camaras",
+  "media": 1.75,
+  "primero": 0.00285,
+  "top3": 0.0284,
+  "fuera10": 0.70165
+ },
+ {
+  "sector": "Simulacion de ingenieria",
+  "media": 1.75,
+  "primero": 0.0012,
+  "top3": 0.0214,
+  "fuera10": 0.69675
+ },
+ {
+  "sector": "Redes moviles",
+  "media": 1.75,
+  "primero": 0.0011,
+  "top3": 0.0191,
+  "fuera10": 0.7039
+ },
+ {
+  "sector": "Motores y bombas",
+  "media": 1.5,
+  "primero": 0.0013,
+  "top3": 0.01285,
+  "fuera10": 0.8182
+ },
+ {
+  "sector": "Iluminacion",
+  "media": 1.5,
+  "primero": 0.0004,
+  "top3": 0.0092,
+  "fuera10": 0.8163
+ },
+ {
+  "sector": "Robots y vehiculos",
+  "media": 1.5,
+  "primero": 0.00065,
+  "top3": 0.00885,
+  "fuera10": 0.81705
+ }
+]

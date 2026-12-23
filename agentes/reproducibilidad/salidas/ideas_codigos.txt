@@ -1,0 +1,20 @@
+criterion vs adversary grid: matrices 529 valid 12 mismatch 0 10.6
+f 1 N 1 min n 3 cols ['111']
+f 1 N 2 min n 5 cols ['00111', '11001']
+f 1 N 3 min n 5 cols ['00111', '11001', '11110']
+f 1 N 4 min n 6 cols ['000111', '011001', '011110', '101010']
+f 1 N 5 min n 6 cols ['000111', '011001', '011110', '101010', '101101']
+f 1 N 6 min n 6 cols ['000111', '011001', '011110', '101010', '101101', '110011']
+f 1 N 7 min n 6 cols ['000111', '011001', '011110', '101010', '101101', '110011', '110100']
+f 2 N 1 min n 5 cols ['11111']
+f 2 N 2 min n 8 cols ['00011111', '11100011']
+f 2 N 3 min n 8 cols ['00011111', '11100011', '11111100']
+A(n,3) n=3..6 [2, 2, 4, 8] A(n,5) n=5..8 [2, 2, 2, 4] 10.7
+eps .5 ambiguous N=2 n=5 best design: True  eps .49: False
+H 2 1 n=2f any works? False all-ones 2f+1 True
+H 3 1 n=2f any works? False all-ones 2f+1 True
+H 2 2 n=2f any works? False all-ones 2f+1 True
+shortened Hamming 12 256 dmin 3
+shortened Hamming 13 512 dmin 3
+Delsarte LP {(12, 4): 170.667, (13, 4): 292.571, (14, 4): 512.0, (22, 10): 95.319, (23, 10): 151.864, (24, 10): 280.0, (25, 10): 551.385, (26, 10): 1040.211}
+12.4

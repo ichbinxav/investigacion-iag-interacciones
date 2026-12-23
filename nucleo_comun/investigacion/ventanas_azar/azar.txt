@@ -1,0 +1,20 @@
+n3 w3 k2 azar 0.66667 inf 0.66667 det 1 cociente 0.6667 t0
+n4 w3 k2 azar 0.75000 inf 0.66667 det 1 cociente 0.7500 t0
+n4 w4 k2 azar 1.33333 inf 1.33333 det 2 cociente 0.6667 t0
+n5 w3 k2 azar 0.75000 inf 0.66667 det 1 cociente 0.7500 t0
+n5 w4 k2 azar 1.46667 inf 1.33333 det 2 cociente 0.7333 t0
+n5 w5 k2 azar 2.00000 inf 2.00000 det 3 cociente 0.6667 t0
+n5 w5 k3 azar 1.50000 inf 1.50000 det 2 cociente 0.7500 t1
+n6 w3 k2 azar 1.00000 inf 1.00000 det 2 cociente 0.5000 t1
+n6 w4 k2 azar 1.47368 inf 1.33333 det 2 cociente 0.7368 t1
+n6 w5 k2 azar 2.16667 inf 2.00000 det 3 cociente 0.7222 t2
+n6 w5 k3 azar 1.61538 inf 1.50000 det 2 cociente 0.8077 t2
+n6 w6 k2 azar 2.66667 inf 2.66667 det 4 cociente 0.6667 t3
+n6 w6 k3 azar 2.25000 inf 2.25000 det 3 cociente 0.7500 t3
+n7 w3 k2 azar 1.26437 inf 1.00000 det 2 cociente 0.6322 t16
+n7 w4 k2 azar 1.58904 inf 1.33333 det 3 cociente 0.5297 t20
+n7 w5 k2 azar 2.18085 inf 2.00000 det 3 cociente 0.7270 t23
+n7 w5 k3 azar 1.59783 inf 1.50000 det 2 cociente 0.7989 t28
+n7 w6 k2 azar 2.85714 inf 2.66667 det 4 cociente 0.7143 t33
+n7 w6 k3 azar 2.40000 inf 2.25000 det 3 cociente 0.8000 t54
+corte

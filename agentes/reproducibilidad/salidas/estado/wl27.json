@@ -1,0 +1,26 @@
+{
+ "prueba": "wl27",
+ "programa": "wl27_prueba/analisis.py",
+ "sha_programa": "0bc1778734b758e6",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 1.8,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "wl27_prueba/analisis_nuevos.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  },
+  {
+   "que": "resumen_nuevos.json",
+   "publicado": "wl27_prueba/resumen_nuevos.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

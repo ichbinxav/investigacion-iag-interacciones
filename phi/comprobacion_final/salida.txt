@@ -1,0 +1,9 @@
+1) Gauss resuelve 100 de 100 en 40.5 ms en total; la regla aprendida, 56
+2) sin memoria 5000*65 = 325000 ; con memoria 131008 -> 59.7 % menos
+3) 400 mundos por fila, 80 experimentos, ruido 5 %. declara = peso > 0,95; aviso = el error no cuadra con el ruido conocido (1 %)
+   seno             declara   7.2 %  acierta al declarar  93.1 %  aviso   1.2 %
+   cubica           declara   8.5 %  acierta al declarar 100.0 %  aviso   1.2 %
+   racional         declara  69.8 %  acierta al declarar 100.0 %  aviso   1.2 %
+   FUERA tanh(2x)   declara  99.8 %  acierta al declarar   0.0 %  aviso   2.5 %
+   FUERA |x|        declara  82.0 %  acierta al declarar   0.0 %  aviso  93.5 %
+   FUERA x*cos(2x)  declara  74.5 %  acierta al declarar   0.0 %  aviso   3.0 %

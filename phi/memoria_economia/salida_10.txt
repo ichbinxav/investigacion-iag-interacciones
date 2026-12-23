@@ -1,0 +1,21 @@
+diferencia maxima entre criterios 10 %
+   poda (documento)       ahorro   4.5 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 36
+   poda + cota futura     ahorro   6.3 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 36
+   carrera exacta         ahorro   5.4 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 39
+   carrera exacta + cota  ahorro   7.3 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 39
+   halving n0=50          ahorro  96.4 %  mismo ganador  28 %  sobrecoste del elegido 1.40 % (max 6.87)  descartados 39
+   halving n0=200         ahorro  85.8 %  mismo ganador  47 %  sobrecoste del elegido 0.47 % (max 2.32)  descartados 39
+diferencia maxima entre criterios 30 %
+   poda (documento)       ahorro  11.2 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 36
+   poda + cota futura     ahorro  14.8 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 36
+   carrera exacta         ahorro  12.8 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 39
+   carrera exacta + cota  ahorro  16.8 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 39
+   halving n0=50          ahorro  96.6 %  mismo ganador  35 %  sobrecoste del elegido 1.31 % (max 5.02)  descartados 39
+   halving n0=200         ahorro  86.4 %  mismo ganador  65 %  sobrecoste del elegido 0.23 % (max 3.00)  descartados 39
+diferencia maxima entre criterios 100 %
+   poda (documento)       ahorro  28.0 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 36
+   poda + cota futura     ahorro  34.3 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 36
+   carrera exacta         ahorro  31.9 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 39
+   carrera exacta + cota  ahorro  38.9 %  mismo ganador 100 %  sobrecoste del elegido 0.00 % (max 0.00)  descartados 39
+   halving n0=50          ahorro  97.0 %  mismo ganador  62 %  sobrecoste del elegido 0.74 % (max 6.13)  descartados 39
+   halving n0=200         ahorro  87.9 %  mismo ganador  90 %  sobrecoste del elegido 0.05 % (max 1.04)  descartados 39

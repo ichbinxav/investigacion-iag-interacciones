@@ -1,0 +1,22 @@
+aqlm_b2      PPL  172.929  + 624.67 %  bytes capas 91,205,631
+codec_b2     PPL  112.078  + 369.67 %  bytes capas 95,680,512
+codec_b3     PPL   31.086  +  30.27 %  bytes capas 140,408,832
+mixto_b2     PPL   77.664  + 225.46 %  bytes capas 95,471,616
+mixto_b3     PPL   29.736  +  24.61 %  bytes capas 140,396,544
+original     PPL   23.863  +   0.00 %  bytes capas 715,794,432
+rej256_b2    PPL   75.885  + 218.00 %  bytes capas 95,680,512
+rej256_b3    PPL   29.200  +  22.37 %  bytes capas 140,408,832
+rej64_b2     PPL   85.322  + 257.55 %  bytes capas 95,680,512
+rej64_b3     PPL   29.755  +  24.69 %  bytes capas 140,408,832
+rej64_b2 frente a codec_b2: -23.87 % [-27.07, -20.57]  mejora en 483/512  bytes +0
+aqlm_b2 frente a codec_b2: +54.29 % [+47.45, +61.44]  mejora en 22/512  bytes -4,474,881
+rej256_b2 frente a codec_b2: -32.29 % [-34.34, -30.75]  mejora en 507/512  bytes +0
+mixto_b2 frente a codec_b2: -30.70 % [-32.86, -29.09]  mejora en 508/512  bytes -208,896
+rej64_b3 frente a codec_b3: -4.28 % [-4.88, -3.69]  mejora en 370/512  bytes +0
+rej256_b3 frente a codec_b3: -6.07 % [-6.62, -5.51]  mejora en 433/512  bytes +0
+mixto_b3 frente a codec_b3: -4.34 % [-4.90, -3.79]  mejora en 382/512  bytes -12,288
+aqlm_b2 frente a rej64_b2: +102.68 % [+92.25, +113.68]  mejora en 14/512  bytes -4,474,881
+rej256_b2 frente a rej64_b2: -11.06 % [-14.23, -8.14]  mejora en 344/512  bytes +0
+mixto_b2 frente a rej64_b2: -8.97 % [-12.30, -5.91]  mejora en 303/512  bytes -208,896
+rej256_b3 frente a rej64_b3: -1.86 % [-2.42, -1.30]  mejora en 318/512  bytes +0
+mixto_b3 frente a rej64_b3: -0.06 % [-0.64, +0.51]  mejora en 263/512  bytes -12,288

@@ -1,0 +1,9 @@
+cota inferior de la media de cualquier arbol con maximo 5: 4.2234
+conjunto fijo de 5 preguntas: pares sin separar 0 (4 reinicios) [(2, 1, 1), (2, 0, 2), (1, 3, 2), (0, 3, 4), (1, 2, 1)]
+conjunto fijo de 6 preguntas: pares sin separar 0 (1 reinicios) [(0, 0, 4), (3, 2, 4), (3, 3, 2), (1, 1, 1), (2, 0, 2), (2, 3, 1)]
+conjunto fijo de 7 preguntas: pares sin separar 0 (1 reinicios) [(1, 3, 1), (1, 1, 1), (2, 4, 1), (3, 4, 0), (3, 1, 4), (2, 2, 3), (0, 0, 1)]
+comprobacion directa: firmas distintas con esas 5 preguntas: 761 de 761 | 100 leyes cuestan 500 (PHI 435, lista 3020)
+fuera de la familia, 3 terminos de los mismos monomios: 4000 leyes; el arbol entrega una ley FALSA en 90.4%; tras 1..5 preguntas extra al azar: 22.13%, 5.92%, 1.71%, 0.52%, 0.17%; acuerdo maximo 0.400
+fuera de la familia, cuadratica cualquiera (10 coef. al azar): 4000 leyes; el arbol entrega una ley FALSA en 87.3%; tras 1..5 preguntas extra al azar: 17.43%, 3.63%, 0.79%, 0.18%, 0.05%; acuerdo maximo 0.400
+fuera de la familia, funcion totalmente al azar: 4000 leyes; el arbol entrega una ley FALSA en 87.4%; tras 1..5 preguntas extra al azar: 17.49%, 3.62%, 0.77%, 0.17%, 0.04%; acuerdo maximo 0.376
+100 leyes, 436 preguntas: recalculando 117.3 ms; construir arbol 17.6 ms + usarlo 0.14 ms

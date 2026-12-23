@@ -1,0 +1,17 @@
+repeticion de la NLL publicada, diferencia maxima: desarrollo 0.079959 examen 0.000023
+alfa-1 en filas Q4_K x1000: mediana 6.12, p5 3.28, p95 11.04
+delta elegido en desarrollo (minimo desvio cuadratico frente al original): 0.0400 | criterio x1e6 con 0: 1309.6, elegido: 1272.0
+
+ DENTRO fichas no protegidas 807 de 15360
+  tal cual      | cambio NLL x1000: todas +0.03 [-0.58 +0.62] no protegidas +17.0 [+8.8 +29.5] protegidas -0.70 [-1.21 -0.21] | desvio cuadratico x1e6 1411 [1317 1510]
+  alfa cerrada  | cambio NLL x1000: todas +0.19 [-0.42 +0.80] no protegidas -24.9 [-34.7 -10.6] protegidas +1.96 [+1.45 +2.49] | desvio cuadratico x1e6 1561 [1435 1702]
+                 menos tal cual: NLL x1000 +0.17 [-0.13 +0.47] desvio cuadratico x1e6 +150 [+76 +235]
+  delta global  | cambio NLL x1000: todas +0.15 [-0.44 +0.71] no protegidas +0.3 [-7.7 +13.0] protegidas +0.39 [-0.10 +0.88] | desvio cuadratico x1e6 1391 [1297 1492]
+                 menos tal cual: NLL x1000 +0.12 [+0.02 +0.23] desvio cuadratico x1e6 -20 [-43 +4]
+
+ FUERA fichas no protegidas 2432 de 6400
+  tal cual      | cambio NLL x1000: todas +1.76 [+0.42 +3.09] no protegidas +9.4 [+4.9 +13.5] protegidas -2.04 [-3.29 -0.77] | desvio cuadratico x1e6 3196 [2905 3590]
+  alfa cerrada  | cambio NLL x1000: todas +1.41 [-0.25 +2.93] no protegidas -17.0 [-21.9 -12.5] protegidas +11.21 [+9.60 +12.87] | desvio cuadratico x1e6 3887 [3553 4356]
+                 menos tal cual: NLL x1000 -0.36 [-1.24 +0.37] desvio cuadratico x1e6 +691 [+490 +908]
+  delta global  | cambio NLL x1000: todas +1.43 [+0.02 +2.80] no protegidas -0.7 [-5.2 +3.4] protegidas +2.47 [+1.23 +3.81] | desvio cuadratico x1e6 3140 [2865 3533]
+                 menos tal cual: NLL x1000 -0.34 [-0.59 -0.12] desvio cuadratico x1e6 -56 [-119 +15]

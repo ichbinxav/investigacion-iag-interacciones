@@ -1,0 +1,4 @@
+frontera alterna, capa entera: 3562 transiciones por objetivo -> 330504 serian ~93 objetivos; el mapa completo (241920) se amortiza en ~68; mapa entre 20160 = 12 por matriz
+frontera alterna, corta al tocar: 1825 transiciones por objetivo -> 330504 serian ~181 objetivos; el mapa completo (241920) se amortiza en ~133; mapa entre 20160 = 12 por matriz
+frontera menor, capa entera: 3562 transiciones por objetivo -> 330504 serian ~93 objetivos; el mapa completo (241920) se amortiza en ~68; mapa entre 20160 = 12 por matriz
+frontera menor, corta al tocar: 1825 transiciones por objetivo -> 330504 serian ~181 objetivos; el mapa completo (241920) se amortiza en ~133; mapa entre 20160 = 12 por matriz

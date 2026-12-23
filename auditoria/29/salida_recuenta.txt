@@ -1,0 +1,39 @@
+idioma  comparacion      publicado               | por grupos de textos parecidos, 95 %  | y corregido por 6 idiomas
+en 191 grupos wl27-fp16  +0.41 [+0.35, +0.47] | +0.41 [+0.35, +0.47] | [+0.33, +0.49]
+en 191 grupos wl27-q5k   -0.07 [-0.17, +0.04] | -0.07 [-0.17, +0.04] | [-0.21, +0.07]
+en 191 grupos wl27-int4  -2.83 [-3.00, -2.66] | -2.83 [-3.01, -2.67] | [-3.07, -2.61]
+es 88 grupos wl27-fp16  +0.76 [+0.65, +0.86] | +0.76 [+0.64, +0.87] | [+0.60, +0.91]
+es 88 grupos wl27-q5k   +0.34 [+0.20, +0.47] | +0.34 [+0.19, +0.49] | [+0.14, +0.54]
+es 88 grupos wl27-int4  -1.09 [-1.27, -0.92] | -1.09 [-1.27, -0.92] | [-1.34, -0.86]
+zh 22 grupos wl27-fp16  +0.85 [+0.52, +1.19] | +0.85 [+0.50, +1.23] | [+0.39, +1.36]
+zh 22 grupos wl27-q5k   +0.36 [-0.02, +0.74] | +0.36 [-0.05, +0.75] | [-0.18, +0.88]
+zh 22 grupos wl27-int4  -1.74 [-2.25, -1.23] | -1.74 [-2.33, -1.19] | [-2.52, -1.00]
+ko 23 grupos wl27-fp16  +1.21 [+0.84, +1.62] | +1.21 [+0.80, +1.61] | [+0.68, +1.76]
+ko 23 grupos wl27-q5k   +1.19 [+0.78, +1.64] | +1.19 [+0.73, +1.64] | [+0.57, +1.79]
+ko 23 grupos wl27-int4  -0.39 [-0.62, -0.15] | -0.39 [-0.62, -0.15] | [-0.70, -0.06]
+ar 25 grupos wl27-fp16  +1.52 [+1.15, +1.88] | +1.52 [+1.15, +1.88] | [+1.02, +2.01]
+ar 25 grupos wl27-q5k   +0.77 [+0.42, +1.13] | +0.77 [+0.42, +1.13] | [+0.31, +1.26]
+ar 25 grupos wl27-int4  -0.95 [-1.18, -0.74] | -0.95 [-1.18, -0.74] | [-1.26, -0.68]
+hi 20 grupos wl27-fp16  +0.27 [+0.08, +0.46] | +0.27 [+0.08, +0.44] | [+0.00, +0.49]
+hi 20 grupos wl27-q5k   +0.33 [+0.10, +0.54] | +0.33 [+0.11, +0.50] | [+0.03, +0.55]
+hi 20 grupos wl27-int4  -0.16 [-0.34, -0.01] | -0.16 [-0.32, -0.01] | [-0.38, +0.04]
+
+Media de los seis idiomas, mismo peso:
+  wl27 - fp16 +0.83 [+0.72, +0.95]
+  wl27 - q5k +0.49 [+0.36, +0.61]
+  wl27 - int4 -1.20 [-1.32, -1.08]
+
+Aciertos frente al original (McNemar exacta, supone fichas independientes):
+  en {'wl27': (512, 409, 0.0008), 'q5k': (1095, 948, 0.0012)}
+  es {'wl27': (450, 406, 0.1416), 'q5k': (432, 423, 0.7844)}
+  zh {'wl27': (137, 111, 0.1122), 'q5k': (129, 84, 0.0025)}
+  ko {'wl27': (157, 126, 0.0743), 'q5k': (91, 99, 0.6117)}
+  ar {'wl27': (151, 144, 0.7269), 'q5k': (91, 73, 0.1842)}
+  hi {'wl27': (107, 110, 0.892), 'q5k': (45, 46, 1)}
+
+peor documento, ingles: wl27 2.18 int4 7.62 | todos: wl27 3.85
+
+MEMORIA: teorico y medido, en MB
+  fp16 bytes que hacen falta 1090.0 medido 1107.3 sobra 17.3 | en bloques de 16 MiB: 66.0 | controlador 6635.7
+  wl27 bytes que hacen falta 366.8 medido 369.7 sobra 2.9 | en bloques de 16 MiB: 22.036 | controlador 5469.6
+  int4 bytes que hacen falta 281.6 medido 285.8 sobra 4.2 | en bloques de 16 MiB: 17.035 | controlador 5469.6

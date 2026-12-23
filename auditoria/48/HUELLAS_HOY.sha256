@@ -1,0 +1,17 @@
+513a544feaabf0cbb7ec1d2ece8fd9e599d6f1d1d5016827b33d6ddfbb84916d  ESTADO_CONVERSACIONES.md
+6c5b8d888a830a16fffe550b544475054aae5082724a1e53e2e22246696af0f2  ESTADO_resto.md
+22edc9ab16931f5098c6a5e8e49e1157b688485d7ef5bcc7071195f47c910eff  HUECOS_CODEX.md
+9bdd4d1fb75e9900fb9aeaf5bb7ed67692b313eca8673cfb754b0a77b77e50dc  leyes_nuevas/INFORME.md
+25357c58cc5b6dcd525f4e4b923d5a484b454509bd0c63c80089949e9236ebb1  maquinas_estados/INFORME.md
+985e68941347fe5d1293185188a97d8da0350a9833485d67d5bfd6ddf5e842d6  antecedentes_teoremas/INFORME.md
+4bb29c3effec8f7bb99c744a51a14cb74212b0c1f3ea42743611b5fdbd44d2a2  antecedentes_codec/INFORME.md
+904d7351284152212c66b200074f25e959141475512cf5958136a831dcbce01b  contradicciones/INFORME.md
+5f3ff1d09efa0529d256937716824390bcf787ad7e773b2d9ae862bf90409bb7  contradicciones/casos.csv
+ecb0390d968d4de7b0ed3b9963e3e00555a08c0cf277301076a5414104301a77  ../AUDITORIA_WEIGHTLAB.md
+# Huellas tomadas el 23-12-2026 por la auditoria 48, en formato que 'shasum -a 256 -c' SI acepta
+# (agentes/REVISIONES.sha256 lleva un comentario al final de cada linea y 'shasum -c' rechaza las 8).
+# Mismatches vivos frente a los SHA256SUMS de cada carpeta, a dia de hoy:
+#   leyes_nuevas/INFORME.md       SHA256SUMS dice 023a1635..., el archivo es 9bdd4d1f...
+#   contradicciones/INFORME.md    SHA256SUMS dice 822e5785..., el archivo es 904d7351...
+#   antecedentes_codec/INFORME.md SHA256SUMS dice a6c54dff..., el archivo es 4bb29c3e...
+#   maquinas_estados (82/82) y antecedentes_teoremas (7/7): todo cuadra.

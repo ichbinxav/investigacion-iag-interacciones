@@ -1,0 +1,7 @@
+comps3 self_attn.k_proj simple 0.028697 (guardado 0.028680, +0.06 %) ponderado 3.8297e-04 (3.8331e-04, -0.09 %) 9.1
+comps3 self_attn.v_proj simple 0.028452 (guardado 0.028461, -0.03 %) ponderado 5.1514e-03 (5.1512e-03, +0.00 %) 14.5
+comps4 self_attn.k_proj simple 0.007424 (guardado 0.007427, -0.04 %) ponderado 9.8864e-05 (9.8867e-05, -0.00 %) 9.1
+comps4 self_attn.v_proj simple 0.007461 (guardado 0.007462, -0.01 %) ponderado 1.3509e-03 (1.3508e-03, +0.01 %) 15.2
+rot4 self_attn.q_proj simple 0.013643 (guardado 0.013638, +0.03 %) ponderado 1.0353e-04 (1.0350e-04, +0.02 %) 5.1
+rot4 self_attn.k_proj simple 0.013126 (guardado 0.013136, -0.08 %) ponderado 1.7821e-04 (1.7800e-04, +0.12 %) 5.4
+rot4 self_attn.v_proj simple 0.012975 (guardado 0.012969, +0.05 %) ponderado 2.4097e-03 (2.4101e-03, -0.02 %) 5.6

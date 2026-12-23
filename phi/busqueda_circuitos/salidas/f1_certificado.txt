@@ -1,0 +1,8 @@
+GL(4,2), 2500 matrices: certificadas 541, optimas de verdad 2172, certificadas en falso 0; 961 us cada una
+8 bits, palabras de 3: certificadas 98/100, hueco medio 0.02 puertas; 0.72 ms cada una
+8 bits, palabras de 4: certificadas 85/100, hueco medio 0.15 puertas; 0.73 ms cada una
+8 bits, palabras de 5: certificadas 60/100, hueco medio 0.40 puertas; 0.74 ms cada una
+8 bits, palabras de 6: certificadas 41/100, hueco medio 0.75 puertas; 0.76 ms cada una
+8 bits, palabras de 8: certificadas 14/100, hueco medio 1.65 puertas; 0.78 ms cada una
+8 bits, palabras de 10: certificadas 6/100, hueco medio 2.62 puertas; 0.81 ms cada una
+8 bits, al azar: certificadas 0/100, hueco medio 15.76 puertas; 1.04 ms cada una

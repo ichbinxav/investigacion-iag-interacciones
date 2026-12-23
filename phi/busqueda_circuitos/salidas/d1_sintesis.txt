@@ -1,0 +1,21 @@
+GL(3,2): 168 matrices, optimo 579, media 3.446
+  Gauss de libro (intercambio = 3)       total     812 media  4.833 sobre el optimo +40.2 %, optimos 36.9 %       3.0 us por circuito
+  Gauss sumando fila                     total     684 media  4.071 sobre el optimo +18.1 %, optimos 55.4 %       3.1 us por circuito
+  PMH, mejor bloque y de 4 formas        total     583 media  3.470 sobre el optimo +0.7 %, optimos 97.6 %      98.7 us por circuito
+  mejor Gauss (4 formas x 6 ordenes)     total     579 media  3.446 sobre el optimo +0.0 %, optimos 100.0 %     174.7 us por circuito
+  voraz, 1 intento                       total     903 media  5.375 sobre el optimo +56.0 %, optimos 25.6 %      22.0 us por circuito
+  voraz, 8 intentos                      total     852 media  5.071 sobre el optimo +47.2 %, optimos 31.5 %     172.9 us por circuito
+GL(4,2): 2500 matrices, optimo 14232, media 5.693
+  Gauss de libro (intercambio = 3)       total   22237 media  8.895 sobre el optimo +56.2 %, optimos 8.9 %       4.2 us por circuito
+  Gauss sumando fila                     total   19191 media  7.676 sobre el optimo +34.8 %, optimos 15.7 %       4.3 us por circuito
+  PMH, mejor bloque y de 4 formas        total   15428 media  6.171 sobre el optimo +8.4 %, optimos 59.1 %     136.5 us por circuito
+  mejor Gauss (4 formas x 24 ordenes)    total   14565 media  5.826 sobre el optimo +2.3 %, optimos 86.9 %     997.9 us por circuito
+  voraz, 1 intento                       total   22834 media  9.134 sobre el optimo +60.4 %, optimos 7.9 %      52.1 us por circuito
+  voraz, 8 intentos                      total   22405 media  8.962 sobre el optimo +57.4 %, optimos 9.2 %     465.7 us por circuito
+8 bits, 40 matrices al azar
+  Gauss de libro (intercambio = 3)       total    1363 media 34.075      12.6 us por circuito
+  Gauss sumando fila                     total    1242 media 31.050      13.1 us por circuito
+  PMH, mejor bloque y de 4 formas        total    1017 media 25.425     333.0 us por circuito
+  mejor Gauss (4 formas x 24 ordenes)    total     961 media 24.025    2892.8 us por circuito
+  voraz, 1 intento                       total    1227 media 30.675     687.7 us por circuito
+  voraz, 20 intentos                     total    1186 media 29.650   14853.2 us por circuito

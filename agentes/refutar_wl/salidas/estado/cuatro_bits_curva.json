@@ -1,0 +1,16 @@
+{
+ "prueba": "cuatro_bits_curva",
+ "programa": "campana_4bits/work/curva.py",
+ "sha_programa": "20e8df440143a51e",
+ "rutas_cambiadas": [
+  [
+   "/private/tmp/claude-501/s/042050857586/scratchpad/cuatro_bits",
+   1
+  ]
+ ],
+ "args": [],
+ "codigo": 1,
+ "segundos": 0.3,
+ "error": "Traceback (most recent call last):\n  File \"/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/refutar_wl/trabajo/cuatro_bits_curva/curva.py\", line 57, in <module>\n    comp = len(porb[b]) == plan_mascaras[b]\n                           ~~~~~~~~~~~~~^^^\nKeyError: 4.35\n",
+ "comparaciones": []
+}

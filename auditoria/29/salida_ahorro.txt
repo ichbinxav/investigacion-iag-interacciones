@@ -1,0 +1,30 @@
+1) Punto interior quitado y predicho desde sus vecinos: error del dano, en %
+   codec3 ['lineal +123', 'logaritmo +11']
+   codec4 ['lineal +78', 'logaritmo -16']
+   kqeq3 ['lineal +133', 'logaritmo -2']
+   kqeq4 ['lineal +146', 'logaritmo +19']
+   q3k ['lineal +127', 'logaritmo -8']
+   q4k ['lineal +256', 'logaritmo +19']
+   error tipico (factor): {'lineal': 2.3, 'logaritmo': 1.15}
+2) Ahorro del codec en bits por peso frente a Qx_K (Q6_K fuera: su dano es negativo)
+   codec2 {'lineal': np.float64(0.503), 'logaritmo': np.float64(0.502)} con los extremos del IC del codec: [None, np.float64(0.527)]
+   codec3 {'lineal': np.float64(0.391), 'logaritmo': np.float64(0.348)} con los extremos del IC del codec: [np.float64(0.317), np.float64(0.381)]
+   codec4 {'lineal': np.float64(0.203), 'logaritmo': np.float64(0.002)} con los extremos del IC del codec: [np.float64(-0.06), np.float64(0.073)]
+   codec5 {'lineal': np.float64(0.123), 'logaritmo': np.float64(-0.046)} con los extremos del IC del codec: [np.float64(-0.192), np.float64(0.142)]
+3) Dano / error de pesos al cuadrado (si el error de pesos bastara, seria constante)
+   codec2 2.125 error 0.2957 razon 6.91
+   kqeq2 2.125 error 0.3982 razon 7.71
+   q2k 2.625 error 0.2895 razon 7.23
+   codec3 3.125 error 0.1523 razon 6.27
+   kqeq3 3.125 error 0.2029 razon 6.69
+   q3k 3.438 error 0.1559 razon 6.39
+   codec4 4.125 error 0.0776 razon 7.21
+   kqeq4 4.125 error 0.1017 razon 5.77
+   int4g128 4.156 error 0.1048 razon 7.6
+   q4k 4.5 error 0.0731 razon 4.09
+   codec5 5.125 error 0.0394 razon 5.85
+   kqeq5 5.125 error 0.051 razon 7.05
+   q5k 5.5 error 0.0366 razon 3.6
+   q6k 6.562 error 0.0182 razon -8.39
+4) Coherencia: bytes, margenes e intervalos t desde media y sd guardadas
+   contrastes 23 que no cuadran 0 | Holm no hace falta: el IC publicado contiene siempre el t corregido

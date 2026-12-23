@@ -1,0 +1,430 @@
+{
+ "repartos": 20,
+ "coste_referencia": 64,
+ "riesgo": 0.05,
+ "acierto_real_referencia": 0.9610831234256926,
+ "coste": {
+  "nucleo": {
+   "media": 19.394962216624688,
+   "desv": 1.5334794657125776,
+   "minimo": 16.856423173803528,
+   "maximo": 22.72544080604534
+  },
+  "R1_fijo_confianza": {
+   "media": 20.822670025188913,
+   "desv": 0.9799425493866353,
+   "minimo": 19.224181360201513,
+   "maximo": 22.906801007556677
+  },
+  "R2_guiado_confianza": {
+   "media": 19.984382871536525,
+   "desv": 1.7516225199420974,
+   "minimo": 17.123425692695214,
+   "maximo": 23.909319899244334
+  },
+  "R3_fijo_longitud": {
+   "media": 39.7,
+   "desv": 3.798891805167451,
+   "minimo": 34.0,
+   "maximo": 46.0
+  },
+  "R4_guiado_estabilidad": {
+   "media": 19.69596977329975,
+   "desv": 1.6733459365672703,
+   "minimo": 17.083123425692694,
+   "maximo": 23.415617128463477
+  },
+  "R5_todos_confianza": {
+   "media": 18.119899244332494,
+   "desv": 1.089809270433917,
+   "minimo": 15.79345088161209,
+   "maximo": 20.04030226700252
+  },
+  "R6_todos_estabilidad": {
+   "media": 18.179596977329975,
+   "desv": 1.143608100206557,
+   "minimo": 15.63727959697733,
+   "maximo": 19.808564231738035
+  },
+  "R7_par_ganancia": {
+   "media": 19.509319899244332,
+   "desv": 1.6260575860559223,
+   "minimo": 17.405541561712845,
+   "maximo": 23.516372795969772
+  },
+  "R8_todos_ganancia": {
+   "media": 17.861964735516374,
+   "desv": 1.0192905501805747,
+   "minimo": 15.909319899244332,
+   "maximo": 19.884130982367758
+  }
+ },
+ "fallos": {
+  "nucleo": {
+   "media": 0.03173803526448362,
+   "maximo": 0.06801007556675064,
+   "repartos_sobre_5pc": 1
+  },
+  "R1_fijo_confianza": {
+   "media": 0.03602015113350126,
+   "maximo": 0.05793450881612091,
+   "repartos_sobre_5pc": 4
+  },
+  "R2_guiado_confianza": {
+   "media": 0.034760705289672546,
+   "maximo": 0.05289672544080604,
+   "repartos_sobre_5pc": 2
+  },
+  "R3_fijo_longitud": {
+   "media": 0.04068010075566751,
+   "maximo": 0.0654911838790932,
+   "repartos_sobre_5pc": 5
+  },
+  "R4_guiado_estabilidad": {
+   "media": 0.035768261964735516,
+   "maximo": 0.0654911838790932,
+   "repartos_sobre_5pc": 3
+  },
+  "R5_todos_confianza": {
+   "media": 0.04042821158690177,
+   "maximo": 0.055415617128463476,
+   "repartos_sobre_5pc": 3
+  },
+  "R6_todos_estabilidad": {
+   "media": 0.038790931989924435,
+   "maximo": 0.05793450881612091,
+   "repartos_sobre_5pc": 2
+  },
+  "R7_par_ganancia": {
+   "media": 0.0353904282115869,
+   "maximo": 0.05289672544080604,
+   "repartos_sobre_5pc": 2
+  },
+  "R8_todos_ganancia": {
+   "media": 0.03904282115869018,
+   "maximo": 0.055415617128463476,
+   "repartos_sobre_5pc": 4
+  }
+ },
+ "principal_R1_R4": {
+  "rival": "R4_guiado_estabilidad",
+  "coste_rival": 19.69596977329975,
+  "diferencia": -0.30100755667506274,
+  "diferencia_pct": -1.528269793971326,
+  "ic95_corregido": [
+   -2.6500307361698283,
+   2.048015622819703
+  ],
+  "ic95_ingenuo": [
+   -1.21045557719424,
+   0.6084404638441145
+  ],
+  "repartos_en_que_el_nucleo_es_mas_barato": 12,
+  "veredicto": "empata"
+ },
+ "control_R1_R8": {
+  "rival": "R8_todos_ganancia",
+  "coste_rival": 17.861964735516374,
+  "diferencia": 1.5329974811083122,
+  "diferencia_pct": 8.582468411552345,
+  "ic95_corregido": [
+   0.2217733427751798,
+   2.844221619441445
+  ],
+  "ic95_ingenuo": [
+   1.0253438285289813,
+   2.040651133687643
+  ],
+  "repartos_en_que_el_nucleo_es_mas_barato": 1,
+  "veredicto": "pierde"
+ },
+ "solo_reserva": {
+  "coste": {
+   "nucleo": 19.84855991573928,
+   "R1_fijo_confianza": 21.35534668541657,
+   "R2_guiado_confianza": 20.657213929547115,
+   "R3_fijo_longitud": 39.7,
+   "R4_guiado_estabilidad": 20.347644771023862,
+   "R5_todos_confianza": 18.718709438186004,
+   "R6_todos_estabilidad": 18.677600258743414,
+   "R7_par_ganancia": 20.07222508523457,
+   "R8_todos_ganancia": 18.372167820569892
+  },
+  "principal_R1_R4": {
+   "rival": "R4_guiado_estabilidad",
+   "coste_rival": 20.347644771023862,
+   "diferencia": -0.4990848552845863,
+   "diferencia_pct": -2.4527893075630547,
+   "ic95_corregido": [
+    -2.9984472986635398,
+    2.0002775880943675
+   ],
+   "ic95_ingenuo": [
+    -1.4667382384154652,
+    0.4685685278462927
+   ],
+   "repartos_en_que_el_nucleo_es_mas_barato": 12,
+   "veredicto": "empata"
+  },
+  "control_R1_R8": {
+   "rival": "R8_todos_ganancia",
+   "coste_rival": 18.372167820569892,
+   "diferencia": 1.476392095169384,
+   "diferencia_pct": 8.03602552289111,
+   "ic95_corregido": [
+    0.20653612242962627,
+    2.746248067909142
+   ],
+   "ic95_ingenuo": [
+    0.9847545452151008,
+    1.9680296451236674
+   ],
+   "repartos_en_que_el_nucleo_es_mas_barato": 1,
+   "veredicto": "pierde"
+  }
+ },
+ "politicas_elegidas": [
+  {
+   "tipo": "tabla",
+   "rasgo": null,
+   "signo": null,
+   "umbral": null,
+   "accion": null
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 0,
+   "signo": 1,
+   "umbral": 7.06207639979398,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 0,
+   "signo": 1,
+   "umbral": 6.675551143469603,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 5.057255071000702,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 5.220853656219515,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 5.001272570729269,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 0,
+   "signo": 1,
+   "umbral": 9.79242936451585,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 5.646818452560567,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 5.183857153201102,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 2,
+   "signo": 1,
+   "umbral": 6.472743410842135,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 0,
+   "signo": 1,
+   "umbral": 8.292659189724048,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 1,
+   "signo": 1,
+   "umbral": 7.322237638756757,
+   "accion": "par"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 6.044935615914731,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 5.693796839367947,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 5.1068415312733775,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 0,
+   "signo": 1,
+   "umbral": 6.202851309647773,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 2,
+   "signo": 1,
+   "umbral": 8.495850278972002,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 1,
+   "signo": 1,
+   "umbral": 5.743847918204189,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 0,
+   "signo": 1,
+   "umbral": 8.647071232574397,
+   "accion": "todos"
+  },
+  {
+   "tipo": "regla",
+   "rasgo": 4,
+   "signo": -1,
+   "umbral": 5.288982705626417,
+   "accion": "todos"
+  }
+ ],
+ "familias": [
+  {
+   "tabla": 17.86,
+   "regla r4 s-1": 19.22,
+   "regla r0 s1": 19.23
+  },
+  {
+   "tabla": 23.44,
+   "regla r1 s1": 18.71,
+   "regla r0 s1": 18.05
+  },
+  {
+   "tabla": 19.74,
+   "regla r0 s1": 17.08,
+   "regla r2 s1": 17.67
+  },
+  {
+   "tabla": 21.58,
+   "regla r4 s-1": 20.37,
+   "regla r0 s1": 20.43
+  },
+  {
+   "tabla": 20.46,
+   "regla r4 s-1": 18.17,
+   "regla r2 s1": 19.41
+  },
+  {
+   "tabla": 21.19,
+   "regla r4 s-1": 18.89,
+   "regla r1 s1": 19.5
+  },
+  {
+   "tabla": 23.85,
+   "regla r1 s1": 23.39,
+   "regla r0 s1": 22.21
+  },
+  {
+   "tabla": 23.0,
+   "regla r4 s-1": 19.97,
+   "regla r2 s1": 20.69
+  },
+  {
+   "tabla": 20.42,
+   "regla r4 s-1": 19.52,
+   "regla r0 s1": 19.55
+  },
+  {
+   "tabla": 20.9,
+   "regla r4 s-1": 18.06,
+   "regla r2 s1": 17.6
+  },
+  {
+   "tabla": 28.45,
+   "regla r0 s1": 21.6,
+   "regla r2 s1": 22.29
+  },
+  {
+   "tabla": 22.76,
+   "regla r1 s1": 21.48,
+   "regla r4 s-1": 21.88
+  },
+  {
+   "tabla": 25.81,
+   "regla r4 s-1": 22.43,
+   "regla r0 s1": 23.03
+  },
+  {
+   "tabla": 26.31,
+   "regla r4 s-1": 21.87,
+   "regla r0 s1": 23.11
+  },
+  {
+   "tabla": 20.73,
+   "regla r0 s1": 18.22,
+   "regla r4 s-1": 16.87
+  },
+  {
+   "tabla": 22.2,
+   "regla r0 s1": 17.48,
+   "regla r4 s-1": 17.88
+  },
+  {
+   "tabla": 21.72,
+   "regla r4 s-1": 21.91,
+   "regla r2 s1": 20.98
+  },
+  {
+   "tabla": 25.53,
+   "regla r1 s1": 17.77,
+   "regla r0 s1": 17.82
+  },
+  {
+   "tabla": 22.93,
+   "regla r0 s1": 20.95,
+   "regla r1 s1": 21.46
+  },
+  {
+   "tabla": 25.59,
+   "regla r4 s-1": 18.89,
+   "regla r1 s1": 19.29
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+MUNDO A: cualquier pregunta. Medias de 20 semillas, 2000 tareas. Fijas=30.000 (las 15), bateria fija minima=8.000, adaptativas=8.000
+ s=0: aprende 8028 (+0.3 % contra adaptativas); por orden de frecuencia 16914; optimo sabiendo frecuencias 8000; suelo N*H 7990; Shannon aprendido 9033 <= cota 10114: True
+ s=0.5: aprende 7839 (-2.0 % contra adaptativas); por orden de frecuencia 13561; optimo sabiendo frecuencias 7802; suelo N*H 7726; Shannon aprendido 8739 <= cota 9850: True
+ s=1: aprende 6917 (-13.5 % contra adaptativas); por orden de frecuencia 9599; optimo sabiendo frecuencias 6874; suelo N*H 6803; Shannon aprendido 7649 <= cota 8927: True
+ s=1.5: aprende 5487 (-31.4 % contra adaptativas); por orden de frecuencia 6384; optimo sabiendo frecuencias 5427; suelo N*H 5365; Shannon aprendido 6728 <= cota 7489: True
+ s=2: aprende 4090 (-48.9 % contra adaptativas); por orden de frecuencia 4355; optimo sabiendo frecuencias 4029; suelo N*H 3890; Shannon aprendido 4666 <= cota 6015: True
+Cambio de frecuencias a mitad (s=1,5):
+  recuentos de siempre 6362; olvidando un 2 % por tarea 5698; adaptativas 8000
+MUNDO B: solo 14 preguntas dadas
+ s=0: todas 28000; bateria minima 10200; adaptativa 8026; aprende 8036; sabiendo frecuencias 8026; optimo exacto (esperado) 8019 | aprende contra adaptativa +0.1 %, contra optimo +0.2 %
+ s=1: todas 28000; bateria minima 10200; adaptativa 8047; aprende 7340; sabiendo frecuencias 7333; optimo exacto (esperado) 7047 | aprende contra adaptativa -8.8 %, contra optimo +4.2 %
+ s=1.5: todas 28000; bateria minima 10200; adaptativa 8065; aprende 6737; sabiendo frecuencias 6736; optimo exacto (esperado) 6235 | aprende contra adaptativa -16.5 %, contra optimo +8.0 %
+ s=2: todas 28000; bateria minima 10200; adaptativa 8080; aprende 6201; sabiendo frecuencias 6207; optimo exacto (esperado) 5675 | aprende contra adaptativa -23.3 %, contra optimo +9.3 %

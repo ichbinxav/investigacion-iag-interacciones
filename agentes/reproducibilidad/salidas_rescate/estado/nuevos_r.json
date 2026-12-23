@@ -1,0 +1,26 @@
+{
+ "prueba": "nuevos_r",
+ "programa": "compensacion_05B/textos_nuevos/analiza_r.py",
+ "sha_programa": "08e46e48b37cc359",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.9,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "compensacion_05B/textos_nuevos/analisis_r.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  },
+  {
+   "que": "analisis_r.json",
+   "publicado": "compensacion_05B/textos_nuevos/analisis_r.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

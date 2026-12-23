@@ -1,0 +1,22 @@
+{
+  "entradas": {
+    "dev:n128:L256:off0": {
+      "sha256": "e065ae653641a76c87f79216f14d313e9c70730a2c84e656630552f79c321b09",
+      "primera_vez": "2026-12-22T05:41:23+00:00",
+      "detalle": {
+        "jsonl_sha256": "c5ca64fd2968ddb028ebd766c2f50a648d35136723dc13aad77e9eb1dbded512",
+        "tokenizador_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "archivo": "/private/tmp/claude-501/s/042050857586/scratchpad/decisivo/ventanas/dev_n128_L256.npz"
+      }
+    },
+    "test:n512:L256:off0": {
+      "sha256": "8008734be4436200f70bf322abcc98b3d61fab22d3a5fbf74fb13138e5ac709e",
+      "primera_vez": "2026-12-22T05:47:26+00:00",
+      "detalle": {
+        "jsonl_sha256": "abcdf669f6a2a5534fca580ded6da2c348393b1204c9089eecef678b7b8d0230",
+        "tokenizador_sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+        "archivo": "/private/tmp/claude-501/s/042050857586/scratchpad/decisivo/ventanas/test_n512_L256.npz"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+CRITERIO (escrito antes de medir) - clave h110_h120 - 2026-12-23
+Leídos antes: informes, código y registros del autor. Aún no he ejecutado nada.
+
+A. H110, matriz binaria 16x64 leída con conteos.
+ A1 Repetir replication.csv en consultas (deterministas) con las semillas publicadas 2200000-2200023: deben salir iguales.
+ A2 Semillas nuevas 9110000-9110039 (40 por familia, 6 familias).
+ A3 Rival nuevo: pesada no adaptativa de Lindström/Cantor-Mills. Preguntas fijas, sin memoria, sirve para cualquier matriz.
+    Se comprueba que descifra matrices al azar y las de la prueba. Coste = número de preguntas por tarea (espero 27, a comprobar).
+ A4 Híbrido: certificado de grupos de H110 y, si falla, Lindström en vez de partir grupos.
+ Medidas: consultas totales en 50 tareas y en las 11 finales. Diferencia emparejada por semilla, IC95 % por remuestreo (10.000).
+ El aprendizaje "gana" en una familia si el IC95 % de (agente - Lindström) queda entero por debajo de 0. "Pierde" si por encima.
+B. H120, elegir el mejor de 45 predictores.
+ B1 Repetir los recuentos suma / aprendido (30.824.317 / 29.339.551) si los datos locales son los mismos.
+ B2 Rival sin memoria: primero-el-mejor (avanza siempre el candidato con suma parcial menor, orden de posiciones por suma).
+    Rival con cota: mismo orden, sabiendo el óptimo final (mínimo posible para ese orden).
+ B3 Rival en tiempo: calcular los 45 costes enteros con bucles vectorizables, sin podar.
+ H120 "queda superado" si B2 usa menos evaluaciones en total que el orden aprendido, o B3 tarda menos que el orden por suma y que el aprendido.
+C. H118 LAB.
+ C1 Pasar el verificador de los 7.020 certificados y comprobar C_1..C_4 y rho* con un programa propio (programación lineal y búsqueda propia) en una muestra de 600 familias de 5 canales y todas las menores.
+ C2 Agenda: rival = azar SOLO entre experimentos que todavía distinguen teorías (el publicado incluye casos inútiles). 400 semillas nuevas desde 9118000. Se publica mediana y rango frente a 6 y a 19.
+ C3 Sensores: política óptima exacta y mundos compatibles frente a aplazar, en rondas; semillas de fallo nuevas.
+D. H118 V2.
+ D1 39 y 45: programa propio desde la definición (minimizar el autómata, cerrar el monoide de transiciones). Debe dar 39 y 45.
+ D2 Rival en sondeos: L* clásico (Rivest-Schapire) con palabras de prueba al azar en vez de profesor; después monoide sin preguntar. 100 semillas desde 9118200. Se cuenta acierto comprobado contra el sistema real y sondeos frente a 6.059 y 8.401 (algebra) y 14.783 y 15.359 (lenguaje).
+    Nota previa: L* con azar no da garantía; el método del autor tampoco la da sin el auditor.
+ D3 Once coberturas: C_r para r=1..2q+1 con programación entera propia (scipy milp) y comparación con la tabla; mutaciones 77.
+ D4 Caché: recalcular 20/21, 24,48 % y 16,95 % desde los CSV; repetir en esta máquina (Apple M5, sin AVX-512) con semillas nuevas; añadir dos rivales sin aprendizaje: fórmula directa vectorizable por familia, y tabla de un periodo común (una sola división para las seis familias). Ordenador compartido con carga alta: los tiempos son orientativos; se dan mediana, victorias y extremos.
+    La caché se considera superada en esta máquina solo si el nativo gana en >=16 de 21 (prueba de signos p<0,03).
+E. Cualquier resultado adverso se publica igual. Nada se declara novedad mundial.
+
+AÑADIDO (05:45, después de ver B1-B3 y antes de medir esto)
+ B4 Rival sin memoria con el mismo recuento: ordenar las posiciones de cada candidato por su error estimado con signo, usando solo los
+    cuatro errores que H120 ya ha pagado (MED, izquierda, arriba, diagonal). Donde falta el vecino superior derecho se usa el error del de arriba.
+    La preparación del orden no se cuenta, igual que H120 no cuenta la suya. H120 queda superado en evaluaciones si B4 usa menos en total,
+    en los datos publicados y en los nuevos.
+ D4 bis (05:47, después de la primera tanda de D4, muy ruidosa por la carga de la máquina: carga media 42 con 10 núcleos): se repite con tiempo de CPU del hilo
+    en vez de reloj, mismas semillas. No cuenta la espera de guardar en disco, lo que favorece al agente. Se publican las dos tandas; decide la de reloj.
+    La tabla en 16 bits prevista como rival se quitó: los valores llegan a 122.880 y no caben.

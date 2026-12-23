@@ -1,0 +1,18 @@
+normal, ruido 0.1 (ajuste 1500, examen 1500 pruebas aparte)
+  umbral |z|      umbral   3.93  falsas 4.6 %  retraso mediano 12, p95 43, medio 15.4, no avisa 0.0 %
+  CUSUM k=0,5     umbral   8.25  falsas 5.5 %  retraso mediano 9, p95 26, medio 10.9, no avisa 0.0 %
+  CUSUM k=0,25    umbral  14.80  falsas 5.2 %  retraso mediano 12, p95 33, medio 14.6, no avisa 0.0 %
+  robusto k=0,5   umbral   8.58  falsas 5.7 %  retraso mediano 12, p95 33, medio 14.7, no avisa 0.0 %
+  robusto k=0,25  umbral  18.20  falsas 4.4 %  retraso mediano 19, p95 50, medio 23.4, no avisa 0.0 %
+colas (t3), ruido 0.1 (ajuste 1500, examen 1500 pruebas aparte)
+  umbral |z|      umbral  16.51  falsas 5.1 %  retraso mediano 201, p95 201, medio 199.4, no avisa 97.9 %
+  CUSUM k=0,5     umbral  17.94  falsas 4.9 %  retraso mediano 15, p95 47, medio 19.8, no avisa 0.1 %
+  CUSUM k=0,25    umbral  21.82  falsas 4.5 %  retraso mediano 16, p95 44, medio 19.9, no avisa 0.1 %
+  robusto k=0,5   umbral   8.82  falsas 2.7 %  retraso mediano 11, p95 32, medio 14.1, no avisa 0.0 %
+  robusto k=0,25  umbral  16.73  falsas 4.2 %  retraso mediano 17, p95 41, medio 20.4, no avisa 0.0 %
+colas (t3), ruido 0.05 (ajuste 1500, examen 1500 pruebas aparte)
+  umbral |z|      umbral  16.52  falsas 5.1 %  retraso mediano 201, p95 201, medio 194.1, no avisa 92.9 %
+  CUSUM k=0,5     umbral  17.79  falsas 4.8 %  retraso mediano 8, p95 24, medio 10.3, no avisa 0.1 %
+  CUSUM k=0,25    umbral  21.69  falsas 4.5 %  retraso mediano 9, p95 25, medio 10.9, no avisa 0.0 %
+  robusto k=0,5   umbral   8.78  falsas 2.9 %  retraso mediano 9, p95 24, medio 11.5, no avisa 0.0 %
+  robusto k=0,25  umbral  16.70  falsas 4.1 %  retraso mediano 14, p95 35, medio 17.6, no avisa 0.0 %

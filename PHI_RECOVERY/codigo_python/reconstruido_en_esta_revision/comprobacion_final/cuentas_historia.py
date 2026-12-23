@@ -1,0 +1,6 @@
+"""Las cifras derivadas de la historia pegada, recalculadas con las del documento maestro."""
+from math import prod
+q=lambda a,b:100*(1-b/a)
+C=[('PHI-21 menos evaluaciones',98.13,q(1396119,26058)),('PHI-41 menos instrucciones',32.96,q(1347,903)),('PHI-50',34.02,q(4824,3183)),('PHI-51',46.86,q(1104953,587188)),('PHI-53 con aprendizaje',84.29,q(70058,11006)),('PHI-65',23.50,q(1119,856)),('PHI-68 empeora',141.79,100*(71744/29672-1)),('PHI-71 sobrecoste',24.75,100*(89749/71945-1)),('PHI-74 evitadas',11688,97977-86289),('PHI-77',2.89,q(60.39,58.64)),('PHI-79',12.88,q(369695,322093)),('PHI-82',22.79,q(4167467,3217644)),('PHI-86 veces',401,265/.661),('PHI-92 actualizaciones',71.69,q(102400,28993)),('PHI-99',68.33,q(128904,40824)),('PHI-100 estados',1260,6*210),('PHI-102 consultas',88.44,q(28800,3330)),('PHI-102 tiempo',36.57,q(123.86,78.56)),('PHI-111',84.36,q(826836,129348)),('PHI-115',99.88,q(2709030,3234)),('PHI-117 veces',21.4,204.846/9.565),('PHI-119',7.11,q(186065,172831)),('PHI-142',31.72,q(599,409)),('PHI-59',70,42+28),('PHI-63',641,625+16),('PHI-146',1440,320+640+480)]
+for n,d,c in C: print(f"{'ok ' if abs(d-c)<=.006*(1 if d<200 else 80) or (d in (21.4,401) and abs(d-c)<.5) else 'NO '} {n}: dice {d}, sale {c:.3f}")
+for n,v in ((3,168),(4,20160),(5,9999360),(6,20158709760),(8,5.35e18)): print('GL',n,v,prod(2**n-2**k for k in range(n)))

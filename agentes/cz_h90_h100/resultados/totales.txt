@@ -1,0 +1,18 @@
+E1 cold k 0 falsos 425 de 740 aceptados = 57.4 % falsos/todas 44.3 % lecturas medias 3.5
+E1 cold k 1 falsos 219 de 534 aceptados = 41.0 % falsos/todas 22.8 % lecturas medias 4.3
+E1 cold k 2 falsos 142 de 457 aceptados = 31.1 % falsos/todas 14.8 % lecturas medias 4.8
+E1 cold k 4 falsos 77 de 392 aceptados = 19.6 % falsos/todas 8.0 % lecturas medias 5.7
+E1 cold k 8 falsos 37 de 352 aceptados = 10.5 % falsos/todas 3.9 % lecturas medias 7.3
+E1 cold k 16 falsos 17 de 332 aceptados = 5.1 % falsos/todas 1.8 % lecturas medias 10.1
+E1 cold k 32 falsos 7 de 322 aceptados = 2.2 % falsos/todas 0.7 % lecturas medias 15.6
+E1 grande k 0 falsos 258 de 829 aceptados = 31.1 % falsos/todas 26.9 % lecturas medias 6.1
+E1 grande k 1 falsos 158 de 729 aceptados = 21.7 % falsos/todas 16.5 % lecturas medias 6.9
+E1 grande k 2 falsos 117 de 688 aceptados = 17.0 % falsos/todas 12.2 % lecturas medias 7.7
+E1 grande k 4 falsos 67 de 638 aceptados = 10.5 % falsos/todas 7.0 % lecturas medias 9.1
+E1 grande k 8 falsos 32 de 603 aceptados = 5.3 % falsos/todas 3.3 % lecturas medias 11.7
+E1 grande k 16 falsos 15 de 586 aceptados = 2.6 % falsos/todas 1.6 % lecturas medias 16.6
+E1 grande k 32 falsos 2 de 573 aceptados = 0.3 % falsos/todas 0.2 % lecturas medias 26.2
+E2 total por mundo, docente exacto: ahorro de reuso_L frente a frio_L 27.4 [23.6; 31.3]
+E2 total por mundo, docente exacto: ahorro de reuso_L frente a frio_arbol -33.5 [-40.8; -26.5]
+E2 total por mundo, docente exacto: ahorro de reuso_acum frente a frio_arbol 27.8 [25.4; 30.1]
+E2 total por mundo, docente exacto: ahorro de reuso_arbol frente a frio_arbol 21.6 [17.6; 25.3]

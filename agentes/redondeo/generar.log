@@ -1,0 +1,10 @@
+n 1 clases que cubren 1 etiquetadas 1 s 0.6
+fallan 0 s 0.6
+n 2 clases que cubren 2 etiquetadas 2 s 0.5
+fallan 0 s 0.5
+n 3 clases que cubren 5 etiquetadas 9 s 1.4
+fallan 0 s 1.5
+n 4 clases que cubren 20 etiquetadas 114 s 0.9
+fallan 0 s 1.0
+n 5 clases que cubren 180 etiquetadas 6894 s 0.6
+fallan 0 s 1.2

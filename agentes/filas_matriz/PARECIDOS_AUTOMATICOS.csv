@@ -1,0 +1,598 @@
+﻿Fila CZ;Versión CZ;Puesto;Línea matriz;Versión matriz;Parecido;Hallazgo matriz;Marcado a mano
+1;CZ H1;1;317;XXXII;0,162;Medir el residuo respecto a una hipótesis con sumas firmadas del vector original, y cota de recuento para recuperarlo.;no
+1;CZ H1;2;238;LV;0,129;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+1;CZ H1;3;316;XXXII;0,121;Auditoría del límite de información: las 59.975 consultas reales no contradicen el límite, porque los datos están estructurados.;no
+2;CZ H2;1;55;LXIII;0,091;El prompt largo que sirve de referencia está muy sesgado hacia una clase: apenas mejora a responder siempre «negativo», y parte de la ventaja del corto es solo un umbral mal puesto.;no
+2;CZ H2;2;326;L;0,081;Ensayo propio de L con las 56 sumas locales: las omisiones caen todas por debajo del umbral, pero el reconstructor se abstiene en casi uno de cada cinco intentos.;no
+2;CZ H2;3;149;XXIX;0,074;"La versión mínima corrige un error inyectado; prepararse para dos errores lógicos multiplica las llamadas por 1,46 o por 2,10 según el banco.";no
+3;CZ H3;1;285;V;0,084;Búsqueda por contraejemplos que halla el mínimo con 44 comprobaciones completas en lugar de 3.344.;no
+3;CZ H3;2;136;XXVII;0,074;El selector por simulación parcial apenas mejora a la regla de una línea «leer desde el final», y pierde ante el indicador descendente en OR.;no
+3;CZ H3;3;18;LX;0,070;En las 144 posiciones históricas desaparece la ventaja: el redondeo al vecino queda por delante de suma y conjunto a 3 y a 4 bits, y solo el selector queda algo por debajo a 4 bits. Con seis secuencias, casi todas las diferencias caben en el azar.;no
+4;CZ H5;1;298;XXII;0,118;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+4;CZ H5;2;94;LXVII;0,104;Una regla de frases más sencilla rinde peor que la principal al buscar un 60 % de ahorro.;no
+4;CZ H5;3;232;LIV;0,092;El tamaño de bloque elegido no tiene ventaja concluyente: en la réplica gana el bloque 16 por poco y pierde en cuatro de cinco modos.;no
+5;CZ H6;1;162;XXXII;0,110;Buena parte del ahorro viene de la estructura de los datos y del indicador: al romperla, el coste sube mucho.;no
+5;CZ H6;2;276;II;0,104;Con borrados de hasta d posiciones, ninguna regla determinista garantiza una fracción positiva del óptimo y la mejor garantía aleatoria es 1/m.;no
+5;CZ H6;3;279;III;0,104;"Teoremas 2 y 3: recuentos cerrados con órdenes consecutivos o con órdenes ausentes; la estructura cambia el coste en órdenes de magnitud.";no
+6;CZ H8;1;280;III;0,079;Diseño de consultas con búsqueda certificada que alcanza los recuentos del teorema.;no
+6;CZ H8;2;135;XXVI;0,074;La política Markov aportada desde fuera ahorraría 78 USD más, sin reproducir.;no
+6;CZ H8;3;298;XXII;0,073;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+7;CZ H9;1;186;VIII;0,091;La persistencia supera a los modelos ajustados en los doce pronósticos.;no
+7;CZ H9;2;331;LIV;0,080;En la familia Walsh (256 posiciones, tres cambios, cuatro fallos) 26 lecturas son imposibles y el mínimo es 27.;no
+7;CZ H9;3;180;VI;0,069;Primera variante de predicción de temperatura a una hora: la persistencia gana por mucho.;no
+8;CZ H10;1;266;XLV;0,139;Ejecución de Rateless IBLT sobre 15 pares de capturas de Ethereum: recuperación exacta de las diferencias, sin ventaja propia.;no
+8;CZ H10;2;280;III;0,125;Diseño de consultas con búsqueda certificada que alcanza los recuentos del teorema.;no
+8;CZ H10;3;293;VIII;0,099;Tabla local reconstruida con 56 o 176 consultas de 1.024, y extremos por ramificación visitando pocas hojas.;no
+9;CZ H11;1;71;LXIV;0,076;Tamaño mínimo para certificar pérdidas raras y resultado sobre el 7B: con 400 casos de calibración no se acredita ni el 1 %.;no
+9;CZ H11;2;297;XXII;0,070;Imposibilidad: sin promesas, certificar qué variables importan exige prácticamente toda la tabla.;no
+9;CZ H11;3;253;LX;0,068;Regla escalonada de 56, 78 y 100 lecturas: fijando un techo K a la respuesta se certifica con 78 lecturas sin hallar el soporte mínimo.;no
+10;CZ H12;1;149;XXIX;0,103;"La versión mínima corrige un error inyectado; prepararse para dos errores lógicos multiplica las llamadas por 1,46 o por 2,10 según el banco.";no
+10;CZ H12;2;337;LXIV;0,096;Programación dinámica que da el orden fijo de lectura con menor coste esperado cuando la evidencia es un par de documentos.;no
+10;CZ H12;3;261;II;0,074;Corregir la predicción olfativa con la mitad del error previo ayuda entre personas del mismo estudio, pero no en la repetición real.;no
+11;CZ H13;1;209;XXV;0,136;Variante de árbol de relaciones con 4 anclas: peor que el grafo completo.;no
+11;CZ H13;2;298;XXII;0,117;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+11;CZ H13;3;84;LXVI;0,086;Contando el descuento por prefijo repetido en ambos lados, el ahorro medio de ridge baja y hay menos repartos con éxito.;no
+12;CZ H14;1;296;XXII;0,219;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+12;CZ H14;2;46;LXII;0,132;La política optimizada por coste, elegida entre 15 candidatas, pierde contra el control simple con el mismo límite.;no
+12;CZ H14;3;58;LXIII;0,125;La nueva ponderación por coste pierde contra las parejas calibradas, y el selector congelado de LXII también.;no
+13;CZ H15;1;303;XXVI;0,139;En catálogos cerrados pequeños, la división equilibrada iguala el peor caso óptimo de identificación.;no
+13;CZ H15;2;282;IV;0,097;Error uniforme exacto al truncar interacciones por orden o al ignorar piezas.;no
+13;CZ H15;3;298;XXII;0,089;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+14;CZ H16;1;316;XXXII;0,120;Auditoría del límite de información: las 59.975 consultas reales no contradicen el límite, porque los datos están estructurados.;no
+14;CZ H16;2;238;LV;0,110;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+14;CZ H16;3;160;XXXII;0,101;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+15;CZ H17;1;169;XLVII;0,101;"Vigilancia de cambios con las mismas lecturas: el adaptativo falla con pares opuestos; la máscara ponderada de 1 a 16 detecta todos los cambios ensayados.";no
+15;CZ H17;2;317;XXXII;0,088;Medir el residuo respecto a una hipótesis con sumas firmadas del vector original, y cota de recuento para recuperarlo.;no
+15;CZ H17;3;308;XXVIII;0,078;Conjetura para umbrales intermedios: R = d(1+q)+min(d,max(0,r-2)). Ajusta todos los casos calculados, sin demostración general.;no
+16;CZ H19;1;296;XXII;0,144;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+16;CZ H19;2;298;XXII;0,108;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+16;CZ H19;3;306;XXVIII;0,086;Teorema: para ventanas OR y AND de cualquier n y w, el menor exceso máximo sobre el certificado es (w-1)·suelo((n+1)/(w+1)), y lo alcanza leer de derecha a izquierda.;no
+17;CZ H20;1;130;IX;0,114;Un índice de máximos por bloque necesita menos lecturas que el certificado de momentos en bloques de 15 y 60 minutos, y en 11 de 12 configuraciones si se compara con la lectura en orden temporal.;no
+17;CZ H20;2;269;LX;0,105;Sin índice, el orden entre parada anticipada y OFFSET se invierte de una campaña a otra.;no
+17;CZ H20;3;168;XLVI;0,089;En SECOM el selector con la mitad de variables no detecta más fallos que con todas, y ambos detectan muy pocos.;no
+18;CZ H24;1;299;XXII;0,152;La misma búsqueda falla en conjunciones raras: con 12 o más variables no recupera ningún soporte.;no
+18;CZ H24;2;294;IX;0,111;Imposibilidad de parar antes: m−1 lecturas en el peor caso con resúmenes y censo completo sin ellos.;no
+18;CZ H24;3;322;XLIX;0,087;"Construcción Q56 (siete niveles): 56 lecturas para 15 cambios y cuatro fallos; variantes Q26, B58 y B86.";no
+19;CZ H29;1;321;XLIX;0,154;"El mínimo exacto para detectar k cambios con f lecturas defectuosas y sin ruido de fondo es m = k+2f; con k=15 y f=4 son 23 lecturas, alcanzadas por una matriz de Cauchy módulo 281.";no
+19;CZ H29;2;298;XXII;0,112;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+19;CZ H29;3;286;VI;0,107;"Sin estructura conocida, hallar el mínimo con certeza exige recorrer toda la tabla; con azar y éxito de 2/3, al menos un tercio de las filas en promedio.";no
+20;CZ H30;1;142;XXVIII;0,089;"Certificar el coste de las políticas rivales con información parcial solo funciona con OR; con umbrales mayores apenas aporta.";no
+20;CZ H30;2;176;V;0,088;El modelo reducido pierde algo de precisión real y ningún caso cumple el margen frente a las observaciones, ni con todas las variables.;no
+20;CZ H30;3;337;LXIV;0,086;Programación dinámica que da el orden fijo de lectura con menor coste esperado cuando la evidencia es un par de documentos.;no
+21;CZ H31 (catálogo);1;289;VII;0,123;Cálculo de la curva completa con dos pilas monótonas en O(kn) y recuperación de la cadena con 4.657 consultas.;no
+21;CZ H31 (catálogo);2;293;VIII;0,105;Tabla local reconstruida con 56 o 176 consultas de 1.024, y extremos por ramificación visitando pocas hojas.;no
+21;CZ H31 (catálogo);3;184;VII;0,093;Comprobación de auditoría, ausente del paquete: con el mismo número de lecturas, tomar las más recientes da menor error real que la selección certificada en dos de los tres horizontes (1 y 60 min).;no
+22;CZ H32;1;281;IV;0,106;Recuperación del orden de interacción por consultas, con cotas de incidencia y parada certificada: orden 11 al 95 %.;no
+22;CZ H32;2;326;L;0,098;Ensayo propio de L con las 56 sumas locales: las omisiones caen todas por debajo del umbral, pero el reconstructor se abstiene en casi uno de cada cinco intentos.;no
+22;CZ H32;3;286;VI;0,091;"Sin estructura conocida, hallar el mínimo con certeza exige recorrer toda la tabla; con azar y éxito de 2/3, al menos un tercio de las filas en promedio.";no
+23;CZ H33;1;314;XXXI;0,130;Certificar una hipótesis con contrastes firmados de capacidad B y hasta e respuestas falsas requiere exactamente techo(n(e+1)/B) consultas.;no
+23;CZ H33;2;326;L;0,099;Ensayo propio de L con las 56 sumas locales: las omisiones caen todas por debajo del umbral, pero el reconstructor se abstiene en casi uno de cada cinco intentos.;no
+23;CZ H33;3;236;LV;0,096;Conservar las comprobaciones válidas y ampliar la evidencia elimina las abstenciones que provocaba un fallo tardío.;no
+24;CZ H34;1;12;LVII;0,155;"Verificar y reparar un producto de matrices con una proyección aleatoria solo compensa en una de cinco tareas; en las otras cuatro es más rápido recalcular.";no
+24;CZ H34;2;248;LIX;0,118;"Localización de hasta 15 cambios en 256 posiciones con 78 sumas binarias, devolviendo el soporte mínimo compatible. Basta con 78 lecturas; con 80 la cota baja mucho más.";no
+24;CZ H34;3;209;XXV;0,100;Variante de árbol de relaciones con 4 anclas: peor que el grafo completo.;no
+25;CZ H37;1;296;XXII;0,127;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+25;CZ H37;2;293;VIII;0,117;Tabla local reconstruida con 56 o 176 consultas de 1.024, y extremos por ramificación visitando pocas hojas.;no
+25;CZ H37;3;298;XXII;0,099;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+26;CZ H37–H47 (50 problemas);1;143;XXVIII;0,102;Decidir alertas deja muchos positivos sin localizar, y completar la lista después cuesta casi tanto como leerlo todo.;no
+26;CZ H37–H47 (50 problemas);2;51;LXII;0,088;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+26;CZ H37–H47 (50 problemas);3;248;LIX;0,087;"Localización de hasta 15 cambios en 256 posiciones con 78 sumas binarias, devolviendo el soporte mínimo compatible. Basta con 78 lecturas; con 80 la cota baja mucho más.";no
+27;CZ H38 (catálogo);1;287;VI;0,107;Mínimo exacto de bits para una suma de funciones sobre pares disjuntos, en O(m log m).;no
+27;CZ H38 (catálogo);2;280;III;0,106;Diseño de consultas con búsqueda certificada que alcanza los recuentos del teorema.;no
+27;CZ H38 (catálogo);3;285;V;0,104;Búsqueda por contraejemplos que halla el mínimo con 44 comprobaciones completas en lugar de 3.344.;no
+28;CZ H41;1;293;VIII;0,109;Tabla local reconstruida con 56 o 176 consultas de 1.024, y extremos por ramificación visitando pocas hojas.;no
+28;CZ H41;2;298;XXII;0,089;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+28;CZ H41;3;327;L;0,088;"27 coeficientes Walsh con signo detectan hasta tres cambios libres con cuatro fallos; criterio exacto d >= 2f+1.";no
+29;CZ H42;1;298;XXII;0,111;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+29;CZ H42;2;222;XLVIII;0,110;La política exacta de adquisición con respuestas OR ruidosas reduce el riesgo frente al criterio de un paso.;no
+29;CZ H42;3;296;XXII;0,098;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+30;CZ H43;1;78;LXV;0,086;El 60,64 % de ahorro posible con cero pérdidas exige cuatro opciones archivadas, no las tres que describe el texto.;no
+30;CZ H43;2;224;XLIX;0,084;Asignación voraz óptima de lecturas a gran escala con varianzas independientes.;no
+30;CZ H43;3;300;XXII;0,072;Garantía de la búsqueda sin conocer el número de variables: con confianza del 95 %, el conjunto hallado tiene desacuerdo de remuestreo de como máximo el 1 %.;no
+31;CZ H44;1;293;VIII;0,082;Tabla local reconstruida con 56 o 176 consultas de 1.024, y extremos por ramificación visitando pocas hojas.;no
+31;CZ H44;2;280;III;0,057;Diseño de consultas con búsqueda certificada que alcanza los recuentos del teorema.;no
+31;CZ H44;3;8;II;0,055;"Ocho redes de dígitos comprimidas de extremo a extremo: la elección conjunta reduce el error cuadrático; el acierto mejora de forma dudosa y la red uniforme de 4 bits queda por encima en media, sin diferencia concluyente.";no
+32;CZ H46;1;194;XXI;0,119;Calibración conforme sobre toda la trayectoria: cobertura marginal de al menos el 95 % aunque la parada sea adaptativa.;no
+32;CZ H46;2;137;XXVII;0,100;"EXP3 rinde peor que el selector y que las reglas simples; su garantía teórica es vacua a esta escala.";no
+32;CZ H46;3;186;VIII;0,093;La persistencia supera a los modelos ajustados en los doce pronósticos.;no
+33;CZ H50;1;256;LXI;0,136;La regla escalonada de LX, probada con todas las cardinalidades de 1 a 15, no dio errores y necesitó más lecturas de media.;no
+33;CZ H50;2;60;LXIII;0,134;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+33;CZ H50;3;51;LXII;0,127;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+34;CZ H52;1;199;XXII;0,118;En el maíz, dos canales bastan para distinguir todas las filas con decisiones opuestas, pero hay miles de parejas mínimas y ningún canal común a todas.;no
+34;CZ H52;2;46;LXII;0,095;La política optimizada por coste, elegida entre 15 candidatas, pierde contra el control simple con el mismo límite.;no
+34;CZ H52;3;244;LVI;0,081;"La parada secuencial ahorra un 6,6 % en mapas sintéticos y nada en dígitos reales ni con 15 cambios; el bloque único de 256 (bisección simple) es el que menos lee de media.";no
+35;CZ H53;1;20;LXI;0,101;El selector por parejas calibrado conserva casi toda la evidencia en HotpotQA y supera a LX y BM25.;no
+35;CZ H53;2;242;LV;0,085;Las consultas crecen despacio con el tamaño si los cambios siguen siendo 15.;no
+35;CZ H53;3;296;XXII;0,081;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+36;CZ H54 y H56;1;313;XXXI;0,124;Reconstrucción exacta de un vector binario de hasta 128 posiciones con recuento más t momentos en el cuerpo de 131 elementos.;no
+36;CZ H54 y H56;2;160;XXXII;0,110;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+36;CZ H54 y H56;3;148;XXIX;0,075;Dorfman y la búsqueda del primer positivo pierden claramente, aunque el segundo comparador podría estar infravalorado.;no
+37;CZ H59;1;276;II;0,091;Con borrados de hasta d posiciones, ninguna regla determinista garantiza una fracción positiva del óptimo y la mejor garantía aleatoria es 1/m.;no
+37;CZ H59;2;151;XXX;0,088;"Sin fallos, XXX mejora muy poco a XXIX; verificar por una segunda vía cuesta un 50 % más de consultas.";no
+37;CZ H59;3;82;LXVI;0,084;Con 1.000 palabras de calibración, la regla sobre la regresión ridge ahorra la mitad de media, pero solo 11 de 30 repartos cumplen la meta doble.;no
+38;CZ H61;1;160;XXXII;0,116;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+38;CZ H61;2;207;XXV;0,109;Una alteración en un canal que no se lee pasa inadvertida, y confiar solo en k pierde casos.;no
+38;CZ H61;3;273;I;0,093;"Con pérdidas aleatorias independientes, la fracción de varianza recuperable es R(p)=Σ w_k·p^k; esa curva no basta para decidir qué conservar.";no
+39;CZ H62–H64 (siete elementos);1;269;LX;0,153;Sin índice, el orden entre parada anticipada y OFFSET se invierte de una campaña a otra.;no
+39;CZ H62–H64 (siete elementos);2;130;IX;0,101;Un índice de máximos por bloque necesita menos lecturas que el certificado de momentos en bloques de 15 y 60 minutos, y en 11 de 12 configuraciones si se compara con la lectura en orden temporal.;no
+39;CZ H62–H64 (siete elementos);3;268;LX;0,091;La parada anticipada sobre 16 particiones pierde claramente contra SQL directo cuando hay índice.;no
+40;CZ H62–H64 (ocho elementos);1;269;LX;0,100;Sin índice, el orden entre parada anticipada y OFFSET se invierte de una campaña a otra.;no
+40;CZ H62–H64 (ocho elementos);2;116;LII;0,075;Cota secuencial del RMSE con direcciones de control aleatorias: la fracción de energía observada sigue una Beta(r/2,(d-r)/2) y los controles se reutilizan sin superar n lecturas.;no
+40;CZ H62–H64 (ocho elementos);3;95;LXVII;0,068;Piloto real con el 7B en tres preguntas de sí o no: la selección corrige un fallo, pero BM25 obtiene lo mismo.;no
+41;CZ H61–H65 (alternar estrategias);1;151;XXX;0,152;"Sin fallos, XXX mejora muy poco a XXIX; verificar por una segunda vía cuesta un 50 % más de consultas.";no
+41;CZ H61–H65 (alternar estrategias);2;293;VIII;0,125;Tabla local reconstruida con 56 o 176 consultas de 1.024, y extremos por ramificación visitando pocas hojas.;no
+41;CZ H61–H65 (alternar estrategias);3;12;LVII;0,090;"Verificar y reparar un producto de matrices con una proyección aleatoria solo compensa en una de cinco tareas; en las otras cuatro es más rápido recalcular.";no
+42;CZ h01 COGNITION-01 (fragmentos);1;335;LX;0,140;La fórmula básica de redondeo se retira de la lista de novedades: equivale al radio L1 de Reznik (2011).;no
+42;CZ h01 COGNITION-01 (fragmentos);2;39;LXII;0,085;El híbrido no aporta una ventaja demostrada sobre controles sencillos: con el mismo presupuesto, el clasificador por documento elige casi siempre lo mismo.;sí
+42;CZ h01 COGNITION-01 (fragmentos);3;240;LV;0,079;En preguntas de sí o no con un 5 % de respuestas invertidas, la variante de LV pregunta algo menos que Teo–Scarlett.;no
+43;CZ h01 COGNITION-01 (biblioteca sola);1;222;XLVIII;0,088;La política exacta de adquisición con respuestas OR ruidosas reduce el riesgo frente al criterio de un paso.;no
+43;CZ h01 COGNITION-01 (biblioteca sola);2;100;XLV;0,088;Inyección de detalle por banda (pendiente por mínimos cuadrados sobre medias regionales) que conserva todas las medias medidas y baja el RMSE de AdaHSI con las mismas lecturas.;no
+43;CZ h01 COGNITION-01 (biblioteca sola);3;126;LIV;0,074;"En Glasgow la regla fija de 56 filas empeora algún canal en la mayoría de casos y el filtro de parada falla en 56 de 130 paradas; en la alarma de coeficientes gana un control en dos de tres umbrales.";no
+44;CZ h01 COGNITION-01 (causalidad);1;284;V;0,111;Las interacciones por parejas de los seis modelos cambian de signo según el contexto en todos los pares de variables evaluados.;no
+44;CZ h01 COGNITION-01 (causalidad);2;29;LXI;0,098;Al pasar a otro banco sin adaptar, el ahorro cae a cerca del 37 % y la cobertura baja del 99 %.;no
+44;CZ h01 COGNITION-01 (causalidad);3;46;LXII;0,095;La política optimizada por coste, elegida entre 15 candidatas, pierde contra el control simple con el mismo límite.;no
+45;CZ H31 (paquete H65);1;8;II;0,097;"Ocho redes de dígitos comprimidas de extremo a extremo: la elección conjunta reduce el error cuadrático; el acierto mejora de forma dudosa y la red uniforme de 4 bits queda por encima en media, sin diferencia concluyente.";no
+45;CZ H31 (paquete H65);2;303;XXVI;0,094;En catálogos cerrados pequeños, la división equilibrada iguala el peor caso óptimo de identificación.;no
+45;CZ H31 (paquete H65);3;270;LX;0,092;Intervalo ajustado para un recuento repartido en fragmentos cuando hasta f respuestas pueden ser falsas: se descuentan los f mayores recuentos y se suman los f mayores déficits.;no
+46;CZ H38/H45/H49 (paquete H65);1;332;LIX;0,076;Constante exacta del redondeo que controla a la vez todas las sumas de subconjuntos: el peor error inevitable es H·floor((n+1)²/4)/(n+1), y se alcanza subiendo un prefijo de los mayores restos.;no
+46;CZ H38/H45/H49 (paquete H65);2;303;XXVI;0,076;En catálogos cerrados pequeños, la división equilibrada iguala el peor caso óptimo de identificación.;no
+46;CZ H38/H45/H49 (paquete H65);3;281;IV;0,075;Recuperación del orden de interacción por consultas, con cotas de incidencia y parada certificada: orden 11 al 95 %.;no
+47;CZ H65 (coste total);1;31;LXI;0,131;Adaptar con 600 ejemplos y 600 de calibración recupera cobertura o ahorro, pero no las dos metas a la vez.;no
+47;CZ H65 (coste total);2;242;LV;0,120;Las consultas crecen despacio con el tamaño si los cambios siguen siendo 15.;no
+47;CZ H65 (coste total);3;2;II;0,103;En la capa de salida de Qwen2.5-7B, elegir conjuntamente qué grupos van a 4 bits reduce el error de las puntuaciones a igual tamaño.;no
+48;CZ H65 (tramo final y tiempo);1;51;LXII;0,113;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+48;CZ H65 (tramo final y tiempo);2;4;II;0,096;En la muestra histórica de 144 predicciones la elección conjunta empeora la perplejidad con los tres cuerpos del modelo.;no
+48;CZ H65 (tramo final y tiempo);3;60;LXIII;0,095;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+49;CZ H66-A (recorrido);1;160;XXXII;0,114;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+49;CZ H66-A (recorrido);2;31;LXI;0,089;Adaptar con 600 ejemplos y 600 de calibración recupera cobertura o ahorro, pero no las dos metas a la vez.;no
+49;CZ H66-A (recorrido);3;317;XXXII;0,083;Medir el residuo respecto a una hipótesis con sumas firmadas del vector original, y cota de recuento para recuperarlo.;no
+50;CZ H66-A (control estático);1;75;LXV;0,113;Un clasificador lineal sobre el estado interno, sin ejemplos en el prompt, acierta más que cualquier prompt probado.;no
+50;CZ H66-A (control estático);2;84;LXVI;0,109;Contando el descuento por prefijo repetido en ambos lados, el ahorro medio de ridge baja y hay menos repartos con éxito.;no
+50;CZ H66-A (control estático);3;229;LIII;0,087;En sensores de gas el orden por potencia lee menos campos, pero pierde contra el orden natural si se cobra una calibración nueva.;no
+51;CZ H66-A (recompensa);1;219;XXVII;0,149;En vectores espectrales con OR de ventanas, el orden guiado por el modelo de XXVI es peor que empezar por el final.;no
+51;CZ H66-A (recompensa);2;140;XXVIII;0,135;Alertas por umbral en ventanas: el selector gana por poco en k=1, pierde en k=2 y empata en k=8 contra el mejor orden fijo.;no
+51;CZ H66-A (recompensa);3;213;XXVI;0,097;Selección de estructura por etapas con dos anclas: 59.035 lecturas de 239.082 en siete dominios sin errores.;no
+52;CZ H66-B (teorema);1;12;LVII;0,162;"Verificar y reparar un producto de matrices con una proyección aleatoria solo compensa en una de cinco tareas; en las otras cuatro es más rápido recalcular.";no
+52;CZ H66-B (teorema);2;313;XXXI;0,117;Reconstrucción exacta de un vector binario de hasta 128 posiciones con recuento más t momentos en el cuerpo de 131 elementos.;no
+52;CZ H66-B (teorema);3;162;XXXII;0,109;Buena parte del ahorro viene de la estructura de los datos y del indicador: al romperla, el coste sube mucho.;no
+53;CZ H66-B (tablas por bloques);1;51;LXII;0,147;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+53;CZ H66-B (tablas por bloques);2;232;LIV;0,115;El tamaño de bloque elegido no tiene ventaja concluyente: en la réplica gana el bloque 16 por poco y pierde en cuatro de cinco modos.;no
+53;CZ H66-B (tablas por bloques);3;142;XXVIII;0,108;"Certificar el coste de las políticas rivales con información parcial solo funciona con OR; con umbrales mayores apenas aporta.";no
+54;CZ H66-B (dónde pierde);1;284;V;0,093;Las interacciones por parejas de los seis modelos cambian de signo según el contexto en todos los pares de variables evaluados.;no
+54;CZ H66-B (dónde pierde);2;193;XXI;0,089;Con ruido de lectura el método comete errores, prácticamente los mismos que leyendo todos los canales con ese ruido.;no
+54;CZ H66-B (dónde pierde);3;210;XXV;0,086;Vigilar solo el margen k no basta: los dos errores de clasificación ocurrieron sin que k se incumpliera.;no
+55;CZ H67;1;281;IV;0,144;Recuperación del orden de interacción por consultas, con cotas de incidencia y parada certificada: orden 11 al 95 %.;no
+55;CZ H67;2;285;V;0,110;Búsqueda por contraejemplos que halla el mínimo con 44 comprobaciones completas en lugar de 3.344.;no
+55;CZ H67;3;143;XXVIII;0,097;Decidir alertas deja muchos positivos sin localizar, y completar la lista después cuesta casi tanto como leerlo todo.;no
+56;CZ H70 (teorema);1;306;XXVIII;0,075;Teorema: para ventanas OR y AND de cualquier n y w, el menor exceso máximo sobre el certificado es (w-1)·suelo((n+1)/(w+1)), y lo alcanza leer de derecha a izquierda.;no
+56;CZ H70 (teorema);2;262;IV;0,074;La intensidad olfativa incumple la monotonía que exige el modelo de masas no negativas.;no
+56;CZ H70 (teorema);3;305;XXVII;0,073;Imposibilidad: ninguna estrategia mide el mínimo posible en cada entrada, y una posición sin leer puede ocultar un evento.;no
+57;CZ H70 (ensayo);1;73;LXIV;0,216;Prototipo de chat con caché exacta separada por cliente, permisos y versión, y expansión opcional a contexto completo.;no
+57;CZ H70 (ensayo);2;209;XXV;0,119;Variante de árbol de relaciones con 4 anclas: peor que el grafo completo.;no
+57;CZ H70 (ensayo);3;60;LXIII;0,095;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+58;CZ H69/H73;1;60;LXIII;0,141;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+58;CZ H69/H73;2;312;XXX;0,114;La fórmula del peor exceso de la regla de la derecha queda demostrada para todo n con anchos de 3 a 10, asistida por ordenador.;no
+58;CZ H69/H73;3;304;XXVII;0,101;Leer desde el final empata con el óptimo minimax del exceso de consultas en 46 configuraciones pequeñas.;no
+59;CZ H71 (teorema);1;285;V;0,081;Búsqueda por contraejemplos que halla el mínimo con 44 comprobaciones completas en lugar de 3.344.;no
+59;CZ H71 (teorema);2;116;LII;0,076;Cota secuencial del RMSE con direcciones de control aleatorias: la fracción de energía observada sigue una Beta(r/2,(d-r)/2) y los controles se reutilizan sin superar n lecturas.;no
+59;CZ H71 (teorema);3;83;LXVI;0,074;La primera versión, con solo 100 palabras de calibración y objetivo del 1 %, apenas ahorra y nunca cumple la meta.;no
+60;CZ H71 (ensayo);1;244;LVI;0,084;"La parada secuencial ahorra un 6,6 % en mapas sintéticos y nada en dígitos reales ni con 15 cambios; el bloque único de 256 (bisección simple) es el que menos lee de media.";no
+60;CZ H71 (ensayo);2;231;LIV;0,066;Con 15 cambios la localización por bloques cuesta más que la media publicada y queda lejos del objetivo de 56 lecturas.;no
+60;CZ H71 (ensayo);3;199;XXII;0,063;En el maíz, dos canales bastan para distinguir todas las filas con decisiones opuestas, pero hay miles de parejas mínimas y ningún canal común a todas.;no
+61;CZ H68/H74 (rutas y sufijos);1;60;LXIII;0,139;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+61;CZ H68/H74 (rutas y sufijos);2;51;LXII;0,123;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+61;CZ H68/H74 (rutas y sufijos);3;72;LXIV;0,122;Con grupos de documentos repetidos de verdad y contexto al principio, la selección sigue ahorrando aunque el original también use caché.;no
+62;CZ H74 (política por demanda);1;60;LXIII;0,086;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+62;CZ H74 (política por demanda);2;51;LXII;0,079;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+62;CZ H74 (política por demanda);3;81;LXV;0,077;"Con 80 % de caché original perdida, comprimir siempre cuesta un 71 % más; con filtro de coste el ahorro se queda en un 5 %.";no
+63;CZ H72 (transferencia);1;326;L;0,091;Ensayo propio de L con las 56 sumas locales: las omisiones caen todas por debajo del umbral, pero el reconstructor se abstiene en casi uno de cada cinco intentos.;no
+63;CZ H72 (transferencia);2;225;L;0,091;Localización con 32 sumas más 24 de validación: riesgo de aceptación muy bajo, pero se rechazan los 500 mapas de 15 cambios.;no
+63;CZ H72 (transferencia);3;233;LIV;0,084;Riesgo de aceptar un mapa incompleto con 25 comprobaciones aleatorias y dos intentos, con barrido por votos si ambos fallan.;no
+64;CZ H72 (datos reales);1;209;XXV;0,164;Variante de árbol de relaciones con 4 anclas: peor que el grafo completo.;no
+64;CZ H72 (datos reales);2;213;XXVI;0,117;Selección de estructura por etapas con dos anclas: 59.035 lecturas de 239.082 en siete dominios sin errores.;no
+64;CZ H72 (datos reales);3;202;XXV;0,115;Fuera del maíz el ahorro es pequeño, aparecen errores y comparadores más simples ganan.;no
+65;CZ H75/H76 (teorema);1;298;XXII;0,094;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+65;CZ H75/H76 (teorema);2;299;XXII;0,081;La misma búsqueda falla en conjunciones raras: con 12 o más variables no recupera ningún soporte.;no
+65;CZ H75/H76 (teorema);3;296;XXII;0,074;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;sí
+66;CZ H77 (teorema);1;300;XXII;0,087;Garantía de la búsqueda sin conocer el número de variables: con confianza del 95 %, el conjunto hallado tiene desacuerdo de remuestreo de como máximo el 1 %.;no
+66;CZ H77 (teorema);2;338;LXIV;0,081;Selección de documentos por cierre máximo: óptima por corte mínimo, y los conjuntos óptimos crecen encajados al abaratar el coste.;no
+66;CZ H77 (teorema);3;296;XXII;0,079;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+67;CZ H77 (ensayo);1;155;XXXI;0,077;El ahorro del 70,58 % baja al 43,48 % o al 9,35 % cuando la suma ponderada cuesta más que un OR.;no
+67;CZ H77 (ensayo);2;307;XXVIII;0,074;Cotas inferior y superior para cualquier umbral, e igualdad R=d cuando n está entre w y w+2.;no
+67;CZ H77 (ensayo);3;106;XLVII;0,067;Con otra guía (una banda infrarroja, sin RGB) la mitad de valores supera a XLVI, pero no gana ninguna tesela al control denso con la nueva guía.;no
+68;CZ H78 (teorema);1;305;XXVII;0,089;Imposibilidad: ninguna estrategia mide el mínimo posible en cada entrada, y una posición sin leer puede ocultar un evento.;no
+68;CZ H78 (teorema);2;209;XXV;0,084;Variante de árbol de relaciones con 4 anclas: peor que el grafo completo.;no
+68;CZ H78 (teorema);3;154;XXXI;0,083;El selector con recuentos y sumas ponderadas baja de 59.975 a 17.644 consultas, con lecturas de más bits y solo un 2,7 % mejor que un plan fijo.;no
+69;CZ H79/H80 (dos lotes finales);1;285;V;0,085;Búsqueda por contraejemplos que halla el mínimo con 44 comprobaciones completas en lugar de 3.344.;no
+69;CZ H79/H80 (dos lotes finales);2;242;LV;0,084;Las consultas crecen despacio con el tamaño si los cambios siguen siendo 15.;no
+69;CZ H79/H80 (dos lotes finales);3;204;XXV;0,079;Mínimo de lecturas que certifica las etiquetas una vez conocida la respuesta, como cobertura de testigos.;no
+70;CZ H79/H80 (exploratorio);1;271;LX;0,087;Consultar primero los fragmentos baratos y parar al decidir cuesta menos que consultarlo todo, pero la política adaptativa propia no mejora a la regla simple.;no
+70;CZ H79/H80 (exploratorio);2;242;LV;0,085;Las consultas crecen despacio con el tamaño si los cambios siguen siendo 15.;no
+70;CZ H79/H80 (exploratorio);3;339;LXVI;0,071;Regla para sustituir una respuesta cara por una barata con riesgo marginal acotado: se usa la barata solo si la confianza T supera un umbral calibrado sobre T·B, donde B marca la pérdida.;no
+71;CZ H81;1;260;I;0,110;Las reglas aprendidas con parejas no se trasladan a mezclas de tres y cuatro compuestos: gana el modelo vectorial publicado por otros autores.;no
+71;CZ H81;2;262;IV;0,087;La intensidad olfativa incumple la monotonía que exige el modelo de masas no negativas.;no
+71;CZ H81;3;18;LX;0,076;En las 144 posiciones históricas desaparece la ventaja: el redondeo al vecino queda por delante de suma y conjunto a 3 y a 4 bits, y solo el selector queda algo por debajo a 4 bits. Con seis secuencias, casi todas las diferencias caben en el azar.;no
+72;CZ H81 (prueba adversarial);1;172;XLIX;0,103;Prueba de estrés de 23 diseños: sin falsas alarmas y todos los casos dentro del certificado detectados.;no
+72;CZ H81 (prueba adversarial);2;104;XLVI;0,099;No hay garantía universal de reconstrucción exacta: sumar y restar lo mismo en dos píxeles de una región conserva todas las lecturas.;no
+72;CZ H81 (prueba adversarial);3;329;LIII;0,097;Para reconstruir, y no solo detectar, 15 cambios con cuatro fallos y sin ruido de fondo LIII da 38 lecturas ideales.;no
+73;CZ H82 (teorema);1;52;LXII;0,091;La revisión preliminar de antecedentes desaconseja patentar la idea amplia de recortar contexto con garantías estadísticas.;no
+73;CZ H82 (teorema);2;331;LIV;0,076;En la familia Walsh (256 posiciones, tres cambios, cuatro fallos) 26 lecturas son imposibles y el mínimo es 27.;no
+73;CZ H82 (teorema);3;72;LXIV;0,062;Con grupos de documentos repetidos de verdad y contexto al principio, la selección sigue ahorrando aunque el original también use caché.;no
+74;CZ H82 (ensayo);1;55;LXIII;0,094;El prompt largo que sirve de referencia está muy sesgado hacia una clase: apenas mejora a responder siempre «negativo», y parte de la ventaja del corto es solo un umbral mal puesto.;no
+74;CZ H82 (ensayo);2;178;V;0,084;Vivienda de ocho zonas: con un fallo total entre lecturas y bits bastan 5 sensores y 3 bits para una cota de 4,395 °C.;no
+74;CZ H82 (ensayo);3;83;LXVI;0,081;La primera versión, con solo 100 palabras de calibración y objetivo del 1 %, apenas ahorra y nunca cumple la meta.;no
+75;CZ H91 (teorema);1;297;XXII;0,108;Imposibilidad: sin promesas, certificar qué variables importan exige prácticamente toda la tabla.;no
+75;CZ H91 (teorema);2;267;XLV;0,086;"CertainSync en universo 256: OLS termina; Extended Hamming no completa la segunda prueba en 90 segundos.";no
+75;CZ H91 (teorema);3;210;XXV;0,083;Vigilar solo el margen k no basta: los dos errores de clasificación ocurrieron sin que k se incumpliera.;no
+76;CZ H91–H94 (relacionados);1;60;LXIII;0,101;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+76;CZ H91–H94 (relacionados);2;51;LXII;0,084;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+76;CZ H91–H94 (relacionados);3;59;LXIII;0,083;Si los prefijos repetidos tienen un 90 % de descuento, el ahorro de los prompts cortos baja y la cascada conservadora cuesta bastante más.;no
+77;CZ H91–H94 (no relacionados);1;51;LXII;0,101;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+77;CZ H91–H94 (no relacionados);2;261;II;0,086;Corregir la predicción olfativa con la mitad del error previo ayuda entre personas del mismo estudio, pero no en la repetición real.;no
+77;CZ H91–H94 (no relacionados);3;61;LXIII;0,086;Umbral de equilibrio no encontrado en ningún informe del proyecto: si el original tiene más del 56,2 % de sus tokens de entrada en caché y el texto reducido pierde toda la suya, comprimir siempre cuesta más.;no
+78;CZ H95 (teorema);1;296;XXII;0,184;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+78;CZ H95 (teorema);2;286;VI;0,151;"Sin estructura conocida, hallar el mínimo con certeza exige recorrer toda la tabla; con azar y éxito de 2/3, al menos un tercio de las filas en promedio.";no
+78;CZ H95 (teorema);3;338;LXIV;0,109;Selección de documentos por cierre máximo: óptima por corte mínimo, y los conjuntos óptimos crecen encajados al abaratar el coste.;no
+79;CZ H95/H96;1;160;XXXII;0,103;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+79;CZ H95/H96;2;286;VI;0,101;"Sin estructura conocida, hallar el mínimo con certeza exige recorrer toda la tabla; con azar y éxito de 2/3, al menos un tercio de las filas en promedio.";no
+79;CZ H95/H96;3;7;II;0,095;Ahorro de tamaño de la salida mixta de Qwen: solo proyección contable.;no
+80;CZ H97 (teorema);1;287;VI;0,099;Mínimo exacto de bits para una suma de funciones sobre pares disjuntos, en O(m log m).;no
+80;CZ H97 (teorema);2;296;XXII;0,075;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+80;CZ H97 (teorema);3;338;LXIV;0,074;Selección de documentos por cierre máximo: óptima por corte mínimo, y los conjuntos óptimos crecen encajados al abaratar el coste.;no
+81;CZ H97 (relacionados);1;16;LX;0,103;El ahorro bruto de entrada es pequeño y frente a BM25 casi nulo.;no
+81;CZ H97 (relacionados);2;60;LXIII;0,088;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+81;CZ H97 (relacionados);3;51;LXII;0,086;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+82;CZ H97 (desplazados);1;295;IX;0,079;Un archivo completo no garantiza el futuro ni identifica efectos individuales: cambio temporal y campaña de 64.000 clientes.;no
+82;CZ H97 (desplazados);2;28;LXI;0,076;El control por documento calibrado conserva más evidencia que el selector de parejas en 2Wiki, a costa de casi todo el ahorro.;no
+82;CZ H97 (desplazados);3;157;XXXI;0,074;Robustez de tres vías y de mayoría ante ruido, con dos puntos débiles: fallo común y coste cuando una vía falla siempre.;no
+83;CZ H98 (teorema);1;286;VI;0,167;"Sin estructura conocida, hallar el mínimo con certeza exige recorrer toda la tabla; con azar y éxito de 2/3, al menos un tercio de las filas en promedio.";sí
+83;CZ H98 (teorema);2;254;LX;0,144;El techo no se puede subir: con 10 cambios la cota ya no sirve, y permitir más entradas que la verdad con 80 lecturas da una cota vacía.;no
+83;CZ H98 (teorema);3;301;XXV;0,120;Extremos exactos del margen de ordenación K compatible con lo leído: máximo por propagación y mínimo por corte mínimo.;no
+84;CZ H98 (ensayo);1;303;XXVI;0,166;En catálogos cerrados pequeños, la división equilibrada iguala el peor caso óptimo de identificación.;no
+84;CZ H98 (ensayo);2;106;XLVII;0,123;Con otra guía (una banda infrarroja, sin RGB) la mitad de valores supera a XLVI, pero no gana ninguna tesela al control denso con la nueva guía.;no
+84;CZ H98 (ensayo);3;236;LV;0,093;Conservar las comprobaciones válidas y ampliar la evidencia elimina las abstenciones que provocaba un fallo tardío.;no
+85;CZ H99 (relacionados);1;236;LV;0,078;Conservar las comprobaciones válidas y ampliar la evidencia elimina las abstenciones que provocaba un fallo tardío.;no
+85;CZ H99 (relacionados);2;57;LXIII;0,077;Ni la cascada de tres etapas ni el mejor umbral a posteriori alcanzan más del 50 % de ahorro sin pérdidas.;no
+85;CZ H99 (relacionados);3;209;XXV;0,071;Variante de árbol de relaciones con 4 anclas: peor que el grafo completo.;no
+86;CZ H99 (grafo distinto);1;209;XXV;0,216;Variante de árbol de relaciones con 4 anclas: peor que el grafo completo.;no
+86;CZ H99 (grafo distinto);2;205;XXV;0,136;"Con ruido, el grafo directo se equivoca; el modo prudente no emite errores a costa de más lecturas y decisiones pendientes.";no
+86;CZ H99 (grafo distinto);3;208;XXV;0,104;El grafo mantiene ventaja sobre varianza integrada y máxima al igualar las anclas, pero se reduce y pierde en más muestras de las que gana.;no
+87;CZ H101/H102 (teorema);1;59;LXIII;0,115;Si los prefijos repetidos tienen un 90 % de descuento, el ahorro de los prompts cortos baja y la cascada conservadora cuesta bastante más.;no
+87;CZ H101/H102 (teorema);2;5;II;0,111;El cuello de botella está en el cuerpo comprimido Paths, no en la salida: ni con la salida a 16 bits se alcanza a TC4.;no
+87;CZ H101/H102 (teorema);3;46;LXII;0,107;La política optimizada por coste, elegida entre 15 candidatas, pierde contra el control simple con el mismo límite.;no
+88;CZ H102 (máquinas expansivas);1;333;LIX;0,075;Extensión con extremos recortados y diseño óptimo de niveles en [80,120]: el radio óptimo es 2400/(15(L−1)+8), y cinco niveles por signo son los primeros por debajo del umbral 38.;no
+88;CZ H102 (máquinas expansivas);2;289;VII;0,072;Cálculo de la curva completa con dos pilas monótonas en O(kn) y recuperación de la cadena con 4.657 consultas.;no
+88;CZ H102 (máquinas expansivas);3;88;LXVII;0,065;Experimento A repetido con el método «media» congelado y 50 repartos nuevos: el ahorro medio ya no llega al 60 %.;no
+89;CZ H102 (activación rara);1;113;L;0,081;Imponer distancia mínima 9 permite 41 coeficientes en lugar de 46, pero una reparación voraz sencilla iguala al optimizador en 11 de 12 presupuestos.;no
+89;CZ H102 (activación rara);2;55;LXIII;0,077;El prompt largo que sirve de referencia está muy sesgado hacia una clase: apenas mejora a responder siempre «negativo», y parte de la ventaja del corto es solo un umbral mal puesto.;no
+89;CZ H102 (activación rara);3;53;LXIII;0,076;Un prompt corto ahorra el 61,54 % y acierta mucho más que el largo, pero pierde 20 aciertos concretos.;no
+90;CZ H103;1;289;VII;0,106;Cálculo de la curva completa con dos pilas monótonas en O(kn) y recuperación de la cadena con 4.657 consultas.;no
+90;CZ H103;2;288;VII;0,063;Teorema de los tramos impares: error mínimo uniforme de una lectura parcial en una cadena de interacciones, E(S)=A−Σg(i,j).;no
+90;CZ H103;3;287;VI;0,060;Mínimo exacto de bits para una suma de funciones sobre pares disjuntos, en O(m log m).;no
+91;CZ H104/H105;1;261;II;0,101;Corregir la predicción olfativa con la mitad del error previo ayuda entre personas del mismo estudio, pero no en la repetición real.;no
+91;CZ H104/H105;2;88;LXVII;0,089;Experimento A repetido con el método «media» congelado y 50 repartos nuevos: el ahorro medio ya no llega al 60 %.;no
+91;CZ H104/H105;3;211;XXV;0,086;Frente a la regla original de XXI, la propuesta ponderada gana con una partición y pierde con otra.;no
+92;CZ H105 (teorema);1;257;I;0,100;La regla vectorial del olor (un ángulo fijo por pareja) es geométricamente incompatible en casi todos los cuartetos medidos.;no
+92;CZ H105 (teorema);2;18;LX;0,091;En las 144 posiciones históricas desaparece la ventaja: el redondeo al vecino queda por delante de suma y conjunto a 3 y a 4 bits, y solo el selector queda algo por debajo a 4 bits. Con seis secuencias, casi todas las diferencias caben en el azar.;no
+92;CZ H105 (teorema);3;286;VI;0,068;"Sin estructura conocida, hallar el mínimo con certeza exige recorrer toda la tabla; con azar y éxito de 2/3, al menos un tercio de las filas en promedio.";no
+93;CZ H105 (biblioteca);1;18;LX;0,100;En las 144 posiciones históricas desaparece la ventaja: el redondeo al vecino queda por delante de suma y conjunto a 3 y a 4 bits, y solo el selector queda algo por debajo a 4 bits. Con seis secuencias, casi todas las diferencias caben en el azar.;no
+93;CZ H105 (biblioteca);2;331;LIV;0,079;En la familia Walsh (256 posiciones, tres cambios, cuatro fallos) 26 lecturas son imposibles y el mínimo es 27.;no
+93;CZ H105 (biblioteca);3;95;LXVII;0,078;Piloto real con el 7B en tres preguntas de sí o no: la selección corrige un fallo, pero BM25 obtiene lo mismo.;no
+94;CZ H106/H107;1;235;LV;0,138;El buscador de LV gasta menos que Hwang adaptado, pero una división sencilla con el mismo certificado lo iguala: la ventaja no viene de los bloques de 32.;no
+94;CZ H106/H107;2;26;LXI;0,103;Con un tope estricto del 50 % en 2Wiki, el selector de parejas pierde contra el control por documento.;no
+94;CZ H106/H107;3;39;LXII;0,090;El híbrido no aporta una ventaja demostrada sobre controles sencillos: con el mismo presupuesto, el clasificador por documento elige casi siempre lo mismo.;no
+95;CZ H108;1;238;LV;0,083;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+95;CZ H108;2;283;V;0,074;Criterio necesario y suficiente para garantizar error ε con hasta t canales averiados: s(x,y)+Σ1[g_a≤2ε] ≥ 2t+1.;no
+95;CZ H108;3;28;LXI;0,057;El control por documento calibrado conserva más evidencia que el selector de parejas en 2Wiki, a costa de casi todo el ahorro.;no
+96;CZ H109 (teorema de vistas);1;107;XLVII;0,118;"La selección adaptativa mejora alrededor de un 5 % a la fija con igual presupuesto; la máscara aprendida casi no aporta sobre el orden natural.";no
+96;CZ H109 (teorema de vistas);2;209;XXV;0,091;Variante de árbol de relaciones con 4 anclas: peor que el grafo completo.;no
+96;CZ H109 (teorema de vistas);3;186;VIII;0,084;La persistencia supera a los modelos ajustados en los doce pronósticos.;no
+97;CZ H109 (mínimo de registros);1;338;LXIV;0,119;Selección de documentos por cierre máximo: óptima por corte mínimo, y los conjuntos óptimos crecen encajados al abaratar el coste.;no
+97;CZ H109 (mínimo de registros);2;229;LIII;0,114;En sensores de gas el orden por potencia lee menos campos, pero pierde contra el orden natural si se cobra una calibración nueva.;no
+97;CZ H109 (mínimo de registros);3;176;V;0,078;El modelo reducido pierde algo de precisión real y ningún caso cumple el margen frente a las observaciones, ni con todas las variables.;no
+98;CZ H109 (ensayo);1;83;LXVI;0,118;La primera versión, con solo 100 palabras de calibración y objetivo del 1 %, apenas ahorra y nunca cumple la meta.;no
+98;CZ H109 (ensayo);2;217;XXVI;0,118;Certificado mínimo del modelo simple: el algoritmo gasta un 2,08 % más que el mínimo retrospectivo.;no
+98;CZ H109 (ensayo);3;236;LV;0,111;Conservar las comprobaciones válidas y ampliar la evidencia elimina las abstenciones que provocaba un fallo tardío.;no
+99;CZ H110 (un fallo);1;317;XXXII;0,125;Medir el residuo respecto a una hipótesis con sumas firmadas del vector original, y cota de recuento para recuperarlo.;no
+99;CZ H110 (un fallo);2;280;III;0,107;Diseño de consultas con búsqueda certificada que alcanza los recuentos del teorema.;no
+99;CZ H110 (un fallo);3;310;XXIX;0,092;Teorema: número mínimo exacto de pruebas OR adicionales para confirmar una lista de positivos con capacidad B y hasta e respuestas falsas.;sí
+100;CZ H110 (ensayo);1;219;XXVII;0,124;En vectores espectrales con OR de ventanas, el orden guiado por el modelo de XXVI es peor que empezar por el final.;no
+100;CZ H110 (ensayo);2;308;XXVIII;0,103;Conjetura para umbrales intermedios: R = d(1+q)+min(d,max(0,r-2)). Ajusta todos los casos calculados, sin demostración general.;no
+100;CZ H110 (ensayo);3;96;LXVII;0,101;El control previsto con vectores estáticos de Qwen no tiene resultado localizado.;no
+101;CZ H111 (teorema);1;325;L;0,084;56 sumas binarias detectan con garantía cambios continuos si caen en clases distintas módulo 16 y su norma supera √135·ε, con hasta cuatro lecturas arbitrarias.;no
+101;CZ H111 (teorema);2;278;III;0,072;Teorema 1: el coste determinista exacto en el peor caso para saber qué piezas son obligatorias bajo presupuesto es un rango: Q_all=dim E(V), Q_one=dim E_i(V).;no
+101;CZ H111 (teorema);3;202;XXV;0,060;Fuera del maíz el ahorro es pequeño, aparecen errores y comparadores más simples ganan.;no
+102;CZ H111 (ensayo);1;50;LXII;0,160;Cota de rango para omitir evidencia, y separación explícita entre conservar evidencia y conservar la respuesta.;no
+102;CZ H111 (ensayo);2;187;VIII;0,144;El error real de pronóstico es más de diez veces el margen de 300 W certificado: el certificado cubre la fidelidad al modelo, no el acierto.;no
+102;CZ H111 (ensayo);3;218;XXVII;0,123;En maíz, con OR de ventanas, leer desde el final alcanza exactamente el certificado mínimo.;no
+103;CZ H112;1;43;LXII;0,155;La ventaja en generación no es un efecto de la coincidencia exacta: con un criterio más laxo, por contención, crece.;no
+103;CZ H112;2;227;LII;0,153;"Localizar 15 cambios con 47 sumas adaptativas y 9 controles funciona en parte; cuatro picos durante la auditoría lo anulan.";no
+103;CZ H112;3;246;LVII;0,131;"El buscador en cascada (voraz, truncado y programación lineal) encontró siempre el soporte correcto sin lecturas extra; el voraz solo se abstiene en el 22 % de casos.";no
+104;CZ H113;1;123;LIII;0,107;"Si el sensor ofrece el máximo por bloque, la alarma de pico casi no cuesta; si hay que leer los 64 píxeles, se gasta más que el barrido.";no
+104;CZ H113;2;289;VII;0,085;Cálculo de la curva completa con dos pilas monótonas en O(kn) y recuperación de la cadena con 4.657 consultas.;no
+104;CZ H113;3;338;LXIV;0,081;Selección de documentos por cierre máximo: óptima por corte mínimo, y los conjuntos óptimos crecen encajados al abaratar el coste.;no
+105;CZ H114;1;44;LXII;0,105;Limitando ambos brazos a 512 posiciones, el ahorro baja a la cuarta parte y se mantiene la ventaja en aciertos.;no
+105;CZ H114;2;160;XXXII;0,077;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+105;CZ H114;3;285;V;0,074;Búsqueda por contraejemplos que halla el mínimo con 44 comprobaciones completas en lugar de 3.344.;no
+106;CZ H115 (prueba ciega);1;92;LXVII;0,088;Sin perder más evidencia que la política anterior, el máximo ahorro a posteriori es del 55,14 %: no llega al 60 %.;no
+106;CZ H115 (prueba ciega);2;88;LXVII;0,080;Experimento A repetido con el método «media» congelado y 50 repartos nuevos: el ahorro medio ya no llega al 60 %.;no
+106;CZ H115 (prueba ciega);3;331;LIV;0,074;En la familia Walsh (256 posiciones, tres cambios, cuatro fallos) 26 lecturas son imposibles y el mínimo es 27.;no
+107;CZ H115 (expresividad);1;338;LXIV;0,098;Selección de documentos por cierre máximo: óptima por corte mínimo, y los conjuntos óptimos crecen encajados al abaratar el coste.;no
+107;CZ H115 (expresividad);2;218;XXVII;0,087;En maíz, con OR de ventanas, leer desde el final alcanza exactamente el certificado mínimo.;no
+107;CZ H115 (expresividad);3;139;XXVIII;0,074;La reducción de llamadas solo ahorra si el coste fijo por prueba domina al coste por elemento incluido.;no
+108;CZ H115 (palabra secreta);1;82;LXVI;0,094;Con 1.000 palabras de calibración, la regla sobre la regresión ridge ahorra la mitad de media, pero solo 11 de 30 repartos cumplen la meta doble.;no
+108;CZ H115 (palabra secreta);2;26;LXI;0,091;Con un tope estricto del 50 % en 2Wiki, el selector de parejas pierde contra el control por documento.;no
+108;CZ H115 (palabra secreta);3;55;LXIII;0,083;El prompt largo que sirve de referencia está muy sesgado hacia una clase: apenas mejora a responder siempre «negativo», y parte de la ventaja del corto es solo un umbral mal puesto.;no
+109;CZ h82·H75;1;92;LXVII;0,106;Sin perder más evidencia que la política anterior, el máximo ahorro a posteriori es del 55,14 %: no llega al 60 %.;no
+109;CZ h82·H75;2;109;XLVII;0,099;Con ruido sintético el error de la reconstrucción de XLVII sube un 26 % y el proceso tarda más que la red anterior.;no
+109;CZ h82·H75;3;90;LXVII;0,095;Experimento B, selección de frases sobre documentos ya elegidos: se llega al 58–60 % de ahorro, pero siempre perdiendo evidencia frente a la política anterior.;no
+110;CZ h82·H76/H78/H81;1;103;XLVI;0,103;Particiones alternadas por banda en la escena AdaHSI: menos error con menos de la mitad de valores.;no
+110;CZ h82·H76/H78/H81;2;222;XLVIII;0,094;La política exacta de adquisición con respuestas OR ruidosas reduce el riesgo frente al criterio de un paso.;no
+110;CZ h82·H76/H78/H81;3;179;V;0,080;Falsación parcial: las cotas históricas se rompen en 346 de 3.947 perfiles posteriores y el diseño garantizado supera los 4,5 °C.;no
+111;CZ h82·H79/H80;1;304;XXVII;0,110;Leer desde el final empata con el óptimo minimax del exceso de consultas en 46 configuraciones pequeñas.;no
+111;CZ h82·H79/H80;2;142;XXVIII;0,092;"Certificar el coste de las políticas rivales con información parcial solo funciona con OR; con umbrales mayores apenas aporta.";no
+111;CZ h82·H79/H80;3;236;LV;0,089;Conservar las comprobaciones válidas y ampliar la evidencia elimina las abstenciones que provocaba un fallo tardío.;no
+112;CZ h82·H77;1;262;IV;0,081;La intensidad olfativa incumple la monotonía que exige el modelo de masas no negativas.;no
+112;CZ h82·H77;2;136;XXVII;0,077;El selector por simulación parcial apenas mejora a la regla de una línea «leer desde el final», y pierde ante el indicador descendente en OR.;no
+112;CZ h82·H77;3;219;XXVII;0,076;En vectores espectrales con OR de ventanas, el orden guiado por el modelo de XXVI es peor que empezar por el final.;no
+113;CZ h82·H82 (memoria);1;176;V;0,063;El modelo reducido pierde algo de precisión real y ningún caso cumple el margen frente a las observaciones, ni con todas las variables.;no
+113;CZ h82·H82 (memoria);2;192;XXI;0,061;En vino y dígitos el método apenas ahorra y otros comparadores ganan.;no
+113;CZ h82·H82 (memoria);3;301;XXV;0,060;Extremos exactos del margen de ordenación K compatible con lo leído: máximo por propagación y mínimo por corte mínimo.;no
+114;CZ h82·H82 (alteración);1;207;XXV;0,179;Una alteración en un canal que no se lee pasa inadvertida, y confiar solo en k pierde casos.;sí
+114;CZ h82·H82 (alteración);2;215;XXVI;0,104;Ruido y alteraciones: mismos límites que en XXV.;no
+114;CZ h82·H82 (alteración);3;131;IX;0,079;Covertype: la búsqueda dirigida halla 2.746 de 2.747 excepciones con el 5 % de etiquetas, pero deja una sin ver y no lo detecta.;no
+115;CZ h90·H83–H90 (consultas);1;159;XXXI;0,121;"Falta un instrumento que haga sumas ponderadas exactas de indicadores binarios; sin él, los recuentos de consultas no son ahorro.";no
+115;CZ h90·H83–H90 (consultas);2;218;XXVII;0,112;En maíz, con OR de ventanas, leer desde el final alcanza exactamente el certificado mínimo.;no
+115;CZ h90·H83–H90 (consultas);3;19;LX;0,107;La reejecución de WeightLab 20 que cita LX muestra ventaja frente a controles antiguos, pero el mismo paquete anidado contiene un control justo de 4 bits que gana al candidato de 3,498 bits.;no
+116;CZ h90·H83–H90 (tiempo);1;51;LXII;0,075;El ahorro de CPU es real en el ensayo, pero el ahorro en dinero se vuelve pérdida si el sistema original ya aprovecha caché.;no
+116;CZ h90·H83–H90 (tiempo);2;305;XXVII;0,074;Imposibilidad: ninguna estrategia mide el mínimo posible en cada entrada, y una posición sin leer puede ocultar un evento.;no
+116;CZ h90·H83–H90 (tiempo);3;151;XXX;0,073;"Sin fallos, XXX mejora muy poco a XXIX; verificar por una segunda vía cuesta un 50 % más de consultas.";no
+117;CZ h90 (planificación, consultas);1;207;XXV;0,103;Una alteración en un canal que no se lee pasa inadvertida, y confiar solo en k pierde casos.;no
+117;CZ h90 (planificación, consultas);2;236;LV;0,090;Conservar las comprobaciones válidas y ampliar la evidencia elimina las abstenciones que provocaba un fallo tardío.;no
+117;CZ h90 (planificación, consultas);3;134;XXVI;0,081;Aguas (UCI): medir primero lo más reciente reduce el gasto simulado y queda cerca del certificado mínimo.;no
+118;CZ h90 (planificación, tiempo);1;288;VII;0,104;Teorema de los tramos impares: error mínimo uniforme de una lectura parcial en una cadena de interacciones, E(S)=A−Σg(i,j).;no
+118;CZ h90 (planificación, tiempo);2;108;XLVII;0,102;"La cota nominal del 95 % del RMSE falla en una categoría; en Indian Pines baja el RMSE pero empeora el ángulo.";no
+118;CZ h90 (planificación, tiempo);3;138;XXVIII;0,100;Localizar todos los positivos con consultas OR de grupo: 85,82 % menos llamadas que leer uno a uno, pero el selector automático pierde contra planes fijos.;no
+119;CZ h90·H87;1;151;XXX;0,168;"Sin fallos, XXX mejora muy poco a XXIX; verificar por una segunda vía cuesta un 50 % más de consultas.";no
+119;CZ h90·H87;2;144;XXIX;0,132;Selector con 27 planes para localizar positivos: 23,72 % menos consultas que XXVIII en cuatro fuentes nuevas, aunque en Flower gana el plan fijo.;no
+119;CZ h90·H87;3;156;XXXI;0,110;Plan congelado de seis momentos en dos fuentes nuevas: menos consultas que OR y recuento, sin perder positivos.;no
+120;CZ h100·H91/H93/H94;1;34;LXI;0,111;En 2Wiki el lector acierta igual con todo que con la selección conservadora.;no
+120;CZ h100·H91/H93/H94;2;86;LXVI;0,098;"En preguntas generativas, con 50 casos de calibración y riesgo del 0,1 % no se comprime nada; al 5 % hay ahorro, pero también pérdidas.";no
+120;CZ h100·H91/H93/H94;3;131;IX;0,081;Covertype: la búsqueda dirigida halla 2.746 de 2.747 excepciones con el 5 % de etiquetas, pero deja una sin ver y no lo detecta.;no
+121;CZ h100·H92/H97/H99;1;286;VI;0,137;"Sin estructura conocida, hallar el mínimo con certeza exige recorrer toda la tabla; con azar y éxito de 2/3, al menos un tercio de las filas en promedio.";no
+121;CZ h100·H92/H97/H99;2;297;XXII;0,101;Imposibilidad: sin promesas, certificar qué variables importan exige prácticamente toda la tabla.;no
+121;CZ h100·H92/H97/H99;3;287;VI;0,087;Mínimo exacto de bits para una suma de funciones sobre pares disjuntos, en O(m log m).;no
+122;CZ h100·H95/H98;1;329;LIII;0,100;Para reconstruir, y no solo detectar, 15 cambios con cuatro fallos y sin ruido de fondo LIII da 38 lecturas ideales.;no
+122;CZ h100·H95/H98;2;244;LVI;0,092;"La parada secuencial ahorra un 6,6 % en mapas sintéticos y nada en dígitos reales ni con 15 cambios; el bloque único de 256 (bisección simple) es el que menos lee de media.";no
+122;CZ h100·H95/H98;3;124;LIII;0,084;En 1.797 dígitos ampliados el ahorro con alarma por bloques es de solo un 9 %, y no es ahorro sobre leer los 64 píxeles originales.;no
+123;CZ h100·H96;1;82;LXVI;0,138;Con 1.000 palabras de calibración, la regla sobre la regresión ridge ahorra la mitad de media, pero solo 11 de 30 repartos cumplen la meta doble.;no
+123;CZ h100·H96;2;218;XXVII;0,111;En maíz, con OR de ventanas, leer desde el final alcanza exactamente el certificado mínimo.;no
+123;CZ h100·H96;3;31;LXI;0,089;Adaptar con 600 ejemplos y 600 de calibración recupera cobertura o ahorro, pero no las dos metas a la vez.;no
+124;CZ h100·H100 (encadenado);1;201;XXV;0,139;La mejora sobre XXI se concentra en pocas muestras: el método pierde más veces de las que gana.;no
+124;CZ h100·H100 (encadenado);2;10;IV;0,076;Leer menos píxeles no acelera la CPU: las reglas adaptativas son más lentas que el bosque completo, aunque la parada por votos con orden fijo sí es la más rápida.;no
+124;CZ h100·H100 (encadenado);3;271;LX;0,072;Consultar primero los fragmentos baratos y parar al decidir cuesta menos que consultarlo todo, pero la política adaptativa propia no mejora a la regla simple.;no
+125;CZ h100·H100 (otros patrones);1;84;LXVI;0,157;Contando el descuento por prefijo repetido en ambos lados, el ahorro medio de ridge baja y hay menos repartos con éxito.;no
+125;CZ h100·H100 (otros patrones);2;29;LXI;0,150;Al pasar a otro banco sin adaptar, el ahorro cae a cerca del 37 % y la cobertura baja del 99 %.;no
+125;CZ h100·H100 (otros patrones);3;72;LXIV;0,126;Con grupos de documentos repetidos de verdad y contexto al principio, la selección sigue ahorrando aunque el original también use caché.;no
+126;CZ h110·H101–H108 (partición);1;120;LII;0,074;Una regla simple de extrapolación de energía gasta menos lecturas que LII, a cambio de 61 fallos en 45.032 imágenes.;no
+126;CZ h110·H101–H108 (partición);2;321;XLIX;0,074;"El mínimo exacto para detectar k cambios con f lecturas defectuosas y sin ruido de fondo es m = k+2f; con k=15 y f=4 son 23 lecturas, alcanzadas por una matriz de Cauchy módulo 281.";no
+126;CZ h110·H101–H108 (partición);3;270;LX;0,071;Intervalo ajustado para un recuento repartido en fragmentos cuando hasta f respuestas pueden ser falsas: se descuentan los f mayores recuentos y se suman los f mayores déficits.;no
+127;CZ h110·H106/H107 (mínimo);1;238;LV;0,158;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+127;CZ h110·H106/H107 (mínimo);2;178;V;0,126;Vivienda de ocho zonas: con un fallo total entre lecturas y bits bastan 5 sensores y 3 bits para una cota de 4,395 °C.;no
+127;CZ h110·H106/H107 (mínimo);3;143;XXVIII;0,122;Decidir alertas deja muchos positivos sin localizar, y completar la lista después cuesta casi tanto como leerlo todo.;no
+128;CZ h110 (grupos estables);1;143;XXVIII;0,167;Decidir alertas deja muchos positivos sin localizar, y completar la lista después cuesta casi tanto como leerlo todo.;no
+128;CZ h110 (grupos estables);2;160;XXXII;0,097;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+128;CZ h110 (grupos estables);3;274;II;0,083;Discrepancia máxima exacta entre dos sistemas que coinciden en todos los borrados de una y dos piezas y en la curva de pérdidas: c=a/(t+a), con a=⌊(t−1)²/4⌋.;no
+129;CZ h110 (cambio o azar);1;160;XXXII;0,157;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+129;CZ h110 (cambio o azar);2;143;XXVIII;0,145;Decidir alertas deja muchos positivos sin localizar, y completar la lista después cuesta casi tanto como leerlo todo.;no
+129;CZ h110 (cambio o azar);3;2;II;0,133;En la capa de salida de Qwen2.5-7B, elegir conjuntamente qué grupos van a 4 bits reduce el error de las puntuaciones a igual tamaño.;no
+130;CZ h110·H104;1;78;LXV;0,102;El 60,64 % de ahorro posible con cero pérdidas exige cuatro opciones archivadas, no las tres que describe el texto.;no
+130;CZ h110·H104;2;219;XXVII;0,075;En vectores espectrales con OR de ventanas, el orden guiado por el modelo de XXVI es peor que empezar por el final.;no
+130;CZ h110·H104;3;33;LXI;0,067;Un lector extractivo pasa de 19 a 22 aciertos con el selector, pero dos opciones más baratas aciertan más.;no
+131;CZ h110·H109/H110;1;146;XXIX;0,092;"Con inversiones del 1 % por lectura, sin protección se pierden miles de positivos; evitarlo multiplica por cuatro las llamadas.";no
+131;CZ h110·H109/H110;2;144;XXIX;0,089;Selector con 27 planes para localizar positivos: 23,72 % menos consultas que XXVIII en cuatro fuentes nuevas, aunque en Flower gana el plan fijo.;no
+131;CZ h110·H109/H110;3;160;XXXII;0,076;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+132;CZ h120 (certificado);1;109;XLVII;0,149;Con ruido sintético el error de la reconstrucción de XLVII sube un 26 % y el proceso tarda más que la red anterior.;no
+132;CZ h120 (certificado);2;102;XLVI;0,126;Con la mitad de valores (7.424 frente a 14.848) la red de XLVI gana a medias constantes, pero pierde siempre contra la red completa.;no
+132;CZ h120 (certificado);3;208;XXV;0,114;El grafo mantiene ventaja sobre varianza integrada y máxima al igualar las anclas, pero se reduce y pierde en más muestras de las que gana.;no
+133;CZ h120 (orden aprendido);1;151;XXX;0,134;"Sin fallos, XXX mejora muy poco a XXIX; verificar por una segunda vía cuesta un 50 % más de consultas.";no
+133;CZ h120 (orden aprendido);2;98;III;0,133;Entre un tercio (33) y algo menos de la mitad (44) de las 99 selecciones mínimas deja de cumplir el 95 % al cambiar de imágenes.;no
+133;CZ h120 (orden aprendido);3;138;XXVIII;0,108;Localizar todos los positivos con consultas OR de grupo: 85,82 % menos llamadas que leer uno a uno, pero el selector automático pierde contra planes fijos.;no
+134;CZ h120 (cobrando el aprendizaje);1;99;XXXII;0,081;En una imagen MRI de ejemplo, el método residual usa 1.916 consultas frente a 2.523 de los momentos fijos.;no
+134;CZ h120 (cobrando el aprendizaje);2;165;XXXII;0,080;"Cinco vías toleran dos averiadas, aunque fallen de forma coordinada; con tres ciegas se pierden positivos.";no
+134;CZ h120 (cobrando el aprendizaje);3;148;XXIX;0,079;Dorfman y la búsqueda del primer positivo pierden claramente, aunque el segundo comparador podría estar infravalorado.;no
+135;CZ h120 (reglas trasladadas);1;77;LXV;0,123;Al repetir con otros repartos, la cascada no es estable: solo uno de veinte cumple ambas metas.;no
+135;CZ h120 (reglas trasladadas);2;7;II;0,081;Ahorro de tamaño de la salida mixta de Qwen: solo proyección contable.;no
+135;CZ h120 (reglas trasladadas);3;206;XXV;0,067;Protocolo de cadena espectral con 8 anclas: 81,58 % menos lecturas que la tabla completa en cuatro colecciones.;no
+136;CZ h120 (con fallos);1;138;XXVIII;0,167;Localizar todos los positivos con consultas OR de grupo: 85,82 % menos llamadas que leer uno a uno, pero el selector automático pierde contra planes fijos.;no
+136;CZ h120 (con fallos);2;39;LXII;0,131;El híbrido no aporta una ventaja demostrada sobre controles sencillos: con el mismo presupuesto, el clasificador por documento elige casi siempre lo mismo.;no
+136;CZ h120 (con fallos);3;150;XXX;0,114;Protocolo de tres vías: reconstruye siempre si como máximo una vía responde arbitrariamente mal, y aísla la averiada.;no
+137;CZ h118_lab (preguntas);1;308;XXVIII;0,097;Conjetura para umbrales intermedios: R = d(1+q)+min(d,max(0,r-2)). Ajusta todos los casos calculados, sin demostración general.;no
+137;CZ h118_lab (preguntas);2;41;LXII;0,090;Ampliar desde dos documentos hasta el umbral rescata casi todas las preguntas que dos documentos dejan incompletas.;no
+137;CZ h118_lab (preguntas);3;2;II;0,083;En la capa de salida de Qwen2.5-7B, elegir conjuntamente qué grupos van a 4 bits reduce el error de las puntuaciones a igual tamaño.;no
+138;CZ h118_lab (máscara 7);1;333;LIX;0,108;Extensión con extremos recortados y diseño óptimo de niveles en [80,120]: el radio óptimo es 2400/(15(L−1)+8), y cinco niveles por signo son los primeros por debajo del umbral 38.;no
+138;CZ h118_lab (máscara 7);2;337;LXIV;0,076;Programación dinámica que da el orden fijo de lectura con menor coste esperado cuando la evidencia es un par de documentos.;no
+138;CZ h118_lab (máscara 7);3;325;L;0,066;56 sumas binarias detectan con garantía cambios continuos si caen en clases distintas módulo 16 y su norma supera √135·ε, con hasta cuatro lecturas arbitrarias.;no
+139;CZ h118_lab (representación);1;115;LI;0,116;"La parada automática de LI fallaba en más de la mitad de las paradas; solo se conoce por lo que LII cuenta de ella.";no
+139;CZ h118_lab (representación);2;237;LV;0,113;Cota declarada de aceptar un mapa incorrecto: 0,0903 % por mapa.;no
+139;CZ h118_lab (representación);3;188;XXI;0,103;adaptive_cost_4 decide si cada canal del maíz supera su percentil 90 con 16,0875 lecturas medias de 700, sin errores.;no
+140;CZ H118 (rondas falsas);1;283;V;0,139;Criterio necesario y suficiente para garantizar error ε con hasta t canales averiados: s(x,y)+Σ1[g_a≤2ε] ≥ 2t+1.;no
+140;CZ H118 (rondas falsas);2;274;II;0,131;Discrepancia máxima exacta entre dos sistemas que coinciden en todos los borrados de una y dos piezas y en la curva de pérdidas: c=a/(t+a), con a=⌊(t−1)²/4⌋.;no
+140;CZ H118 (rondas falsas);3;238;LV;0,109;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+141;CZ H118 (lista fija);1;105;XLVI;0,136;"Con fotones reales archivados (Glasgow 1215), la mitad adaptativa propia es peor que el original; el filtrado clásico de variación total mejora, y con filtrado en ambos presupuestos gana la adquisición completa.";no
+141;CZ H118 (lista fija);2;48;LXII;0,105;El selector congelado de HotpotQA no cumple las dos metas en 2Wiki, ni recalibrando solo el umbral.;no
+141;CZ H118 (lista fija);3;154;XXXI;0,077;El selector con recuentos y sumas ponderadas baja de 59.975 a 17.644 consultas, con lecturas de más bits y solo un 2,7 % mejor que un plan fijo.;no
+142;CZ H118 (reposición aplazada);1;170;XLVIII;0,074;Versión de 128 lecturas (nueve totales de referencia) con ruido y hasta cuatro filas defectuosas: sin falsas alarmas y todos los casos dentro de garantía detectados.;no
+142;CZ H118 (reposición aplazada);2;92;LXVII;0,067;Sin perder más evidencia que la política anterior, el máximo ahorro a posteriori es del 55,14 %: no llega al 60 %.;no
+142;CZ H118 (reposición aplazada);3;161;XXXII;0,061;Controles uniformes con recuentos y momentos.;no
+143;CZ H118 (redondeo hasta 5 canales);1;301;XXV;0,159;Extremos exactos del margen de ordenación K compatible con lo leído: máximo por propagación y mínimo por corte mínimo.;no
+143;CZ H118 (redondeo hasta 5 canales);2;309;XXVIII;0,135;El certificado mínimo se calcula de forma exacta para cualquier umbral k, eligiendo desde la derecha los testigos que faltan.;no
+143;CZ H118 (redondeo hasta 5 canales);3;338;LXIV;0,120;Selección de documentos por cierre máximo: óptima por corte mínimo, y los conjuntos óptimos crecen encajados al abaratar el coste.;no
+144;CZ H118 (dos triángulos);1;276;II;0,110;Con borrados de hasta d posiciones, ninguna regla determinista garantiza una fracción positiva del óptimo y la mejor garantía aleatoria es 1/m.;no
+144;CZ H118 (dos triángulos);2;175;V;0,084;Mínimo de variables que reproduce seis modelos dentro de un margen: 34 de 48 entradas.;no
+144;CZ H118 (dos triángulos);3;36;LXI;0,081;"El redondeo conjunto de activaciones a 4 bits empeora el modelo completo; gana el redondeo al más próximo.";no
+145;CZ h118_lab (regla de corrección);1;60;LXIII;0,124;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+145;CZ h118_lab (regla de corrección);2;160;XXXII;0,121;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+145;CZ h118_lab (regla de corrección);3;81;LXV;0,119;"Con 80 % de caché original perdida, comprimir siempre cuesta un 71 % más; con filtro de coste el ahorro se queda en un 5 %.";no
+146;CZ h118_lab (regla de aprendizaje);1;166;XXXII;0,191;Deriva construida: olvidar el pasado ayuda, y el líder acumulado sin descuento pierde ante un plan fijo.;no
+146;CZ h118_lab (regla de aprendizaje);2;140;XXVIII;0,126;Alertas por umbral en ventanas: el selector gana por poco en k=1, pierde en k=2 y empata en k=8 contra el mejor orden fijo.;no
+146;CZ h118_lab (regla de aprendizaje);3;138;XXVIII;0,086;Localizar todos los positivos con consultas OR de grupo: 85,82 % menos llamadas que leer uno a uno, pero el selector automático pierde contra planes fijos.;no
+147;CZ h118_lab (140 episodios);1;138;XXVIII;0,156;Localizar todos los positivos con consultas OR de grupo: 85,82 % menos llamadas que leer uno a uno, pero el selector automático pierde contra planes fijos.;no
+147;CZ h118_lab (140 episodios);2;151;XXX;0,136;"Sin fallos, XXX mejora muy poco a XXIX; verificar por una segunda vía cuesta un 50 % más de consultas.";no
+147;CZ h118_lab (140 episodios);3;154;XXXI;0,120;El selector con recuentos y sumas ponderadas baja de 59.975 a 17.644 consultas, con lecturas de más bits y solo un 2,7 % mejor que un plan fijo.;no
+148;CZ h118_lab (fórmula o tabla);1;284;V;0,075;Las interacciones por parejas de los seis modelos cambian de signo según el contexto en todos los pares de variables evaluados.;no
+148;CZ h118_lab (fórmula o tabla);2;18;LX;0,065;En las 144 posiciones históricas desaparece la ventaja: el redondeo al vecino queda por delante de suma y conjunto a 3 y a 4 bits, y solo el selector queda algo por debajo a 4 bits. Con seis secuencias, casi todas las diferencias caben en el azar.;no
+148;CZ h118_lab (fórmula o tabla);3;175;V;0,058;Mínimo de variables que reproduce seis modelos dentro de un margen: 34 de 48 entradas.;no
+149;CZ h118_lab (caché compartida);1;322;XLIX;0,085;"Construcción Q56 (siete niveles): 56 lecturas para 15 cambios y cuatro fallos; variantes Q26, B58 y B86.";no
+149;CZ h118_lab (caché compartida);2;42;LXII;0,082;En generación, el control sencillo con el mismo presupuesto empata exactamente con el híbrido.;no
+149;CZ h118_lab (caché compartida);3;81;LXV;0,069;"Con 80 % de caché original perdida, comprimir siempre cuesta un 71 % más; con filtro de coste el ahorro se queda en un 5 %.";no
+150;CZ h118_lab (teselas reales);1;10;IV;0,202;Leer menos píxeles no acelera la CPU: las reglas adaptativas son más lentas que el bosque completo, aunque la parada por votos con orden fijo sí es la más rápida.;no
+150;CZ h118_lab (teselas reales);2;140;XXVIII;0,164;Alertas por umbral en ventanas: el selector gana por poco en k=1, pierde en k=2 y empata en k=8 contra el mejor orden fijo.;no
+150;CZ h118_lab (teselas reales);3;154;XXXI;0,157;El selector con recuentos y sumas ponderadas baja de 59.975 a 17.644 consultas, con lecturas de más bits y solo un 2,7 % mejor que un plan fijo.;no
+151;CZ H118 V2 (lenguajes);1;260;I;0,102;Las reglas aprendidas con parejas no se trasladan a mezclas de tres y cuatro compuestos: gana el modelo vectorial publicado por otros autores.;no
+151;CZ H118 V2 (lenguajes);2;248;LIX;0,095;"Localización de hasta 15 cambios en 256 posiciones con 78 sumas binarias, devolviendo el soporte mínimo compatible. Basta con 78 lecturas; con 80 la cota baja mucho más.";no
+151;CZ H118 V2 (lenguajes);3;262;IV;0,091;La intensidad olfativa incumple la monotonía que exige el modelo de masas no negativas.;no
+152;CZ H118 V2 (caché);1;60;LXIII;0,219;"Simulación de caché: comprimir siempre encarece un 71 % si el original tenía el 80 % en caché y se pierde; un filtro de coste evita la pérdida, pero apenas ahorra.";no
+152;CZ H118 V2 (caché);2;81;LXV;0,159;"Con 80 % de caché original perdida, comprimir siempre cuesta un 71 % más; con filtro de coste el ahorro se queda en un 5 %.";no
+152;CZ H118 V2 (caché);3;61;LXIII;0,132;Umbral de equilibrio no encontrado en ningún informe del proyecto: si el original tiene más del 56,2 % de sus tokens de entrada en caché y el texto reducido pierde toda la suya, comprimir siempre cuesta más.;sí
+153;CZ H118 V2 (once familias);1;336;LXI;0,106;La regla de redondeo conjunto es óptima para sumas de subconjuntos, pero puede empeorar una capa con pesos de ambos signos.;no
+153;CZ H118 V2 (once familias);2;332;LIX;0,093;Constante exacta del redondeo que controla a la vez todas las sumas de subconjuntos: el peor error inevitable es H·floor((n+1)²/4)/(n+1), y se alcanza subiendo un prefijo de los mayores restos.;no
+153;CZ H118 V2 (once familias);3;36;LXI;0,091;"El redondeo conjunto de activaciones a 4 bits empeora el modelo completo; gana el redondeo al más próximo.";no
+154;CZ H118 V2 (excepciones);1;131;IX;0,127;Covertype: la búsqueda dirigida halla 2.746 de 2.747 excepciones con el 5 % de etiquetas, pero deja una sin ver y no lo detecta.;no
+154;CZ H118 V2 (excepciones);2;299;XXII;0,115;La misma búsqueda falla en conjunciones raras: con 12 o más variables no recupera ningún soporte.;no
+154;CZ H118 V2 (excepciones);3;41;LXII;0,102;Ampliar desde dos documentos hasta el umbral rescata casi todas las preguntas que dos documentos dejan incompletas.;no
+155;CZ H118/H120 (estrella);1;283;V;0,130;Criterio necesario y suficiente para garantizar error ε con hasta t canales averiados: s(x,y)+Σ1[g_a≤2ε] ≥ 2t+1.;no
+155;CZ H118/H120 (estrella);2;310;XXIX;0,109;Teorema: número mínimo exacto de pruebas OR adicionales para confirmar una lista de positivos con capacidad B y hasta e respuestas falsas.;no
+155;CZ H118/H120 (estrella);3;20;LXI;0,100;El selector por parejas calibrado conserva casi toda la evidencia en HotpotQA y supera a LX y BM25.;no
+156;CZ h130 (criterio de decisión);1;238;LV;0,116;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+156;CZ h130 (criterio de decisión);2;310;XXIX;0,109;Teorema: número mínimo exacto de pruebas OR adicionales para confirmar una lista de positivos con capacidad B y hasta e respuestas falsas.;no
+156;CZ h130 (criterio de decisión);3;143;XXVIII;0,092;Decidir alertas deja muchos positivos sin localizar, y completar la lista después cuesta casi tanto como leerlo todo.;no
+157;CZ h130·H121–H125 (leyes ocultas);1;18;LX;0,117;En las 144 posiciones históricas desaparece la ventaja: el redondeo al vecino queda por delante de suma y conjunto a 3 y a 4 bits, y solo el selector queda algo por debajo a 4 bits. Con seis secuencias, casi todas las diferencias caben en el azar.;no
+157;CZ h130·H121–H125 (leyes ocultas);2;49;LXII;0,111;En HotpotQA histórico el híbrido calibrado mejora al control por documento en un solo caso.;no
+157;CZ h130·H121–H125 (leyes ocultas);3;2;II;0,096;En la capa de salida de Qwen2.5-7B, elegir conjuntamente qué grupos van a 4 bits reduce el error de las puntuaciones a igual tamaño.;no
+158;CZ h130·H124/H125 (preguntas propias);1;299;XXII;0,076;La misma búsqueda falla en conjunciones raras: con 12 o más variables no recupera ningún soporte.;no
+158;CZ h130·H124/H125 (preguntas propias);2;140;XXVIII;0,063;Alertas por umbral en ventanas: el selector gana por poco en k=1, pierde en k=2 y empata en k=8 contra el mejor orden fijo.;no
+158;CZ h130·H124/H125 (preguntas propias);3;198;XXI;0,059;Sin validar en instrumento, con tiempo, euros ni datos nuevos: el propio paquete lo deja como siguiente objetivo.;no
+159;CZ h130·H121–H125 (excepción oculta);1;287;VI;0,097;Mínimo exacto de bits para una suma de funciones sobre pares disjuntos, en O(m log m).;no
+159;CZ h130·H121–H125 (excepción oculta);2;316;XXXII;0,095;Auditoría del límite de información: las 59.975 consultas reales no contradicen el límite, porque los datos están estructurados.;no
+159;CZ h130·H121–H125 (excepción oculta);3;298;XXII;0,091;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+160;CZ h130·H126;1;313;XXXI;0,128;Reconstrucción exacta de un vector binario de hasta 128 posiciones con recuento más t momentos en el cuerpo de 131 elementos.;no
+160;CZ h130·H126;2;159;XXXI;0,125;"Falta un instrumento que haga sumas ponderadas exactas de indicadores binarios; sin él, los recuentos de consultas no son ahorro.";sí
+160;CZ h130·H126;3;272;LX;0,122;Minimizar las filas de prueba enviadas apenas mejora al prefijo simple, y enviar el resultado directo es más barato todavía.;no
+161;CZ h130·H126b;1;132;IX;0,115;"Certificar que se halló al menos el 99 % exige el 43 % del censo; certificar cero pendientes, casi todo.";no
+161;CZ h130·H126b;2;283;V;0,101;Criterio necesario y suficiente para garantizar error ε con hasta t canales averiados: s(x,y)+Σ1[g_a≤2ε] ≥ 2t+1.;no
+161;CZ h130·H126b;3;300;XXII;0,101;Garantía de la búsqueda sin conocer el número de variables: con confianza del 95 %, el conjunto hallado tiene desacuerdo de remuestreo de como máximo el 1 %.;no
+162;CZ h130·H127/H128 (órdenes);1;279;III;0,143;"Teoremas 2 y 3: recuentos cerrados con órdenes consecutivos o con órdenes ausentes; la estructura cambia el coste en órdenes de magnitud.";no
+162;CZ h130·H127/H128 (órdenes);2;225;L;0,120;Localización con 32 sumas más 24 de validación: riesgo de aceptación muy bajo, pero se rechazan los 500 mapas de 15 cambios.;no
+162;CZ h130·H127/H128 (órdenes);3;233;LIV;0,104;Riesgo de aceptar un mapa incompleto con 25 comprobaciones aleatorias y dos intentos, con barrido por votos si ambos fallan.;no
+163;CZ h130·H127/H128 (rondas);1;142;XXVIII;0,178;"Certificar el coste de las políticas rivales con información parcial solo funciona con OR; con umbrales mayores apenas aporta.";no
+163;CZ h130·H127/H128 (rondas);2;10;IV;0,145;Leer menos píxeles no acelera la CPU: las reglas adaptativas son más lentas que el bosque completo, aunque la parada por votos con orden fijo sí es la más rápida.;no
+163;CZ h130·H127/H128 (rondas);3;279;III;0,140;"Teoremas 2 y 3: recuentos cerrados con órdenes consecutivos o con órdenes ausentes; la estructura cambia el coste en órdenes de magnitud.";no
+164;CZ h130·H127/H128 (óptimos);1;96;LXVII;0,214;El control previsto con vectores estáticos de Qwen no tiene resultado localizado.;no
+164;CZ h130·H127/H128 (óptimos);2;216;XXVI;0,127;Muchos vectores acaban leyéndose enteros, y con percentil 99 el ahorro sube poco.;no
+164;CZ h130·H127/H128 (óptimos);3;219;XXVII;0,126;En vectores espectrales con OR de ventanas, el orden guiado por el modelo de XXVI es peor que empezar por el final.;no
+165;CZ h130·H129;1;76;LXV;0,081;"La cascada 21→45→117 tokens cumplía casi todo en el reparto inicial, pero se había mirado antes; la versión sin pérdidas no llega al 50 %.";no
+165;CZ h130·H129;2;229;LIII;0,077;En sensores de gas el orden por potencia lee menos campos, pero pierde contra el orden natural si se cobra una calibración nueva.;no
+165;CZ h130·H129;3;145;XXIX;0,072;El banco adicional y su comparador fijo se regeneran desde muestras públicas.;no
+166;CZ h130·H130 (vecinos);1;131;IX;0,072;Covertype: la búsqueda dirigida halla 2.746 de 2.747 excepciones con el 5 % de etiquetas, pero deja una sin ver y no lo detecta.;no
+166;CZ h130·H130 (vecinos);2;302;XXVI;0,058;Certificado mínimo exacto para alertas OR por ventanas, sin programación entera: extremo derecho creciente y testigo más a la derecha.;no
+166;CZ h130·H130 (vecinos);3;162;XXXII;0,057;Buena parte del ahorro viene de la estructura de los datos y del indicador: al romperla, el coste sube mucho.;no
+167;CZ h130·H130 (375 lecturas);1;157;XXXI;0,114;Robustez de tres vías y de mayoría ante ruido, con dos puntos débiles: fallo común y coste cuando una vía falla siempre.;no
+167;CZ h130·H130 (375 lecturas);2;8;II;0,111;"Ocho redes de dígitos comprimidas de extremo a extremo: la elección conjunta reduce el error cuadrático; el acierto mejora de forma dudosa y la red uniforme de 4 bits queda por encima en media, sin diferencia concluyente.";no
+167;CZ h130·H130 (375 lecturas);3;300;XXII;0,101;Garantía de la búsqueda sin conocer el número de variables: con confianza del 95 %, el conjunto hallado tiene desacuerdo de remuestreo de como máximo el 1 %.;no
+168;CZ h130·H130 (campos variados);1;229;LIII;0,136;En sensores de gas el orden por potencia lee menos campos, pero pierde contra el orden natural si se cobra una calibración nueva.;no
+168;CZ h130·H130 (campos variados);2;146;XXIX;0,099;"Con inversiones del 1 % por lectura, sin protección se pierden miles de positivos; evitarlo multiplica por cuatro las llamadas.";no
+168;CZ h130·H130 (campos variados);3;305;XXVII;0,094;Imposibilidad: ninguna estrategia mide el mínimo posible en cada entrada, y una posición sin leer puede ocultar un evento.;no
+169;CZ h130·H130 (ley equivocada);1;229;LIII;0,086;En sensores de gas el orden por potencia lee menos campos, pero pierde contra el orden natural si se cobra una calibración nueva.;no
+169;CZ h130·H130 (ley equivocada);2;172;XLIX;0,081;Prueba de estrés de 23 diseños: sin falsas alarmas y todos los casos dentro del certificado detectados.;no
+169;CZ h130·H130 (ley equivocada);3;70;LXIV;0,073;Con las dos respuestas archivadas de LXII, ni un oráculo que conociera las cinco pérdidas llegaría al 50 % de ahorro sin perder aciertos.;no
+170;CZ H116 (argumento indivisible);1;34;LXI;0,097;En 2Wiki el lector acierta igual con todo que con la selección conservadora.;no
+170;CZ H116 (argumento indivisible);2;313;XXXI;0,086;Reconstrucción exacta de un vector binario de hasta 128 posiciones con recuento más t momentos en el cuerpo de 131 elementos.;no
+170;CZ H116 (argumento indivisible);3;325;L;0,081;56 sumas binarias detectan con garantía cambios continuos si caen en clases distintas módulo 16 y su norma supera √135·ε, con hasta cuatro lecturas arbitrarias.;no
+171;CZ H117/H118 (editores);1;136;XXVII;0,103;El selector por simulación parcial apenas mejora a la regla de una línea «leer desde el final», y pierde ante el indicador descendente en OR.;no
+171;CZ H117/H118 (editores);2;252;LIX;0,097;La vía con abstención no acepta soportes falsos en la simulación, pero con 15 cambios se abstiene casi siempre.;no
+171;CZ H117/H118 (editores);3;230;LIV;0,096;Localizar cambios de ambos signos con bloques binarios de 32 baja un 60 % las lecturas frente al barrido individual, sin errores de soporte.;no
+172;CZ H121 (profesor);1;55;LXIII;0,076;El prompt largo que sirve de referencia está muy sesgado hacia una clase: apenas mejora a responder siempre «negativo», y parte de la ventaja del corto es solo un umbral mal puesto.;no
+172;CZ H121 (profesor);2;38;LXII;0,073;La política principal, sin cambios, recorta la mitad de la entrada y conserva la evidencia en más del 99 % de las preguntas.;no
+172;CZ H121 (profesor);3;75;LXV;0,066;Un clasificador lineal sobre el estado interno, sin ejemplos en el prompt, acierta más que cualquier prompt probado.;no
+173;CZ H122 (corregirse solo);1;212;XXV;0,117;En la cadena espectral, el mínimo de certificación se calcula por intervalos y la regla de cercanía queda un 2,60 % por encima.;no
+173;CZ H122 (corregirse solo);2;227;LII;0,089;"Localizar 15 cambios con 47 sumas adaptativas y 9 controles funciona en parte; cuatro picos durante la auditoría lo anulan.";no
+173;CZ H122 (corregirse solo);3;56;LXIII;0,086;La cascada conservadora no pierde ningún acierto observado, pero gasta más que la referencia.;no
+174;CZ H123 (cierre compacto);1;198;XXI;0,121;Sin validar en instrumento, con tiempo, euros ni datos nuevos: el propio paquete lo deja como siguiente objetivo.;no
+174;CZ H123 (cierre compacto);2;142;XXVIII;0,083;"Certificar el coste de las políticas rivales con información parcial solo funciona con OR; con umbrales mayores apenas aporta.";no
+174;CZ H123 (cierre compacto);3;167;XXXII;0,083;Siguen abiertos el detector formal de cambios, la validación física y la comparación con sistemas comerciales.;no
+175;CZ H119 (certificado con cota);1;310;XXIX;0,095;Teorema: número mínimo exacto de pruebas OR adicionales para confirmar una lista de positivos con capacidad B y hasta e respuestas falsas.;no
+175;CZ H119 (certificado con cota);2;141;XXVIII;0,075;Dos vías descartadas: filtrar por el rango aprendido pierde positivos, y los pesos exponenciales cuestan más que el líder determinista.;no
+175;CZ H119 (certificado con cota);3;309;XXVIII;0,070;El certificado mínimo se calcula de forma exacta para cualquier umbral k, eligiendo desde la derecha los testigos que faltan.;no
+176;CZ H123 (certificado compacto);1;248;LIX;0,139;"Localización de hasta 15 cambios en 256 posiciones con 78 sumas binarias, devolviendo el soporte mínimo compatible. Basta con 78 lecturas; con 80 la cota baja mucho más.";no
+176;CZ H123 (certificado compacto);2;306;XXVIII;0,099;Teorema: para ventanas OR y AND de cualquier n y w, el menor exceso máximo sobre el certificado es (w-1)·suelo((n+1)/(w+1)), y lo alcanza leer de derecha a izquierda.;no
+176;CZ H123 (certificado compacto);3;92;LXVII;0,088;Sin perder más evidencia que la política anterior, el máximo ahorro a posteriori es del 55,14 %: no llega al 60 %.;no
+177;CZ H121 (comparador);1;312;XXX;0,090;La fórmula del peor exceso de la regla de la derecha queda demostrada para todo n con anchos de 3 a 10, asistida por ordenador.;no
+177;CZ H121 (comparador);2;53;LXIII;0,086;Un prompt corto ahorra el 61,54 % y acierta mucho más que el largo, pero pierde 20 aciertos concretos.;no
+177;CZ H121 (comparador);3;286;VI;0,082;"Sin estructura conocida, hallar el mínimo con certeza exige recorrer toda la tabla; con azar y éxito de 2/3, al menos un tercio de las filas en promedio.";no
+178;CZ H119 (número de estados);1;158;XXXI;0,079;Parte de la mejora viene de ampliar la cartera de planes, y el mínimo por programación dinámica solo vale dentro de su lista de acciones.;no
+178;CZ H119 (número de estados);2;323;XLIX;0,078;Riesgo de omisión con máscaras aleatorias independientes del cambio, sin conocer cuántos cambios hay.;no
+178;CZ H119 (número de estados);3;170;XLVIII;0,077;Versión de 128 lecturas (nueve totales de referencia) con ruido y hasta cuatro filas defectuosas: sin falsas alarmas y todos los casos dentro de garantía detectados.;no
+179;CZ H125 (sin cota no hay certeza);1;46;LXII;0,131;La política optimizada por coste, elegida entre 15 candidatas, pierde contra el control simple con el mismo límite.;no
+179;CZ H125 (sin cota no hay certeza);2;160;XXXII;0,121;En controles uniformes sin estructura, el OR adaptativo y la búsqueda por grupos quedan siempre por encima del límite de información.;no
+179;CZ H125 (sin cota no hay certeza);3;316;XXXII;0,115;Auditoría del límite de información: las 59.975 consultas reales no contradicen el límite, porque los datos están estructurados.;no
+180;CZ H125 (fallo de registro);1;133;XXV;0,108;"En electricidad, un margen k congelado pierde el pico y una auditoría aleatoria del 1 % tampoco lo encuentra; hace falta una consulta colectiva.";no
+180;CZ H125 (fallo de registro);2;230;LIV;0,082;Localizar cambios de ambos signos con bloques binarios de 32 baja un 60 % las lecturas frente al barrido individual, sin errores de soporte.;no
+180;CZ H125 (fallo de registro);3;283;V;0,082;Criterio necesario y suficiente para garantizar error ε con hasta t canales averiados: s(x,y)+Σ1[g_a≤2ε] ≥ 2t+1.;no
+181;CZ H125 (dos lecturas falsas);1;138;XXVIII;0,160;Localizar todos los positivos con consultas OR de grupo: 85,82 % menos llamadas que leer uno a uno, pero el selector automático pierde contra planes fijos.;no
+181;CZ H125 (dos lecturas falsas);2;238;LV;0,141;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+181;CZ H125 (dos lecturas falsas);3;243;LVI;0,129;Certificado secuencial con supermartingala y desigualdad de Ville que penaliza hasta cuatro lecturas corruptas.;no
+182;CZ H125 (guardar el generador);1;10;IV;0,128;Leer menos píxeles no acelera la CPU: las reglas adaptativas son más lentas que el bosque completo, aunque la parada por votos con orden fijo sí es la más rápida.;no
+182;CZ H125 (guardar el generador);2;154;XXXI;0,126;El selector con recuentos y sumas ponderadas baja de 59.975 a 17.644 consultas, con lecturas de más bits y solo un 2,7 % mejor que un plan fijo.;no
+182;CZ H125 (guardar el generador);3;302;XXVI;0,113;Certificado mínimo exacto para alertas OR por ventanas, sin programación entera: extremo derecho creciente y testigo más a la derecha.;no
+183;CZ H125 (cota de cancelación);1;233;LIV;0,117;Riesgo de aceptar un mapa incompleto con 25 comprobaciones aleatorias y dos intentos, con barrido por votos si ambos fallan.;no
+183;CZ H125 (cota de cancelación);2;166;XXXII;0,094;Deriva construida: olvidar el pasado ayuda, y el líder acumulado sin descuento pierde ante un plan fijo.;no
+183;CZ H125 (cota de cancelación);3;49;LXII;0,092;En HotpotQA histórico el híbrido calibrado mejora al control por documento en un solo caso.;no
+184;CZ H124 (límite por etiquetas);1;162;XXXII;0,078;Buena parte del ahorro viene de la estructura de los datos y del indicador: al romperla, el coste sube mucho.;no
+184;CZ H124 (límite por etiquetas);2;296;XXII;0,064;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+184;CZ H124 (límite por etiquetas);3;57;LXIII;0,063;Ni la cascada de tres etapas ni el mejor umbral a posteriori alcanzan más del 50 % de ahorro sin pérdidas.;no
+185;CZ H124 (traslado local);1;296;XXII;0,080;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+185;CZ H124 (traslado local);2;82;LXVI;0,078;Con 1.000 palabras de calibración, la regla sobre la regresión ridge ahorra la mitad de media, pero solo 11 de 30 repartos cumplen la meta doble.;no
+185;CZ H124 (traslado local);3;77;LXV;0,077;Al repetir con otros repartos, la cascada no es estable: solo uno de veinte cumple ambas metas.;no
+186;CZ H124 (memoria no local);1;80;LXV;0,121;Conocer el origen y usar directamente el especialista de cada banco conserva más evidencia que el enrutador automático.;no
+186;CZ H124 (memoria no local);2;138;XXVIII;0,076;Localizar todos los positivos con consultas OR de grupo: 85,82 % menos llamadas que leer uno a uno, pero el selector automático pierde contra planes fijos.;no
+186;CZ H124 (memoria no local);3;148;XXIX;0,075;Dorfman y la búsqueda del primer positivo pierden claramente, aunque el segundo comparador podría estar infravalorado.;no
+187;CZ H131 (redes);1;273;I;0,148;"Con pérdidas aleatorias independientes, la fracción de varianza recuperable es R(p)=Σ w_k·p^k; esa curva no basta para decidir qué conservar.";no
+187;CZ H131 (redes);2;280;III;0,096;Diseño de consultas con búsqueda certificada que alcanza los recuentos del teorema.;no
+187;CZ H131 (redes);3;310;XXIX;0,094;Teorema: número mínimo exacto de pruebas OR adicionales para confirmar una lista de positivos con capacidad B y hasta e respuestas falsas.;no
+188;CZ H132 (qué experimento hacer);1;249;LIX;0,138;Con 77 lecturas el argumento deja de certificar el objetivo de una milésima.;no
+188;CZ H132 (qué experimento hacer);2;181;VI;0,136;Variante residual: reduce algo el error de la persistencia en cuatro de los seis tamaños distintos probados, con el periodo de prueba ya visto, y empeora con 309 entradas.;no
+188;CZ H132 (qué experimento hacer);3;11;IV;0,098;La selección de píxeles por covarianza no supera al control sencillo por varianza en redes neuronales.;no
+189;CZ H133 (teorema);1;322;XLIX;0,163;"Construcción Q56 (siete niveles): 56 lecturas para 15 cambios y cuatro fallos; variantes Q26, B58 y B86.";no
+189;CZ H133 (teorema);2;222;XLVIII;0,123;La política exacta de adquisición con respuestas OR ruidosas reduce el riesgo frente al criterio de un paso.;no
+189;CZ H133 (teorema);3;247;LVIII;0,110;El paso de 111 a 100 lecturas no está en LVII: es el testigo de cinco niveles de LVIII, usado en LX. La cifra se sostiene con el mismo argumento.;no
+190;CZ H133 (coste total);1;109;XLVII;0,129;Con ruido sintético el error de la reconstrucción de XLVII sube un 26 % y el proceso tarda más que la red anterior.;no
+190;CZ H133 (coste total);2;42;LXII;0,083;En generación, el control sencillo con el mismo presupuesto empata exactamente con el híbrido.;no
+190;CZ H133 (coste total);3;61;LXIII;0,080;Umbral de equilibrio no encontrado en ningún informe del proyecto: si el original tiene más del 56,2 % de sus tokens de entrada en caché y el texto reducido pierde toda la suya, comprimir siempre cuesta más.;no
+191;CZ H134;1;84;LXVI;0,102;Contando el descuento por prefijo repetido en ambos lados, el ahorro medio de ridge baja y hay menos repartos con éxito.;no
+191;CZ H134;2;38;LXII;0,094;La política principal, sin cambios, recorta la mitad de la entrada y conserva la evidencia en más del 99 % de las preguntas.;no
+191;CZ H134;3;237;LV;0,094;Cota declarada de aceptar un mapa incorrecto: 0,0903 % por mapa.;no
+192;CZ H135 (cadena);1;218;XXVII;0,103;En maíz, con OR de ventanas, leer desde el final alcanza exactamente el certificado mínimo.;no
+192;CZ H135 (cadena);2;274;II;0,099;Discrepancia máxima exacta entre dos sistemas que coinciden en todos los borrados de una y dos piezas y en la curva de pérdidas: c=a/(t+a), con a=⌊(t−1)²/4⌋.;no
+192;CZ H135 (cadena);3;322;XLIX;0,096;"Construcción Q56 (siete niveles): 56 lecturas para 15 cambios y cuatro fallos; variantes Q26, B58 y B86.";no
+193;CZ H135b (sin catálogo);1;18;LX;0,181;En las 144 posiciones históricas desaparece la ventaja: el redondeo al vecino queda por delante de suma y conjunto a 3 y a 4 bits, y solo el selector queda algo por debajo a 4 bits. Con seis secuencias, casi todas las diferencias caben en el azar.;no
+193;CZ H135b (sin catálogo);2;17;LX;0,165;"Redondeo por grupos de la capa de salida de Qwen2.5-7B: a 4 bits gana el redondeo que conserva la suma; a 3 bits ninguna variante se separa del vecino.";no
+193;CZ H135b (sin catálogo);3;296;XXII;0,114;Con hasta e etiquetas erróneas, una variable es obligatoria en todas las funciones compatibles si y solo si tiene más de e parejas discordantes (w_i > e).;no
+194;CZ H135b (reutilizar tablas);1;11;IV;0,141;La selección de píxeles por covarianza no supera al control sencillo por varianza en redes neuronales.;no
+194;CZ H135b (reutilizar tablas);2;6;II;0,115;La salida mixta conjunta de 3 y 4 bits da menor perplejidad que la salida uniforme de 4 bits de la misma familia, con menos tamaño, en la muestra de 528 predicciones.;no
+194;CZ H135b (reutilizar tablas);3;104;XLVI;0,087;No hay garantía universal de reconstrucción exacta: sumar y restar lo mismo en dos píxeles de una región conserva todas las lecturas.;no
+195;CZ H136 (fallos por grupos de cuatro);1;283;V;0,118;Criterio necesario y suficiente para garantizar error ε con hasta t canales averiados: s(x,y)+Σ1[g_a≤2ε] ≥ 2t+1.;no
+195;CZ H136 (fallos por grupos de cuatro);2;310;XXIX;0,117;Teorema: número mínimo exacto de pruebas OR adicionales para confirmar una lista de positivos con capacidad B y hasta e respuestas falsas.;sí
+195;CZ H136 (fallos por grupos de cuatro);3;188;XXI;0,095;adaptive_cost_4 decide si cada canal del maíz supera su percentil 90 con 16,0875 lecturas medias de 700, sin errores.;no
+196;CZ H137;1;267;XLV;0,112;"CertainSync en universo 256: OLS termina; Extended Hamming no completa la segunda prueba en 90 segundos.";no
+196;CZ H137;2;263;LII;0,091;Parar la compra de anotaciones cuando el ganador por mayoría ya no puede cambiar conserva las 10.000 decisiones de CIFAR-10H.;no
+196;CZ H137;3;146;XXIX;0,082;"Con inversiones del 1 % por lectura, sin protección se pierden miles de positivos; evitarlo multiplica por cuatro las llamadas.";no
+197;CZ H138 (retrasos);1;222;XLVIII;0,076;La política exacta de adquisición con respuestas OR ruidosas reduce el riesgo frente al criterio de un paso.;no
+197;CZ H138 (retrasos);2;161;XXXII;0,073;Controles uniformes con recuentos y momentos.;no
+197;CZ H138 (retrasos);3;101;XLV;0,073;Hadamard con solo máscaras positivas más el total (2P-T): la mitad de exposiciones sin ruido, pero con más error cuando hay ruido.;no
+198;CZ H138 (cotas);1;298;XXII;0,110;Búsqueda de variables relevantes sin conocer cuántas hay: acierta siempre en paridad y módulo tres.;no
+198;CZ H138 (cotas);2;238;LV;0,108;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+198;CZ H138 (cotas);3;138;XXVIII;0,106;Localizar todos los positivos con consultas OR de grupo: 85,82 % menos llamadas que leer uno a uno, pero el selector automático pierde contra planes fijos.;no
+199;CZ H139;1;238;LV;0,121;Mínimo de lecturas necesario por recuento de información, con y sin cuatro lecturas falsas.;no
+199;CZ H139;2;6;II;0,095;La salida mixta conjunta de 3 y 4 bits da menor perplejidad que la salida uniforme de 4 bits de la misma familia, con menos tamaño, en la muestra de 528 predicciones.;no
+199;CZ H139;3;251;LIX;0,090;Vía con abstención: congelar un candidato y contrastarlo con 24 lecturas frescas limita el riesgo de aceptar un soporte falso.;no

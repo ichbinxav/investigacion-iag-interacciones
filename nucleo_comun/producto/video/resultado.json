@@ -1,0 +1,234 @@
+{
+ "fuerza_bruta": [
+  [
+   3,
+   3,
+   2,
+   2,
+   1,
+   1
+  ],
+  [
+   4,
+   4,
+   2,
+   2,
+   4,
+   4
+  ],
+  [
+   5,
+   5,
+   2,
+   2,
+   4,
+   4
+  ],
+  [
+   5,
+   5,
+   3,
+   3,
+   1,
+   1
+  ],
+  [
+   6,
+   4,
+   2,
+   2,
+   6,
+   6
+  ],
+  [
+   6,
+   5,
+   3,
+   2,
+   4,
+   4
+  ],
+  [
+   5,
+   4,
+   2,
+   3,
+   2,
+   2
+  ],
+  [
+   6,
+   6,
+   3,
+   3,
+   4,
+   4
+  ],
+  [
+   4,
+   3,
+   1,
+   2,
+   4,
+   4
+  ]
+ ],
+ "certificado": {
+  "tipo": [
+   "punto",
+   8
+  ],
+  "periodo": 20,
+  "umbral": 0.1,
+  "conv_por_fot": 12.8
+ },
+ "rival": {
+  "tipo": [
+   "suma",
+   32
+  ],
+  "periodo": 20,
+  "umbral": 0.085,
+  "conv_por_fot": 0.8
+ },
+ "rival_solo_puntos": {
+  "tipo": [
+   "punto",
+   16
+  ],
+  "periodo": 20,
+  "umbral": 0.195,
+  "conv_por_fot": 3.2
+ },
+ "leer_todo": 16384,
+ "leer_todo_cada20": 819.2,
+ "candidatas": 780,
+ "probadas": 2880,
+ "examen": {
+  "digito": {
+   "certificado": {
+    "fallos": 0,
+    "n": 3000,
+    "pct": 0.0,
+    "cota95": 0.1
+   },
+   "rival": {
+    "fallos": 9,
+    "n": 3000,
+    "pct": 0.3,
+    "cota95": 0.52
+   },
+   "rival_solo_puntos": {
+    "fallos": 0,
+    "n": 3000,
+    "pct": 0.0,
+    "cota95": 0.1
+   },
+   "suma8_mismo_coste": {
+    "fallos": 0,
+    "n": 3000,
+    "pct": 0.0,
+    "cota95": 0.1
+   }
+  },
+  "min8": {
+   "certificado": {
+    "fallos": 0,
+    "n": 3000,
+    "pct": 0.0,
+    "cota95": 0.1
+   },
+   "rival": {
+    "fallos": 3000,
+    "n": 3000,
+    "pct": 100.0,
+    "cota95": 100.0
+   },
+   "rival_solo_puntos": {
+    "fallos": 2741,
+    "n": 3000,
+    "pct": 91.37,
+    "cota95": 92.2
+   },
+   "suma8_mismo_coste": {
+    "fallos": 1182,
+    "n": 3000,
+    "pct": 39.4,
+    "cota95": 40.89
+   }
+  },
+  "bandas": {
+   "certificado": {
+    "fallos": 0,
+    "n": 3000,
+    "pct": 0.0,
+    "cota95": 0.1
+   },
+   "rival": {
+    "fallos": 3000,
+    "n": 3000,
+    "pct": 100.0,
+    "cota95": 100.0
+   },
+   "rival_solo_puntos": {
+    "fallos": 2481,
+    "n": 3000,
+    "pct": 82.7,
+    "cota95": 83.83
+   },
+   "suma8_mismo_coste": {
+    "fallos": 1112,
+    "n": 3000,
+    "pct": 37.07,
+    "cota95": 38.54
+   }
+  },
+  "min5": {
+   "certificado": {
+    "fallos": 1898,
+    "n": 3000,
+    "pct": 63.27,
+    "cota95": 64.72
+   },
+   "rival": {
+    "fallos": 3000,
+    "n": 3000,
+    "pct": 100.0,
+    "cota95": 100.0
+   },
+   "rival_solo_puntos": {
+    "fallos": 2919,
+    "n": 3000,
+    "pct": 97.3,
+    "cota95": 97.77
+   },
+   "suma8_mismo_coste": {
+    "fallos": 2975,
+    "n": 3000,
+    "pct": 99.17,
+    "cota95": 99.42
+   }
+  },
+  "vacio": {
+   "certificado": {
+    "falsas_alarmas": 0,
+    "n": 3000
+   },
+   "rival": {
+    "falsas_alarmas": 0,
+    "n": 3000
+   },
+   "rival_solo_puntos": {
+    "falsas_alarmas": 0,
+    "n": 3000
+   },
+   "suma8_mismo_coste": {
+    "falsas_alarmas": 0,
+    "n": 3000
+   }
+  }
+ },
+ "cota_fallo_por_objeto_pct": 0.0967,
+ "cota_falsa_por_barrido": 1.1899681318702989e-05,
+ "segundos": 98.9
+}

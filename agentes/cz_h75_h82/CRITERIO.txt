@@ -1,0 +1,26 @@
+CRITERIO (escrito antes de medir nada; ya había leído los informes, el código y las cifras publicadas)
+
+Medida principal: número de observaciones (consultas al mundo). Comparación emparejada por mundo.
+Un método gana a otro si el intervalo bootstrap 95 % (10.000 remuestreos por mundo) de la diferencia excluye 0.
+Semillas nuevas: 3100000+ (H81), 3200000+ (H80), 3300000+ (H82), 3400000+ (rama h82), 3500000+ (H75 en C++).
+No se cambian las semillas después de ver resultados.
+
+A. REPETICIÓN con las semillas publicadas: los recuentos de consultas y aciertos deben salir IDÉNTICOS. Los tiempos no.
+
+B. H81 (68,58 %). Rivales:
+   B1 "frío" publicado.
+   B2 "frío conjunto": sin fase previa de aprendizaje; usa el mismo dato que recibe la transferencia (las 6 acciones
+      salen de un mismo grupo de 4 primitivas). Solo acepta una tabla cuando es la única posible.
+   B3 transferencia con árbol de decisión óptimo exacto en la clase pequeña.
+   Coste honrado de la transferencia = consultas de las 4 primitivas + consultas de las 6 nuevas.
+   Predicción: la ventaja total (18 %) desaparece o se invierte frente a B2. Se calcula también el número de acciones
+   nuevas a partir del cual la fase previa se paga.
+C. H80 (15,47 frente a 16,125): se repite en semillas nuevas con intervalo. Rival añadido: identificación bajo demanda
+   con árbol de decisión óptimo o, si el exacto no cabe, mirando dos pasos. Se da la cota inferior.
+D. H82: ¿4,060 consultas está cerca del mínimo? Cota inferior exacta: tamaño del certificado mínimo de cada operación
+   dentro de la clase amplia. Falsas: se prueban también composiciones fuera de la clase, no solo primitivas.
+   Coste previo (15,39) incluido: se calcula cuántas operaciones hacen falta para pagarlo.
+E. Rama h82: sondeo publicado de m[1+d(n-1)] consultas frente a sondeo diagonal de m*n consultas con las mismas premisas
+   (cada acción cambia una coordenada según su propio valor). Debe reconstruir todas las aristas en todos los mundos.
+   H75 en C++: comparar el modo 8 con TODOS los modos, incluido el 7 (que el informe no compara).
+F. Los resultados desfavorables a mis rivales se cuentan igual.

@@ -1,0 +1,295 @@
+[
+ {
+  "lista": "combinado_05B/SHA256SUMS",
+  "entradas": 16,
+  "base": "R/combinado_05B",
+  "correctos": 16,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "combinado_05B/SHA256SUMS.despues",
+  "entradas": 8,
+  "base": "R/combinado_05B",
+  "correctos": 8,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/PROTOCOLO.sha256",
+  "entradas": 10,
+  "base": "R/compensacion_05B",
+  "correctos": 10,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/SHA256SUMS",
+  "entradas": 123,
+  "base": "R/compensacion_05B",
+  "correctos": 123,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/historial/firma1/PROTOCOLO.sha256",
+  "entradas": 10,
+  "base": "R/compensacion_05B",
+  "correctos": 7,
+  "cambiados": [
+   "PROTOCOLO.md",
+   "brazo.py",
+   "lib/ligero.py"
+  ],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/resultados.sha256",
+  "entradas": 38,
+  "base": "R/compensacion_05B/resultados",
+  "correctos": 38,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/textos_nuevos/CONGELADO.sha256",
+  "entradas": 7,
+  "base": "R/compensacion_05B/textos_nuevos",
+  "correctos": 7,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/textos_nuevos/CONGELADO64.sha256",
+  "entradas": 15,
+  "base": "R/compensacion_05B/textos_nuevos",
+  "correctos": 15,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/textos_nuevos/CONGELADO_F.sha256",
+  "entradas": 19,
+  "base": "R/compensacion_05B/textos_nuevos",
+  "correctos": 19,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/textos_nuevos/CONGELADO_R.sha256",
+  "entradas": 6,
+  "base": "R/compensacion_05B/textos_nuevos",
+  "correctos": 6,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "compensacion_05B/textos_nuevos/SELLADOS.sha256",
+  "entradas": 18,
+  "base": "R/compensacion_05B/textos_nuevos",
+  "correctos": 18,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "exl3_05B/CONGELADO.sha256",
+  "entradas": 23,
+  "base": "R/exl3_05B",
+  "correctos": 23,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "exl3_05B/RESULTADOS.sha256",
+  "entradas": 17,
+  "base": "R/exl3_05B/resultados",
+  "correctos": 17,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "intercambios_05B/SHA256SUMS",
+  "entradas": 2,
+  "base": "R/intercambios_05B",
+  "correctos": 2,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "rondas_05B/CONGELADO.txt",
+  "entradas": 2,
+  "base": "R/rondas_05B",
+  "correctos": 2,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "rondas_05B/SHA256SUMS",
+  "entradas": 13,
+  "base": "R/rondas_05B",
+  "correctos": 13,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "rondas_05B/viejo/SHA256SUMS.v1",
+  "entradas": 11,
+  "base": "R/rondas_05B",
+  "correctos": 4,
+  "cambiados": [
+   "PROTOCOLO.md",
+   "comun.py",
+   "magro.py",
+   "rondas.py",
+   "examen.py",
+   "lanzar.sh",
+   "cadena.sh"
+  ],
+  "faltan": []
+ },
+ {
+  "lista": "rondas_05B/viejo/SHA256SUMS.v2",
+  "entradas": 13,
+  "base": "R/rondas_05B",
+  "correctos": 6,
+  "cambiados": [
+   "PROTOCOLO.md",
+   "comun.py",
+   "magro.py",
+   "rondas.py",
+   "examen.py",
+   "lanzar.sh",
+   "cadena.sh"
+  ],
+  "faltan": []
+ },
+ {
+  "lista": "rondas_05B/viejo/SHA256SUMS.v2b",
+  "entradas": 13,
+  "base": "R/rondas_05B",
+  "correctos": 6,
+  "cambiados": [
+   "PROTOCOLO.md",
+   "comun.py",
+   "magro.py",
+   "rondas.py",
+   "examen.py",
+   "lanzar.sh",
+   "cadena.sh"
+  ],
+  "faltan": []
+ },
+ {
+  "lista": "rondas_05B/viejo/SHA256SUMS.v3",
+  "entradas": 13,
+  "base": "R/rondas_05B",
+  "correctos": 9,
+  "cambiados": [
+   "PROTOCOLO.md",
+   "comun.py",
+   "rondas.py",
+   "examen.py"
+  ],
+  "faltan": []
+ },
+ {
+  "lista": "vectores_05B/SHA256SUMS",
+  "entradas": 16,
+  "base": "SCRATCH/vectores",
+  "correctos": 16,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "votos_cifar10h/SHA256SUMS",
+  "entradas": 2,
+  "base": "R/votos_cifar10h",
+  "correctos": 2,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "votos_cifar10h/SHA256SUMS_posteriores",
+  "entradas": 2,
+  "base": "R",
+  "correctos": 2,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "wl27_prueba/CONGELADO.sha256",
+  "entradas": 6,
+  "base": "R",
+  "correctos": 6,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "wl28_salida/CONGELADO.sha256",
+  "entradas": 20,
+  "base": "R",
+  "correctos": 20,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "wl28_salida/RESULTADOS.sha256",
+  "entradas": 3,
+  "base": "R",
+  "correctos": 3,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "wl28_salida/archivos2.sha256",
+  "entradas": 2,
+  "base": "R/wl28_salida",
+  "correctos": 0,
+  "cambiados": [
+   "mix_337.bin"
+  ],
+  "faltan": [
+   "mix_320.bin"
+  ]
+ },
+ {
+  "lista": "wl28_salida/archivos3.sha256",
+  "entradas": 2,
+  "base": "R/wl28_salida",
+  "correctos": 2,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "wl28_salida/examen_estados.sha256",
+  "entradas": 1,
+  "base": "R",
+  "correctos": 1,
+  "cambiados": [],
+  "faltan": []
+ },
+ {
+  "lista": "wl28_salida/version_1/archivos.sha256",
+  "entradas": 3,
+  "base": "R/wl28_salida/version_1",
+  "correctos": 0,
+  "cambiados": [],
+  "faltan": [
+   "wl28_salida/wl28_15000.bin",
+   "wl28_salida/wl28_30000.bin",
+   "wl28_salida/wl28_45972.bin"
+  ]
+ },
+ {
+  "lista": "wl28_salida/version_2/archivos2.sha256",
+  "entradas": 2,
+  "base": "R/wl28_salida",
+  "correctos": 0,
+  "cambiados": [
+   "mix_337.bin"
+  ],
+  "faltan": [
+   "mix_320.bin"
+  ]
+ }
+]

@@ -1,0 +1,3 @@
+{"particion": "mini", "id": "ede7e5b0d7bc0fcb", "base": "ede7e5b0d7bc0fcb", "etiqueta": "partida", "bytes": 185248455, "nll": [3.06903338432312, 3.6702768802642822], "hora": "08:11:01", "s": 8.75}
+{"particion": "mini", "id": "c05f4aed407bb6de", "base": "ede7e5b0d7bc0fcb", "etiqueta": "q", "bytes": 184933063, "nll": [3.008096694946289, 3.645089626312256], "hora": "08:11:08", "s": 7.5}
+{"particion": "mini", "id": "2efb902f2f371fdf", "base": "ede7e5b0d7bc0fcb", "etiqueta": "L07", "bytes": 186882759, "nll": [2.974348783493042, 3.5555052757263184], "hora": "08:11:19", "s": 11.1}

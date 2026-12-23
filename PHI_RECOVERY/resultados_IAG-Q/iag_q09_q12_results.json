@@ -1,0 +1,27 @@
+{
+  "Q09": {
+    "terms": 87,
+    "candidate_rows": 960,
+    "rank": 87,
+    "max_error": 1.1476930517062556e-14,
+    "systems": 100
+  },
+  "Q10": {
+    "analytic_t": 0.13076604860118307,
+    "numeric_t": 0.1307644046893601,
+    "proxy_mse": 0.0008772053214638599
+  },
+  "Q11": {
+    "qubits": 12,
+    "dense_entries": 4096,
+    "mps_entries": 88,
+    "max_error": 0.0
+  },
+  "Q12": {
+    "sequence": [
+      "H0",
+      "CX01"
+    ],
+    "tested": 11
+  }
+}

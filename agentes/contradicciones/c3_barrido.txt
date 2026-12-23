@@ -1,0 +1,11 @@
+pruebas 82 {16.0: 1, 2.5: 32, 2.75: 32, 3.0: 17}
+sin cuantizar [(17.063544751420267, None, '/Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/outputs/Benchmarks/Mac_Qwen/WeightLab_barrido/dev/bf16/result.json')]
+2.5 mascara 3 sin protect PPL 147.263 tabla 36.164 MB = 2.1252 bits; activos 10.957 MiB = 0.1860 bpp
+2.5 mascara 11 protect PPL 83.934 tabla 38.099 MB = 2.2389 bits; activos 10.957 MiB = 0.1860 bpp
+2.75 mascara 3 sin protect PPL 85.897 tabla 36.164 MB = 2.1252 bits; activos 10.957 MiB = 0.1860 bpp
+2.75 mascara 11 protect PPL 52.385 tabla 51.718 MB = 3.0392 bits; activos 10.957 MiB = 0.1860 bpp
+3.0 mascara 3 sin protect PPL 48.210 tabla 36.164 MB = 2.1252 bits; activos 10.957 MiB = 0.1860 bpp
+3.0 mascara 11 protect PPL 39.438 tabla 52.822 MB = 3.1041 bits; activos 10.957 MiB = 0.1860 bpp
+gptq {'nominal_bits': 4, 'raw_ppl': 20.567050871871036}
+awq {'nominal_bits': 4, 'raw_ppl': 20.5278458560222}
+salto 2,5->2,75 en MiB 14.723323822021484 ; tokenizador 0,186 bpp en MiB 10.954152923583985

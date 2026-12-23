@@ -1,0 +1,21 @@
+// Tiempo de GPU (GPUStartTime..GPUEndTime) sin torch. uso: tiempo_metal ruta_mix nucleo2.metal estados.f32 serie rondas [repeticiones]   (Q5_K, Q6_K y referencia: memoria compartida)
+#import <Metal/Metal.h>
+#import <sys/mman.h>
+#import <fcntl.h>
+#import <stdlib.h>
+#define V 152064
+#define W 3584
+static id<MTLDevice> d; static id<MTLCommandQueue> Q; static id<MTLBuffer> D[3],T[2],X[2],B[2],Y; static uint32_t N4[2]; static id<MTLComputePipelineState> K[2][2][4];
+static double corre(int op,int f,int m,double*pared){ id<MTLCommandBuffer> C=[Q commandBuffer]; id<MTLComputeCommandEncoder> E=[C computeCommandEncoder]; double t=CFAbsoluteTimeGetCurrent();
+ for(int j=0;j<(f?1:2);j++){ id<MTLComputePipelineState> p=K[op][m][f?f+1:j]; [E setComputePipelineState:p]; [E setBuffer:Y offset:0 atIndex:0]; [E setBuffer:X[m] offset:0 atIndex:1]; [E setBuffer:B[m] offset:0 atIndex:2]; [E setBuffer:D[f] offset:0 atIndex:3]; if(!f)[E setBuffer:T[j] offset:0 atIndex:4]; [E dispatchThreads:MTLSizeMake(f?V:N4[j],1,1) threadsPerThreadgroup:MTLSizeMake(p.maxTotalThreadsPerThreadgroup,1,1)]; }
+ [E endEncoding]; [C commit]; [C waitUntilCompleted]; if(C.error){ NSLog(@"%@",C.error); exit(3); } *pared=1e3*(CFAbsoluteTimeGetCurrent()-t); return 1e3*(C.GPUEndTime-C.GPUStartTime); }
+static void*sh(const char*n,size_t z){ int h=shm_open(n,O_RDONLY); void*p=mmap(0,z,PROT_READ,MAP_SHARED,h,0); if(h<0||p==MAP_FAILED){ perror(n); exit(4);} return p; }
+int main(int c,char**v){ @autoreleasepool{ d=MTLCreateSystemDefaultDevice(); Q=[d newCommandQueue]; const char*F[3]={"mix","q5","q6"}; size_t z[3]={337341872,V*2464ul,V*2940ul}; int serie=atoi(v[4]),R=atoi(v[5]),rep=c>6?atoi(v[6]):1;
+ for(int f=0;f<3;f++)D[f]=[d newBufferWithLength:z[f] options:0]; FILE*h=fopen(v[1],"rb"); if(fread(D[0].contents,1,z[0],h)!=z[0])return 2; fclose(h); memcpy(D[1].contents,sh("/vsal_q5",z[1]),z[1]); memcpy(D[2].contents,sh("/vsal_q6",z[2]),z[2]); const float*ref=sh("/vsal_ref",2ul*3*16*V*4);
+ uint8_t*b=D[0].contents; for(uint32_t r=0;r<V;r++)N4[1]+=b[32+r/8]>>(r%8)&1; N4[0]=V-N4[1]; uint32_t o=32+V/8,i[2]={0,0}; for(int j=0;j<2;j++)T[j]=[d newBufferWithLength:8*N4[j] options:0]; for(uint32_t r=0;r<V;r++){ int j=b[32+r/8]>>(r%8)&1; uint32_t*q=(uint32_t*)T[j].contents+2*i[j]++; q[0]=r; q[1]=o; o+=j?2940:2016; }
+ float*x=malloc(16*W*4); h=fopen(v[3],"rb"); if(fread(x,4,16*W,h)!=16*W)return 2; for(int m=0;m<2;m++){ int n=m?16:1; X[m]=[d newBufferWithLength:n*W*4 options:0]; B[m]=[d newBufferWithLength:n*112*4 options:0]; float*a=X[m].contents,*s=B[m].contents; for(int e=0;e<n;e++)for(int k=0;k<W;k++){ a[k*n+e]=x[e*W+k]; s[k/32*n+e]+=x[e*W+k]; } } Y=[d newBufferWithLength:16*V*4 options:0];
+ NSString*src=[NSString stringWithContentsOfFile:@(v[2]) encoding:NSUTF8StringEncoding error:nil]; for(int op=0;op<2;op++){ MTLCompileOptions*O=[MTLCompileOptions new]; O.mathMode=op?MTLMathModeFast:MTLMathModeSafe; NSError*e=nil; id<MTLLibrary> L=[d newLibraryWithSource:src options:O error:&e]; if(!L){ NSLog(@"%@",e); return 1; } for(int m=0;m<2;m++)for(int k=0;k<4;k++)K[op][m][k]=[d newComputePipelineStateWithFunction:[L newFunctionWithName:[NSString stringWithFormat:@"%@_%d",@[@"m4",@"m6",@"q5",@"q6"][k],m?16:1]] error:nil]; }
+ double w; int mal=0; for(int op=0;op<2;op++)for(int m=0;m<2;m++)for(int f=0;f<3;f++){ corre(op,f,m,&w); corre(op,f,m,&w); float*y=Y.contents,E=0; int ig=0,n=m?16:1; for(int e=0;e<n;e++){ const float*r=ref+(f*16ul+e)*V; int p=0,q=0; for(int k=0;k<V;k++){ float a=fabsf(y[(size_t)e*V+k]-r[k]); if(!(a<=E))E=a; if(y[(size_t)e*V+k]>y[(size_t)e*V+p])p=k; if(r[k]>r[q])q=k; } ig+=p==q; } int ok=E<=.002f&&ig==n; mal+=!ok; fprintf(stderr,"%s %s n=%d error_max=%.2e misma_primera=%d/%d %s\n",op?"rapida":"segura",F[f],n,E,ig,n,ok?"pasa":"FALLA"); }
+ if(mal)return 5;
+ for(int r=0;r<R;r++)for(int m=0;m<2;m++)for(int q=0;q<6;q++){ int k=(r+((r/6)%2?5-q:q))%6,f=k%3,op=k/3; double l[1],g=0; for(int u=0;u<rep;u++)g=corre(op,f,m,&w); getloadavg(l,1); printf("{\"disp\": \"gpu\", \"serie\": %d, \"ronda\": %d, \"pos\": %d, \"n\": %d, \"fmt\": \"%s\", \"modo\": \"metal_%s%s\", \"ms\": %.4f, \"pared_ms\": %.4f, \"cpu_ms\": 0, \"Minstr\": 0, \"Mciclos\": 0, \"carga\": %.1f}\n",serie,r,q,m?16:1,F[f],op?"rapida":"segura",rep>1?"_seguidas":"",g,w,l[0]); }
+ } return 0; }

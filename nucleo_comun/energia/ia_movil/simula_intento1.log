@@ -1,0 +1,50 @@
+
+m=0.5 rival coincidencia>=3 propone 2 | fija 0.908 adapt 1.000 razón 1.102 [1.080;1.124]
+  corregir fija 0.750 adapt 1.000 suelo 0.593 L 2.169 acierto 0.932
+  json     fija 0.904 adapt 1.000 suelo 0.742 L 1.376 acierto 0.769
+  resumen  fija 0.819 adapt 1.000 suelo 0.633 L 1.817 acierto 0.837
+  pregunta fija 0.914 adapt 1.000 suelo 0.747 L 1.386 acierto 0.723
+  traducir fija 0.947 adapt 1.000 suelo 0.816 L 1.289 acierto 0.656
+  charla   fija 0.986 adapt 1.000 suelo 0.892 L 1.093 acierto 0.595
+  cuento   fija 0.979 adapt 1.000 suelo 0.905 L 1.091 acierto 0.667
+  codigo   fija 0.962 adapt 1.000 suelo 0.918 L 1.094 acierto 0.892
+
+m=0.7 rival coincidencia>=3 propone 3 | fija 0.834 adapt 1.000 razón 1.199 [1.160;1.237]
+  corregir fija 0.594 adapt 1.000 suelo 0.430 L 2.543 acierto 0.908
+  json     fija 0.822 adapt 1.000 suelo 0.639 L 1.444 acierto 0.711
+  resumen  fija 0.676 adapt 1.000 suelo 0.486 L 2.041 acierto 0.824
+  pregunta fija 0.830 adapt 1.000 suelo 0.645 L 1.455 acierto 0.659
+  traducir fija 0.889 adapt 1.000 suelo 0.743 L 1.324 acierto 0.550
+  charla   fija 0.944 adapt 1.000 suelo 0.848 L 1.117 acierto 0.646
+  cuento   fija 0.964 adapt 1.000 suelo 0.867 L 1.097 acierto 0.507
+  codigo   fija 0.952 adapt 1.000 suelo 0.885 L 1.097 acierto 0.654
+
+m=0.79 rival coincidencia>=2 propone 4 | fija 0.789 adapt 1.000 razón 1.268 [1.217;1.321]
+  corregir fija 0.493 adapt 1.000 suelo 0.357 L 3.109 acierto 0.830
+  json     fija 0.812 adapt 1.000 suelo 0.593 L 1.597 acierto 0.423
+  resumen  fija 0.582 adapt 1.000 suelo 0.420 L 2.504 acierto 0.691
+  pregunta fija 0.785 adapt 1.000 suelo 0.600 L 1.631 acierto 0.472
+  traducir fija 0.844 adapt 1.000 suelo 0.710 L 1.438 acierto 0.430
+  charla   fija 0.917 adapt 1.000 suelo 0.829 L 1.175 acierto 0.473
+  cuento   fija 0.935 adapt 1.000 suelo 0.850 L 1.150 acierto 0.417
+  codigo   fija 0.939 adapt 1.000 suelo 0.870 L 1.136 acierto 0.426
+
+m=0.9 rival coincidencia>=2 propone 6 | fija 0.717 adapt 1.000 razón 1.395 [1.327;1.476]
+  corregir fija 0.367 adapt 1.000 suelo 0.268 L 3.657 acierto 0.773
+  json     fija 0.721 adapt 1.000 suelo 0.536 L 1.659 acierto 0.337
+  resumen  fija 0.472 adapt 1.000 suelo 0.339 L 2.751 acierto 0.587
+  pregunta fija 0.704 adapt 1.000 suelo 0.544 L 1.684 acierto 0.367
+  traducir fija 0.762 adapt 1.000 suelo 0.670 L 1.483 acierto 0.372
+  charla   fija 0.891 adapt 1.000 suelo 0.805 L 1.180 acierto 0.352
+  cuento   fija 0.900 adapt 1.000 suelo 0.829 L 1.164 acierto 0.346
+  codigo   fija 0.916 adapt 1.000 suelo 0.852 L 1.139 acierto 0.318
+
+m=0.98 rival coincidencia>=1 propone 8 | fija 0.621 adapt 1.000 razón 1.611 [1.522;1.696]
+  corregir fija 0.254 adapt 1.000 suelo 0.202 L 4.414 acierto 0.557
+  json     fija 0.547 adapt 1.000 suelo 0.495 L 1.984 acierto 0.230
+  resumen  fija 0.336 adapt 1.000 suelo 0.280 L 3.362 acierto 0.368
+  pregunta fija 0.563 adapt 1.000 suelo 0.504 L 1.954 acierto 0.189
+  traducir fija 0.677 adapt 1.000 suelo 0.640 L 1.574 acierto 0.175
+  charla   fija 0.836 adapt 1.000 suelo 0.787 L 1.266 acierto 0.091
+  cuento   fija 0.860 adapt 1.000 suelo 0.814 L 1.227 acierto 0.082
+  codigo   fija 0.892 adapt 1.000 suelo 0.839 L 1.182 acierto 0.067

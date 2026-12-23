@@ -1,0 +1,22 @@
+precios/V=1.000 n=4 w=3 k=2 V=6 pre=6 c=4 6 1 5 
+precios/V=1.222 n=4 w=3 k=2 V=9 pre=11 c=6 9 4 5 
+precios/V=1.375 n=4 w=3 k=2 V=8 pre=11 c=6 8 5 5 
+precios/V=1.625 n=4 w=3 k=2 V=8 pre=13 c=8 7 8 5 
+precios/V=1.750 n=4 w=3 k=2 V=8 pre=14 c=8 7 8 6 
+precios/V=1.778 n=4 w=3 k=2 V=9 pre=16 c=9 9 8 7 
+precios/V=1.889 n=4 w=3 k=2 V=9 pre=17 c=9 9 9 8 
+ESCALADA n=4 mejor precios/V=1.889 c=9 9 9 8 
+precios/V=1.909 n=5 w=3 k=2 V=11 pre=21 c=11 11 10 10 4 
+precios/V=2.000 n=5 w=3 k=2 V=10 pre=20 c=10 23 10 10 10 
+precios/V=2.200 n=5 w=3 k=2 V=10 pre=22 c=10 10 10 12 10 
+precios/V=2.300 n=5 w=3 k=2 V=10 pre=23 c=10 9 10 13 6 
+precios/V=2.700 n=5 w=3 k=2 V=10 pre=27 c=10 10 8 17 9 
+precios/V=2.778 n=5 w=3 k=2 V=9 pre=25 c=8 8 8 17 9 
+precios/V=2.889 n=5 w=3 k=2 V=9 pre=26 c=9 8 9 17 9 
+precios/V=3.000 n=5 w=3 k=2 V=9 pre=27 c=9 9 9 18 9 
+ESCALADA n=5 mejor precios/V=3.000 c=9 9 9 18 9 
+ESCALADA n=6 mejor precios/V=3.000 c=10 5 10 20 10 5 
+ESCALADA n=7 mejor precios/V=2.909 c=5 5 11 27 10 6 6 
+ESCALADA n=8 mejor precios/V=2.929 c=11 11 11 27 13 3 3 36 
+(ultimo n sin linea ESCALADA: ver maximo)
+FIN juegos=923720 contraejemplos conjetura=0 max precios/V=3.000

@@ -1,0 +1,16 @@
+ruido 1e-05 mundos 0-99 | A 300 pasos, rango pequeno     BIC   exacta 82 de 100 ; con terminos de mas 8 ; le falta alguno 10
+ruido 1e-05 mundos 0-99 | A 300 pasos, rango pequeno     EBIC  exacta 88 de 100 ; con terminos de mas 2 ; le falta alguno 10
+ruido 1e-05 mundos 0-99 | B lo mismo + 20 pasos amplios  BIC   exacta 91 de 100 ; con terminos de mas 9 ; le falta alguno 0
+ruido 1e-05 mundos 0-99 | B lo mismo + 20 pasos amplios  EBIC  exacta 98 de 100 ; con terminos de mas 2 ; le falta alguno 0
+ruido 1e-05 mundos 100-199 | A 300 pasos, rango pequeno     BIC   exacta 77 de 100 ; con terminos de mas 9 ; le falta alguno 14
+ruido 1e-05 mundos 100-199 | A 300 pasos, rango pequeno     EBIC  exacta 83 de 100 ; con terminos de mas 4 ; le falta alguno 13
+ruido 1e-05 mundos 100-199 | B lo mismo + 20 pasos amplios  BIC   exacta 95 de 100 ; con terminos de mas 5 ; le falta alguno 0
+ruido 1e-05 mundos 100-199 | B lo mismo + 20 pasos amplios  EBIC  exacta 95 de 100 ; con terminos de mas 5 ; le falta alguno 0
+ruido 0.001 mundos 0-99 | A 300 pasos, rango pequeno     BIC   exacta 26 de 100 ; con terminos de mas 3 ; le falta alguno 71
+ruido 0.001 mundos 0-99 | A 300 pasos, rango pequeno     EBIC  exacta 27 de 100 ; con terminos de mas 2 ; le falta alguno 71
+ruido 0.001 mundos 0-99 | B lo mismo + 20 pasos amplios  BIC   exacta 91 de 100 ; con terminos de mas 9 ; le falta alguno 0
+ruido 0.001 mundos 0-99 | B lo mismo + 20 pasos amplios  EBIC  exacta 98 de 100 ; con terminos de mas 2 ; le falta alguno 0
+ruido 0.001 mundos 100-199 | A 300 pasos, rango pequeno     BIC   exacta 24 de 100 ; con terminos de mas 3 ; le falta alguno 73
+ruido 0.001 mundos 100-199 | A 300 pasos, rango pequeno     EBIC  exacta 27 de 100 ; con terminos de mas 0 ; le falta alguno 73
+ruido 0.001 mundos 100-199 | B lo mismo + 20 pasos amplios  BIC   exacta 95 de 100 ; con terminos de mas 5 ; le falta alguno 0
+ruido 0.001 mundos 100-199 | B lo mismo + 20 pasos amplios  EBIC  exacta 95 de 100 ; con terminos de mas 5 ; le falta alguno 0

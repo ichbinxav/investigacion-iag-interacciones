@@ -1,0 +1,16 @@
+iag_q09_q12_results.json [('/Q09/max_error', 1.1476930517062556e-14, 6.63358257213531e-15)]
+iag_q13_results.json igual
+iag_q14_results.json NO REEJECUTADO
+iag_q15_results.json igual
+iag_q16_results.json igual
+iag_q17_results.json igual
+iag_q18_results.json igual
+iag_q19_results.json igual
+iag_q21_results.json igual
+iag_q22_results.json igual
+iag_q23_q25_results.json igual
+iag_q26_results.json igual
+iag_q30_results.json igual
+ejecuciones fallidas: ['iag_q14.log.json']
+Q21: [(4, 341864, 22, 0.052), (8, 216776, 152, -0.333), (12, 115688, 26, -0.644), (16, 118920, 3, -0.634), (24, 159688, 0, -0.509)]
+        0.08 real         0.04 user         0.02 sys

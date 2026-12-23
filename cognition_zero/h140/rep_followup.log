@@ -1,0 +1,3 @@
+chain 2 32
+shared order [15.997916666666667, 15.977083333333333, 15.83125, 15.695833333333333, 15.683333333333334]
+drift {'seed': 1699140, 'switch': 1575, 'raw': 122880, 'wrong_static': 18136, 'uncaught': 0, 'compare_bits': 10026, 'read': 1967, 'checked': 130586, 'corrections': 487}

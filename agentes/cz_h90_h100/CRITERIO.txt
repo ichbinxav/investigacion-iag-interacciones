@@ -1,0 +1,18 @@
+CRITERIO (escrito el 23-12-2026 antes de ejecutar ningun ensayo nuevo; las repeticiones de lo publicado ya estaban hechas)
+
+E1. H98, programas fuera del catalogo. Semillas nuevas 7310000+i, 20 mundos por dominio, 8 tareas por regimen (mismo generador).
+  Medida principal: fraccion de tareas en que se devuelve un programa que no es el verdadero ("certificado falso"), entre todas y entre las de fuera del catalogo.
+  Defensas: k lecturas extra al azar (k=1,2,4,8,16,32) y k lecturas en orden fijo por diversidad de salidas del catalogo.
+  "Defensa barata" = baja los falsos sobre fuera de catalogo a <=5 % con <=16 lecturas extra. Si no llega, se dice que no la hay.
+  Rival clasico: eliminacion de versiones sobre el catalogo grande (350.000 aplicaciones, el mismo que usa la fase de adquisicion), con y sin las k lecturas.
+E2. H99, L*. Semillas nuevas 7400000+i, 60 mundos por familia (random, modular, pattern) y ademas familia "cerradura" (acepta solo tras un patron secreto de 7 a 10 letras).
+  El docente exacto se sustituye por pruebas de pertenencia: W-metodo con k=0,1,2 estados de margen; palabras al azar R(30), R(100), R(300) de longitud uniforme 0..20; y mezcla acceso+infijo al azar+sufijo distintivo M(30), M(100), M(300).
+  Medidas: certificados falsos (comparacion exacta posterior) y TOTAL de pertenencias distintas, incluidas las de comprobar.
+  El ahorro publicado (65,6 %) "sobrevive" si contando la comprobacion por W1 sigue siendo >=50 % en tareas relacionadas.
+  Rivales: arbol de discriminacion con busqueda binaria de Rivest-Schapire (en frio); reutilizacion con ese arbol; y reutilizacion acumulando el producto de grafos cuando su tamano <= |a|+|b|-1.
+  El rival en frio gana a la reutilizacion si hace menos pertenencias medias con docente exacto (IC95 % por mundo que excluya 0).
+E3. H100, dos palabras de calibracion. (a) minimo de palabras para distinguir las 30 reglas, exhaustivo sobre 2^20. (b) con verdad fuera de hipotesis: regla de 6 bits, una posicion con otra regla, regla que cambia segun la paridad global; 2000 casos por tipo, semilla 7500000; certificado falso con 0,1,2,4,8 palabras extra al azar. Barata = <=5 % con <=4 palabras.
+E4. H100, tiempos. Rival general que evalua CUALQUIERA de las 2^32 reglas locales sin tabla de 256 ni familia: consulta vectorial de 32 bytes. Metricas de episodes.cpp. Mac ARM con mucha carga: solo valen las razones, no los ns absolutos. Semilla 7600000.
+E5. H90, planificacion. Reglas que dependen de tres coordenadas (dos puertas): fraccion de mundos en que discover devuelve reglas falsas sin avisar, y con 1,2,4,8,16 estados al azar por accion. 100 mundos, semillas 7700000+. Cota inferior teorica de consultas n^2 por accion.
+E6. H91-H97, sintesis. Rival frio sin memoria: busqueda bidireccional con prefijos de hasta 4 instrucciones y sufijos de hasta 3. Semillas nuevas 7800000+i, 8 mundos por dominio, hasta 30 tareas por regimen. Gana si resuelve mas que wide_union en relacionadas. Se cuentan aplicaciones de compilacion y ms por consulta.
+Intervalos: bootstrap por mundo, 2000 remuestreos, percentiles 2,5 y 97,5. Un cero observado se da con cota superior 3/n.

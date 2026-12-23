@@ -1,0 +1,10 @@
+suma [-0.1378 -0.1374 -0.1374 -0.1372 -0.1372 -0.1369 -0.1364 -0.1364 -0.1362
+ -0.1362 -0.1362 -0.1362] 
+real [-0.133  -0.139  -0.1423 -0.1351 -0.1396 -0.1325 -0.136  -0.1319 -0.1301
+ -0.1329 -0.135  -0.1365] 
+cociente [0.965 1.011 1.036 0.984 1.017 0.968 0.997 0.967 0.955 0.976 0.991 1.002]
+error abs medio: suma 0.003  suma x 0.732 0.0352 | distancia entre conjuntos (cambios distintos del primero) [0, 3, 4, 2, 4, 5, 5, 3, 3, 5, 5, 4]
+sencillo en las 64 ventanas: grupos medidos 22 de 22 suma -0.1521 real -0.1139 cociente 0.749 diferencia [0.0382, 0.0217, 0.0547]
+OJO: con tope 4 en sencillo (algunas teselas no suben a 5); grupos afectados: ['L00.attn', 'L00.mlp', 'L01.attn', 'L07.attn', 'L20.attn']
+error abs medio de no predecir nada (real=0) en los conjuntos de rondas 2-7: 0.00214
+ventanas evaluadas: sencillo + ronda 1 7816  control 12032  proporcion 0.65

@@ -1,0 +1,12 @@
+PHI-140: que error sale al estimar el 0,35 y si el residuo senala el termino correcto (1.000 repeticiones)
+  ruido 0.005 n=200  error tipico 1.1e-03; tan cerca como 0,349247 o mas: 52 %; termino correcto 100.0 %; aviso en el paso 1 (mediana); falsas alarmas 1 en 400.000
+  ruido 0.005 n=1000 error tipico 4.7e-04; tan cerca como 0,349247 o mas: 88 %; termino correcto 100.0 %; aviso en el paso 1 (mediana); falsas alarmas 0 en 400.000
+  ruido 0.01  n=200  error tipico 2.1e-03; tan cerca como 0,349247 o mas: 27 %; termino correcto 100.0 %; aviso en el paso 1 (mediana); falsas alarmas 1 en 400.000
+  ruido 0.01  n=1000 error tipico 9.4e-04; tan cerca como 0,349247 o mas: 58 %; termino correcto 100.0 %; aviso en el paso 1 (mediana); falsas alarmas 0 en 400.000
+  ruido 0.05  n=200  error tipico 1.1e-02; tan cerca como 0,349247 o mas: 7 %; termino correcto 100.0 %; aviso en el paso 12 (mediana); falsas alarmas 1 en 400.000
+  ruido 0.05  n=1000 error tipico 4.7e-03; tan cerca como 0,349247 o mas: 13 %; termino correcto 100.0 %; aviso en el paso 12 (mediana); falsas alarmas 0 en 400.000
+PHI-146: 10 redes de cada tipo, ruido 1e-4, 200 pruebas por nodo
+   30 observaciones: anillo 316/320, cuadricula 613/640, irregular 472/480; suma 1401/1440; falsas 214; quitando coeficientes menores de 0,01: 1401 buenas y 16 falsas; error 1.1e-04 (mediana), 3.5e-01 (peor nodo)
+   40 observaciones: anillo 320/320, cuadricula 640/640, irregular 478/480; suma 1438/1440; falsas 77; quitando coeficientes menores de 0,01: 1438 buenas y 0 falsas; error 1.1e-04 (mediana), 6.4e-02 (peor nodo)
+   60 observaciones: anillo 320/320, cuadricula 640/640, irregular 480/480; suma 1440/1440; falsas 34; quitando coeficientes menores de 0,01: 1440 buenas y 0 falsas; error 1.0e-04 (mediana), 1.3e-04 (peor nodo)
+  100 observaciones: anillo 320/320, cuadricula 640/640, irregular 480/480; suma 1440/1440; falsas 17; quitando coeficientes menores de 0,01: 1440 buenas y 0 falsas; error 1.0e-04 (mediana), 1.2e-04 (peor nodo)

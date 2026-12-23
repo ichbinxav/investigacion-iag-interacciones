@@ -1,0 +1,16 @@
+== regla de la mitad, Wishart n=48
+T/n 4.0 H ajena finita 0.2117, calibracion infinita 0.0995, fraccion recuperable 0.53
+T/n 10.0 H ajena finita 0.0768, calibracion infinita 0.0378, fraccion recuperable 0.51
+T/n 50.0 H ajena finita 0.0148, calibracion infinita 0.0074, fraccion recuperable 0.50
+L12.v_proj coste ideal bits: H fit 0.123, H del examen 0.007 6
+L23.up_proj coste ideal bits: H fit 0.330, H del examen 0.013 7
+L0.q_proj coste ideal bits: H fit 0.212, H del examen 0.013 7
+L23.o_proj coste ideal bits: H fit 0.631, H del examen 0.063 9
+{'matriz': 'L12.v_proj', 'b': 3, 'filas': 128, 'exl3': 0.3858, 'nuestro': 0.3767, 'ecm_exl3': 0.0257, 'ecm_nuestro': 0.033, 'seg': 130.407} 139
+sin tiempo 3 L23.up_proj
+sin tiempo 3 L0.q_proj
+sin tiempo 3 L23.o_proj
+sin tiempo 4 L12.v_proj
+sin tiempo 4 L23.up_proj
+sin tiempo 4 L0.q_proj
+sin tiempo 4 L23.o_proj

@@ -1,0 +1,176 @@
+{
+ "replicas": [
+  {
+   "k_min": 41,
+   "soluciones": 119,
+   "nucleo": 33,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 85,
+   "nucleo": 32,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 130,
+   "nucleo": 32,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 134,
+   "nucleo": 32,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 133,
+   "nucleo": 33,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 140,
+   "nucleo": 32,
+   "de_los_32": 31,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 108,
+   "nucleo": 32,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 177,
+   "nucleo": 33,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 40,
+   "soluciones": 7,
+   "nucleo": 38,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 231,
+   "nucleo": 32,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 135,
+   "nucleo": 33,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 271,
+   "nucleo": 31,
+   "de_los_32": 31,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 68,
+   "nucleo": 34,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 40,
+   "nucleo": 35,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  },
+  {
+   "k_min": 41,
+   "soluciones": 22,
+   "nucleo": 34,
+   "de_los_32": 32,
+   "ejemplo41_pasa": true
+  }
+ ],
+ "obligatorios_en_todas": [
+  3,
+  4,
+  6,
+  11,
+  14,
+  19,
+  20,
+  21,
+  22,
+  27,
+  28,
+  29,
+  30,
+  35,
+  36,
+  37,
+  38,
+  43,
+  44,
+  45,
+  46,
+  47,
+  51,
+  52,
+  53,
+  54,
+  55,
+  59,
+  60,
+  61,
+  62
+ ],
+ "veces_de_cada_uno": {
+  "3": 15,
+  "4": 15,
+  "6": 15,
+  "11": 15,
+  "14": 15,
+  "19": 15,
+  "20": 15,
+  "21": 15,
+  "22": 15,
+  "27": 15,
+  "28": 15,
+  "29": 15,
+  "30": 15,
+  "34": 13,
+  "35": 15,
+  "36": 15,
+  "37": 15,
+  "38": 15,
+  "43": 15,
+  "44": 15,
+  "45": 15,
+  "46": 15,
+  "47": 15,
+  "51": 15,
+  "52": 15,
+  "53": 15,
+  "54": 15,
+  "55": 15,
+  "59": 15,
+  "60": 15,
+  "61": 15,
+  "62": 15
+ }
+}

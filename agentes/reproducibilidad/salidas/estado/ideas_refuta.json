@@ -1,0 +1,17 @@
+{
+ "prueba": "ideas_refuta",
+ "programa": "tres_ideas/refute_abcd.py",
+ "sha_programa": "8c83af06b58b41d8",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": "TIEMPO",
+ "segundos": 118.1,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

@@ -1,0 +1,565 @@
+{
+  "summary": {
+    "1": {
+      "trials": 30,
+      "correct": 30,
+      "mean_queries": 25.0,
+      "correct_degree": 30
+    },
+    "2": {
+      "trials": 30,
+      "correct": 30,
+      "mean_queries": 53.1,
+      "correct_degree": 30
+    },
+    "3": {
+      "trials": 30,
+      "correct": 30,
+      "mean_queries": 109.0,
+      "correct_degree": 30
+    },
+    "seconds": 0.14275349499985168
+  },
+  "trials": [
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 1,
+      "chosen": 1,
+      "queries": 25,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 56,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 2,
+      "chosen": 2,
+      "queries": 53,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    },
+    {
+      "degree": 3,
+      "chosen": 3,
+      "queries": 109,
+      "errors": 0
+    }
+  ]
+}

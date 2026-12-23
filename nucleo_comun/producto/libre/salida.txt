@@ -1,0 +1,143 @@
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+{'caso': 'mayoria3', 'c': 2, 'v': 0.3333333333333333, 'K': 3, 'formula': 0.3333333333333333, 'ok': True}
+{'caso': 'mayoria3', 'c': 3, 'v': 1.0, 'K': 1, 'formula': 1.0, 'ok': True}
+{'caso': 'mayoria5', 'c': 3, 'v': 0.1, 'K': 10, 'formula': 0.1, 'ok': True}
+{'caso': 'mayoria5', 'c': 4, 'v': 0.4000000000000001, 'K': 3, 'formula': 0.4, 'ok': True}
+{'caso': 'mayoria5', 'c': 5, 'v': 1.0, 'K': 1, 'formula': 1.0, 'ok': True}
+{'caso': 'Y de O 2x2', 'c': 1, 'v': 0.0, 'K': None, 'formula': None, 'ok': True}
+{'caso': 'Y de O 2x2', 'c': 2, 'v': 0.25, 'K': 4, 'formula': None, 'ok': True}
+{'caso': 'Y de O 2x2', 'c': 3, 'v': 0.75, 'K': 2, 'formula': None, 'ok': True}
+{'caso': 'Y de O 2x2', 'c': 4, 'v': 1.0, 'K': 1, 'formula': None, 'ok': True}
+{'caso': 'paridad4', 'c': 3, 'v': 0.0, 'K': None, 'formula': None, 'ok': True}
+{'caso': 'paridad4', 'c': 4, 'v': 1.0, 'K': 1, 'formula': None, 'ok': True}
+{'caso': '254 funciones de 3 bits, c=1..3', 'total': 762, 'imposibles': 386, 'mal': 0}
+{'d': 0, 'rival': 'adivina', 'rivales': {'peso': np.float64(14.408710217755443), 'unico': np.float64(14.346733668341708), 'adivina': np.float64(13.68676716917923)}, 'bits_rival': np.float64(68.434), 'h': 6, 'bits_pista': np.float64(62.013), 'suelo_lecturas': np.float64(10.586), 'ahorro': np.float64(0.094), 'acierto': 0.998, 'frac_si': 0.101, 'un_bit_respuesta': 13.662} [np.float64(71.7), np.float64(68.1), np.float64(65.0), np.float64(63.7), np.float64(62.5), np.float64(62.0), np.float64(62.0)]
+{'d': 1, 'rival': 'adivina', 'rivales': {'peso': np.float64(20.688442211055275), 'unico': np.float64(18.241206030150753), 'adivina': np.float64(17.499162479061976)}, 'bits_rival': np.float64(87.496), 'h': 6, 'bits_pista': np.float64(77.776), 'suelo_lecturas': np.float64(13.134), 'ahorro': np.float64(0.111), 'acierto': 0.978, 'frac_si': 0.102, 'un_bit_respuesta': 17.38} [np.float64(91.2), np.float64(87.9), np.float64(84.9), np.float64(80.8), np.float64(79.2), np.float64(78.0), np.float64(77.8)]
+{'d': 2, 'rival': 'adivina', 'rivales': {'peso': np.float64(19.812395309882746), 'unico': np.float64(19.077051926298157), 'adivina': np.float64(18.22613065326633)}, 'bits_rival': np.float64(91.131), 'h': 6, 'bits_pista': np.float64(83.688), 'suelo_lecturas': np.float64(14.538), 'ahorro': np.float64(0.082), 'acierto': 0.995, 'frac_si': 0.109, 'un_bit_respuesta': 18.178} [np.float64(95.4), np.float64(91.4), np.float64(89.4), np.float64(86.0), np.float64(84.6), np.float64(83.9), np.float64(83.7)]
+{'d': 3, 'rival': 'adivina', 'rivales': {'peso': np.float64(17.958123953098827), 'unico': np.float64(17.37353433835846), 'adivina': np.float64(16.847571189279734)}, 'bits_rival': np.float64(84.238), 'h': 6, 'bits_pista': np.float64(75.698), 'suelo_lecturas': np.float64(12.851), 'ahorro': np.float64(0.101), 'acierto': 0.985, 'frac_si': 0.08, 'un_bit_respuesta': 16.796} [np.float64(86.9), np.float64(84.3), np.float64(82.1), np.float64(79.4), np.float64(77.4), np.float64(76.4), np.float64(75.7)]
+{'d': 4, 'rival': 'adivina', 'rivales': {'peso': np.float64(21.55108877721943), 'unico': np.float64(20.68174204355109), 'adivina': np.float64(19.979899497487438)}, 'bits_rival': np.float64(99.899), 'h': 6, 'bits_pista': np.float64(92.189), 'suelo_lecturas': np.float64(16.427), 'ahorro': np.float64(0.077), 'acierto': 0.997, 'frac_si': 0.106, 'un_bit_respuesta': 19.881} [np.float64(103.4), np.float64(100.4), np.float64(97.1), np.float64(94.3), np.float64(93.0), np.float64(92.2), np.float64(92.2)]
+{'d': 5, 'rival': 'adivina', 'rivales': {'peso': np.float64(19.514237855946398), 'unico': np.float64(17.742043551088777), 'adivina': np.float64(16.99329983249581)}, 'bits_rival': np.float64(84.966), 'h': 6, 'bits_pista': np.float64(74.25), 'suelo_lecturas': np.float64(12.725), 'ahorro': np.float64(0.126), 'acierto': 0.993, 'frac_si': 0.102, 'un_bit_respuesta': 16.978} [np.float64(88.7), np.float64(86.5), np.float64(81.4), np.float64(78.2), np.float64(75.8), np.float64(74.7), np.float64(74.2)]
+{'d': 6, 'rival': 'adivina', 'rivales': {'peso': np.float64(16.266331658291456), 'unico': np.float64(16.266331658291456), 'adivina': np.float64(15.613065326633166)}, 'bits_rival': np.float64(78.065), 'h': 6, 'bits_pista': np.float64(69.928), 'suelo_lecturas': np.float64(11.995), 'ahorro': np.float64(0.104), 'acierto': 0.992, 'frac_si': 0.099, 'un_bit_respuesta': 15.606} [np.float64(81.3), np.float64(78.0), np.float64(75.3), np.float64(72.3), np.float64(70.7), np.float64(69.9), np.float64(69.9)]
+{'d': 7, 'rival': 'adivina', 'rivales': {'peso': np.float64(17.36180904522613), 'unico': np.float64(15.989949748743719), 'adivina': np.float64(15.35678391959799)}, 'bits_rival': np.float64(76.784), 'h': 6, 'bits_pista': np.float64(71.57), 'suelo_lecturas': np.float64(12.449), 'ahorro': np.float64(0.068), 'acierto': 0.992, 'frac_si': 0.084, 'un_bit_respuesta': 15.322} [np.float64(79.9), np.float64(77.6), np.float64(75.7), np.float64(73.0), np.float64(71.8), np.float64(71.4), np.float64(71.6)]
+{'d': 8, 'rival': 'adivina', 'rivales': {'peso': np.float64(28.440536013400337), 'unico': np.float64(26.452261306532662), 'adivina': np.float64(25.785594639865998)}, 'bits_rival': np.float64(128.928), 'h': 6, 'bits_pista': np.float64(111.695), 'suelo_lecturas': np.float64(18.819), 'ahorro': np.float64(0.134), 'acierto': 0.961, 'frac_si': 0.082, 'un_bit_respuesta': 25.702} [np.float64(132.3), np.float64(129.8), np.float64(126.0), np.float64(121.3), np.float64(116.2), np.float64(113.1), np.float64(111.7)]
+{'d': 9, 'rival': 'adivina', 'rivales': {'peso': np.float64(20.229480737018424), 'unico': np.float64(18.87604690117253), 'adivina': np.float64(18.31323283082077)}, 'bits_rival': np.float64(91.566), 'h': 6, 'bits_pista': np.float64(80.246), 'suelo_lecturas': np.float64(13.561), 'ahorro': np.float64(0.124), 'acierto': 0.983, 'frac_si': 0.09, 'un_bit_respuesta': 18.305} [np.float64(94.4), np.float64(91.9), np.float64(88.7), np.float64(85.6), np.float64(83.1), np.float64(81.4), np.float64(80.2)]
+tareas con >=20 %: 0 segundos 90.6

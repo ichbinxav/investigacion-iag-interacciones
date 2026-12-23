@@ -1,0 +1,9 @@
+1. Rivest: cadenas 98178 secuencias distintas 0 maximos fuera de la formula 0
+2. A2: casos 300 fallos 0
+3. china {'P 1-7': (215, 'ceros releidos', 1248, 'esperados', 1267.2, 'z', -0.48), 'P 8-63': (158, 'ceros releidos', 6130, 'esperados', 6121.7, 'z', 0.1), 'P=0': (1649, 'ceros releidos', 3794, 'esperados', 3900.3, 'z', -1.8), 'P>=64': (109, 'ceros releidos', 4150, 'esperados', 4159.0, 'z', -0.49)}
+3. flower {'P=0': (1, 'ceros releidos', 0, 'esperados', 0.0, 'z', -0.02)}
+3. jacksboro_fault_dem {'P 1-7': (107, 'ceros releidos', 4979, 'esperados', 4883.3, 'z', 0.42), 'P 8-63': (165, 'ceros releidos', 16826, 'esperados', 16510.4, 'z', 2.05), 'P=0': (228, 'ceros releidos', 9, 'esperados', 14.9, 'z', -1.53)}
+3. topobathy {'P 1-7': (11, 'ceros releidos', 1050, 'esperados', 1044.8, 'z', 0.06), 'P 8-63': (27, 'ceros releidos', 2312, 'esperados', 2304.5, 'z', 0.27), 'P=0': (4, 'ceros releidos', 0, 'esperados', 0.0, 'z', -0.06)}
+4. ventaja 3, tope 40 : fallos con empate aceptado 39 , con referencia de menor indice 41 , sin llegar a ventaja 3 en todo el panel 0
+4. ventaja 3, tope 50 : fallos con empate aceptado 38 , con referencia de menor indice 40 , sin llegar a ventaja 3 en todo el panel 0
+4. ventaja 3, tope 999 : fallos con empate aceptado 38 , con referencia de menor indice 40 , sin llegar a ventaja 3 en todo el panel 1

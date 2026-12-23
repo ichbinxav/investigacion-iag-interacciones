@@ -1,0 +1,17 @@
+{
+ "prueba": "nuevos_64",
+ "programa": "compensacion_05B/textos_nuevos/analiza64.py",
+ "sha_programa": "1ef526bff62db9a3",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 3.1,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "analisis64.json",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

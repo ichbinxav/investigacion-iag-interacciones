@@ -1,0 +1,21 @@
+{
+ "prueba": "politicas_cruce",
+ "programa": "politicas_contexto/cruce.py",
+ "sha_programa": "cfff77c0ff6d9fd1",
+ "rutas_cambiadas": [],
+ "args": [
+  "350"
+ ],
+ "codigo": 0,
+ "segundos": 1.9,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "resultados/cruce.json",
+   "publicado": "politicas_contexto/resultados/cruce.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

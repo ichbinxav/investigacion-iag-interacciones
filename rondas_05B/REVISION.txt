@@ -1,0 +1,406 @@
+##### CRITICA
+**Choice: run neither design yet. First test our codec against real EXL3 on the same 0.5B model.** Public EXL3 files exist for Qwen2.5-0.5B-Instruct at 3.0 and 4.0 bits, and I confirmed they can be decoded on this Mac's CPU. The test costs about 30 min of GPU time (my estimate) and decides whether the codec is worth taking to 7B.
+
+**Why this matters more**
+- **Allocation (design 1)** compares our codec only with itself. llama.cpp and EXL3 already ship allocation. Its power is also overstated: the expected error is 0.34-0.45 points, not 0.2.
+- **7B on six layers (design 2)** takes 4-5 h and about 31 GB of streaming to beat our own GPTQ. In rehearsal that rival already loses to `comps4` by 4.6 % and 5.3 %. EXL3 is not in the plan.
+- **My pilot suggests a near tie with EXL3.** It covered four layer-3 matrices, on activations not used for calibration. Our error divided by EXL3's was 0.78-0.98 on text like our calibration and 0.96-1.17 on English WikiText. EXL3 also uses 3.3 % fewer bytes at 3 bits and 2.4 % fewer at 4. The calibration text decides who wins, so it must be matched.
+
+## Final protocol
+
+**Start** only after the current sealed exam is closed and read. Freeze code, texts, thresholds and analysis with hashes first.
+
+**Question.** With the same calibration text, does our 64-state codec beat EXL3 by more than its extra bytes explain?
+
+| Arm | Internal bytes | Calibration |
+|---|---:|---|
+| `orig` | 715,653,120 | none |
+| `comps3` | 139,776,000 | 128 windows of 512 tokens from EXL3's bundled text |
+| `comps4` | 184,504,320 | same |
+| EXL3 3.0 | 135,285,408 | its own (250 × 2048 tokens) |
+| EXL3 4.0 | 180,013,728 | its own |
+
+- Vocabulary, norms and biases stay original in every arm.
+- The existing `tres` versions of `comps3` and `comps4` are descriptive only.
+
+**Step 0, CPU.**
+- Read only the internal EXL3 tensors by range, about 315 MB in total, one layer at a time and without saving them. This needs the user's approval.
+- Check the decoder against a second implementation or the original program on a few tensors.
+- Remove any exam text that shares a 24-token sequence with EXL3's bundled calibration text, which includes a wiki file.
+
+**Texts.**
+- Primary: the 193 free articles (65 English, 63 Spanish, 65 Chinese), 256 predictions each, equal weight per language.
+- Secondary: the 90 news texts, reported apart. They will already be open.
+
+**Primary measure.** Ratio of KL to the original model, ours / EXL3, paired by text. Use 20,000 resamples within each language, seed 7, 95 % interval. Perplexity is secondary because it is too noisy here.
+
+**Threshold: 0.87.** Our format spends 0.100 more bits per weight at both sizes. At the measured error factor of about 3.8 per bit, those bytes alone should lower the error to 0.87.
+
+| Interval of the ratio | Verdict | Decision |
+|---|---|---|
+| Entirely below 0.87 at 3 **and** 4 bits | Pass | Continue the codec; the 7B test uses EXL3 as main rival |
+| Entirely above 0.87 at either size | Fail | Stop codec work; use EXL3 for the internal layers |
+| Anything else | Not shown | Same as fail for the product; do not add texts |
+
+Name any language that gets worse in the same sentence as the verdict.
+
+**Cost.** Two new `comps` arms at 10-12 min each, plus three evaluations at about 2-3 min each.
+
+**What follows**
+- **Pass:** a 7B pilot against the public EXL3 3.0 and 4.0 files and llama.cpp IQ3_M.
+- **Fail:** do not build the 7B codec pipeline. Put remaining effort into the per-row vocabulary work.
+- **llama.cpp at 3 bits must be tested on 7B, not here.** On the 0.5B, the file named IQ3_M really uses 4.29 bits in the internal layers.
+
+**User decision needed: target hardware.** EXL3's README lists only NVIDIA and AMD GPUs. If the product must run on Apple hardware, a tie does not settle who can serve it, and llama.cpp becomes the main rival. Our codec has no measured serving speed or memory either.
+
+**Not checked**
+- I ran no full model, no KL and no GPU work, and I opened no sealed file.
+- The pilot covers one layer and no `down_proj` or `o_proj`. It used 96 calibration windows and inputs from the original model.
+- I did not confirm that the public EXL3 files used the bundled calibration text.
+- My decoder has not been compared with the original program. The evidence is that six real tensors came out close to the original weights.
+
+**Limits I exceeded.** The pilot peaked at 1,597 MB of RAM, above the 700 MB allowed. One earlier command of mine hung for over 2 min waiting for input; I stopped it. It also left an empty file in `/tmp`, which I deleted.
+* blocking Neither design tests the rival that decides the product 
+  Design 1 compares `comps3` with another `comps3`. Design 2 uses `gptqf4`, our own GPTQ, as main rival and says it does not test EXL3. Audit section 67 already names EXL3 as the natural rival. Public EXL3 files exist for exactly these models. For the 0.5B, the headers show 168 of 168 internal matrices at 3 bits in one file and at 4 bits in the other. For the 7B there are builds from 2.0 to 8.0 bits. 
+  -> Run the EXL3 comparison on the 0.5B first. Make EXL3 the main rival in any later 7B test.
+* important Pilot: our codec and EXL3 are close, and calibration text decides the winner 
+  Layer 3, `q_proj`, `k_proj`, `v_proj` and `up_proj`, weighted error on activations not used for calibration, ours / EXL3. On `tres` text, the genre we calibrated on: 0.819, 0.782, 0.926 and 0.969 at 3 bits; 0.829, 0.804, 0.942 and 0.979 at 4. On English WikiText: 1.002, 0.957, 1.112 and 1.156 at 3 bits; 1.011, 0.967, 1.143 and 1.171 at 4. EXL3 internal bytes are 135,285,408 and 180,013,728, against our 139,776,000 and 184,504,320. 
+  -> Calibrate our arms on EXL3's bundled text. Correct for bytes with the 0.87 threshold. Do not claim a win from Wikipedia calibration tested on Wikipedia.
+* important Design 1 overstates its statistical power 
+  It assumes a standard error of 0.2 points with 193 texts. From the already opened 854-window exam, scaled to 193 texts of 256 predictions, four pairs involving a 3-bit arm give 0.381, 0.363, 0.454 and 0.343. Only the 4-bit pair (`compn4` / `comp4`) gives 0.200. With its rule (whole interval below −1 %), the chance of passing is about 42-65 % for a true gain of 1.8 % and 34-53 % for 1.7 %. Its own noise model removes a third to a half of the gain or more, which lowers that further. 
+  -> If allocation is ever run, use KL as the primary measure or many more fresh texts. Recompute power from 3-bit pairs.
+* important The reason given for the 1 % margin does not hold 
+  The design says a gain under 1 % hardly changes the comparison with `gptqf4`, because `comps3` trails it by 0.64 %. A gain of 0.64 % would close exactly that gap. That figure also comes from the `wiki` arms, while the design uses `tres`. There the gap is 0.87 % [0.15; 1.59], from 16.3546 against 16.2134. 
+  -> Justify the margin by the cost of the extra gradient step, or tie it to the 0.87 % gap in the `tres` arms.
+* important Allocation is already available in the rivals 
+  llama.cpp has allocation by measured sensitivity (audit section 60). EXL3's conversion guide documents budgeted allocation, per-tensor bit recipes, and output-side Hessians for two-sided error compensation. Those output-side Hessians are close in purpose to design 1's output-gradient rule. 
+  -> Postpone allocation until the base codec is shown to beat EXL3. Then compare against EXL3 with its own allocation.
+* important Design 2 would spend hours on a comparison that is already lopsided 
+  In rehearsal, `comps4` beats `gptqf4` by 4.59 % [4.07; 5.11] with `wiki` calibration and by 5.26 % (standard error 0.39) with `tres`. Its median weighted error is 0.42 times that of `gptqf4`, and it is lower in all 168 matrices. The pass rule (KL ratio below 1) has no minimum useful gain. Stage 2 needs 4-5 h and two passes of 15.2 GB, and by the design's own words says nothing about full-model quality. 
+  -> Do not run the six-layer stage against `gptqf4`. If the 0.5B test passes, run the 7B pilot with public EXL3 as rival and a byte-adjusted threshold.
+* important The 0.5B cannot test llama.cpp at 3 bits 
+  The model is 896 wide, which is not a multiple of 256, so most matrices fall back to larger formats. From the public file headers, the internal layers really use 4.29 bits in IQ3_M, 4.57 in Q3_K_M, 4.44 in IQ4_XS and 5.52 in Q4_K_M. In the 7B, IQ3_M uses 3.54 bits (2.885 GB), against 2.549 GB for `comps3` and 2.452 GB for EXL3 3.0. 
+  -> Never cite the 0.5B as a win over 'IQ3' or 'Q3_K'. Test llama.cpp on the 7B, always quoting real internal bytes.
+* important '25 % fewer internal bytes' is not a product saving on the 0.5B 
+  With the vocabulary uncompressed, `comps3` totals 412,188,416 bytes and `comps4` 456,916,736. A complete Q4_K_M file from llama.cpp is 397,808,192 bytes, and Q5_K_S is 412,710,464. The gap comes mostly from the vocabulary: 272 MB in ours against 144.6 MB in those files. 
+  -> Report whole-model bytes next to internal bytes. For any product claim, give every arm the same compressed vocabulary.
+* minor The two reviews hold, with one limit on the equal-size estimate 
+  I agree that refining allocation on the old codec should stop, and that the method is not new. The estimate of perplexity 33-36 for compensation at the old size is still an interpolation: no arm combines compensation with a compressed vocabulary or mixed widths. I did not recompute the reviews' intervals or byte totals. 
+  -> Quote 33-36 only as an estimate. Do not spend GPU time confirming it, because it would not change the choice between our codec and EXL3.
+
+##### RELEVANCIA
+(a) At the same file size, error compensation alone should beat the best multi-round allocation on the old codec. My estimate is perplexity about 33-36 against the measured 42.92 (44.40 for the simple allocation), roughly 15-23% lower. This is an estimate: nobody has run compensation together with a compressed vocabulary or with mixed bits.
+- Refining allocation on the uncompensated codec is no longer worth GPU time.
+- Allocation itself may still help on the compensated codec. If the relative gain carried over, a one-pass allocation would give about -3.6% perplexity, and further rounds only about 1% more. Whether it carries over is untested.
+- The old allocation tables should not be reused as they are.
+
+(b) "Measure, swap, re-measure" is NOT novel. AMQ (2025) publishes measure-fix-re-measure greedy search as a baseline and a measured iterative search as its method. ScaleBITS (Feb 2026) re-estimates sensitivity on the current quantized model and makes balanced up/down bit moves under a budget. One-pass allocation under a size cap already ships in ExLlamaV2, ExLlamaV3 and llama.cpp. The rondas result is a sound internal engineering result, not a method claim.
+
+Verified: the two experiments share the same 512 exam windows (token ids identical), and I recomputed bytes and perplexities from the already opened result files. I opened no .npy loss file or analysis file from the sealed Wikipedia/news exam. I read AMQ's search-comparison appendix directly; the other external sources were read through an automated page summariser.
+
+Not checked:
+- any new model run
+- the 64-state codec's perplexity (none published)
+- the 7B
+- the full text of IterQuant (the PDF returned 404)
+- the solver source code of llama.cpp and ExLlamaV3
+* important Compensation alone is estimated to beat the best multi-round allocation at equal bytes 
+  Same windows: the rondas exam (512 x 257 tokens) is identical, token for token, to the first 512 of the 854 windows in compensacion_05B. The original model gives 23.857 and 23.852 there, so the 'different windows' problem disappears by restricting to those 512.
+
+Bytes: the rondas arm has 119,871,488 bytes of internal codes plus 491,520 of column scales = 120.36 MB, about 2.55 code bits per weight. Its vocabulary takes 52.9 MB (98.4% of rows at 3 bits, 1.6% at 2). The compensated arms without column scale are 95.05 MB at 2 bits and 139.78 MB at 3 bits.
+
+Perplexity on the shared 512 windows, vocabulary uncompressed: compensated without scale 38.22 (2 bits) and 26.28 (3 bits); old codec 114.97 and 31.52.
+
+Estimate at 120.36 MB: I interpolated log-loss damage between 2 and 3 bits and added vocabulary damage of 0.132-0.160 nats. The project measured +14.08% and +14.63% for a uniform 3-bit table, and +15.7% in a separate test.
+- Compensation without column scale: 33.0-33.9 (log-linear) or 35.3-36.3 (linear, the pessimistic case). That is 15-23% below 42.92.
+- Compensation keeping the old column scale: 35.9-36.9 or 39.3-40.4, still 6-16% below 42.92.
+- To tie with 42.92, vocabulary damage would have to be 0.33-0.39 nats for the no-scale version, more than twice what was measured. 
+  -> State it as an estimate. To confirm it, run one arm: compensated codec without column scale, with the 'partida' bit widths and the same 3-bit vocabulary, on windows not yet spent. These 512 are already used.
+* minor How far the estimate can be trusted 
+  The same log-linear recipe applied to the OLD codec predicts 49.5-51.0 for the starting allocation; the measured value is 49.77. That is one check point, and it supports adding vocabulary and internal damage. The linear version predicts 63.7-65.5, far too high.
+
+The log-linear curve therefore already assumes a starting allocation about as sensible as 'partida'. With no allocation skill at all, the linear figure (about 35-36) is the safer one.
+
+Other gaps: compensation used 128 windows of 512 tokens for calibration, while the rondas column scales used 12 windows of 128 tokens. Compensated groups with mixed widths were never measured. Bootstrap intervals (e.g. -23.4% to -22.1% for the central case) cover window sampling only, not interpolation error. 
+  -> Quote the range 33-36, not a single number, and say that it is interpolated.
+* important Fixing the column-scale rule alone roughly matches the simple allocation, without compensation 
+  The uncompensated codec with the new scale rule (codecq) has the same bytes as the old codec. On the shared 512 windows it gives 82.67 at 2 bits and 29.64 at 3 bits. Log-linear interpolation plus vocabulary damage gives about 43.6-44.9 at the rondas budget, against 44.40 for the simple allocation and 42.92 for the rounds. The linear variant gives 53-55, so this depends on the interpolation, which matched the one available check.
+
+Part of what allocation repaired may therefore be damage caused by a poor scale rule. That is an inference, not a measurement. 
+  -> Do not spend more measurement on the old scale rule. Any future allocation work should start from the compensated codec without column scale.
+* important Allocation is still worth something, but on the compensated codec and mostly in one pass 
+  After subtracting about 0.137 nats for the vocabulary, internal damage in rondas_05B falls from 0.599 (start) to 0.485 (simple), 0.475 (one pass, measured) and 0.451 (rounds). Those are cuts of 19% for simple and 25% for rounds, and 5% from best one-pass to rounds.
+
+If the same proportions held on the compensated codec (damage about 0.19 nats), the gains in perplexity would be about -3.6% for simple, -4.7% for rounds, and only -1.0% for rounds over the best single pass. This proportional transfer is an assumption.
+
+The project's own report says a first extra round captures most of the gain (validation 45.59 to 44.25, then 43.99 at the end). compensacion_05B/INFORME.md lists adding compensation to bit allocation as untested. Sensitivities probably change, because compensation removes different amounts of error in different matrices (for example 0.00527 to 0.00085 in one o_proj, but 0.02106 to 0.01493 in one up_proj). 
+  -> Stop refining the uncompensated codec. Re-measure the 48 groups on the compensated codec, do one knapsack pass plus at most one re-measured round, and keep it only if it beats the one-pass control on fresh windows. Do not carry over the old bit table unmeasured.
+* blocking 'Measure, swap, re-measure' is not novel 
+  - AMQ (arXiv 2509.12019, Sept 2025, https://arxiv.org/abs/2509.12019). I read its Appendix G directly. Its greedy baseline lowers one layer, measures the loss, fixes the least harmful layer and repeats to the target size. On Llama 2 7B at 3.0 bits (WikiText-2 perplexity): one-shot 8.04, greedy 7.72 (-4.0%), AMQ 6.83 (-15%). AMQ itself measures candidates on the real model each iteration and retrains a predictor. The project's rounds gain -2.4% over its best single pass, a similar size to that greedy gain; model and setup differ.
+- ScaleBITS (arXiv 2602.17698, Feb 2026, https://arxiv.org/html/2602.17698v1). It re-estimates up and down sensitivity on the current quantized model each step. At the budget it raises the most sensitive blocks and lowers the least sensitive, and it rejects steps that raise the loss. Its scores are gradient estimates, not full measurements.
+- IterQuant (DATE 2026, https://past.date-conference.com/proceedings-archive/2026/DATA/745.pdf). Search snippets say it updates bit decisions as the quantized model evolves. The PDF returned 404, so I did not read it. 
+  -> Describe the rounds as a standard iterative greedy/knapsack search applied to this codec, and cite AMQ and ScaleBITS. Remove any wording that suggests a new method. Exact knapsack, a noise-penalised variant and a held-out acceptance test are good practice; I did not search for prior art on that exact combination.
+* important One-pass allocation under a size cap is already standard and shipped 
+  - HAWQ-V3 (2020, ICML 2021, https://arxiv.org/abs/2011.10680): integer linear programming over model perturbation with memory and latency limits.
+- ExLlamaV2 (https://raw.githubusercontent.com/turboderp-org/exllamav2/master/exllamav2/conversion/optimize.py): one attention slot and one MLP slot per layer, the same grouping as the project's 48 groups. It uses simulated annealing plus a greedy fill under a target bitrate, with errors measured once.
+- ExLlamaV3 (https://raw.githubusercontent.com/turboderp-org/exllamav3/master/doc/optimize.md): measures KL per tensor with injected noise shaped like the LDLQ error, then greedy allocation plus an exchange-repair pass. The document describes no re-measurement.
+- llama.cpp (https://github.com/ggml-org/llama.cpp/pull/15550, merged 23 Nov 2026; https://raw.githubusercontent.com/ggml-org/llama.cpp/master/tools/quantize/README.md): --target-size and --target-bpw with estimated or measured (degrade-one KL) scoring and Lagrangian allocation. Neither page describes re-measuring after allocation. 
+  -> Treat these as the rivals to beat at equal file size, above all ExLlamaV3, which has allocation and LDLQ error compensation together. The project has compared against none of them. The only practical edge seen here is one extra re-measured round, worth a few percent.
+
+##### DIS7B {"summary": "**Verdict:** the step to 7B looks feasible on this Mac by compute and RAM, but not with the disk as it is now. The real limits are free disk (1.8 GB), a GPU-free window of several hours, and the fact that no 7B weights turned up on this machine.
+
+**Correction to the premise:** the official GPTQ int4 file (5.58 GB) does not appear to be on disk either. The WL27/WL28 scripts (`wl27_prueba/evalua.py`, `wl28_salida/estados.py`) read it from Hugging Face by HTTP ranges, layer by layer, without saving it. The same trick works for the original float weights, so the 15.2 GB does not strictly have to fit on disk.
+
+**Where the float weights are**
+- I found no Qwen2.5-7B weights in the project folders, the HF, torch and LM Studio caches, or the Spotlight index.
+- The user's OneDrive has a Qwen2.5-Coder-7B \"abliterated\" in 4 shards (15.23 GB). It is cloud-only (`dataless`) and a different, modified model. Opening it would trigger a download and could fill the disk, so I did not touch it.
+- The original Qwen2.5-7B-Instruct is 15,231,271,888 bytes in 4 shards (public metadata only; nothing was downloaded).
+
+**What supports going ahead**
+- 7B layers are 15.63 times the 0.5B layers in weights. Scaling the 0.5B logs gives about 6.4 min per layer for comps4 (the 64-state compensated codec at 4 bits), or about 3 h for all 28 layers.
+- LDL on the 18,944-column `down_proj` extrapolates to about 30 s, with a 2.87 GB float64 matrix. It is not the bottleneck.
+- Bytes are close. The 7B body is 3.365 GB with comps4, 3.390 GB with official GPTQ (tensors only) and 3.416 GB with the strengthened GPTQ (gptqf4). We would be 1.5 % smaller than gptqf4, so a win would not come from extra bytes.
+
+**Recommendation, in order**
+1. Wait for the sealed 0.5B exam. If comps4 does not beat gptqf4 there (criterion F2), do not spend on 7B.
+2. Run a pilot on layers 0-2: about 2.5 GB of network traffic and 30-40 min.
+3. Run the smallest honest perplexity/KL test: 6 of the 28 layers compressed, the rest original.
+4. Run the full 28 layers only if step 3 passes.
+
+**What the user must decide or free up**
+- Authorise the read of the original weights: 15.2 GB, streamed or saved.
+- Free at least 10 GB even when streaming, because swap uses the same disk. About 25 GB would allow saving the weights and resuming after a crash.
+- Reserve the GPU and about 11 GB of RAM for the run.", "protocol": "**Gate 0: before touching the 7B**
+- Read the sealed 0.5B verdict once all its arms finish. Continue at 4 bits only if F2 (comps4 vs gptqf4) passes. Include 3 bits only if F1 is not a clear loss.
+- Freeze protocol, code, layer list and texts with hashes before measuring.
+
+**Code changes needed (from reading the code)**
+- `modelo.py`: takes its configuration from the 0.5B folder; point it to the 7B (D=3584, 28 layers, 28 heads, 4 KV heads, 128 per head).
+- `brazo*.py`: `4864` is hard-coded for `down_proj`; it must be 18944.
+- `ligero.py`: the 2432 split and the 2374-row vocabulary blocks are hard-coded, and it assumes tied embeddings. The 7B has a separate `lm_head`.
+- `weights.py`: reads one local file; it needs several shards, or range reads as in `evalua.py`.
+- `gptqf.py`: makes two float64 copies of H (5.7 GB) plus the float32 one. Permute in float32 first and convert afterwards; otherwise the rival is the memory peak.
+- Propagate calibration and exam activations together and drop each layer when done. Then codes need not be kept (3.4 GB per arm at 4 bits); store only byte counts and SHA-256.
+- Check the new forward pass against the existing `evalua.py` code on the same weights for 2 layers.
+
+**Arms**
+
+| Arm | Bits/weight | Body, 28 layers | Role |
+|---|---:|---:|---|
+| orig (BF16) | 16 | 13.051 GB | reference |
+| comps4 | 4.125 | 3.365 GB | candidate |
+| gptqf4 | 4.1875 (4.156 if the zero is packed) | 3.416 GB | **main rival**, same calibration |
+| gptq_of | 4.156 | 3.390 GB | secondary; its calibration is unknown |
+| comps3 | 3.125 | 2.549 GB | secondary, 25 % fewer bytes |
+
+Vocabulary, norms and biases stay uncompressed in every arm (2.18 GB for embeddings plus `lm_head`).
+
+**Stage 1: pilot, layers 0-2 (no perplexity)**
+- Stream the embeddings and layers 0-2 (about 2.5 GB) plus layer 2 of the official GPTQ (0.12 GB).
+- Compress layer 2 with comps4, comps3 and gptqf4. Measure weighted error on held-out activations.
+- Compare 128 and 256 calibration windows on `down_proj`. Record real peak memory, LDL time and network speed.
+- Stop if peak memory passes 12 GB, if Cholesky fails, or if a layer takes more than twice the estimate.
+- *Can conclude:* that the pipeline works, its real cost, and the error on 7 matrices. *Cannot conclude:* anything about model quality.
+
+**Stage 2: smallest honest test, 6 of 28 layers**
+- Compress layers 2, 7, 12, 17, 22 and 27, fixed in advance (every fifth). All other layers stay original in every arm. Each arm is calibrated on its own already-compressed output.
+- Calibration: the 128 windows of 512 tokens already used, or 256 if the pilot shows a clear gain. Confirm first that the 0.5B and 7B tokenizers match.
+- Exam: 180 texts of 512 predictions in English, Spanish and Chinese. Use new texts; the current 180 will be spent by the sealed exam.
+- **Primary criterion:** ratio of KL to the original model, comps4 / gptqf4, paired by text and with equal weight per language. It passes if the whole 95 % interval is below 1.
+- **Secondary:** perplexity change, comps3 vs gptqf4, both vs gptq_of, and each language separately. Name any language that gets worse next to the verdict.
+- KL is primary because with 6 layers the perplexity difference may be about 0.1 %, close to the noise. In WL28, KL separated arms whose perplexities differed by only 0.1 %.
+- Run two passes to limit RAM: orig + comps4 + gptqf4, then comps3 + gptq_of. Store activations in fp16.
+- *Can conclude:* whether, on this 7B and in those 6 layers, our codec changes predictions less than a strong 4-bit GPTQ with 1.5 % fewer bytes.
+- *Cannot conclude:* full-model perplexity, the \"under 2 %\" goal, how error accumulates over 28 layers, or anything about speed, serving memory, tasks, IQ3, EXL3 or llama.cpp.
+
+**Stage 3: full body, 28 layers**
+- Only if Stage 2 passes. Same arms, new texts, perplexity as the primary criterion.
+- It is the only stage that can speak about the 7B as a whole and the 2 % goal, still with the vocabulary uncompressed.", "costs": "**Machine now:** Apple M5, 10 cores, 24 GB RAM. 1.8 GB free disk, 1.1 of 2.0 GB swap used. A project GPU job was using about 1.1 GB and 3 CPU threads during my measurements.
+
+**Sizes per 7B layer (computed)**
+
+| Item | Size |
+|---|---:|
+| Weights | 233.0 M (15.63 times a 0.5B layer); 466 MB in BF16, 932 MB in float32 |
+| Hessian, 3584 columns | 51 MB float32, 103 MB float64 |
+| Hessian, 18944 (`down_proj`) | 1.436 GB float32, 2.871 GB float64 |
+| Calibration activations, 128 x 512 tokens | 0.94 GB float32, 0.47 GB fp16 |
+| Exam activations, 180 x 512 | 1.32 GB float32, 0.66 GB fp16 |
+
+`down_proj` inputs need not be stored; they are computed on the fly.
+
+**LDL, measured with 2 threads on synthetic matrices**
+
+| n | Rotate H | LDL | Speed |
+|---:|---:|---:|---:|
+| 2048 | 0.02 s | 0.05 s | 53 GF/s |
+| 3584 | 0.07 s | 0.22 s | 71 GF/s |
+| 4864 | 0.12 s | 0.49 s | 78 GF/s |
+| **18944 (extrapolated)** | ~2 s | **~29 s** | assumes 78 GF/s |
+
+Error propagation between groups adds about 2 s.
+
+**Encoder**
+- Measured on synthetic data, 2 threads: 0.316 ms per group at 4 bits and 0.244 at 3 bits. A 7B layer has 1,820,672 groups, so about 9.6 min per layer at 4 bits with 2 threads.
+- From the 0.5B logs (GPU plus 3 threads, everything included), scaled by 15.63 plus LDL:
+
+| Arm | 0.5B, s/layer | 7B, min/layer | 28 layers | 6 layers |
+|---|---:|---:|---:|---:|
+| comps4 | 22.6 | ~6.4 | ~3.0 h | ~38 min |
+| comps3 | 24.5 | ~6.9 | ~3.2 h | ~41 min |
+| gptqf4 (3 LDLs) | 18.8 | ~6.5 | ~3.0 h | ~39 min |
+
+**Forward pass:** the WL27 run took about 113 s per layer for 204,800 tokens, including network and other load. That scales to about 51 s per layer and arm for the exam.
+
+**Machine time per stage (estimates, GPU free)**
+
+| Stage | Time | Network |
+|---|---:|---:|
+| 1. Pilot | 30-40 min | ~2.6 GB |
+| 2. Six layers, all arms | 4-5 h | 15.2 GB per pass if streamed (two passes, ~31 GB); 15.2 GB once if saved |
+| 3. Full, orig + comps4 + gptqf4 | 7-8 h | 15.2 GB |
+| 3 with comps3 | ~11 h | 15.2 GB, or two passes |
+
+**Network speed:** earlier logs show 1.09 GB of embeddings in 18 s (about 60 MB/s), so 15.2 GB could take about 4-5 min. The body of that run averaged only about 1 MB/s with compute mixed in; at that rate a pass would take about 4 h. The pilot must settle this.
+
+**Peak RAM in `down_proj`:** about 10-11 GB with two compressed arms in fp16. That is 4.3 GB of Hessian copies, 1.1 GB of matrix buffers, 0.9 GB of layer weights, 2.9 GB of activations, and about 1-1.4 GB of prefetch and PyTorch. Unmodified, `gptqf.py` would add about 3 GB.
+
+**Disk**
+
+| Option | Free space needed |
+|---|---:|
+| Streaming, nothing saved, no resume | at least 10 GB as a swap margin (my judgement) |
+| Weights saved + resume + codes of one arm | ~25 GB |
+
+I found no obvious free win. The large files I saw belong to other projects: about 9.7 GB in 8 ZIPs that are hard-linked twice, so deleting one copy frees nothing; and two copies of a 2.6 GB ESM2 file. The user must decide on those.", "risks": ["**Disk is the most dangerous limit.** Swap lives on the same disk with 1.8 GB free. An 11 GB job that overflows RAM could fill it and hang the Mac. An earlier capture on the 0.5B already died from lack of disk.", "**No resume without disk.** If a multi-hour streamed run fails, everything is lost. A resume point needs about 1.1 GB per arm in fp16.", "**Few calibration tokens for `down_proj`.** 128 windows give 3.5 tokens per dimension, against 13.5 in the 0.5B. In a simulation on two real 0.5B matrices (first 128 rows, independent Gaussian samples), 3.5 per dimension raised error 12-13 % over the ideal, and 13.8 raised it about 3 %. The comps4/gptqf4 ratio barely moved, so the comparison should hold. Real tokens are correlated, so the true penalty may be larger.", "**Six layers can mislead.** Errors may accumulate differently over 28 layers, and early blocks may have extreme columns, as blocks 2 and 3 do in the 0.5B. A Stage 2 win does not prove a full-model win.", "**The gap may be small.** At 4 bits the 7B may lose little with any good method, so perplexity could end as 'not demonstrated' even if KL separates the arms.", "**The rival is still our own implementation.** gptqf4 is not the reference GPTQ, and the official GPTQ and AWQ have unknown calibration. The audit names EXL3 as the natural rival of this codec; this plan does not test it.", "**Lower weighted error is not lower perplexity.** In my check comps4 had 0.41-0.51 times the error of gptqf4 on two 0.5B matrices. That is encouraging but does not predict the 7B result.", "**Time estimates are extrapolations.** LDL was measured up to n=4864, about four times smaller than needed, and while another job was using the CPU. GPU time for the 18,944-column Hessian was not measured separately.", "**Limit I exceeded:** my calibration-token simulation peaked at 1,021 MB of RAM, above the 700 MB allowed. It lasted about 13 s; the other measurements stayed under 625 MB.", "**Not checked:** actual network speed, the pipeline on any 7B weight, whether both tokenizers are identical, and what the user can delete. Two whole-home file searches had not finished when I last looked, so 'no 7B on disk' rests on the project folders, the HF, torch and LM Studio caches, and Spotlight.", "**Outside contact and sealed exam:** I only requested public file lists and sizes for three Qwen repositories. I opened no sealed .npy file or exam analysis and ran no `brazo*.py`; from the exam folder I read only protocols, code and timing lines in the logs."]}
+
+##### REF1 resto
+* important The controls were at a disadvantage, and one cause is not disclosed 
+  The report admits that the rounds used 354 calibration measurements against 190, started from sencillo, chose between two candidates and had a validation filter. It does not say that 6 of 48 final groups (L00.attn, L00.mlp, L01.attn, L07.attn, L17.mlp, L20.attn) have tile patterns no control could choose. Successive steps with clipping at 2 and 4 bits even out mixed tiles, while controls could only apply one shift from the starting point. Sencillo had also been selected with 24 other windows from dev, which is extra information. In the other direction, the cautious rule barely mattered in round 1: -0.0385 for the plain candidate against -0.0387 for the cautious one, in calibration loss. A ca
+* important 'Several rounds' is mostly one extra round, and the exam did not measure that 
+  Validation perplexity goes 45.586 (sencillo), 44.254 (round 1), then 43.987 (final). Round 1 makes 12 changes; rounds 3 and 5 add 2 and 3. The round-1 allocation was not an exam arm, so the split between the first and later rounds has no exam evidence. The report says most of the gain comes in the first extra round, but its headline credits repetition in general.
+* important The exam windows were not unused within the project 
+  Files in vectores_05B/out score dev windows 152-663 from 10:02 to 13:23 the same day. compensacion_05B uses dev from window 152 onward, with results from 09:53 to 13:56. The rounds exam opened at 15:54. I found no leak: the search reads only calibration and validation, and the code was frozen at 12:51. Still, the report says 'opened once' and 'new texts' without mentioning this, and the project's experiments share the same test windows.
+* important Do not carry the result over to the new codec 
+  All 544 calibration measurements use the old codec, without error compensation and with the column scale. Audit section 67 reports that compensation changes perplexity by -60.2 % at 2 bits, -12.8 % at 3 and -3.0 % at 4. The relative cost of 2 bits therefore changes a lot, and this allocation leaves 53.5 % of internal weights at 2 bits. No file in this folder tests the allocation with compensation.
+* minor The planned random re-measurement of 8 groups never ran 
+  PROTOCOLO.md step 4 promises 8 random groups every two rounds. rondas.py does this only after an accepted even round, and all even rounds were rejected. historia.json has no entry with reason 'muestra'. The reported correlations (0.631 changed, 0.996 neighbouring, 0.999 distant; I reproduced them with the project's resumen.py) come from repeat measurements in the normal rounds, mainly the full re-measurements.
+* minor The extrapolated control uses a rough rule for -2 bits 
+  rondas.py multiplies the -1 effect by 5 for a -2 step, even where many tiles are already at the 2-bit floor and lose nothing more. That penalises -2 in this control. Its real gain was 66.5 % of the predicted one, against 71.5 % for the measured control and 76.2 % for the one-round control. It is not the main control, so the success criteria are unaffected.
+
+##### DIS05 {"summary": "**Recommendation:** run one new allocation arm at the 3-bit budget (139,776,000 internal bytes), against uniform `comps3`. The rule is weighted error × output-gradient energy, per matrix. Leave the 4-bit budget for a second step that only runs if the 3-bit one passes. Cost to a decision is about 30-35 min of GPU in 3 turns, or 40-47 min in 4 turns with the control arm. These are sums of logged run times plus my estimate for the new gradient and probe step.
+
+**What the experiment decides:** whether bit allocation goes into the 7B recipe on top of compensation, and whether it needs a gradient pass or only the errors the codec already computes.
+
+**What I checked on CPU, from saved files**
+- **Sequential calibration looks like a small problem.**
+  - The per-matrix weighted error ratio between uniform 3 and 4 bits is nearly constant with depth: medians 3.81, 3.80 and 3.75 by thirds of the network, full range 3.47-3.90. The two runs had different upstream noise.
+  - In the older 4-state codec, the 2-bit/3-bit ratio is less stable: medians about 3.5-3.7, range 2.52-5.96. The extremes are the `down_proj` of blocks 23 and 2.
+  - So one uniform pass should be enough to estimate sensitivities. The final arm must still be requantized in full sequence.
+- **Runs are reproducible.** `compn3` and `compn4` gave identical payload hashes in two separate runs, so the uniform pass can be checked against its existing hash.
+- **Little damage is left to recover.** On the 64 rehearsal windows (unsealed; `wiki` calibration), the loss increase over the original, in ln perplexity, is:
+
+| Arm | ln increase |
+|---|---:|
+| `comps3` | 0.0708 |
+| `comps4` | 0.0174 |
+| `gptqf4` (strengthened 4-bit GPTQ) | 0.0644 |
+
+- **Predicted gain from allocation:** −1.7 to −2.5 % perplexity at the 3-bit budget and −0.5 to −0.7 % at the 4-bit budget. This is a desk model that rescales the old probes (old codec, no compensation) to the new total damage. It is a planning figure, not evidence.
+- **Loss-based probes no longer work per matrix.** The average 3-to-4-bit effect would be 0.0003 per matrix. The expected standard error with 64 windows of 256 is 0.0006, about twice the effect. For 48 groups it is 0.0009 against 0.0011. In the desk model, log-noise of 0.7 in the sensitivities loses roughly a third to a half of the gain, and 1.0 loses more than half or all of it. So probes should measure KL to the original model, not loss.
+- **The 4-bit budget needs a 5-bit level.** With widths 2-4 only, equal bytes force uniform 4. The engine handled 5 bits in a synthetic test: 82 bytes per group, the separate decoder agreed to 5e-7, and the error was 3.9 times lower than at 4 bits. It took about 1.3 times as long as 4 bits. A 5-bit table must still be learned and frozen.
+- **`test` is not a clean exam.** Although two protocols call it reserved, the vocabulary study used all 574 windows of 512, and the codec-versus-standard study used 512 windows. There is a better local option: 193 Wikipedia articles (65 English, 63 Spanish, 65 Chinese) with at least 257 tokens. They share no 24-token sequence with the `tres` calibration or the 270 exam texts.
+
+**Not checked**
+- I ran no model, gradient or KL probe, and opened none of the sealed files.
+- That KL probes are quiet enough, the gradient pass time and its memory are assumptions. Step 2 tests the first.
+- I did not search the literature again.", "protocol": "**Freeze before measuring:** code, texts, widths, thresholds and analysis, with hashes. Do not start until the current sealed exam has been closed and read. Nothing here should change it.
+
+**Question.** At the same internal bytes, does choosing 2, 3 or 4 bits per matrix improve the 64-state compensated codec by enough to matter?
+
+**Fixed for every arm**
+- `comp64.cuantiza`, no column scale, damping 0.01, vocabulary, norms and biases uncompressed.
+- `tres` calibration, windows 0-127 for the Hessians. I prefer it to `wiki` because the exam has three languages, and an English-only selection already hurt other languages in WL27.
+- 168 units, one per matrix. The allocation is an exact knapsack in steps of 14,336 bytes. The cap is 139,776,000 bytes for the codes and group scales. The width map (168 × 2 bits = 42 bytes) is reported separately.
+
+**Texts**
+
+| Use | Texts |
+|---|---|
+| Hessians | `tres` 0-127 |
+| Sensitivities | `tres` 128-159: 11 English, 10 Spanish, 11 Chinese; not used by the current arms |
+| Rehearsal gate | `tres` 160-223 |
+| **Primary exam** | 193 free articles, 256 predictions each, equal weight per language |
+| Secondary | the 270 texts of the current exam, already open by then and never used to choose bits; news reported apart |
+
+The 193 articles served earlier to count word frequencies for the vocabulary, not to tune internal layers. Say so in the report.
+
+**Step 1. Uniform pass (arm A0)**
+- Repeat `tres/comps3` with the `brazo64.py` flow. Its payload hash must match the one already saved; if not, stop.
+- Also save, for each matrix, the weighted error per output row, r_i = (E H Eᵀ)_ii. Today `comp.error` keeps only the total, relative to the signal.
+- Save the codes to a temporary file of about 140 MB and delete it at the end.
+- Do not quantize everything at 2 and 4 bits. Use fixed factors: damage × 4.8 going down to 2 bits and ÷ 3.8 going up to 4. The 4.8 includes the extra harm seen in the whole model at 2 bits (4.76 times the 3-bit damage in the 4-state arms, against 3.7 in error).
+
+**Step 2. Sensitivities on the original model**
+- **Main rule:** damage(m) = ½ · Σ_i G_i · r_i. G_i is the mean squared gradient at output i of the matrix, using next tokens drawn from the model itself, not the real ones. One forward and backward pass gives all 168 matrices.
+- **Check:** 48 probes, attention and MLP of each block. Put only that group's A0 codes into the original model and measure KL to the original, recomputing both outputs in slices. Starting from the original avoids cross terms with other groups' errors.
+- **Gate:** rank correlation of at least 0.8 between rule and probes over the 48 groups, and a log-residual spread of at most 0.5. Also report the agreement between two halves of the windows.
+- **If the gate fails:** use the 48 measured KL values directly, with one width per group. This fallback is frozen now. If the two halves also disagree (correlation below 0.8), stop: there is no usable signal.
+
+**Step 3. Allocation arm (A1)**
+- Quantize from the original weights in full sequence, each layer calibrated on the already quantized earlier ones.
+- For free, compare each matrix's real weighted error with the predicted one. Large gaps would show that sequence matters after all.
+- **Rehearsal gate:** if A1 does not beat A0 on the 64 windows, stop and do not open the exam.
+
+**Step 4. Control arm (A2), only if A1 passes the rehearsal**
+- Same knapsack and bytes, using only the relative weighted error that `brazo64.py` already saves, with no gradient.
+- It answers whether the 7B needs a gradient pass. In the desk model this control ranges from −1.1 % to +1.5 %, so it can separate from A1.
+- Skip a shuffled allocation: the model has it losing on average (+1.5 to +1.7 %), so it would not change a decision.
+
+**Criteria, on the primary exam.** Paired difference per text, 20,000 resamples within each language, seed 7, 95 % interval, opened once with all arms finished.
+
+| A1 against A0 | Verdict | Decision |
+|---|---|---|
+| Whole interval below −1 % | **Pass** | Allocation goes into the 7B recipe |
+| Whole interval above −1 % | **Fail** | Keep uniform, even if there is a small real gain |
+| Interval contains −1 % | **Not shown** | Keep uniform for now; do not add windows afterwards |
+
+- **Why 1 %:** `comps3` trails the strengthened 4-bit GPTQ by 0.64 % in rehearsal, so a smaller gain hardly changes that comparison.
+- **Power:** I extrapolate a standard error of about 0.2 points with 193 texts, enough if the true gain is close to −1.8 %.
+- **A2, if run:** if A1 beats A2 with the interval below zero, the gradient is needed. If A2 is better or not distinguishable, use the free rule in the next test.
+- **Languages:** name any language that gets worse in the same sentence as the verdict.
+
+**Rivals**
+- The decisive rival is uniform `comps3`, because the question is about allocation.
+- After a pass, add `tres/gptqf4` on the same texts, at 187,231,744 bytes in the `wiki` run. Only that comparison allows any \"3 bits match 4\" wording.
+- llama.cpp already allocates by measured sensitivity, so do not present allocation as new.
+- EXL3 remains a pending rival for the 7B.
+
+**Second step, 4-bit budget, only after a pass at 3 bits**
+- Cap of 184,504,320 bytes, widths 2 to 5, with a 5-bit table learned on a Gaussian source and frozen.
+- Arms: uniform `comps4` and the same rule, without retuning.
+- Margin of 0.3 % instead of 1 %, because the expected gain is only about 0.5 %.
+- If it fails, use allocation only at 3 bits.", "costs": "**GPU, in turns.** Logged full `comps` arms took 608, 666 and 739 s. Items marked * are my estimates.
+
+| Turn | Work | Time |
+|---|---|---:|
+| 1 | A0 uniform pass, row errors, codes saved, rehearsal and sealed exam | 10-12 min |
+| 2 | Gradient pass* and 48 KL probes* (old loss probes took about 4.7 s each) | 8-10 min |
+| 3 | A1 allocation, rehearsal and sealed exam | 10-12 min |
+| | **To the main decision** | **about 30-35 min** |
+| 4 | A2 control, only if A1 passes the rehearsal | 10-12 min |
+| | **With the control** | **about 40-47 min** |
+| Later | `gptqf4` on the same texts, only after a pass | about 10 min |
+| Later | 4-bit budget: two arms, one with some 5-bit matrices | about 22-28 min |
+
+The queue wait is extra. The rounds protocol recorded one turn every 30 to 100 minutes.
+
+**Cheapest way to stop:** after turn 2, at about 20 min, if there is no usable sensitivity signal; or after turn 3 if the rehearsal shows no gain.
+
+**Memory:** logged `comps` arms peaked at 1.24-1.34 GB. The gradient pass must go block by block to stay under the 1.5 GB limit, and that code does not exist yet.
+
+**Disk:** about 140 MB of temporary codes, with 1.8 GB free when I looked.
+
+**CPU, before any turn:** the knapsack and analysis take seconds. A 5-bit table takes under a minute, judging by a reduced version that took 0.6 s.
+
+**New code needed:** a width per matrix instead of one per arm, row errors, the block-by-block gradient, the KL probes and the per-language analysis. `comp64.py` already takes the width per call. `brazo64.py` takes a single width from the arm name and uses it again when decoding for evaluation.", "risks": ["The predicted gain (−1.7 to −2.5 % at 3 bits) comes from probes of the old codec, without compensation and from a non-uniform starting point. It assumes compensation shrinks every group's damage in the same proportion. If compensation helped the sensitive groups most, the real gain will be smaller and may fail the 1 % margin.", "The rule assumes that inputs and gradients are independent and that damage is quadratic. At 2 bits the whole-model damage already grows faster than the error (4.76 against about 3.7 times), so sending large MLP matrices to 2 bits is the riskiest move. The 4.8 factor covers this only on average.", "The two error factors are averages. In the 4-state codec the 2-bit/3-bit ratio ran from 2.52 to 5.96, with extremes in the `down_proj` of blocks 23 and 2. `comps2` had not finished when I looked, so I have no 2-bit figure for the 64-state codec.", "Sequential effects look small from the 3-bit/4-bit error ratios, but that is indirect evidence. The direct check is comparing predicted and real errors in A1.", "I did not measure how noisy the KL probes are. If they are noisy, the gate in step 2 could reject a good rule or accept a poor one, so agreement between window halves must be reported.", "The primary exam has 193 texts of 256 predictions, all from Wikipedia. The 0.2-point standard error is extrapolated from other comparisons. If the real spread is twice that, a gain of 1.5-1.8 % would probably end as not shown.", "The 193 articles are not completely fresh: another experiment used them to count word frequencies. Downloading new articles would be cleaner, but needs the user's permission.", "The 270 secondary texts will already be open. They are valid as support because they do not choose any bits, but they cannot replace the primary exam.", "A2 only runs if A1 passes the rehearsal, so a failed A1 leaves unanswered whether a simpler rule would have worked.", "A pass would cover one 0.5B model, with the vocabulary uncompressed and bytes counted from tensors. It would not show that the same widths, or the same gain, carry over to the 7B. The 7B needs its own sensitivities, and the memory for its gradient pass is not estimated here.", "I read the rehearsal perplexities of the current arms from their logs and JSON files. They are not sealed, but they did inform the 1 % margin, and the protocol should say so."]}

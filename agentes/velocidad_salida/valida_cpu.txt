@@ -1,0 +1,13 @@
+{"formato": "mix", "entradas": 1, "error_max": 4.999339580535889e-06, "misma_primera": "1/1", "logit_max": 18.54, "pasa": true, "modo": "f32"}
+{"formato": "mix", "entradas": 16, "error_max": 5.7220458984375e-06, "misma_primera": "16/16", "logit_max": 28.51, "pasa": true, "modo": "f32"}
+{"formato": "mix", "entradas": 1, "error_max": 3.337860107421875e-06, "misma_primera": "1/1", "logit_max": 18.52, "pasa": true, "modo": "i8", "desvio_frente_a_exacta_max": 0.531, "primera_igual_que_exacta": 1}
+{"formato": "mix", "entradas": 16, "error_max": 5.7220458984375e-06, "misma_primera": "16/16", "logit_max": 28.52, "pasa": true, "modo": "i8", "desvio_frente_a_exacta_max": 0.658, "primera_igual_que_exacta": 16}
+{"formato": "q5", "entradas": 1, "error_max": 4.291534423828125e-06, "misma_primera": "1/1", "logit_max": 18.7, "pasa": true, "modo": "f32"}
+{"formato": "q5", "entradas": 16, "error_max": 6.67572021484375e-06, "misma_primera": "16/16", "logit_max": 28.45, "pasa": true, "modo": "f32"}
+{"formato": "q5", "entradas": 1, "error_max": 3.814697265625e-06, "misma_primera": "1/1", "logit_max": 18.64, "pasa": true, "modo": "i8", "desvio_frente_a_exacta_max": 0.532, "primera_igual_que_exacta": 1}
+{"formato": "q5", "entradas": 16, "error_max": 5.7220458984375e-06, "misma_primera": "16/16", "logit_max": 28.46, "pasa": true, "modo": "i8", "desvio_frente_a_exacta_max": 0.655, "primera_igual_que_exacta": 16}
+{"formato": "q6", "entradas": 1, "error_max": 4.649162292480469e-06, "misma_primera": "1/1", "logit_max": 18.54, "pasa": true, "modo": "f32"}
+{"formato": "q6", "entradas": 16, "error_max": 5.7220458984375e-06, "misma_primera": "16/16", "logit_max": 28.43, "pasa": true, "modo": "f32"}
+{"formato": "q6", "entradas": 1, "error_max": 2.86102294921875e-06, "misma_primera": "1/1", "logit_max": 18.52, "pasa": true, "modo": "i8", "desvio_frente_a_exacta_max": 0.533, "primera_igual_que_exacta": 1}
+{"formato": "q6", "entradas": 16, "error_max": 5.7220458984375e-06, "misma_primera": "16/16", "logit_max": 28.45, "pasa": true, "modo": "i8", "desvio_frente_a_exacta_max": 0.659, "primera_igual_que_exacta": 15}
+PUERTA ABIERTA

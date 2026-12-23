@@ -1,0 +1,3 @@
+9901 ['id', 'paragraphs', 'question', 'question_decomposition', 'answer', 'answer_aliases', 'answerable'] 2hop__679261_120616 ['idx', 'title', 'paragraph_text', 'is_supporting']
+sin subpregunta compartida 1707 | y sin titulo necesario compartido 1200
+fichas con todo: media 2434 max 4962; solo lo necesario: 298; parrafos 20.0

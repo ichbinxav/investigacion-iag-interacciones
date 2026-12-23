@@ -1,0 +1,11 @@
+familias que cubren 6 canales, por numeros de Dedekind: 7785062
+16143 clases no equivalentes, suman 7785062 : inventario completo; cumplen (demostrado para todo r): 16048
+rho 3/1 periodo 2 falla en restos (1,): 1 clases, 10 etiquetadas
+rho 7/3 periodo 6 falla en restos (3,): 1 clases, 60 etiquetadas
+rho 2/1 periodo 2 falla en restos (1,): 79 clases, 25850 etiquetadas
+rho 2/1 periodo 3 falla en restos (1, 2): 1 clases, 30 etiquetadas
+rho 2/1 periodo 0 falla en restos (1,): 8 clases, 2112 etiquetadas
+rho 7/4 periodo 8 falla en restos (4,): 4 clases, 480 etiquetadas
+rho 3/2 periodo 4 falla en restos (2,): 1 clases, 10 etiquetadas
+fallan 95 clases, 28552 familias etiquetadas de 7785062
+dos triangulos C1..C4 [4, 6, 10, 12]

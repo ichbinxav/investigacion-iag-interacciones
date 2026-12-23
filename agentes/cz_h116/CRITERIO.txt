@@ -1,0 +1,19 @@
+CRITERIO H116 (escrito antes de ejecutar nada)
+R. Repeticion: los JSON de out/ rehechos deben ser identicos a los del ZIP. Se dira cuales no se rehacen.
+P1. Comprobador propio (escrito desde el texto de COTA.md, sin importar compact_check): debe aceptar 800/800
+    historiales publicados y rechazar los historiales con una palabra necesaria quitada o una salida alterada.
+P2. Mundos nuevos: los generadores de H116 con semillas 912340001 y 912350001 (200 mundos cada una, N=7).
+    Brazos: (a) cierre anterior; (b) cierre anterior compartiendo prefijos; (c) compacto; (d) rival propio:
+    metodo H de pruebas de conformidad (cada pareja se separa con la palabra que mas convenga) + arbol de acceso
+    elegido para repetir etiquetas. Metricas: consultas, simbolos de entrada, atomos de salida.
+    El 66,57 % es merito del metodo nuevo solo si (c) ahorra >=50 % frente a (b).
+    El rival gana si la diferencia por mundo (c)-(d) en consultas tiene IC95 bootstrap por encima de 0
+    y los 400 modelos son exactos. Si no, gana o empata el compacto.
+P3. Precio del certificado: aprendiz con palabras al azar (longitud 2..8), mismos mundos, modelos exactos con
+    10,20,50,100,200 consultas. Es rival de calidad, no certifica.
+P4. Solidez: mutantes con <=7 estados no equivalentes al modelo; ninguno puede superar las pruebas de (c) ni (d).
+P5. cancel.py: todas las colocaciones de mentiras contra la cota (f+1)L+f, con respuestas falsas adversarias propias.
+P6. protection: repetir y comparar con lectura con resumen SHA-256 guardado aparte (hipotesis adicional: resumen fiable).
+P7. Bancos de tareas: contar si la memoria ahorra frente a empezar de cero, y probar la ampliacion no local en
+    tareas nuevas sacadas al azar de su propio lenguaje y en tareas nuevas de fuera.
+Wed Dec 23 05:35:37 CET 2026

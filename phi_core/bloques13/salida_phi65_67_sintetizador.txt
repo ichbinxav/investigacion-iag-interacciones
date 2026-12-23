@@ -1,0 +1,32 @@
+  aprender: a-b 23 evaluaciones -> ('+', 'a', ('-', 'b'))
+  aprender: 2(a-b) 482 evaluaciones -> ('+', 'a', ('+', 'a', ('-', ('+', 'b', 'b'))))
+  aprender: b(a-b) 122 evaluaciones -> ('*', 'b', ('+', 'a', ('-', 'b')))
+  trozos: {('+', 'a', ('-', 'b')): 5, ('+', 'a', ('-', ('+', 'b', 'b'))): 1, ('+', 'a', ('+', 'a', 'b')): 1, ('+', 'a', ('+', 'a', ('-', 'b'))): 1, ('*', 'a', ('+', 'b', ('-', 'a'))): 1}
+  macro elegida m(a,b) = ('+', 'a', ('-', 'b')) | aprender cuesta 632 | aprendiendo con banco comun 487
+== PHI-65: los 11 emparentados
+  sin macro {'b-a': 25, '2a-b': 103, 'a-2b': 97, 'a(a-b)': 104, 'a-b+ab': 514, '(a-b)^2': 1765, 'a^2-b': 139, 'a-b^2': 99, 'a-b+a^2': 512, 'a^2-b^2': 700, 'ab-a': 131}
+  con macro {'b-a': 15, '2a-b': 65, 'a-2b': 73, 'a(a-b)': 66, 'a-b+ab': 386, '(a-b)^2': 733, 'a^2-b': 119, 'a-b^2': 76, 'a-b+a^2': 377, 'a^2-b^2': 635, 'ab-a': 124}
+  por separado: 4,189 -> 2,669 (-36.3 %); con aprendizaje 3,301 (-21.2 %)
+  RIVAL banco comun sin macro: 1,765; banco comun con macro 733, con aprendizaje 1,365 | macro+aprendizaje por separado contra el rival: +87.0 %; banco+macro+aprendizaje contra el rival: -22.7 %
+  RIVAL r2, banco comun + ultimo paso hacia atras, sin macro: 440 (29 construidas + 411 miradas)
+== PHI-66: control, 11 sin resta
+  sin macro {'a+b': 9, 'ab': 10, 'a^2+b': 52, 'ab+a': 44, 'a^2 b': 45, '(a+b)^2': 329, 'a^2+b^2': 322, '-(ab)': 18, 'a^3': 41, '2a+b': 42, 'a^2+ab': 43}
+  con macro {'a+b': 10, 'ab': 11, 'a^2+b': 80, 'ab+a': 62, 'a^2 b': 63, '(a+b)^2': 673, 'a^2+b^2': 633, '-(ab)': 23, 'a^3': 54, '2a+b': 59, 'a^2+ab': 60}
+  por separado: 955 -> 1,728 (+80.9 %); con aprendizaje 2,360 (+147.1 %)
+  RIVAL banco comun sin macro: 329; banco comun con macro 673, con aprendizaje 1,305 | macro+aprendizaje por separado contra el rival: +617.3 %; banco+macro+aprendizaje contra el rival: +296.7 %
+  RIVAL r2, banco comun + ultimo paso hacia atras, sin macro: 403 (70 construidas + 333 miradas)
+== PHI-67: segunda vuelta. Con m ya aprendida, sacar otra macro de 3 problemas y medir en 4 mas dificiles
+   (a-b)^2 733 ('*', ('m', 'a', 'b'), ('m', 'a', 'b'))
+   (a-b)^2+a 2353 ('+', 'a', ('*', ('m', 'a', 'b'), ('m', 'a', 'b')))
+   b(a-b)^2 2948 ('*', 'b', ('*', ('m', 'a', 'b'), ('m', 'a', 'b')))
+   base: [9414, 3211, 5302, 37927] suma 55,854, con aprendizaje 55,854; banco comun 37,927, con aprendizaje 37,927
+   1 macro: [5041, 3357, 2354, 19919] suma 30,671, con aprendizaje 31,303; banco comun 19,919, con aprendizaje 20,551
+   2 macros: [187, 1322, 92, 1402] suma 3,003, con aprendizaje 9,674; banco comun 1,402, con aprendizaje 8,073
+   segunda macro: ('*', ('m', 'a', 'b'), ('m', 'a', 'b'))
+   RIVAL r2 sin ninguna macro: 2910 (780 construidas + 2130 miradas)
+   r2 con 1 macro: 2115; con 2 macros: 155 (sin contar aprenderlas)
+== Variante evolutiva: poblacion 60, torneo 3, cruce/mutacion, tope 20.000 evaluaciones, 9 semillas (mediana; F = no resuelto por la mayoria)
+  emparentados, sin macro: [154, 133, 106, 186, 215, 548, 209, 236, 373, 1004, 201] suma 3,365
+  emparentados, con macro: [19, 129, 108, 201, 185, 401, 230, 128, 259, 513, 186] suma 2,359
+  control, sin macro: [20, 36, 277, 137, 171, 192, 453, 122, 220, 93, 64] suma 1,785
+  control, con macro: [18, 50, 195, 212, 230, 323, 437, 103, 270, 100, 202] suma 2,140

@@ -1,0 +1,17 @@
+{
+ "prueba": "politicas_verif",
+ "programa": "politicas_contexto/verif.py",
+ "sha_programa": "d43330e8bc3c2510",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.1,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

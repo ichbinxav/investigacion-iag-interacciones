@@ -1,0 +1,26 @@
+{
+ "prueba": "combinado",
+ "programa": "combinado_05B/analisis.py",
+ "sha_programa": "030d93c6b98f0d1f",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 5.8,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "combinado_05B/analisis.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  },
+  {
+   "que": "analisis.json",
+   "publicado": "combinado_05B/analisis.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

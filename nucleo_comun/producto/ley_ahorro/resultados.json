@@ -1,0 +1,156 @@
+{
+ "B_3bits": {
+  "casos": 150,
+  "peor_exceso": 2.8969715515358985e-11,
+  "razon_mediana": 0.8863636363670795,
+  "razon_min": 0.7142857142857143,
+  "razon_max": 1.0000000000120708
+ },
+ "B_4bits": {
+  "casos": 60,
+  "peor_exceso": -0.044505343084331184,
+  "razon_mediana": 0.8631730885784632,
+  "razon_min": 0.7292290383219834,
+  "razon_max": 0.9791063755923616
+ },
+ "B_3bits_ruido": {
+  "casos": 30,
+  "peor_exceso": -0.0,
+  "razon_mediana": 0.6761156054288414,
+  "razon_min": 0.4059251198931324,
+  "razon_max": 0.8309009107487887
+ },
+ "margen_constante_0.05": {
+  "fija": 150.0,
+  "suelo": 73.5,
+  "techo_ahorro": 0.51,
+  "regla": [
+   "recta",
+   12.736842105263158,
+   225
+  ],
+  "coste": 91.7,
+  "et": 0.45,
+  "error": 0.0339,
+  "ahorro": 0.389,
+  "p99_coste": 225,
+  "abandonados": 0.0
+ },
+ "margen_constante_0.01": {
+  "fija": 150.0,
+  "suelo": 62.4,
+  "techo_ahorro": 0.584,
+  "regla": [
+   "recta",
+   12.736842105263158,
+   225
+  ],
+  "coste": 68.7,
+  "et": 0.33,
+  "error": 0.0067,
+  "ahorro": 0.542,
+  "p99_coste": 212,
+  "abandonados": 0.0
+ },
+ "margen_dos_niveles_80_20_0.05": {
+  "fija": 150.0,
+  "suelo": 64.7,
+  "techo_ahorro": 0.568,
+  "regla": [
+   "recta",
+   12.736842105263158,
+   225
+  ],
+  "coste": 79.3,
+  "et": 0.42,
+  "error": 0.0419,
+  "ahorro": 0.471,
+  "p99_coste": 225,
+  "abandonados": 0.0
+ },
+ "margen_dos_niveles_80_20_0.01": {
+  "fija": 150.0,
+  "suelo": 30.7,
+  "techo_ahorro": 0.795,
+  "regla": [
+   "raiz",
+   1.8000000000000003,
+   225
+  ],
+  "coste": 44.4,
+  "et": 0.43,
+  "error": 0.0085,
+  "ahorro": 0.704,
+  "p99_coste": 225,
+  "abandonados": 0.0
+ },
+ "margen_lognormal_0.05": {
+  "fija": 150.0,
+  "suelo": 57.2,
+  "techo_ahorro": 0.618,
+  "regla": [
+   "recta",
+   10.789473684210527,
+   225
+  ],
+  "coste": 62.1,
+  "et": 0.39,
+  "error": 0.0504,
+  "ahorro": 0.586,
+  "p99_coste": 225,
+  "abandonados": 0.029
+ },
+ "margen_lognormal_0.01": {
+  "fija": 150.0,
+  "suelo": 33.4,
+  "techo_ahorro": 0.778,
+  "regla": [
+   "recta",
+   12.736842105263158,
+   225
+  ],
+  "coste": 45.9,
+  "et": 0.31,
+  "error": 0.0072,
+  "ahorro": 0.694,
+  "p99_coste": 225,
+  "abandonados": 0.001
+ },
+ "margen_medio_normal_0.05": {
+  "fija": 150.0,
+  "suelo": 35.4,
+  "techo_ahorro": 0.764,
+  "regla": [
+   "recta",
+   10.789473684210527,
+   500
+  ],
+  "coste": 46.6,
+  "et": 0.45,
+  "error": 0.0489,
+  "ahorro": 0.689,
+  "p99_coste": 287,
+  "abandonados": 0.079
+ },
+ "margen_medio_normal_0.01": {
+  "fija": 150.0,
+  "suelo": 9.1,
+  "techo_ahorro": 0.94,
+  "regla": [
+   "recta",
+   10.789473684210527,
+   340
+  ],
+  "coste": 15.1,
+  "et": 0.23,
+  "error": 0.0103,
+  "ahorro": 0.899,
+  "p99_coste": 160,
+  "abandonados": 0.015
+ },
+ "digitos_100fotos": {
+  "bloques": 16,
+  "suelo_riesgo1": 0.9800000000000006,
+  "fraccion_bloques_distintos": 0.8389735544598834
+ }
+}

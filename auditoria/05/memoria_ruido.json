@@ -1,0 +1,202 @@
+[
+{
+"ruido": 0.01,
+"supuesto": 0.01,
+"semilla": 2,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+38162,
+178
+],
+"corregido": [
+38538,
+0,
+866
+],
+"sin_memoria_misma_garantia": [
+147051,
+0
+]
+},
+{
+"ruido": 0.01,
+"supuesto": 0.01,
+"semilla": 3,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+37914,
+164
+],
+"corregido": [
+40347,
+0,
+856
+],
+"sin_memoria_misma_garantia": [
+146984,
+0
+]
+},
+{
+"ruido": 0.05,
+"supuesto": 0.05,
+"semilla": 2,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+67483,
+828
+],
+"corregido": [
+56502,
+0,
+866
+],
+"sin_memoria_misma_garantia": [
+235101,
+0
+]
+},
+{
+"ruido": 0.05,
+"supuesto": 0.05,
+"semilla": 3,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+70941,
+893
+],
+"corregido": [
+59240,
+0,
+856
+],
+"sin_memoria_misma_garantia": [
+235244,
+0
+]
+},
+{
+"ruido": 0.1,
+"supuesto": 0.1,
+"semilla": 2,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+74825,
+999
+],
+"corregido": [
+81037,
+0,
+866
+],
+"sin_memoria_misma_garantia": [
+348957,
+0
+]
+},
+{
+"ruido": 0.1,
+"supuesto": 0.1,
+"semilla": 3,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+74735,
+997
+],
+"corregido": [
+84993,
+0,
+855
+],
+"sin_memoria_misma_garantia": [
+348528,
+0
+]
+},
+{
+"ruido": 0.1,
+"supuesto": 0.03,
+"semilla": 2,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+74825,
+999
+],
+"corregido": [
+86610,
+0,
+817
+],
+"sin_memoria_misma_garantia": [
+284561,
+0
+]
+},
+{
+"ruido": 0.1,
+"supuesto": 0.03,
+"semilla": 3,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+74735,
+997
+],
+"corregido": [
+87610,
+0,
+810
+],
+"sin_memoria_misma_garantia": [
+283118,
+0
+]
+},
+{
+"ruido": 0.02,
+"supuesto": 0.1,
+"semilla": 2,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+48205,
+377
+],
+"corregido": [
+63330,
+1,
+866
+],
+"sin_memoria_misma_garantia": [
+287005,
+0
+]
+},
+{
+"ruido": 0.02,
+"supuesto": 0.1,
+"semilla": 3,
+"tareas": 1000,
+"delta": 0.001,
+"original": [
+47247,
+378
+],
+"corregido": [
+66813,
+0,
+856
+],
+"sin_memoria_misma_garantia": [
+286971,
+0
+]
+}
+]

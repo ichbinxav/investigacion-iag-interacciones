@@ -1,0 +1,17 @@
+{
+ "prueba": "politicas_perdidasE",
+ "programa": "politicas_contexto/perdidas_E.py",
+ "sha_programa": "3fa6ea7583899330",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 3.6,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

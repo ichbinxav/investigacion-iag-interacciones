@@ -1,0 +1,22 @@
+{
+ "prueba": "cuatro_bits_bytes",
+ "programa": "campana_4bits/work/analizar.py",
+ "sha_programa": "565add899953b499",
+ "rutas_cambiadas": [],
+ "args": [
+  "@W",
+  "M/rescate/sensibilidad/shapes.json"
+ ],
+ "codigo": 0,
+ "segundos": 0.4,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "work/nuevas.json",
+   "publicado": "campana_4bits/work/nuevas.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "publicadas": {
+  "original": {
+   "exactas": 29,
+   "preguntas": 91.2,
+   "bits": 857,
+   "vueltas": 0
+  },
+  "debruijn": {
+   "exactas": 200,
+   "preguntas": 245.5,
+   "bits": 291700,
+   "vueltas": 1
+  }
+ },
+ "nuevas": {
+  "original": {
+   "exactas": 33,
+   "preguntas": 92.4,
+   "bits": 862,
+   "vueltas": 0
+  },
+  "debruijn": {
+   "exactas": 200,
+   "preguntas": 246.5,
+   "bits": 282896,
+   "vueltas": 1
+  }
+ }
+}

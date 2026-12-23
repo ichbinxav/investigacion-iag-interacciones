@@ -1,0 +1,9 @@
+funciones alcanzables 9436; agotar el mapa cuesta 28308 evaluaciones
+documento: base 78.408, protegido 97.977 (+25,0 %), compartido 86.289 (+10,1 %), evitadas 11.688; tiempo x1,26 y x1,38
+fraccion compartida del documento: 11.688/(97.977-78.408) = 0.597; el evolucionado tiene 3 operaciones comunes de 5 = 0,600
+== PHI-75/76: memoria limitada entre problemas (90 tareas, peticiones = prefijos de la misma busqueda)
+  alcanzables al azar, hueco 200: de 1,076,160 evaluaciones ahorra LRU 0 %, admitir a la segunda 0 %, quedarse las K primeras 2 %, mapa sin limite 97 %
+  alcanzables al azar, hueco 1000: de 1,076,160 evaluaciones ahorra LRU 0 %, admitir a la segunda 0 %, quedarse las K primeras 8 %, mapa sin limite 97 %
+  programas base 1-8, hueco 200: de 11,323 evaluaciones ahorra LRU 30 %, admitir a la segunda 30 %, quedarse las K primeras 64 %, mapa sin limite 87 %
+  programas base 1-8, hueco 1000: de 11,323 evaluaciones ahorra LRU 80 %, admitir a la segunda 80 %, quedarse las K primeras 87 %, mapa sin limite 87 %
+  costes reales: calcular E=1322 ns, recuperar R=170 ns, guardar W=331 ns -> n(E-R)>W pide n > 0.29 usos

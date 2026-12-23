@@ -1,0 +1,32 @@
+('<=', 'toca') 95 n=100 -> 209464
+('<=', 'toca') 96 n=100 -> 166606
+('<=', 'toca') 97 n=100 -> 179701
+('<=', 'toca') 98 n=100 -> 169820
+ACIERTO ('<=', 'capa') semilla 96 choice n 100
+('<=', 'capa') 96 n=100 -> 330504
+ACIERTO ('<=', 'capa') 96 sample 100
+('<', 'toca') 95 n=100 -> 215880
+('<', 'toca') 96 n=100 -> 157522
+('<', 'toca') 97 n=100 -> 181340
+('<', 'toca') 98 n=100 -> 189550
+ACIERTO ('<', 'capa') semilla 96 choice n 100
+('<', 'capa') 96 n=100 -> 330504
+ACIERTO ('<', 'capa') 96 sample 100
+('altA', 'toca') 95 n=100 -> 209464
+('altA', 'toca') 96 n=100 -> 166606
+('altA', 'toca') 97 n=100 -> 179701
+('altA', 'toca') 98 n=100 -> 169820
+ACIERTO ('altA', 'capa') semilla 96 choice n 100
+('altA', 'capa') 96 n=100 -> 330504
+ACIERTO ('altA', 'capa') 96 sample 100
+('altB', 'toca') 95 n=100 -> 215880
+('altB', 'toca') 96 n=100 -> 157522
+('altB', 'toca') 97 n=100 -> 181340
+('altB', 'toca') 98 n=100 -> 189550
+ACIERTO ('altB', 'capa') semilla 96 choice n 100
+('altB', 'capa') 96 n=100 -> 330504
+ACIERTO ('altB', 'capa') 96 sample 100
+('nodo', 'toca') 95 n=100 -> 159501
+('nodo', 'toca') 96 n=100 -> 142328
+('nodo', 'toca') 97 n=100 -> 159845
+('nodo', 'toca') 98 n=100 -> 165037

@@ -1,0 +1,22 @@
+k 2 estados 13 0.0 s
+it 4 inferior 0.3333333333333333 1/3 superior(solo LP) 0.3333333333333333 t 0.0
+k 2 estados 13 0.0 s
+it 4 inferior 0.2 1/5 superior(solo LP) 0.2 t 0.0
+k 3 estados 66 0.0 s
+it 6 inferior 0.375 3/8 superior(solo LP) 0.375 t 0.0
+k 3 estados 66 0.0 s
+it 6 inferior 0.25 1/4 superior(solo LP) 0.24999999999999994 t 0.0
+k 4 estados 366 0.0 s
+it 10 inferior 0.45 9/20 superior(solo LP) 0.44999999999999996 t 0.0
+k 4 estados 366 0.0 s
+it 12 inferior 0.3103448275862069 9/29 superior(solo LP) 0.3103448275862069 t 0.1
+k 5 estados 2150 0.0 s
+it 34 inferior 0.48677248677248675 92/189 superior(solo LP) 0.4867724867724868 t 0.3
+k 5 estados 2150 0.0 s
+it 24 inferior 0.35 7/20 superior(solo LP) 0.35 t 0.3
+k 6 estados 13162 0.0 s
+it 62 inferior 0.5333333333330857 8/15 superior(solo LP) 0.5333333333333333 t 1.0
+k 6 estados 13162 0.0 s
+it 54 inferior 0.3897058823526804 53/136 superior(solo LP) 0.3897058823529412 t 0.9
+k 7 estados 83144 0.2 s
+it 152 inferior 0.4208430026822698 1268/3013 superior(solo LP) 0.4208430026827302 t 6.0

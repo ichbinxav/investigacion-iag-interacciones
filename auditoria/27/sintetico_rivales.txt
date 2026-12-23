@@ -1,0 +1,20 @@
+n=12 K=4 problemas=80 repartos posibles=495 semilla=5 pasos=3000
+  optimo                                       optimo  80/80  exceso medio   0.00 %  repartos evaluados (mediana) 495
+  individual                                   optimo  30/80  exceso medio   9.39 %  repartos evaluados (mediana) 1
+  individual + intercambios                    optimo  74/80  exceso medio   1.16 %  repartos evaluados (mediana) 65
+  voraz                                        optimo  71/80  exceso medio   0.73 %  repartos evaluados (mediana) 42
+  voraz + intercambios                         optimo  74/80  exceso medio   0.53 %  repartos evaluados (mediana) 75
+  convexa: solo redondeo                       optimo  51/80  exceso medio   3.08 %  repartos evaluados (mediana) 1
+  convexa publicada (mejor de todo lo visto)   optimo  77/80  exceso medio   0.23 %  repartos evaluados (mediana) 36
+  azar, mismos repartos                        optimo   3/80  exceso medio  29.97 %  repartos evaluados (mediana) 36
+  convexa: redondeo + intercambios             optimo  79/80  exceso medio   0.07 %  repartos evaluados (mediana) 34
+n=20 K=6 problemas=40 repartos posibles=38760 semilla=5 pasos=1000
+  optimo                                       optimo  40/40  exceso medio   0.00 %  repartos evaluados (mediana) 38760
+  individual                                   optimo   8/40  exceso medio   6.99 %  repartos evaluados (mediana) 1
+  individual + intercambios                    optimo  38/40  exceso medio   0.07 %  repartos evaluados (mediana) 169
+  voraz                                        optimo  33/40  exceso medio   1.26 %  repartos evaluados (mediana) 105
+  voraz + intercambios                         optimo  38/40  exceso medio   0.69 %  repartos evaluados (mediana) 190
+  convexa: solo redondeo                       optimo  18/40  exceso medio   2.04 %  repartos evaluados (mediana) 1
+  convexa publicada (mejor de todo lo visto)   optimo  40/40  exceso medio  -0.00 %  repartos evaluados (mediana) 196
+  azar, mismos repartos                        optimo   0/40  exceso medio  28.63 %  repartos evaluados (mediana) 196
+  convexa: redondeo + intercambios             optimo  39/40  exceso medio   0.00 %  repartos evaluados (mediana) 170

@@ -1,0 +1,22 @@
+{
+ "prueba": "votos_rondas",
+ "programa": "votos_cifar10h/posterior.py",
+ "sha_programa": "62ce991f856a5d62",
+ "rutas_cambiadas": [],
+ "args": [
+  "SCRATCH/cifar10h/votos.npz",
+  "rondas"
+ ],
+ "codigo": 0,
+ "segundos": 1.7,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "votos_cifar10h/post_rondas.log",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

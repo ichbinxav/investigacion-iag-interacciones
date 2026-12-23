@@ -1,0 +1,17 @@
+aqlm_b2_1,2,12,13_o_proj           30.351
+aqlmr_b2_1,2,12,13_o_proj          30.389
+codec_b2_1,2,12,13_o_proj          30.43
+rej64_b2_1,2,12,13_o_proj          30.232
+aqlm_b2_1,2,12,13_q_proj           29.647
+aqlmr_b2_1,2,12,13_q_proj          29.587
+codec_b2_1,2,12,13_q_proj          29.687
+rej64_b2_1,2,12,13_q_proj          29.642
+aqlm_b2_1,2_mlp                    34.546
+aqlmr_b2_1,2_mlp                   33.056
+codec_b2_1,2_mlp                   31.757
+rej64_b2_1,2_mlp                   30.819
+aqlm_b2_12,13_mlp                  30.413
+aqlmr_b2_12,13_mlp                 30.571
+codec_b2_12,13_mlp                 30.056
+rej64_b2_12,13_mlp                 30.411
+original_0_nada                    29.552

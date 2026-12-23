@@ -1,0 +1,5 @@
+A desde cero, parada al extraer: teorico 1917900 ± 51267; documento 1934913 (z=+0.33)
+bidireccional por problema: 200451 aplicaciones en 600 problemas (334 por problema), distancias incorrectas 0
+mapa completo: 19188. Se amortiza frente a 'desde cero' (3225/problema) a partir de 5.9 problemas y frente a bidireccional a partir de 57 problemas
+  bidireccional: 74.4 ms, 600 problemas
+  mapa: 5.4 ms, 600 problemas

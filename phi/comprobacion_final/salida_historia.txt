@@ -1,0 +1,31 @@
+ok  PHI-21 menos evaluaciones: dice 98.13, sale 98.134
+ok  PHI-41 menos instrucciones: dice 32.96, sale 32.962
+ok  PHI-50: dice 34.02, sale 34.017
+ok  PHI-51: dice 46.86, sale 46.859
+ok  PHI-53 con aprendizaje: dice 84.29, sale 84.290
+ok  PHI-65: dice 23.5, sale 23.503
+ok  PHI-68 empeora: dice 141.79, sale 141.790
+ok  PHI-71 sobrecoste: dice 24.75, sale 24.747
+ok  PHI-74 evitadas: dice 11688, sale 11688.000
+NO  PHI-77: dice 2.89, sale 2.898
+ok  PHI-79: dice 12.88, sale 12.876
+ok  PHI-82: dice 22.79, sale 22.791
+ok  PHI-86 veces: dice 401, sale 400.908
+ok  PHI-92 actualizaciones: dice 71.69, sale 71.687
+ok  PHI-99: dice 68.33, sale 68.330
+ok  PHI-100 estados: dice 1260, sale 1260.000
+ok  PHI-102 consultas: dice 88.44, sale 88.438
+ok  PHI-102 tiempo: dice 36.57, sale 36.574
+ok  PHI-111: dice 84.36, sale 84.356
+ok  PHI-115: dice 99.88, sale 99.881
+ok  PHI-117 veces: dice 21.4, sale 21.416
+ok  PHI-119: dice 7.11, sale 7.113
+ok  PHI-142: dice 31.72, sale 31.720
+ok  PHI-59: dice 70, sale 70.000
+ok  PHI-63: dice 641, sale 641.000
+ok  PHI-146: dice 1440, sale 1440.000
+GL 3 168 168
+GL 4 20160 20160
+GL 5 9999360 9999360
+GL 6 20158709760 20158709760
+GL 8 5.35e+18 5348063769211699200

@@ -1,0 +1,7 @@
+error maximo de matmul 0
+ramas 3-3-2: cota 5.0 optimo 6.0
+estrella 3 lotes 5.0 con entrada y salida 3
+estrella 5 lotes 9.0 con entrada y salida 5
+estrella 7 lotes 13.0 con entrada y salida 7
+pares propios 4 ahorro emparejar 2.0 optimo 6.0
+pares propios 6 ahorro emparejar 3.0 optimo 15.0

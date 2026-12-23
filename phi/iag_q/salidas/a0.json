@@ -1,0 +1,32 @@
+{
+ "iag_q01": "sin JSON historico: no hay con que comparar",
+ "iag_q02": "sin JSON historico: no hay con que comparar",
+ "iag_q03": "sin JSON historico: no hay con que comparar",
+ "iag_q04": "sin JSON historico: no hay con que comparar",
+ "iag_q05": "sin JSON historico: no hay con que comparar",
+ "iag_q06": "sin JSON historico: no hay con que comparar",
+ "iag_q07": "sin JSON historico: no hay con que comparar",
+ "iag_q08": "sin JSON historico: no hay con que comparar",
+ "iag_q09_q12": [
+  [
+   "/Q09/max_error",
+   1.1476930517062556e-14,
+   6.63358257213531e-15
+  ]
+ ],
+ "iag_q13": "igual",
+ "iag_q14": "LA REEJECUCION FALLO: ModuleNotFoundError: No module named 'iag_q13'",
+ "iag_q15": "igual",
+ "iag_q16": "igual",
+ "iag_q17": "igual",
+ "iag_q18": "igual",
+ "iag_q19": "igual",
+ "iag_q21": "igual",
+ "iag_q22": "igual",
+ "iag_q23_q25": "igual",
+ "iag_q26": "igual",
+ "iag_q27": "sin JSON historico: no hay con que comparar",
+ "iag_q29": "sin JSON historico: no hay con que comparar",
+ "iag_q30": "igual",
+ "iag_q14 ejecutado aqui junto a q13": "igual"
+}

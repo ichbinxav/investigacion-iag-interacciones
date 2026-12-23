@@ -1,0 +1,9 @@
+precios/V=1.081 n=8 w=5 k=3 V=111 pre=120 c=1 10 1 10 100 10 10 1000 
+precios/V=1.496 n=8 w=5 k=3 V=121 pre=181 c=1 60 1 1 60 60 60 60 
+precios/V=1.961 n=7 w=3 k=2 V=51 pre=100 c=50 50 50 1 50 1 1 
+precios/V=1.980 n=6 w=3 k=2 V=101 pre=200 c=1 100 1 100 100 1000 
+precios/V=1.980 n=8 w=3 k=2 V=51 pre=101 c=1 50 50 50 50 50 1 1 
+precios/V=2.000 n=6 w=3 k=2 V=60 pre=120 c=60 1 60 60 60 1 
+precios/V=2.500 n=6 w=3 k=2 V=4 pre=10 c=2 2 2 8 4 2 
+precios/V=2.750 n=8 w=3 k=2 V=4 pre=11 c=1 1 2 8 4 2 2 2 
+FIN juegos=72697 contraejemplos conjetura=0 max precios/V=2.750

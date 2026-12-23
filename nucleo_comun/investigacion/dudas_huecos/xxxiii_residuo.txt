@@ -1,0 +1,10 @@
+china P desde: bloques, releidas tabla, simuladas, z, positivos {0: (1649, 3794, np.float64(3965.5), np.float64(-2.6), 0), 1: (81, 383, np.float64(296.2), np.float64(4.8), 81), 2: (49, 324, np.float64(242.0), np.float64(4.6), 110), 4: (85, 1204, np.float64(842.5), np.float64(8.7), 472), 8: (93, 3014, np.float64(2561.2), np.float64(5.9), 999), 16: (23, 1663, np.float64(1548.5), np.float64(2.2), 504), 32: (42, 5001, np.float64(5064.5), np.float64(-1.5), 2045), 64: (106, 13506, np.float64(13535.0), np.float64(-1.8), 9356), 128: (3, 384, np.float64(384.0), np.float64(0.0), 384)}
+jacksboro_fault_dem P desde: bloques, releidas tabla, simuladas, z, positivos {0: (228, 9, np.float64(16.8), np.float64(-1.8), 0), 1: (9, 18, np.float64(33.0), np.float64(-0.7), 9), 2: (42, 864, np.float64(801.5), np.float64(0.5), 101), 4: (56, 4513, np.float64(4513.0), np.float64(0.0), 306), 8: (69, 7584, np.float64(7235.5), np.float64(2.2), 736), 16: (84, 10675, np.float64(10661.2), np.float64(0.2), 1823), 32: (12, 1536, np.float64(1536.0), np.float64(0.0), 410)}
+topobathy P desde: bloques, releidas tabla, simuladas, z, positivos {0: (4, 0, np.float64(0.0), np.float64(0.0), 0), 1: (1, 1, np.float64(4.8), np.float64(-0.5), 1), 2: (5, 452, np.float64(390.0), np.float64(0.5), 14), 4: (5, 640, np.float64(604.5), np.float64(0.8), 28), 8: (2, 256, np.float64(256.0), np.float64(0.0), 19), 16: (5, 640, np.float64(640.0), np.float64(0.0), 125), 32: (20, 2474, np.float64(2472.8), np.float64(0.1), 914)}
+n=7 B=2 d 1 exceso 3
+n=7 B=2 d 2 exceso 2
+n=7 B=2 d 3 exceso 1
+n=7 B=2 d 4 exceso 0
+n=7 B=2 d 5 exceso 0
+n=7 B=2 d 6 exceso 0
+n=7 B=2 d 7 exceso 0

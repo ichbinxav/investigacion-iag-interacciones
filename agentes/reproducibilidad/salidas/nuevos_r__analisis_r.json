@@ -1,0 +1,172 @@
+{
+ "examen tres/rot4 / tres/gptqf4": [
+  -3.37,
+  -3.73,
+  -3.01
+ ],
+ "examen tres/uni4 / tres/gptqf4": [
+  -2.42,
+  -2.8,
+  -2.03
+ ],
+ "examen tres/comps4 / tres/gptqf4": [
+  -4.88,
+  -5.23,
+  -4.53
+ ],
+ "examen tres/comps4 / tres/rot4": [
+  -1.56,
+  -1.82,
+  -1.3
+ ],
+ "examen tres/compn4 / tres/rot4": [
+  -1.3,
+  -1.57,
+  -1.03
+ ],
+ "examen tres/rot4 / tres/uni4": [
+  -0.98,
+  -1.3,
+  -0.66
+ ],
+ "examen tres/comps3 / tres/rot3": [
+  -7.16,
+  -7.64,
+  -6.69
+ ],
+ "examen tres/rot3 / tres/gptqf4": [
+  8.55,
+  7.95,
+  9.15
+ ],
+ "examen wiki/rot4 / wiki/gptqf4": [
+  -7.99,
+  -8.53,
+  -7.47
+ ],
+ "examen wiki/comps4 / wiki/rot4": [
+  -2.69,
+  -3.05,
+  -2.33
+ ],
+ "examen tres/rot4 / wiki/orig": [
+  3.67,
+  3.41,
+  3.93
+ ],
+ "examen tres/uni4 / wiki/orig": [
+  4.7,
+  4.4,
+  5.0
+ ],
+ "examen tres/rot3 / wiki/orig": [
+  16.46,
+  15.7,
+  17.24
+ ],
+ "examen wiki/rot4 / wiki/orig": [
+  6.85,
+  6.42,
+  7.27
+ ],
+ "examen parte tres/rot4": [
+  0.6855929705861707,
+  0.6355509966146886,
+  0.7340557083176009
+ ],
+ "examen parte tres/uni4": [
+  0.48872137455974474,
+  0.42580532282356093,
+  0.5486702704206773
+ ],
+ "examen parte wiki/rot4": [
+  0.7533068006928617,
+  0.7221321338707504,
+  0.7845325837376175
+ ],
+ "noticias tres/rot4 / tres/gptqf4": [
+  -4.34,
+  -4.88,
+  -3.81
+ ],
+ "noticias tres/uni4 / tres/gptqf4": [
+  -3.31,
+  -3.83,
+  -2.79
+ ],
+ "noticias tres/comps4 / tres/gptqf4": [
+  -5.93,
+  -6.43,
+  -5.42
+ ],
+ "noticias tres/comps4 / tres/rot4": [
+  -1.66,
+  -2.02,
+  -1.28
+ ],
+ "noticias tres/compn4 / tres/rot4": [
+  -1.31,
+  -1.71,
+  -0.9
+ ],
+ "noticias tres/rot4 / tres/uni4": [
+  -1.07,
+  -1.49,
+  -0.65
+ ],
+ "noticias tres/comps3 / tres/rot3": [
+  -7.65,
+  -8.34,
+  -6.96
+ ],
+ "noticias tres/rot3 / tres/gptqf4": [
+  9.77,
+  8.83,
+  10.72
+ ],
+ "noticias wiki/rot4 / wiki/gptqf4": [
+  -7.21,
+  -7.91,
+  -6.51
+ ],
+ "noticias wiki/comps4 / wiki/rot4": [
+  -3.63,
+  -4.15,
+  -3.13
+ ],
+ "noticias tres/rot4 / wiki/orig": [
+  4.19,
+  3.81,
+  4.56
+ ],
+ "noticias tres/uni4 / wiki/orig": [
+  5.31,
+  4.91,
+  5.71
+ ],
+ "noticias tres/rot3 / wiki/orig": [
+  19.56,
+  18.47,
+  20.64
+ ],
+ "noticias wiki/rot4 / wiki/orig": [
+  8.47,
+  7.96,
+  8.98
+ ],
+ "noticias parte tres/rot4": [
+  0.7267804886587594,
+  0.668211099831665,
+  0.786488873136643
+ ],
+ "noticias parte tres/uni4": [
+  0.55135075141038,
+  0.48818288580682434,
+  0.6121808060957825
+ ],
+ "noticias parte wiki/rot4": [
+  0.6693323636377723,
+  0.6272391111893049,
+  0.7093234625079884
+ ]
+}

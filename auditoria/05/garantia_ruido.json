@@ -1,0 +1,50 @@
+[
+{
+"delta": 0.2,
+"ruido": 0.05,
+"supuesto": 0.05,
+"tareas": 2100,
+"errores": 136,
+"tasa": 0.06476190476190476
+},
+{
+"delta": 0.2,
+"ruido": 0.1,
+"supuesto": 0.02,
+"tareas": 2100,
+"errores": 134,
+"tasa": 0.06380952380952382
+},
+{
+"delta": 0.2,
+"ruido": 0.02,
+"supuesto": 0.1,
+"tareas": 2100,
+"errores": 122,
+"tasa": 0.058095238095238096
+},
+{
+"delta": 0.05,
+"ruido": 0.05,
+"supuesto": 0.05,
+"tareas": 2100,
+"errores": 31,
+"tasa": 0.014761904761904763
+},
+{
+"delta": 0.05,
+"ruido": 0.1,
+"supuesto": 0.02,
+"tareas": 2100,
+"errores": 49,
+"tasa": 0.023333333333333334
+},
+{
+"delta": 0.05,
+"ruido": 0.02,
+"supuesto": 0.1,
+"tareas": 2100,
+"errores": 35,
+"tasa": 0.016666666666666666
+}
+]

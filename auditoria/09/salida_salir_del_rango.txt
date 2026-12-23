@@ -1,0 +1,12 @@
+% de avisos en 400 mundos. Para las leyes de la lista se separa si la elegida es la buena
+                             sin preguntas nuevas | 10 dentro: ruido conocido, estimado | 10 fuera: conocido, estimado
+seno            elegida buena  n=231:   0.9 |   3.0   3.0 |   2.6   0.9
+seno            elegida mala   n=169:   0.0 |   0.0   0.6 |  89.3  85.2
+cubica          elegida buena  n=266:   0.8 |   1.1   1.1 |   2.6   0.8
+cubica          elegida mala   n=134:   0.0 |   3.7   4.5 |  96.3  96.3
+racional        elegida buena  n=364:   1.1 |   1.6   2.2 |   2.7   0.8
+racional        elegida mala   n= 36:   0.0 |   0.0   0.0 |  94.4  88.9
+FUERA tanh(2x)                 n=400:   2.8 |   1.8   1.0 |   3.2   1.2
+FUERA |x|                      n=400:  94.2 |  99.8  58.2 | 100.0  99.0
+FUERA x*cos(2x)                n=400:   2.2 |   1.8   1.5 |  99.8  99.8
+FUERA sen(1,3x)                n=400:   1.5 |   1.8   1.5 |  96.0  95.8

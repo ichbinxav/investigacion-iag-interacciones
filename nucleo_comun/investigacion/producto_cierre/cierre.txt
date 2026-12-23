@@ -1,0 +1,13 @@
+votos todos n 5145 q 0.1153 s 0.0241 votos 3+2 3.231 3+1+1 3.139 ronda rentable si cuesta menos de 3.78 votos; cambios 0
+votos dificiles n 311 q 0.6624 s 0.283 votos 3+2 4.325 3+1+1 3.945 ronda rentable si cuesta menos de 1.34 votos; cambios 0
+lote de 100 necesita 2a ronda 0.9999951950659753 3a 0.9128064765636487
+pares 3+2 tau 0.1 neto 0.254 rondas medias 1.115 pot dinero16 1.0 pot plazo16 0.998 conjunta garantizada16 0.998 pares para 90% conjunta 8
+pares 3+2 tau 0.2 neto 0.254 rondas medias 1.115 pot dinero16 0.925 pot plazo16 0.734 conjunta garantizada16 0.66 pares para 90% conjunta 27
+pares 3+2 tau 0.3 neto 0.254 rondas medias 1.115 pot dinero16 0.66 pot plazo16 0.448 conjunta garantizada16 0.109 pares para 90% conjunta 58
+pares 3+1+1 tau 0.1 neto 0.272 rondas medias 1.139 pot dinero16 1.0 pot plazo16 0.981 conjunta garantizada16 0.981 pares para 90% conjunta 11
+pares 3+1+1 tau 0.2 neto 0.272 rondas medias 1.139 pot dinero16 0.964 pot plazo16 0.587 conjunta garantizada16 0.552 pares para 90% conjunta 38
+pares 3+1+1 tau 0.3 neto 0.272 rondas medias 1.139 pot dinero16 0.744 pot plazo16 0.344 conjunta garantizada16 0.089 pares para 90% conjunta 83
+componentes 911 mayores [435, 339, 223, 200, 167] de 9901 distinto numero de piezas que de pasos 0
+lado 0 (2078, {'2': 0.859, '3': 0.12, '4': 0.02}) sin piezas comunes entre si (633, {'2': 0.858, '3': 0.131, '4': 0.011})
+lado 1 (2137, {'2': 0.854, '3': 0.132, '4': 0.014}) sin piezas comunes entre si (646, {'2': 0.844, '3': 0.146, '4': 0.011})
+una mitad sin ninguna pieza de la otra (339, {'2': 0.844, '3': 0.15, '4': 0.006}) de 4945

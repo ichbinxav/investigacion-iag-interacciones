@@ -1,0 +1,9 @@
+710000 ind 7 3 publicado 13320 matriz 13230 cota n^2 13230 exceso publicado 0.68 % matriz 0.00 % todas las transiciones correctas
+710000 ind 5 4 publicado 9132 matriz 9000 cota n^2 9000 exceso publicado 1.47 % matriz 0.00 % todas las transiciones correctas
+710000 pairs 4 4 publicado 7291 matriz 6902 cota n^2 6720 exceso publicado 8.50 % matriz 2.71 % todas las transiciones correctas
+710000 chain 4 4 publicado 7999 matriz 7476 cota n^2 7200 exceso publicado 11.10 % matriz 3.83 % todas las transiciones correctas
+11000000 ind 7 3 publicado 26580 matriz 26460 cota n^2 26460 exceso publicado 0.45 % matriz 0.00 % todas las transiciones correctas
+11000000 ind 5 4 publicado 18360 matriz 18000 cota n^2 18000 exceso publicado 2.00 % matriz 0.00 % todas las transiciones correctas
+11000000 pairs 4 4 publicado 14661 matriz 13798 cota n^2 13440 exceso publicado 9.08 % matriz 2.66 % todas las transiciones correctas
+11000000 chain 4 4 publicado 16093 matriz 14934 cota n^2 14400 exceso publicado 11.76 % matriz 3.71 % todas las transiciones correctas
+$PY sondeos.py $S/h90 mundos  1.71s user 0.04s system 20% cpu 8.653 total

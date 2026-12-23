@@ -1,0 +1,109 @@
+{
+ "DEM": {
+  "suma": 3970629,
+  "signo": 3707799,
+  "suelo": 3550614,
+  "exhaustivo": 6048000,
+  "ganador_ya_en_la_clave": 1.0,
+  "clave_exacta": 0.6332084785133566
+ },
+ "MRI": {
+  "suma": 1050164,
+  "signo": 991358,
+  "suelo": 952098,
+  "exhaustivo": 2949120,
+  "ganador_ya_en_la_clave": 0.96484375,
+  "clave_exacta": 0.8438944002477134
+ },
+ "Bathy": {
+  "suma": 319636,
+  "signo": 310310,
+  "suelo": 302111,
+  "exhaustivo": 403200,
+  "ganador_ya_en_la_clave": 0.9142857142857143,
+  "clave_exacta": 0.6755498693379791
+ },
+ "Photo0": {
+  "suma": 7208542,
+  "signo": 6791326,
+  "suelo": 6603908,
+  "exhaustivo": 11980800,
+  "ganador_ya_en_la_clave": 0.9586538461538462,
+  "clave_exacta": 0.7356787933864916
+ },
+ "Photo1": {
+  "suma": 5453703,
+  "signo": 4886366,
+  "suelo": 4593826,
+  "exhaustivo": 11980800,
+  "ganador_ya_en_la_clave": 0.9980769230769231,
+  "clave_exacta": 0.7731874963356004
+ },
+ "Holdout": {
+  "suma": 9766520,
+  "signo": 9096703,
+  "suelo": 8661854,
+  "exhaustivo": 13639680,
+  "ganador_ya_en_la_clave": 0.9923986486486487,
+  "clave_exacta": 0.667066057339733
+ },
+ "Digits": {
+  "suma": 3055123,
+  "signo": 2818335,
+  "suelo": 2612645,
+  "exhaustivo": 5172480,
+  "ganador_ya_en_la_clave": 0.9977728285077951,
+  "clave_exacta": 0.7726818828426313
+ },
+ "TOTAL": {
+  "suma": 30824317,
+  "signo": 28602197,
+  "suelo": 27277056,
+  "exhaustivo": 52174080,
+  "clave_exacta": 0.7237970814103151,
+  "candidatos_con_clave_siempre_exacta": 24,
+  "exactitud_por_candidato": [
+   0.269,
+   1.0,
+   1.0,
+   1.0,
+   0.269,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.348,
+   0.347,
+   0.348,
+   0.347,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.347,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.348,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   0.35,
+   1.0,
+   1.0,
+   0.347,
+   0.347,
+   0.347,
+   0.348,
+   0.269,
+   0.347,
+   0.346,
+   0.348
+  ]
+ }
+}

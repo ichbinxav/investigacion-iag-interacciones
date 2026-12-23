@@ -1,0 +1,21 @@
+{
+ "prueba": "votos_dificiles",
+ "programa": "votos_cifar10h/dificiles.py",
+ "sha_programa": "018849ffcd71a7ad",
+ "rutas_cambiadas": [],
+ "args": [
+  "SCRATCH/cifar10h/votos.npz"
+ ],
+ "codigo": 0,
+ "segundos": 6.6,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "votos_cifar10h/dificiles.log",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

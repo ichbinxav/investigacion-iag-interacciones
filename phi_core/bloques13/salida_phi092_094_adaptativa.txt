@@ -1,0 +1,40 @@
+documento: consultas 400/249/221; actualizaciones 102.400/53.553/28.993
+umbral, cota |d|=B: techo de cualquier metodo certificado >= 106 consultas; adaptativo gana al fijo fuerte en 12 de 12, 38.6 % menos
+    azar         consultas  381 [325-398]  actualizaciones  73,579
+    B            consultas  287 [211-350]  actualizaciones  33,557
+    B n0 n1      consultas  278 [210-335]  actualizaciones  29,754
+    adapt lider  consultas  171 [134-193]  actualizaciones  23,999
+    adapt n0n1   consultas  188 [148-227]  actualizaciones  29,287
+umbral, cota ajustada: techo de cualquier metodo certificado >= 238 consultas; adaptativo gana al fijo fuerte en 12 de 12, 21.5 % menos
+    azar         consultas  393 [383-400]  actualizaciones  86,389
+    B            consultas  349 [311-386]  actualizaciones  63,844
+    B n0 n1      consultas  344 [328-368]  actualizaciones  52,593
+    adapt lider  consultas  270 [250-283]  actualizaciones  45,170
+    adapt n0n1   consultas  286 [253-320]  actualizaciones  53,334
+umbral, cota 3x holgada: techo de cualquier metodo certificado >= 322 consultas; adaptativo gana al fijo fuerte en 12 de 12, 11.7 % menos
+    azar         consultas  397 [390-400]  actualizaciones  96,389
+    B            consultas  375 [345-390]  actualizaciones  81,563
+    B n0 n1      consultas  371 [362-387]  actualizaciones  68,631
+    adapt lider  consultas  328 [316-336]  actualizaciones  60,619
+    adapt n0n1   consultas  339 [320-359]  actualizaciones  70,881
+al azar, cota |d|=B: techo de cualquier metodo certificado >= 165 consultas; adaptativo gana al fijo fuerte en 12 de 12, 7.4 % menos
+    azar         consultas  391 [375-400]  actualizaciones  83,104
+    B            consultas  329 [264-376]  actualizaciones  44,793
+    B n0 n1      consultas  329 [264-376]  actualizaciones  44,811
+    adapt lider  consultas  304 [245-344]  actualizaciones  44,586
+    adapt n0n1   consultas  314 [257-354]  actualizaciones  44,734
+al azar, cota ajustada: techo de cualquier metodo certificado >= 326 consultas; adaptativo gana al fijo fuerte en 12 de 12, 3.6 % menos
+    azar         consultas  397 [390-400]  actualizaciones  92,556
+    B            consultas  378 [352-395]  actualizaciones  73,058
+    B n0 n1      consultas  378 [352-395]  actualizaciones  73,068
+    adapt lider  consultas  364 [336-387]  actualizaciones  72,935
+    adapt n0n1   consultas  370 [346-389]  actualizaciones  73,030
+al azar, cota 3x holgada: techo de cualquier metodo certificado >= 378 consultas; adaptativo gana al fijo fuerte en 12 de 12, 1.5 % menos
+    azar         consultas  399 [398-400]  actualizaciones  98,795
+    B            consultas  390 [376-398]  actualizaciones  87,364
+    B n0 n1      consultas  390 [376-398]  actualizaciones  87,360
+    adapt lider  consultas  384 [371-394]  actualizaciones  87,221
+    adapt n0n1   consultas  386 [375-396]  actualizaciones  87,372
+real 16.66
+user 11.01
+sys 0.16

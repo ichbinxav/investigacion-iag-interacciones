@@ -1,0 +1,5 @@
+ind 7 3 consultas 13320 cota n^2 por accion 13230 exceso 0.7 %
+ind 5 4 consultas 9132 cota n^2 por accion 9000 exceso 1.5 %
+pairs 4 4 consultas 7291 cota n^2 por accion 6720 exceso 8.5 %
+chain 4 4 consultas 7999 cota n^2 por accion 7200 exceso 11.1 %
+total 37742

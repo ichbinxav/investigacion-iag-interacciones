@@ -1,0 +1,2 @@
+descomposición mal 0 de 500; orden p/c mal 0 de 300; suelo de parada mal 0 de 200; suelo/óptimo medio 0.91
+contraejemplo {(0, 1, 2): 2.75, (0, 2, 1): 3.0, (1, 0, 2): 2.75, (1, 2, 0): 3.0, (2, 0, 1): 2.5, (2, 1, 0): 2.5}

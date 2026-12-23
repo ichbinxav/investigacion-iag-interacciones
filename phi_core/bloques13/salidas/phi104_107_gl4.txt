@@ -1,0 +1,4 @@
+GL(3,2) exacto, 168 matrices: distancia media 3.446; cota media filas/col 2.750, +parejas 3.173, +XOR 3.226; exacta 124/168 con parejas y 133/168 con XOR; XOR mejora a parejas en 9/168; tablas: parejas 1, XOR 3 orbitas para 7 subespacios
+GL(4,2) exacto, 20160 matrices: distancia media 5.685; cota media filas/col 3.893, +parejas 4.462, +XOR 4.649; exacta 3969/20160 con parejas y 5349/20160 con XOR; XOR mejora a parejas en 4358/20160; tablas: parejas 1, XOR 6 orbitas para 35 subespacios
+[107] d(XQ,PQ) = d(X,P) comprobado en 53760 pares (X,P) de 4 bits con BFS separados: fallos 0
+documento: 600 matrices, 155 cotas mejoradas (25,8 %), 6.600 decisiones, orden aprendido sin ventaja de tiempo, preparacion 8 bits 38,48 s

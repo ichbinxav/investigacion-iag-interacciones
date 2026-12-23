@@ -1,0 +1,24 @@
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/incremental/prueba.py:13: RuntimeWarning: divide by zero encountered in matmul
+  D=np.sqrt(np.maximum((F**2).sum(1)[:,None]+(P**2).sum(1)-2*F@P.T,0))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/incremental/prueba.py:13: RuntimeWarning: overflow encountered in matmul
+  D=np.sqrt(np.maximum((F**2).sum(1)[:,None]+(P**2).sum(1)-2*F@P.T,0))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/incremental/prueba.py:13: RuntimeWarning: invalid value encountered in matmul
+  D=np.sqrt(np.maximum((F**2).sum(1)[:,None]+(P**2).sum(1)-2*F@P.T,0))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/incremental/prueba.py:15: RuntimeWarning: divide by zero encountered in matmul
+  G=np.sqrt(np.maximum((F**2).sum(1)[:,None]+(F**2).sum(1)-2*F@F.T,0))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/incremental/prueba.py:15: RuntimeWarning: overflow encountered in matmul
+  G=np.sqrt(np.maximum((F**2).sum(1)[:,None]+(F**2).sum(1)-2*F@F.T,0))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/incremental/prueba.py:15: RuntimeWarning: invalid value encountered in matmul
+  G=np.sqrt(np.maximum((F**2).sum(1)[:,None]+(F**2).sum(1)-2*F@F.T,0))
+80 0 11 {'margen1': (23.933, 0, 286, [1, False]), 'cruzada': (23.978, 0, 286, [1, True]), 'poda': (7.37, 0, 1200, [100, 0]), 'poda+1': (7.041, 0, 286, [300, 1]), 'propuesta': (6.967, 0, 285, [300, 2])}
+80 0 12 {'margen1': (22.85, 0, 273, [1, False]), 'cruzada': (22.894, 0, 273, [1, True]), 'poda': (7.134, 0, 1200, [100, 0]), 'poda+1': (6.51, 0, 273, [300, 1]), 'propuesta': (6.534, 0, 273, [300, 2])}
+80 0.3 11 {'margen1': (51.517, 0, 617, [1, False]), 'cruzada': (51.561, 0, 617, [1, True]), 'poda': (7.975, 0, 1200, [100, 0]), 'poda+1': (11.221, 0, 617, [300, 1]), 'propuesta': (11.227, 0, 613, [300, 2])}
+80 0.3 12 {'margen1': (49.6, 0, 594, [1, False]), 'cruzada': (49.644, 0, 594, [1, True]), 'poda': (7.643, 0, 1200, [100, 0]), 'poda+1': (10.412, 0, 594, [300, 1]), 'propuesta': (10.468, 0, 592, [300, 2])}
+20 0 11 {'margen1': (54.933, 0, 658, [1, False]), 'cruzada': (54.978, 0, 658, [1, True]), 'poda': (17.819, 0, 1200, [300, 0]), 'poda+1': (21.174, 0, 658, [300, 1]), 'propuesta': (21.191, 0, 655, [300, 2])}
+20 0 12 {'margen1': (53.6, 0, 642, [1, False]), 'cruzada': (53.644, 0, 642, [1, True]), 'poda': (17.384, 0, 1200, [300, 0]), 'poda+1': (20.307, 0, 642, [300, 1]), 'propuesta': (20.346, 0, 641, [300, 2])}
+20 0.3 11 {'margen1': (68.933, 0, 826, [1, False]), 'cruzada': (68.978, 0, 826, [1, True]), 'poda': (18.332, 0, 1200, [300, 0]), 'poda+1': (24.745, 0, 826, [300, 1]), 'propuesta': (24.817, 0, 824, [300, 2])}
+20 0.3 12 {'margen1': (67.517, 0, 809, [1, False]), 'cruzada': (67.561, 0, 809, [1, True]), 'poda': (18.169, 0, 1200, [300, 0]), 'poda+1': (23.623, 0, 809, [300, 1]), 'propuesta': (23.677, 0, 809, [300, 2])}
+5 0 11 {'margen1': (96.767, 0, 1160, [1, False]), 'cruzada': (96.811, 0, 1160, [1, True]), 'poda': (43.001, 0, 1200, [300, 0]), 'poda+1': (65.663, 0, 1160, [300, 1]), 'propuesta': (65.718, 0, 1159, [300, 2])}
+5 0 12 {'margen1': (97.183, 0, 1165, [1, False]), 'cruzada': (97.228, 0, 1165, [1, True]), 'poda': (44.094, 0, 1200, [300, 0]), 'poda+1': (66.609, 0, 1165, [300, 1]), 'propuesta': (66.655, 0, 1163, [300, 2])}
+corte por tiempo
+segundos 36.9

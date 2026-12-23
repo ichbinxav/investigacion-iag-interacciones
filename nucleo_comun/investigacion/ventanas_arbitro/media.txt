@@ -1,0 +1,12 @@
+hasta n=2 casos=9 regla no optima=0 max dif=0.000e+00
+hasta n=3 casos=36 regla no optima=0 max dif=0.000e+00
+hasta n=4 casos=81 regla no optima=0 max dif=8.882e-16
+hasta n=5 casos=153 regla no optima=0 max dif=8.882e-16
+hasta n=6 casos=252 regla no optima=0 max dif=1.776e-15
+hasta n=7 casos=387 regla no optima=0 max dif=2.665e-15
+hasta n=8 casos=558 regla no optima=0 max dif=2.665e-15
+hasta n=9 casos=774 regla no optima=0 max dif=2.665e-15
+hasta n=10 casos=1035 regla no optima=0 max dif=3.553e-15
+hasta n=11 casos=1350 regla no optima=0 max dif=3.553e-15
+hasta n=12 casos=1719 regla no optima=0 max dif=3.553e-15
+FIN casos=1719 malas=0 maxdif=3.553e-15

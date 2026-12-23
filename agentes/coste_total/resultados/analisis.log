@@ -1,0 +1,243 @@
+## supuestos
+   {"entrada": 0.0, "salida": 0.0, "cpu_hora": 1, "cpu_prior_s": 0.026, "cpu_E_s": 0.0424, "cpu_bm25_s": 0.0005, "semilla": 20261223, "remuestreos": 10000}
+## contra_completo
+   {"politica": "E", "rival": "full", "n": 3205, "ent": 485.5385, "ent_rival": 1187.6849, "sal": 23.5011, "sal_rival": 22.8824, "ahorro_entrada": 0.5912, "coste_1000": 1.1709, "coste_rival_1000": 2.5584, "ahorro_total": 0.5424, "ahorro_ic": [0.5353, 0.5493], "aciertos": 1334, "aciertos_rival": 966, "dif_pp": 11.4821, "dif_ic": [9.9844, 12.9797], "ganados": 509, "perdidos": 141, "p": 0.0, "perdidos_pct": 4.3994, "exactos": [123, 116, 77, 70], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0085, "limite_neto": true, "limite_estricto": false}
+   {"politica": "B", "rival": "full", "n": 1562, "ent": 494.0051, "ent_rival": 1193.3028, "sal": 23.4315, "sal_rival": 22.7836, "ahorro_entrada": 0.586, "coste_1000": 1.1872, "coste_rival_1000": 2.5689, "ahorro_total": 0.5378, "ahorro_ic": [0.528, 0.5476], "aciertos": 643, "aciertos_rival": 473, "dif_pp": 10.8835, "dif_ic": [8.8972, 12.9321], "ganados": 228, "perdidos": 58, "p": 0.0, "perdidos_pct": 3.7132, "exactos": [55, 57, 36, 38], "coste_por_acierto": 0.0029, "coste_por_acierto_rival": 0.0085, "limite_neto": true, "limite_estricto": false}
+   {"politica": "E", "rival": "full", "n": 350, "ent": 476.3057, "ent_rival": 1185.94, "sal": 23.0057, "sal_rival": 22.6514, "ahorro_entrada": 0.5984, "coste_1000": 1.1484, "coste_rival_1000": 2.5531, "ahorro_total": 0.5502, "ahorro_ic": [0.5278, 0.5713], "aciertos": 142, "aciertos_rival": 92, "dif_pp": 14.2857, "dif_ic": [10.0, 18.5714], "ganados": 60, "perdidos": 10, "p": 0.0, "perdidos_pct": 2.8571, "exactos": [16, 13, 12, 9], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "B", "rival": "full", "n": 350, "ent": 485.9686, "ent_rival": 1185.94, "sal": 23.2086, "sal_rival": 22.6514, "ahorro_entrada": 0.5902, "coste_1000": 1.1694, "coste_rival_1000": 2.5531, "ahorro_total": 0.542, "ahorro_ic": [0.5206, 0.5624], "aciertos": 143, "aciertos_rival": 92, "dif_pp": 14.5714, "dif_ic": [10.2857, 18.8571], "ganados": 60, "perdidos": 9, "p": 0.0, "perdidos_pct": 2.5714, "exactos": [12, 13, 8, 9], "coste_por_acierto": 0.0029, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "prior", "rival": "full", "n": 350, "ent": 576.08, "ent_rival": 1185.94, "sal": 22.7943, "sal_rival": 22.6514, "ahorro_entrada": 0.5142, "coste_1000": 1.3417, "coste_rival_1000": 2.5531, "ahorro_total": 0.4745, "ahorro_ic": [0.4497, 0.4981], "aciertos": 144, "aciertos_rival": 92, "dif_pp": 14.8571, "dif_ic": [10.2857, 19.4286], "ganados": 62, "perdidos": 10, "p": 0.0, "perdidos_pct": 2.8571, "exactos": [16, 13, 11, 8], "coste_por_acierto": 0.0033, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "bm25_docs", "rival": "full", "n": 350, "ent": 324.4371, "ent_rival": 1185.94, "sal": 21.7057, "sal_rival": 22.6514, "ahorro_entrada": 0.7264, "coste_1000": 0.8227, "coste_rival_1000": 2.5531, "ahorro_total": 0.6778, "ahorro_ic": [0.6631, 0.692], "aciertos": 120, "aciertos_rival": 92, "dif_pp": 8.0, "dif_ic": [3.1429, 12.8571], "ganados": 54, "perdidos": 26, "p": 0.0023, "perdidos_pct": 7.4286, "exactos": [23, 13, 18, 8], "coste_por_acierto": 0.0024, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "A_bm25", "rival": "full", "n": 350, "ent": 501.2086, "ent_rival": 1185.94, "sal": 22.7371, "sal_rival": 22.6514, "ahorro_entrada": 0.5774, "coste_1000": 1.1961, "coste_rival_1000": 2.5531, "ahorro_total": 0.5315, "ahorro_ic": [0.5095, 0.5527], "aciertos": 101, "aciertos_rival": 92, "dif_pp": 2.5714, "dif_ic": [-1.4286, 6.5714], "ganados": 32, "perdidos": 23, "p": 0.2806, "perdidos_pct": 6.5714, "exactos": [17, 13, 9, 5], "coste_por_acierto": 0.0041, "coste_por_acierto_rival": 0.0097, "limite_neto": false, "limite_estricto": false}
+   {"politica": "B_bm25", "rival": "full", "n": 350, "ent": 481.82, "ent_rival": 1185.94, "sal": 22.8029, "sal_rival": 22.6514, "ahorro_entrada": 0.5937, "coste_1000": 1.1578, "coste_rival_1000": 2.5531, "ahorro_total": 0.5465, "ahorro_ic": [0.5252, 0.5667], "aciertos": 105, "aciertos_rival": 92, "dif_pp": 3.7143, "dif_ic": [-0.5714, 8.0], "ganados": 36, "perdidos": 23, "p": 0.1175, "perdidos_pct": 6.5714, "exactos": [17, 13, 9, 5], "coste_por_acierto": 0.0039, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "A_tfidf", "rival": "full", "n": 350, "ent": 501.0914, "ent_rival": 1185.94, "sal": 22.6029, "sal_rival": 22.6514, "ahorro_entrada": 0.5775, "coste_1000": 1.1948, "coste_rival_1000": 2.5531, "ahorro_total": 0.532, "ahorro_ic": [0.5098, 0.5529], "aciertos": 98, "aciertos_rival": 92, "dif_pp": 1.7143, "dif_ic": [-2.2857, 5.7143], "ganados": 28, "perdidos": 22, "p": 0.4799, "perdidos_pct": 6.2857, "exactos": [14, 13, 7, 6], "coste_por_acierto": 0.0043, "coste_por_acierto_rival": 0.0097, "limite_neto": false, "limite_estricto": false}
+   {"politica": "A", "rival": "full", "n": 350, "ent": 505.1457, "ent_rival": 1185.94, "sal": 23.3829, "sal_rival": 22.6514, "ahorro_entrada": 0.5741, "coste_1000": 1.2091, "coste_rival_1000": 2.5531, "ahorro_total": 0.5264, "ahorro_ic": [0.504, 0.5478], "aciertos": 144, "aciertos_rival": 92, "dif_pp": 14.8571, "dif_ic": [10.2857, 19.4286], "ganados": 61, "perdidos": 9, "p": 0.0, "perdidos_pct": 2.5714, "exactos": [14, 13, 10, 9], "coste_por_acierto": 0.0029, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "C", "rival": "full", "n": 350, "ent": 448.9829, "ent_rival": 1185.94, "sal": 22.8114, "sal_rival": 22.6514, "ahorro_entrada": 0.6214, "coste_1000": 1.0922, "coste_rival_1000": 2.5531, "ahorro_total": 0.5722, "ahorro_ic": [0.5511, 0.5921], "aciertos": 145, "aciertos_rival": 92, "dif_pp": 15.1429, "dif_ic": [10.8571, 19.4286], "ganados": 60, "perdidos": 7, "p": 0.0, "perdidos_pct": 2.0, "exactos": [16, 13, 12, 9], "coste_por_acierto": 0.0026, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "I", "rival": "full", "n": 350, "ent": 402.7829, "ent_rival": 1185.94, "sal": 23.3, "sal_rival": 22.6514, "ahorro_entrada": 0.6604, "coste_1000": 1.0037, "coste_rival_1000": 2.5531, "ahorro_total": 0.6069, "ahorro_ic": [0.5854, 0.627], "aciertos": 147, "aciertos_rival": 92, "dif_pp": 15.7143, "dif_ic": [10.8571, 20.5714], "ganados": 70, "perdidos": 15, "p": 0.0, "perdidos_pct": 4.2857, "exactos": [17, 13, 14, 10], "coste_por_acierto": 0.0024, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "F", "rival": "full", "n": 350, "ent": 438.8143, "ent_rival": 1185.94, "sal": 23.1514, "sal_rival": 22.6514, "ahorro_entrada": 0.63, "coste_1000": 1.0746, "coste_rival_1000": 2.5531, "ahorro_total": 0.5791, "ahorro_ic": [0.5573, 0.5995], "aciertos": 145, "aciertos_rival": 92, "dif_pp": 15.1429, "dif_ic": [10.5714, 19.7143], "ganados": 65, "perdidos": 12, "p": 0.0, "perdidos_pct": 3.4286, "exactos": [14, 13, 11, 10], "coste_por_acierto": 0.0026, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "L", "rival": "full", "n": 350, "ent": 481.6857, "ent_rival": 1185.94, "sal": 23.2114, "sal_rival": 22.6514, "ahorro_entrada": 0.5938, "coste_1000": 1.1608, "coste_rival_1000": 2.5531, "ahorro_total": 0.5453, "ahorro_ic": [0.523, 0.5664], "aciertos": 142, "aciertos_rival": 92, "dif_pp": 14.2857, "dif_ic": [9.7143, 18.8571], "ganados": 61, "perdidos": 11, "p": 0.0, "perdidos_pct": 3.1429, "exactos": [16, 13, 12, 9], "coste_por_acierto": 0.0029, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+   {"politica": "K", "rival": "full", "n": 350, "ent": 483.0114, "ent_rival": 1185.94, "sal": 22.9857, "sal_rival": 22.6514, "ahorro_entrada": 0.5927, "coste_1000": 1.1617, "coste_rival_1000": 2.5531, "ahorro_total": 0.545, "ahorro_ic": [0.5229, 0.5661], "aciertos": 142, "aciertos_rival": 92, "dif_pp": 14.2857, "dif_ic": [9.7143, 18.8571], "ganados": 61, "perdidos": 11, "p": 0.0, "perdidos_pct": 3.1429, "exactos": [15, 13, 12, 10], "coste_por_acierto": 0.0029, "coste_por_acierto_rival": 0.0097, "limite_neto": true, "limite_estricto": false}
+## E_contra_rivales
+   {"politica": "E", "rival": "prior", "n": 350, "ent": 476.3057, "ent_rival": 576.08, "sal": 23.0057, "sal_rival": 22.7943, "ahorro_entrada": 0.1732, "coste_1000": 1.1484, "coste_rival_1000": 1.3417, "ahorro_total": 0.1441, "ahorro_ic": [0.1231, 0.1654], "aciertos": 142, "aciertos_rival": 144, "dif_pp": -0.5714, "dif_ic": [-4.0, 2.8571], "ganados": 19, "perdidos": 21, "p": 0.8746, "perdidos_pct": 6.0, "exactos": [16, 16, 3, 3], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0033, "limite_neto": false, "limite_estricto": false}
+   {"politica": "E", "rival": "bm25_docs", "n": 350, "ent": 476.3057, "ent_rival": 324.4371, "sal": 23.0057, "sal_rival": 21.7057, "ahorro_entrada": -0.4681, "coste_1000": 1.1484, "coste_rival_1000": 0.8227, "ahorro_total": -0.396, "ahorro_ic": [-0.4838, -0.3155], "aciertos": 142, "aciertos_rival": 120, "dif_pp": 6.2857, "dif_ic": [1.4286, 11.4286], "ganados": 50, "perdidos": 28, "p": 0.0169, "perdidos_pct": 8.0, "exactos": [16, 23, 8, 15], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0024, "limite_neto": true, "limite_estricto": false}
+   {"politica": "E", "rival": "A_bm25", "n": 350, "ent": 476.3057, "ent_rival": 501.2086, "sal": 23.0057, "sal_rival": 22.7371, "ahorro_entrada": 0.0497, "coste_1000": 1.1484, "coste_rival_1000": 1.1961, "ahorro_total": 0.0398, "ahorro_ic": [0.0261, 0.0539], "aciertos": 142, "aciertos_rival": 101, "dif_pp": 11.7143, "dif_ic": [7.4286, 16.2857], "ganados": 55, "perdidos": 14, "p": 0.0, "perdidos_pct": 4.0, "exactos": [16, 17, 9, 10], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0041, "limite_neto": true, "limite_estricto": false}
+   {"politica": "E", "rival": "B_bm25", "n": 350, "ent": 476.3057, "ent_rival": 481.82, "sal": 23.0057, "sal_rival": 22.8029, "ahorro_entrada": 0.0114, "coste_1000": 1.1484, "coste_rival_1000": 1.1578, "ahorro_total": 0.0081, "ahorro_ic": [-0.01, 0.026], "aciertos": 142, "aciertos_rival": 105, "dif_pp": 10.5714, "dif_ic": [6.0, 15.1429], "ganados": 54, "perdidos": 17, "p": 0.0, "perdidos_pct": 4.8571, "exactos": [16, 17, 8, 9], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0039, "limite_neto": true, "limite_estricto": false}
+   {"politica": "E", "rival": "A_tfidf", "n": 350, "ent": 476.3057, "ent_rival": 501.0914, "sal": 23.0057, "sal_rival": 22.6029, "ahorro_entrada": 0.0495, "coste_1000": 1.1484, "coste_rival_1000": 1.1948, "ahorro_total": 0.0388, "ahorro_ic": [0.0255, 0.0526], "aciertos": 142, "aciertos_rival": 98, "dif_pp": 12.5714, "dif_ic": [8.2857, 16.8571], "ganados": 55, "perdidos": 11, "p": 0.0, "perdidos_pct": 3.1429, "exactos": [16, 14, 9, 7], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0043, "limite_neto": true, "limite_estricto": false}
+   {"politica": "E", "rival": "C", "n": 350, "ent": 476.3057, "ent_rival": 448.9829, "sal": 23.0057, "sal_rival": 22.8114, "ahorro_entrada": -0.0609, "coste_1000": 1.1484, "coste_rival_1000": 1.0922, "ahorro_total": -0.0515, "ahorro_ic": [-0.0704, -0.0339], "aciertos": 142, "aciertos_rival": 145, "dif_pp": -0.8571, "dif_ic": [-3.7143, 2.0], "ganados": 12, "perdidos": 15, "p": 0.7011, "perdidos_pct": 4.2857, "exactos": [16, 16, 2, 2], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0026, "limite_neto": false, "limite_estricto": false}
+   {"politica": "E", "rival": "I", "n": 350, "ent": 476.3057, "ent_rival": 402.7829, "sal": 23.0057, "sal_rival": 23.3, "ahorro_entrada": -0.1825, "coste_1000": 1.1484, "coste_rival_1000": 1.0037, "ahorro_total": -0.1442, "ahorro_ic": [-0.163, -0.1259], "aciertos": 142, "aciertos_rival": 147, "dif_pp": -1.4286, "dif_ic": [-4.0, 1.1429], "ganados": 9, "perdidos": 14, "p": 0.4049, "perdidos_pct": 4.0, "exactos": [16, 17, 2, 3], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0024, "limite_neto": false, "limite_estricto": false}
+## prior_contra_bm25_docs
+   {"politica": "prior", "rival": "bm25_docs", "n": 350, "ent": 576.08, "ent_rival": 324.4371, "sal": 22.7943, "sal_rival": 21.7057, "ahorro_entrada": -0.7756, "coste_1000": 1.3417, "coste_rival_1000": 0.8227, "ahorro_total": -0.631, "ahorro_ic": [-0.7238, -0.5452], "aciertos": 144, "aciertos_rival": 120, "dif_pp": 6.8571, "dif_ic": [2.0, 11.7143], "ganados": 49, "perdidos": 25, "p": 0.0071, "perdidos_pct": 7.1429, "exactos": [16, 23, 6, 13], "coste_por_acierto": 0.0033, "coste_por_acierto_rival": 0.0024, "limite_neto": true, "limite_estricto": false}
+## perdidas_E
+   {"total": 141, "con_evidencia_completa": 139, "sin_evidencia": 2, "preguntas_sin_evidencia": 37}
+## cache_f
+   {"lectura": 0.025, "f": 0.5991, "ic": [0.5914, 0.6068]}
+   {"lectura": 0.05, "f": 0.6149, "ic": [0.6069, 0.6228]}
+   {"lectura": 0.1, "f": 0.6491, "ic": [0.6407, 0.6573]}
+   {"lectura": 0.25, "f": 0.7789, "ic": [0.7688, 0.7888]}
+   {"lectura": 0.5, "f": 1.1683, "ic": [1.1532, 1.1832]}
+## cache_f_por_precio
+   {"entrada": 0.02, "razon_salida": 1, "f_con_lectura_0_1": 0.1055}
+   {"entrada": 0.02, "razon_salida": 5, "f_con_lectura_0_1": 0.1032}
+   {"entrada": 0.02, "razon_salida": 8, "f_con_lectura_0_1": 0.1014}
+   {"entrada": 0.1, "razon_salida": 1, "f_con_lectura_0_1": 0.5461}
+   {"entrada": 0.1, "razon_salida": 5, "f_con_lectura_0_1": 0.5438}
+   {"entrada": 0.1, "razon_salida": 8, "f_con_lectura_0_1": 0.5421}
+   {"entrada": 0.5, "razon_salida": 1, "f_con_lectura_0_1": 0.6343}
+   {"entrada": 0.5, "razon_salida": 5, "f_con_lectura_0_1": 0.6319}
+   {"entrada": 0.5, "razon_salida": 8, "f_con_lectura_0_1": 0.6302}
+   {"entrada": 2, "razon_salida": 1, "f_con_lectura_0_1": 0.6508}
+   {"entrada": 2, "razon_salida": 5, "f_con_lectura_0_1": 0.6485}
+   {"entrada": 2, "razon_salida": 8, "f_con_lectura_0_1": 0.6467}
+   {"entrada": 4, "razon_salida": 1, "f_con_lectura_0_1": 0.6535}
+   {"entrada": 4, "razon_salida": 5, "f_con_lectura_0_1": 0.6512}
+   {"entrada": 4, "razon_salida": 8, "f_con_lectura_0_1": 0.6495}
+   {"entrada": 10, "razon_salida": 1, "f_con_lectura_0_1": 0.6552}
+   {"entrada": 10, "razon_salida": 5, "f_con_lectura_0_1": 0.6529}
+   {"entrada": 10, "razon_salida": 8, "f_con_lectura_0_1": 0.6511}
+## cache_N
+   {"escritura": 1.25, "lectura": 0.025, "N": 3.1342, "ic": [3.0748, 3.1952]}
+   {"escritura": 1.25, "lectura": 0.05, "N": 3.28, "ic": [3.2137, 3.3484]}
+   {"escritura": 1.25, "lectura": 0.1, "N": 3.6409, "ic": [3.556, 3.7291]}
+   {"escritura": 1, "lectura": 0.1, "N": 2.8494, "ic": [2.7829, 2.9184]}
+   {"escritura": 1, "lectura": 0.25, "N": 4.5221, "ic": [4.3252, 4.7353]}
+   {"escritura": 1, "lectura": 0.5, "N": 1000000000.0, "ic": [1000000000.0, 1000000000.0]}
+## cache_curva
+   {"N": 1, "ahorro": 0.5424}
+   {"N": 2, "ahorro": 0.3446}
+   {"N": 3, "ahorro": 0.1204}
+   {"N": 4, "ahorro": -0.061}
+   {"N": 5, "ahorro": -0.2109}
+   {"N": 10, "ahorro": -0.6877}
+   {"N": 20, "ahorro": -1.1014}
+   {"N": 50, "ahorro": -1.4638}
+## cache_N_rivales
+   {"politica": "E", "N": 3.7364, "ic": [3.4679, 4.0316]}
+   {"politica": "prior", "N": 2.9542, "ic": [2.7656, 3.1593]}
+   {"politica": "bm25_docs", "N": 6.7473, "ic": [6.1995, 7.3821]}
+   {"politica": "I", "N": 4.6599, "ic": [4.2633, 5.0996]}
+## coste_acierto_extra
+   {"politica": "E", "usd_por_acierto_extra": 0.0052, "aciertos_extra_pp": 6.2857, "ic": [0.0027, 0.0229]}
+   {"politica": "prior", "usd_por_acierto_extra": 0.0076, "aciertos_extra_pp": 6.8571, "ic": [0.0043, 0.0258]}
+   {"politica": "I", "usd_por_acierto_extra": 0.0023, "aciertos_extra_pp": 7.7143, "ic": [0.0012, 0.0074]}
+   {"politica": "C", "usd_por_acierto_extra": 0.0038, "aciertos_extra_pp": 7.1429, "ic": [0.0021, 0.0119]}
+## metrica_control
+   {"politica": "E", "rival": "full", "metrica": "palabras enteras", "n": 3205, "aciertos": 1304, "aciertos_rival": 945, "ganados": 497, "perdidos": 138, "perdidos_pct": 4.3058, "dif_pp": 11.2012, "dif_ic": [9.7348, 12.6677], "p": 0.0}
+   {"politica": "E", "rival": "full", "metrica": "palabras enteras, sin sí/no", "n": 2935, "aciertos": 1206, "aciertos_rival": 845, "ganados": 496, "perdidos": 135, "perdidos_pct": 4.5997, "dif_pp": 12.2998, "dif_ic": [10.6644, 13.9353], "p": 0.0}
+   {"politica": "E", "rival": "prior", "metrica": "palabras enteras", "n": 350, "aciertos": 139, "aciertos_rival": 141, "ganados": 19, "perdidos": 21, "perdidos_pct": 6.0, "dif_pp": -0.5714, "dif_ic": [-4.0, 2.8571], "p": 0.8746}
+   {"politica": "E", "rival": "prior", "metrica": "palabras enteras, sin sí/no", "n": 323, "aciertos": 138, "aciertos_rival": 138, "ganados": 19, "perdidos": 19, "perdidos_pct": 5.8824, "dif_pp": 0.0, "dif_ic": [-3.7152, 3.7152], "p": 1.0}
+   {"politica": "E", "rival": "bm25_docs", "metrica": "palabras enteras", "n": 350, "aciertos": 139, "aciertos_rival": 119, "ganados": 48, "perdidos": 28, "perdidos_pct": 8.0, "dif_pp": 5.7143, "dif_ic": [0.8571, 10.5714], "p": 0.0286}
+   {"politica": "E", "rival": "bm25_docs", "metrica": "palabras enteras, sin sí/no", "n": 323, "aciertos": 138, "aciertos_rival": 117, "ganados": 48, "perdidos": 27, "perdidos_pct": 8.3591, "dif_pp": 6.5015, "dif_ic": [1.2384, 11.7647], "p": 0.0203}
+   {"politica": "bm25_docs", "rival": "full", "metrica": "palabras enteras", "n": 350, "aciertos": 119, "aciertos_rival": 91, "ganados": 54, "perdidos": 26, "perdidos_pct": 7.4286, "dif_pp": 8.0, "dif_ic": [3.1429, 12.8571], "p": 0.0023}
+   {"politica": "bm25_docs", "rival": "full", "metrica": "palabras enteras, sin sí/no", "n": 323, "aciertos": 117, "aciertos_rival": 89, "ganados": 54, "perdidos": 26, "perdidos_pct": 8.0495, "dif_pp": 8.6687, "dif_ic": [3.4056, 13.9319], "p": 0.0023}
+   {"politica": "prior", "rival": "full", "metrica": "palabras enteras", "n": 350, "aciertos": 141, "aciertos_rival": 91, "ganados": 60, "perdidos": 10, "perdidos_pct": 2.8571, "dif_pp": 14.2857, "dif_ic": [10.0, 18.8571], "p": 0.0}
+   {"politica": "prior", "rival": "full", "metrica": "palabras enteras, sin sí/no", "n": 323, "aciertos": 138, "aciertos_rival": 89, "ganados": 59, "perdidos": 10, "perdidos_pct": 3.096, "dif_pp": 15.1703, "dif_ic": [10.5263, 20.1238], "p": 0.0}
+## precios
+   {"entrada": 0.02, "razon": 1, "ahorro": 0.0931, "ic": [0.083, 0.1032], "usd_por_1000": 0.0023}
+   {"entrada": 0.02, "razon": 4, "ahorro": 0.0867, "ic": [0.0771, 0.0963], "usd_por_1000": 0.0022}
+   {"entrada": 0.02, "razon": 5, "ahorro": 0.0847, "ic": [0.0753, 0.0942], "usd_por_1000": 0.0022}
+   {"entrada": 0.02, "razon": 8, "ahorro": 0.0791, "ic": [0.0699, 0.0883], "usd_por_1000": 0.0022}
+   {"entrada": 0.05, "razon": 1, "ahorro": 0.385, "ic": [0.3769, 0.393], "usd_por_1000": 0.0233}
+   {"entrada": 0.05, "razon": 4, "ahorro": 0.3628, "ic": [0.3552, 0.3706], "usd_por_1000": 0.0232}
+   {"entrada": 0.05, "razon": 5, "ahorro": 0.356, "ic": [0.3484, 0.3637], "usd_por_1000": 0.0232}
+   {"entrada": 0.05, "razon": 8, "ahorro": 0.3368, "ic": [0.3294, 0.3443], "usd_por_1000": 0.0231}
+   {"entrada": 0.1, "razon": 1, "ahorro": 0.4822, "ic": [0.4747, 0.4898], "usd_por_1000": 0.0584}
+   {"entrada": 0.1, "razon": 4, "ahorro": 0.4549, "ic": [0.4477, 0.4622], "usd_por_1000": 0.0582}
+   {"entrada": 0.1, "razon": 5, "ahorro": 0.4464, "ic": [0.4393, 0.4536], "usd_por_1000": 0.0581}
+   {"entrada": 0.1, "razon": 8, "ahorro": 0.4227, "ic": [0.4157, 0.4298], "usd_por_1000": 0.0579}
+   {"entrada": 0.5, "razon": 1, "ahorro": 0.56, "ic": [0.5527, 0.5674], "usd_por_1000": 0.339}
+   {"entrada": 0.5, "razon": 4, "ahorro": 0.5285, "ic": [0.5215, 0.5356], "usd_por_1000": 0.3381}
+   {"entrada": 0.5, "razon": 5, "ahorro": 0.5188, "ic": [0.5118, 0.5257], "usd_por_1000": 0.3378}
+   {"entrada": 0.5, "razon": 8, "ahorro": 0.4914, "ic": [0.4846, 0.4982], "usd_por_1000": 0.3368}
+   {"entrada": 1, "razon": 1, "ahorro": 0.5698, "ic": [0.5625, 0.5771], "usd_por_1000": 0.6898}
+   {"entrada": 1, "razon": 4, "ahorro": 0.5377, "ic": [0.5307, 0.5447], "usd_por_1000": 0.6879}
+   {"entrada": 1, "razon": 5, "ahorro": 0.5278, "ic": [0.5209, 0.5347], "usd_por_1000": 0.6873}
+   {"entrada": 1, "razon": 8, "ahorro": 0.5, "ic": [0.4933, 0.5068], "usd_por_1000": 0.6854}
+   {"entrada": 2, "razon": 1, "ahorro": 0.5746, "ic": [0.5673, 0.5819], "usd_por_1000": 1.3913}
+   {"entrada": 2, "razon": 4, "ahorro": 0.5424, "ic": [0.5353, 0.5493], "usd_por_1000": 1.3876}
+   {"entrada": 2, "razon": 5, "ahorro": 0.5323, "ic": [0.5254, 0.5392], "usd_por_1000": 1.3863}
+   {"entrada": 2, "razon": 8, "ahorro": 0.5043, "ic": [0.4976, 0.5111], "usd_por_1000": 1.3826}
+   {"entrada": 4, "razon": 1, "ahorro": 0.5771, "ic": [0.5698, 0.5844], "usd_por_1000": 2.7943}
+   {"entrada": 4, "razon": 4, "ahorro": 0.5447, "ic": [0.5376, 0.5517], "usd_por_1000": 2.7869}
+   {"entrada": 4, "razon": 5, "ahorro": 0.5346, "ic": [0.5277, 0.5415], "usd_por_1000": 2.7844}
+   {"entrada": 4, "razon": 8, "ahorro": 0.5065, "ic": [0.4997, 0.5133], "usd_por_1000": 2.777}
+   {"entrada": 10, "razon": 1, "ahorro": 0.5785, "ic": [0.5712, 0.5858], "usd_por_1000": 7.0035}
+   {"entrada": 10, "razon": 4, "ahorro": 0.546, "ic": [0.539, 0.553], "usd_por_1000": 6.9849}
+   {"entrada": 10, "razon": 5, "ahorro": 0.536, "ic": [0.529, 0.5429], "usd_por_1000": 6.9788}
+   {"entrada": 10, "razon": 8, "ahorro": 0.5078, "ic": [0.501, 0.5145], "usd_por_1000": 6.9602}
+## precio_minimo
+   {"razon": 1, "equilibrio": 0.0168, "para_20": 0.0256}
+   {"razon": 4, "equilibrio": 0.0168, "para_20": 0.0265}
+   {"razon": 5, "equilibrio": 0.0168, "para_20": 0.0268}
+   {"razon": 8, "equilibrio": 0.0169, "para_20": 0.0278}
+## tamano
+   {"desde": 156.0, "hasta": 842.0, "n": 798, "ent": 670.4474, "ahorro": 0.508, "ic": [0.4976, 0.5183], "dif_pp": 13.7845, "dif_ic": [10.6516, 17.0426], "perdidos": 37, "perdidos_pct": 4.6366, "usd_1000": 0.7805}
+   {"desde": 842.0, "hasta": 1152.0, "n": 803, "ent": 995.5044, "ahorro": 0.512, "ic": [0.5, 0.524], "dif_pp": 12.9514, "dif_ic": [9.9626, 15.9402], "perdidos": 29, "perdidos_pct": 3.6115, "usd_1000": 1.1143}
+   {"desde": 1152.0, "hasta": 1467.0, "n": 802, "ent": 1305.4289, "ahorro": 0.5341, "ic": [0.5207, 0.5471], "dif_pp": 8.9776, "dif_ic": [6.1097, 11.8454], "perdidos": 38, "perdidos_pct": 4.7382, "usd_1000": 1.4818}
+   {"desde": 1467.0, "hasta": 3771.0, "n": 802, "ent": 1777.0187, "ahorro": 0.5802, "ic": [0.5663, 0.594], "dif_pp": 10.2244, "dif_ic": [7.2319, 13.217], "perdidos": 37, "perdidos_pct": 4.6135, "usd_1000": 2.171}
+## por_banco
+   {"politica": "E", "rival": "full", "n": 2000, "ent": 404.752, "ent_rival": 1039.3435, "sal": 24.025, "sal_rival": 23.383, "ahorro_entrada": 0.6106, "coste_1000": 1.0135, "coste_rival_1000": 2.2658, "ahorro_total": 0.5527, "ahorro_ic": [0.545, 0.5603], "aciertos": 888, "aciertos_rival": 624, "dif_pp": 13.2, "dif_ic": [11.3, 15.1], "ganados": 338, "perdidos": 74, "p": 0.0, "perdidos_pct": 3.7, "exactos": [91, 84, 58, 51], "coste_por_acierto": 0.0023, "coste_por_acierto_rival": 0.0073, "limite_neto": true, "limite_estricto": false}
+   {"politica": "E", "rival": "full", "n": 1205, "ent": 619.6241, "ent_rival": 1433.8946, "sal": 22.6315, "sal_rival": 22.0515, "ahorro_entrada": 0.5679, "coste_1000": 1.4321, "coste_rival_1000": 3.0442, "ahorro_total": 0.5296, "ahorro_ic": [0.5172, 0.5418], "aciertos": 446, "aciertos_rival": 342, "dif_pp": 8.6307, "dif_ic": [6.2241, 11.0373], "ganados": 171, "perdidos": 67, "p": 0.0, "perdidos_pct": 5.5602, "exactos": [32, 32, 19, 19], "coste_por_acierto": 0.0039, "coste_por_acierto_rival": 0.0107, "limite_neto": true, "limite_estricto": false}
+## extrapolacion
+   {"L": 1000, "entrada": 0.1, "salida_tokens": 23, "ahorro": 0.4385, "usd_1000": 0.0489}
+   {"L": 1000, "entrada": 0.1, "salida_tokens": 300, "ahorro": 0.1806, "usd_1000": 0.0451}
+   {"L": 1000, "entrada": 0.1, "salida_tokens": 1000, "ahorro": 0.0595, "usd_1000": 0.0357}
+   {"L": 1000, "entrada": 2, "salida_tokens": 23, "ahorro": 0.523, "usd_1000": 1.1662}
+   {"L": 1000, "entrada": 2, "salida_tokens": 300, "ahorro": 0.2183, "usd_1000": 1.0913}
+   {"L": 1000, "entrada": 2, "salida_tokens": 1000, "ahorro": 0.0752, "usd_1000": 0.9021}
+   {"L": 1000, "entrada": 4, "salida_tokens": 23, "ahorro": 0.5252, "usd_1000": 2.3424}
+   {"L": 1000, "entrada": 4, "salida_tokens": 300, "ahorro": 0.2193, "usd_1000": 2.1926}
+   {"L": 1000, "entrada": 4, "salida_tokens": 1000, "ahorro": 0.0756, "usd_1000": 1.8141}
+   {"L": 4000, "entrada": 0.1, "salida_tokens": 23, "ahorro": 0.4775, "usd_1000": 0.1965}
+   {"L": 4000, "entrada": 0.1, "salida_tokens": 300, "ahorro": 0.3505, "usd_1000": 0.1928}
+   {"L": 4000, "entrada": 0.1, "salida_tokens": 1000, "ahorro": 0.2037, "usd_1000": 0.1833}
+   {"L": 4000, "entrada": 2, "salida_tokens": 23, "ahorro": 0.5691, "usd_1000": 4.6836}
+   {"L": 4000, "entrada": 2, "salida_tokens": 300, "ahorro": 0.419, "usd_1000": 4.6087}
+   {"L": 4000, "entrada": 2, "salida_tokens": 1000, "ahorro": 0.2455, "usd_1000": 4.4195}
+   {"L": 4000, "entrada": 4, "salida_tokens": 23, "ahorro": 0.5715, "usd_1000": 9.4069}
+   {"L": 4000, "entrada": 4, "salida_tokens": 300, "ahorro": 0.4208, "usd_1000": 9.2571}
+   {"L": 4000, "entrada": 4, "salida_tokens": 1000, "ahorro": 0.2466, "usd_1000": 8.8786}
+   {"L": 16000, "entrada": 0.1, "salida_tokens": 23, "ahorro": 0.4883, "usd_1000": 0.787}
+   {"L": 16000, "entrada": 0.1, "salida_tokens": 300, "ahorro": 0.4475, "usd_1000": 0.7832}
+   {"L": 16000, "entrada": 0.1, "salida_tokens": 1000, "ahorro": 0.3685, "usd_1000": 0.7737}
+   {"L": 16000, "entrada": 2, "salida_tokens": 23, "ahorro": 0.5819, "usd_1000": 18.7532}
+   {"L": 16000, "entrada": 2, "salida_tokens": 300, "ahorro": 0.5337, "usd_1000": 18.6783}
+   {"L": 16000, "entrada": 2, "salida_tokens": 1000, "ahorro": 0.4402, "usd_1000": 18.489}
+   {"L": 16000, "entrada": 4, "salida_tokens": 23, "ahorro": 0.5843, "usd_1000": 37.665}
+   {"L": 16000, "entrada": 4, "salida_tokens": 300, "ahorro": 0.5359, "usd_1000": 37.5152}
+   {"L": 16000, "entrada": 4, "salida_tokens": 1000, "ahorro": 0.4421, "usd_1000": 37.1367}
+   {"L": 64000, "entrada": 0.1, "salida_tokens": 23, "ahorro": 0.4911, "usd_1000": 3.1488}
+   {"L": 64000, "entrada": 0.1, "salida_tokens": 300, "ahorro": 0.4802, "usd_1000": 3.145}
+   {"L": 64000, "entrada": 0.1, "salida_tokens": 1000, "ahorro": 0.4544, "usd_1000": 3.1355}
+   {"L": 64000, "entrada": 2, "salida_tokens": 23, "ahorro": 0.5851, "usd_1000": 75.0314}
+   {"L": 64000, "entrada": 2, "salida_tokens": 300, "ahorro": 0.5722, "usd_1000": 74.9565}
+   {"L": 64000, "entrada": 2, "salida_tokens": 1000, "ahorro": 0.5418, "usd_1000": 74.7673}
+   {"L": 64000, "entrada": 4, "salida_tokens": 23, "ahorro": 0.5876, "usd_1000": 150.6974}
+   {"L": 64000, "entrada": 4, "salida_tokens": 300, "ahorro": 0.5746, "usd_1000": 150.5476}
+   {"L": 64000, "entrada": 4, "salida_tokens": 1000, "ahorro": 0.5441, "usd_1000": 150.1691}
+   {"L": 128000, "entrada": 0.1, "salida_tokens": 23, "ahorro": 0.4916, "usd_1000": 6.2978}
+   {"L": 128000, "entrada": 0.1, "salida_tokens": 300, "ahorro": 0.486, "usd_1000": 6.2941}
+   {"L": 128000, "entrada": 0.1, "salida_tokens": 1000, "ahorro": 0.4725, "usd_1000": 6.2846}
+   {"L": 128000, "entrada": 2, "salida_tokens": 23, "ahorro": 0.5857, "usd_1000": 150.0691}
+   {"L": 128000, "entrada": 2, "salida_tokens": 300, "ahorro": 0.5791, "usd_1000": 149.9942}
+   {"L": 128000, "entrada": 2, "salida_tokens": 1000, "ahorro": 0.5632, "usd_1000": 149.8049}
+   {"L": 128000, "entrada": 4, "salida_tokens": 23, "ahorro": 0.5882, "usd_1000": 301.4073}
+   {"L": 128000, "entrada": 4, "salida_tokens": 300, "ahorro": 0.5816, "usd_1000": 301.2575}
+   {"L": 128000, "entrada": 4, "salida_tokens": 1000, "ahorro": 0.5656, "usd_1000": 300.8789}
+## salida_maxima_para_20
+   {"L": 1187, "razon": 4, "tokens": 504.8215}
+   {"L": 1187, "razon": 5, "tokens": 403.8572}
+   {"L": 1187, "razon": 8, "tokens": 252.4107}
+   {"L": 4000, "razon": 4, "tokens": 1701.1675}
+   {"L": 4000, "razon": 5, "tokens": 1360.934}
+   {"L": 4000, "razon": 8, "tokens": 850.5838}
+   {"L": 16000, "razon": 4, "tokens": 6804.6701}
+   {"L": 16000, "razon": 5, "tokens": 5443.7361}
+   {"L": 16000, "razon": 8, "tokens": 3402.335}
+   {"L": 64000, "razon": 4, "tokens": 27218.6804}
+   {"L": 64000, "razon": 5, "tokens": 21774.9443}
+   {"L": 64000, "razon": 8, "tokens": 13609.3402}
+## reintentos
+   {"aviso": "cortada", "politica": "E", "n": 3205, "reintentos_pct": 39.6256, "ahorro": 0.1497, "ic": [0.1304, 0.1693], "aciertos": 1275, "aciertos_sin": 1334, "aciertos_completo": 966, "perdidos": 64, "perdidos_sin": 141, "ganados": 373}
+   {"aviso": "no_consta", "politica": "E", "n": 3205, "reintentos_pct": 3.869, "ahorro": 0.5021, "ic": [0.492, 0.512], "aciertos": 1335, "aciertos_sin": 1334, "aciertos_completo": 966, "perdidos": 139, "perdidos_sin": 141, "ganados": 508}
+   {"aviso": "palabra_ajena", "politica": "E", "n": 3205, "reintentos_pct": 50.234, "ahorro": 0.0326, "ic": [0.0136, 0.0523], "aciertos": 1221, "aciertos_sin": 1334, "aciertos_completo": 966, "perdidos": 50, "perdidos_sin": 141, "ganados": 305}
+   {"aviso": "ideal", "politica": "E", "n": 3205, "reintentos_pct": 4.3994, "ahorro": 0.4984, "ic": [0.4882, 0.5083], "aciertos": 1475, "aciertos_sin": 1334, "aciertos_completo": 966, "perdidos": 0, "perdidos_sin": 141, "ganados": 509}
+   {"aviso": "ideal_por_evidencia", "politica": "E", "n": 3205, "reintentos_pct": 1.1544, "ahorro": 0.5282, "ic": [0.5198, 0.5366], "aciertos": 1335, "aciertos_sin": 1334, "aciertos_completo": 966, "perdidos": 139, "perdidos_sin": 141, "ganados": 508}
+   {"aviso": "cortada", "politica": "prior", "n": 350, "reintentos_pct": 35.7143, "ahorro": 0.1162, "ic": [0.055, 0.177], "aciertos": 135, "aciertos_sin": 144, "aciertos_completo": 92, "perdidos": 5, "perdidos_sin": 10, "ganados": 48}
+   {"aviso": "no_consta", "politica": "prior", "n": 350, "reintentos_pct": 2.8571, "ahorro": 0.4432, "ic": [0.4118, 0.4731], "aciertos": 145, "aciertos_sin": 144, "aciertos_completo": 92, "perdidos": 9, "perdidos_sin": 10, "ganados": 62}
+   {"aviso": "palabra_ajena", "politica": "prior", "n": 350, "reintentos_pct": 45.1429, "ahorro": 0.0131, "ic": [-0.0463, 0.0736], "aciertos": 125, "aciertos_sin": 144, "aciertos_completo": 92, "perdidos": 4, "perdidos_sin": 10, "ganados": 37}
+   {"aviso": "ideal", "politica": "prior", "n": 350, "reintentos_pct": 2.8571, "ahorro": 0.4426, "ic": [0.4105, 0.4729], "aciertos": 154, "aciertos_sin": 144, "aciertos_completo": 92, "perdidos": 0, "perdidos_sin": 10, "ganados": 62}
+   {"aviso": "ideal_por_evidencia", "politica": "prior", "n": 350, "reintentos_pct": 0.0, "ahorro": 0.4745, "ic": [0.4497, 0.4981], "aciertos": 144, "aciertos_sin": 144, "aciertos_completo": 92, "perdidos": 10, "perdidos_sin": 10, "ganados": 62}
+   {"aviso": "cortada", "politica": "bm25_docs", "n": 350, "reintentos_pct": 34.5714, "ahorro": 0.3395, "ic": [0.2826, 0.3948], "aciertos": 116, "aciertos_sin": 120, "aciertos_completo": 92, "perdidos": 16, "perdidos_sin": 26, "ganados": 40}
+   {"aviso": "no_consta", "politica": "bm25_docs", "n": 350, "reintentos_pct": 4.0, "ahorro": 0.6349, "ic": [0.6072, 0.6606], "aciertos": 122, "aciertos_sin": 120, "aciertos_completo": 92, "perdidos": 24, "perdidos_sin": 26, "ganados": 54}
+   {"aviso": "palabra_ajena", "politica": "bm25_docs", "n": 350, "reintentos_pct": 47.1429, "ahorro": 0.2048, "ic": [0.148, 0.263], "aciertos": 116, "aciertos_sin": 120, "aciertos_completo": 92, "perdidos": 8, "perdidos_sin": 26, "ganados": 32}
+   {"aviso": "ideal", "politica": "bm25_docs", "n": 350, "reintentos_pct": 7.4286, "ahorro": 0.6034, "ic": [0.5702, 0.6345], "aciertos": 146, "aciertos_sin": 120, "aciertos_completo": 92, "perdidos": 0, "perdidos_sin": 26, "ganados": 54}
+   {"aviso": "ideal_por_evidencia", "politica": "bm25_docs", "n": 350, "reintentos_pct": 72.2857, "ahorro": -0.0363, "ic": [-0.0898, 0.0162], "aciertos": 120, "aciertos_sin": 120, "aciertos_completo": 92, "perdidos": 1, "perdidos_sin": 26, "ganados": 29}
+## reintento_maximo
+   {"equilibrio": 0.5424, "ic": [0.5353, 0.5493], "para_20": 0.3424}
+## evidencia_completa_de_3205
+   {"full": 3205, "E": 3168, "prior": 3193, "bm25_docs": 811, "A_bm25": 1372, "B_bm25": 1326, "A": 3175, "C": 3107, "I": 3084, "recorte_mismos_tokens_que_E": 451}
+## valor_error
+   {"ahorro_por_pregunta": 0.0014, "perdidas_brutas_E": {"tasa": 0.044, "v": 0.0315, "ic": [0.027, 0.0375]}, "solo_evidencia_perdida": {"tasa": 0.0115, "v": 0.1202, "ic": [0.0904, 0.1735]}, "por_precio": [{"entrada": 0.1, "razon": 5, "v_bruta": 0.0013, "v_evidencia": 0.005}, {"entrada": 0.5, "razon": 5, "v_bruta": 0.0077, "v_evidencia": 0.0293}, {"entrada": 2, "razon": 5, "v_bruta": 0.0315, "v_evidencia": 0.1201}, {"entrada": 4, "razon": 5, "v_bruta": 0.0633, "v_evidencia": 0.2412}, {"entrada": 10, "razon": 5, "v_bruta": 0.1586, "v_evidencia": 0.6045}]}
+## amortizacion
+   {"coste_fijo": 500, "entrada": 0.1, "preguntas": 8601465.6132}
+   {"coste_fijo": 500, "entrada": 2, "preguntas": 360664.5362}
+   {"coste_fijo": 500, "entrada": 4, "preguntas": 179569.6256}
+   {"coste_fijo": 500, "entrada": 10, "preguntas": 71646.0514}
+   {"coste_fijo": 5000, "entrada": 0.1, "preguntas": 86014656.1325}
+   {"coste_fijo": 5000, "entrada": 2, "preguntas": 3606645.3622}
+   {"coste_fijo": 5000, "entrada": 4, "preguntas": 1795696.256}
+   {"coste_fijo": 5000, "entrada": 10, "preguntas": 716460.5142}
+## historicas
+   {"LXII_ahorro": 0.495, "LXII_f": 0.5618, "LXII_cpu_total_ahorro": 0.4255, "LXII_usd_por_1000": 1.0471, "LXII_valor_error_5_de_150": 0.0314, "LXII_N_1_25_0_1": 2.9161, "LXV_ahorro_entrada": 0.5229, "LXV_f": 0.5787, "LXVI_ridge_reintento": 0.3036, "LXVII_A30_reintento": 0.1926, "LXVII_A50_reintento": 0.2358, "LXVII_reintento_max_equilibrio": 0.8205, "LXVII_reintento_max_20": 0.6205, "LXVII_reintento_max_60": 0.2205, "LXVII_usd_por_1000": 0.1368, "LXVII_perdidas_por_1000": 0.8286, "LXVII_valor_error": 0.1651, "LXIII_conservadora": -0.1871, "LXII_LLMLingua2_cpu_s_por_pregunta": 43.18, "LXII_hibrido_cpu_s_por_pregunta": 4.495}
+## tarifas_reales
+   {"tarifa": "0,10/0,50", "ahorro_sin_cache": 0.4464, "usd_por_millon_preguntas": 58.1296, "preguntas_por_contexto_para_empatar": 2.801, "f": 0.5438, "valor_error_bruto": 0.0013}
+   {"tarifa": "2/10", "ahorro_sin_cache": 0.5323, "usd_por_millon_preguntas": 1386.3298, "preguntas_por_contexto_para_empatar": 3.2754, "f": 0.6143, "valor_error_bruto": 0.0315}
+   {"tarifa": "4/20", "ahorro_sin_cache": 0.5346, "usd_por_millon_preguntas": 2784.4353, "preguntas_por_contexto_para_empatar": 3.2977, "f": 0.617, "valor_error_bruto": 0.0633}
+   {"tarifa": "8/40", "ahorro_sin_cache": 0.5357, "usd_por_millon_preguntas": 5580.6462, "preguntas_por_contexto_para_empatar": 3.16, "f": 0.6024, "valor_error_bruto": 0.1269}
+## prompts_menores_de_512
+   85
+## recorte
+   {"n": 150, "E_vs_recorte": {"politica": "E", "rival": "recorte", "n": 150, "ent": 452.78, "ent_rival": 452.7467, "sal": 21.8533, "sal_rival": 18.7333, "ahorro_entrada": -0.0001, "coste_1000": 1.0922, "coste_rival_1000": 1.0554, "ahorro_total": -0.0349, "ahorro_ic": [-0.0516, -0.0199], "aciertos": 59, "aciertos_rival": 27, "dif_pp": 21.3333, "dif_ic": [14.6667, 28.6667], "ganados": 34, "perdidos": 2, "p": 0.0, "perdidos_pct": 1.3333, "exactos": [8, 10, 6, 8], "coste_por_acierto": 0.0028, "coste_por_acierto_rival": 0.0059, "limite_neto": true, "limite_estricto": false}}
+## cpu_generacion
+   {"n": 26, "cpu_s": {"E": 3.8434, "recorte": 3.4072, "full": 5.8318}, "ahorro_cpu_E": 0.3337, "ic": [0.228, 0.4294]}
+## estabilidad_entre_equipos
+   {"E": {"n": 150, "identicas": 121, "pierde": 3, "gana": 3, "mismos_tokens": true}, "full": {"n": 26, "identicas": 22, "pierde": 0, "gana": 1, "mismos_tokens": true}}

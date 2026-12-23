@@ -1,0 +1,28 @@
+POTENCIA: comparaciones pareadas por ventana (mismo texto en ambas ramas)
+comparacion                           n    dlnPPL       ee        t   cambio %                 IC95 %  resoluble
+test: PREINSCRITO 2.5-m15 / 4-m31   128  +1.32625  0.01234  +107.51    +276.69 [  +267.69,  +285.91]  SI
+test: 4-m31 vs BF16                 128  +0.16138  0.00443   +36.44     +17.51 [   +16.50,   +18.54]  SI
+test: 4.25-m31 vs BF16  (irreducible)  128  +0.11301  0.00358   +31.59     +11.96 [   +11.18,   +12.75]  SI
+test: 2.5-m15 vs BF16               128  +1.48763  0.01203  +123.70    +342.66 [  +332.35,  +353.21]  SI
+test: 4.25-m31 vs 4-m31             128  -0.04837  0.00305   -15.86      -4.72 [    -5.29,    -4.15]  SI
+dev: 2.5-m15 / 4-m31 (analogo dev)   24  +1.34393  0.03108   +43.24    +283.41 [  +260.75,  +307.49]  SI
+dev: 4-m31 vs BF16                   24  +0.16876  0.00822   +20.52     +18.38 [   +16.49,   +20.31]  SI
+dev: 4.25-m31 vs BF16  (irreducible)   24  +0.12294  0.00733   +16.78     +13.08 [   +11.47,   +14.72]  SI
+dev: 4.25-m31 vs 4-m31               24  -0.04583  0.00662    -6.92      -4.48 [    -5.71,    -3.23]  SI
+dev: 4-m31 vs 4-m15                  24  -0.01314  0.00330    -3.99      -1.31 [    -1.94,    -0.67]  SI
+dev: 4.25-m31 vs 4.25-m15            24  -0.00437  0.00295    -1.48      -0.44 [    -1.01,    +0.14]  NO (IC95 cruza 0)
+dev: 3-m15 vs 3-m31                  24  -0.01044  0.00551    -1.89      -1.04 [    -2.10,    +0.04]  NO (IC95 cruza 0)
+dev: 3-m31 vs 3-m27 (sensitivity|res=1)   24  -0.08851  0.01281    -6.91      -8.47 [   -10.74,    -6.14]  SI
+dev: 3-m31 vs 3-m29 (diag|res=1)     24  -0.44392  0.01758   -25.26     -35.85 [   -38.02,   -33.60]  SI
+dev: 3-m31 vs 3-m23 (protect|res=1)   24  -0.26739  0.01951   -13.71     -23.46 [   -26.33,   -20.48]  SI
+dev: 3-m15 vs 3-m11 (sensitivity)    24  -0.11473  0.01361    -8.43     -10.84 [   -13.19,    -8.43]  SI
+dev: 4-m00 vs 4-m15 (trellis OFF)    24  +2.26797  0.08667   +26.17    +865.97 [  +715.06, +1044.83]  SI
+dev: 4.25-m00 vs 4.25-m15 (trellis OFF)   24  +0.57097  0.02138   +26.70     +77.00 [   +69.73,   +84.57]  SI
+
+FACTORIAL a 3 bits, mitad con trellis=1 (16 mascaras impares, dev raw_ppl):
+   {1: 72.072, 3: 48.21, 5: 62.029, 7: 45.875, 9: 65.429, 11: 39.438, 13: 65.846, 15: 35.164, 17: 63.433, 19: 47.985, 21: 58.442, 23: 46.425, 25: 57.479, 27: 38.821, 29: 55.389, 31: 35.533}
+  efecto principal (razon geometrica de PPL al activar la bandera, dentro de trellis=1):
+    diag         x0.6717  (n=8 vs 8)
+    sensitivity  x0.9337  (n=8 vs 8)
+    protect      x0.8677  (n=8 vs 8)
+    residual     x0.9408  (n=8 vs 8)

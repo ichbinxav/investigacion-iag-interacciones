@@ -1,0 +1,21 @@
+== t1 (GL(3,2))
+GL(3,2) optimo 579
+solo A, 6 ordenes, primera, dos               total 585 sobre optimo +1.0 %  optimos 162/168
+solo A, 6 ordenes, primera+ligera, dos        total 585 sobre optimo +1.0 %  optimos 162/168
+solo A, 6 ordenes, primera+ligera, dos+jordan total 579 sobre optimo +0.0 %  optimos 168/168
+A y traspuesta, 6 ordenes                     total 585 sobre optimo +1.0 %  optimos 162/168
+4 formas, orden fijo                          total 597 sobre optimo +3.1 %  optimos 150/168
+4 formas x 6 ordenes (d1)                     total 579 sobre optimo +0.0 %  optimos 168/168
+swap3 (libro) 4 formas x 6 ordenes            total 609 sobre optimo +5.2 %  optimos 138/168
+== t2 (GL(4,2) entero, 4 trozos; parte 0 y 1 de la primera ejecucion)
+0 5040 gauss 27824 opt 27569 optimos 4785 cert 1605 falsas 0
+1 5040 gauss 29695 opt 28900 optimos 4264 cert 998 falsas 0
+2 5040 gauss 29655 opt 28897 optimos 4300 cert 1014 falsas 0 7.2s
+3 5040 gauss 30258 opt 29244 optimos 4047 cert 910 falsas 0 7.6s
+== t3 (GL(5,2), 2000 al azar)
+muestra 2000 22.2s
+opt    total 16376 sobre optimo +0.0 % optimos 2000/2000
+g120   total 17476 sobre optimo +6.7 % optimos 1029/2000
+g24    total 17826 sobre optimo +8.9 % optimos 833/2000
+pmh    total 19398 sobre optimo +18.5 % optimos 342/2000
+libro  total 27770 sobre optimo +69.6 % optimos 34/2000

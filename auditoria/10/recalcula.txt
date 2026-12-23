@@ -1,0 +1,30 @@
+1. fastquot_final.csv (CSR): ahorro total cociente frente a cache completa
+0 4 cociente/completa -111.78 [-119.81, -103.69] | cociente frente a BFS directa: veces 2.81 [2.67, 2.95]
+0 16 cociente/completa -113.37 [-122.85, -103.78] | cociente frente a BFS directa: veces 7.84 [7.39, 8.33]
+0 64 cociente/completa -79.34 [-87.33, -71.22] | cociente frente a BFS directa: veces 18.44 [17.17, 19.58]
+0 256 cociente/completa 21.16 [10.76, 30.25] | cociente frente a BFS directa: veces 51.04 [45.99, 56.22]
+1 4 cociente/completa -143.47 [-151.82, -134.63] | cociente frente a BFS directa: veces 4.30 [4.08, 4.53]
+1 16 cociente/completa -120.38 [-132.91, -109.15] | cociente frente a BFS directa: veces 10.64 [10.12, 11.21]
+1 64 cociente/completa -37.71 [-46.27, -29.37] | cociente frente a BFS directa: veces 25.53 [24.10, 26.96]
+1 256 cociente/completa 23.00 [16.76, 28.56] | cociente frente a BFS directa: veces 57.52 [53.76, 61.53]
+2. goal_final.csv: modo 6 / BFS directa (modo 2)
+0 64 12.65 [6.15, 26.08]
+0 256 26.14 [13.49, 52.01]
+1 64 29.59 [23.10, 36.89]
+1 256 59.10 [53.25, 65.21]
+3. irreversible: veces que tarda la dominancia respecto a la bidireccional
+random 40 suma 17.76 [11.13, 31.66] | mediana de cocientes 31.91 | 3 peores mundos aportan 13 % del tiempo
+reset 40 suma 3.30 [1.59, 6.85] | mediana de cocientes 3.17 | 3 peores mundos aportan 40 % del tiempo
+grid 40 suma 7.18 [4.90, 11.30] | mediana de cocientes 10.58 | 3 peores mundos aportan 18 % del tiempo
+grid49 20 suma 3.25 [2.54, 3.96] | mediana de cocientes 3.70 | 3 peores mundos aportan 19 % del tiempo
+4. grupos 274 mundos 7 familias; producto=orden en 274 ; fallos 0
+5. calibracion H65: optimo por metodo (y si cae en el borde)
+7 fijo_sr 650.0 1610.9 interior
+7 todo_sr 250.0 1326.2 interior
+7 perezoso 1.0 2114.6 interior
+8 fijo_sr 1600.0 3631.1 interior
+8 todo_sr 650.0 2682.9 interior
+8 perezoso 1.0 4530.5 interior
+9 fijo_sr 6500.0 12036.1 interior
+9 todo_sr 1600.0 8508 interior
+9 perezoso 1.0 16354.8 interior

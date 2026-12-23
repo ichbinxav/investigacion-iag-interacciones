@@ -1,0 +1,24 @@
+{
+ "prueba": "compensacion_posterior",
+ "programa": "compensacion_05B/posterior.py",
+ "sha_programa": "21cd9364d27749e7",
+ "rutas_cambiadas": [
+  [
+   "/private/tmp/claude-501/s/042050857586/scratchpad/compensacion/",
+   1
+  ]
+ ],
+ "args": [],
+ "codigo": 0,
+ "segundos": 4.1,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "posterior.json",
+   "publicado": "compensacion_05B/posterior.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

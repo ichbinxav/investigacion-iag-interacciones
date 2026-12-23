@@ -1,0 +1,40 @@
+--- examen, desde las perdidas guardadas
+partida 49.769 igual que examen.json True
+sencillo 44.3962 igual que examen.json True
+una_ronda_nueva 44.218 igual que examen.json True
+una_pasada_extrapolada 44.5673 igual que examen.json True
+una_pasada_medida 43.9827 igual que examen.json True
+rondas 42.9215 igual que examen.json True
+original 23.8574 igual que examen.json True
+huellas y bytes de los 6 repartos: cuadran
+12 intervalos: repiten
+dependencia: autocorrelacion lag1 de rondas-control 0.106
+tramos 32 [-2.91, -1.91]
+tramos 64 [-2.94, -1.86]
+--- suma prevista y real en las MISMAS 64 ventanas (sin ruido de muestra entre ambas): la diferencia es interaccion
+una_ronda_nueva n 30 suma -0.1838 real -0.1401 interaccion [0.0437, 0.0197, 0.0679] ventanas con real>suma 43 / 64
+   real en validacion -0.1178  proporcion validacion/calibracion 0.841
+  extrapolada con sus niveles MEDIDOS: una_pasada_extrapolada n 33 suma -0.1769 real -0.1276 interaccion [0.0492, 0.0229, 0.0754] ventanas con real>suma 46 / 64
+   real en validacion -0.1082  proporcion validacion/calibracion 0.848
+una_pasada_medida n 31 suma -0.1956 real -0.1399 interaccion [0.0557, 0.0316, 0.0803] ventanas con real>suma 41 / 64
+   real en validacion -0.124  proporcion validacion/calibracion 0.886
+ronda 1 completa n 21 suma -0.0573 real -0.0385 interaccion [0.0189, 0.0046, 0.0332] ventanas con real>suma 38 / 64
+ronda 1 prudente n 12 suma -0.0504 real -0.0387 interaccion [0.0117, 0.0021, 0.0213] ventanas con real>suma 40 / 64
+   validacion -0.0297
+ronda 2 completa n 8 suma -0.0087 real -0.0029 interaccion [0.0058, 0.0006, 0.011] ventanas con real>suma 39 / 64
+ronda 3 completa n 8 suma -0.0087 real -0.0029 interaccion [0.0058, 0.0006, 0.011] ventanas con real>suma 39 / 64
+ronda 3 prudente n 2 suma -0.0041 real -0.0042 interaccion [-0.0001, -0.0011, 0.0009] ventanas con real>suma 30 / 64
+   validacion -0.0045
+ronda 4 completa n 6 suma -0.0017 real 0.003 interaccion [0.0047, 0.0011, 0.0083] ventanas con real>suma 37 / 64
+ronda 5 completa n 5 suma -0.0044 real -0.002 interaccion [0.0024, 0.0003, 0.0045] ventanas con real>suma 39 / 64
+ronda 5 prudente n 3 suma -0.0029 real -0.0021 interaccion [0.0008, -0.0004, 0.002] ventanas con real>suma 37 / 64
+   validacion -0.0016
+ronda 6 completa n 2 suma -0.0005 real 0.0001 interaccion [0.0006, -0.0003, 0.0014] ventanas con real>suma 29 / 64
+ronda 7 completa n 2 suma -0.0007 real 0.0 interaccion [0.0007, -0.0003, 0.0017] ventanas con real>suma 38 / 64
+--- a igual gasto: sencillo + UNA ronda contra la mejor pasada unica, validacion (256)
+ronda1/control [-1.01, -1.53, -0.5] tramos de 8 [-1.54, -0.46] mejor en 149
+final/control [-1.61, -2.1, -1.13] tramos de 8 [-2.13, -1.07] mejor en 167
+final/ronda1 [-0.6, -0.83, -0.37] tramos de 8 [-0.79, -0.41] mejor en 158
+ronda1/sencillo [-2.92, -3.43, -2.42] tramos de 8 [-3.41, -2.42] mejor en 192
+una_ronda_nueva/sencillo [-1.32, -1.85, -0.78] tramos de 8 [-1.9, -0.75] mejor en 160
+medidas de calibracion: ronda 1 94  control medido 188

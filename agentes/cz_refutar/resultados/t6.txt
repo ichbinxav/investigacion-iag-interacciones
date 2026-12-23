@@ -1,0 +1,10 @@
+N 121 {1: {16: 86.8, 32: 73.6, 64: 47.1}, 3: {16: 65.1, 32: 39.4, 64: 10.2}, 6: {16: 41.9, 32: 15.1, 64: 0.9}, 12: {16: 16.7, 32: 2.0, 64: 0.0}, 18: {16: 6.3, 32: 0.2, 64: 0.0}, 24: {16: 2.2, 32: 0.0, 64: 0.0}, 60: {16: 0.0, 32: 0.0, 64: 0.0}}
+  con 16 lecturas, minimo de entradas distintas para dejar pasar <=5 %: 20 de 121
+  con 32 lecturas, minimo de entradas distintas para dejar pasar <=5 %: 10 de 121
+N 127 {1: {16: 87.4, 32: 74.8, 64: 49.6}, 3: {16: 66.5, 32: 41.5, 64: 11.9}, 6: {16: 43.8, 32: 16.8, 64: 1.3}, 12: {16: 18.3, 32: 2.5, 64: 0.0}, 18: {16: 7.3, 32: 0.3, 64: 0.0}, 24: {16: 2.7, 32: 0.0, 64: 0.0}, 60: {16: 0.0, 32: 0.0, 64: 0.0}}
+  con 16 lecturas, minimo de entradas distintas para dejar pasar <=5 %: 21 de 127
+  con 32 lecturas, minimo de entradas distintas para dejar pasar <=5 %: 10 de 127
+entradas distintas entre 0 y 5 %: 13 de 425 falsos; se cuelan con 16 lecturas (esperado) 64.2 %
+entradas distintas entre 5 y 10 %: 28 de 425 falsos; se cuelan con 16 lecturas (esperado) 24.4 %
+entradas distintas entre 10 y 20 %: 49 de 425 falsos; se cuelan con 16 lecturas (esperado) 4.9 %
+entradas distintas entre 20 y 101 %: 335 de 425 falsos; se cuelan con 16 lecturas (esperado) 0.1 %

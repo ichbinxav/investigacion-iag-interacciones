@@ -1,0 +1,30 @@
+[turno] empieza 08:58:35
+  H self_attn.q_proj huella 1609 MB, maxima 1609 MB
+  H self_attn.o_proj huella 1672 MB, maxima 1672 MB
+  H mlp.gate_proj huella 1674 MB, maxima 1674 MB
+  H mlp.down_proj huella 1876 MB, maxima 1876 MB
+  fin cuantizar huella 2279 MB, maxima 2279 MB
+comp3 capa 0 15 s huella 2279 MB, maxima 2279 MB
+  fin cuantizar huella 2283 MB, maxima 2283 MB
+comp3 capa 1 29 s huella 2283 MB, maxima 2283 MB
+comp3 ensayo (cal reservada) PPL 9553619.2698 44 s huella 1827 MB, maxima 2283 MB
+comp3 FIN bytes 11688960 t 44 huella 1827 MB, maxima 2283 MB
+       43.91 real        24.35 user         1.36 sys
+          1778827264  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              115035  page reclaims
+                  74  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   4  voluntary context switches
+               26983  involuntary context switches
+        163916050144  instructions retired
+         48229478699  cycles elapsed
+          2394147024  peak memory footprint
+[turno] acaba 08:59:19 codigo 0

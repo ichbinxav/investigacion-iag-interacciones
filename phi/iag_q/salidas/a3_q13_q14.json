@@ -1,0 +1,189 @@
+{
+ "q13": {
+  "hipotesis": 893,
+  "voraz": [
+   9.928331466965286,
+   12
+  ],
+  "optimo": [
+   9.886898096304591,
+   11
+  ],
+  "cota_informacion": [
+   9.853303471444569,
+   10
+  ],
+  "fijo_natural": [
+   12.752519596864502,
+   16
+  ],
+  "fijo_mejorado": [
+   11.296752519596865,
+   16
+  ],
+  "orden": [
+   15,
+   3,
+   4,
+   9,
+   10,
+   5,
+   6,
+   12,
+   11,
+   0,
+   7,
+   13,
+   2,
+   8,
+   14,
+   1
+  ],
+  "seg_dp": 2.8073926670040237,
+  "tabla_completa": 16
+ },
+ "q14": {
+  "fuera_de_gramatica": 64643,
+  "quedan_medio": 6.3232523243042555,
+  "p_media": 0.5069071670559844,
+  "histograma_errores": {
+   "1": 5422,
+   "2": 13916,
+   "3": 19499,
+   "4": 16021,
+   "5": 7652,
+   "6": 1938,
+   "7": 195
+  },
+  "fraccion_total_media": 0.20022276193864766,
+  "deteccion": [
+   {
+    "comprobaciones": 1,
+    "detecta": 0.5069071670559844,
+    "detecta_si_falla_en_1": 0.16469937292511985
+   },
+   {
+    "comprobaciones": 2,
+    "detecta": 0.7603607505839766,
+    "detecta_si_falla_en_1": 0.32939874585023976
+   },
+   {
+    "comprobaciones": 3,
+    "detecta": 0.8870875423479727,
+    "detecta_si_falla_en_1": 0.49409811877535964
+   },
+   {
+    "comprobaciones": 4,
+    "detecta": 0.9504509382299708,
+    "detecta_si_falla_en_1": 0.6587974917004795
+   },
+   {
+    "comprobaciones": 5,
+    "detecta": 0.9820862274337515,
+    "detecta_si_falla_en_1": 0.8223902618959793
+   },
+   {
+    "comprobaciones": 6,
+    "detecta": 0.9969834320808131,
+    "detecta_si_falla_en_1": 0.9640354112873478
+   },
+   {
+    "comprobaciones": 8,
+    "detecta": 1.0,
+    "detecta_si_falla_en_1": 1.0
+   },
+   {
+    "comprobaciones": 16,
+    "detecta": 1.0,
+    "detecta_si_falla_en_1": 1.0
+   }
+  ]
+ },
+ "regla": [
+  {
+   "fallos": 1,
+   "funciones": 5422,
+   "p": 0.16469937292511988,
+   "tres_partido_p": 18.399483585392844,
+   "detecta_con_reposicion": 0.9622943001997661,
+   "necesarias_sin_repetir": 6.133161195130948,
+   "puntos_que_quedan": 6.133161195130948
+  },
+  {
+   "fallos": 2,
+   "funciones": 13916,
+   "p": 0.3254527162977867,
+   "tres_partido_p": 9.305367921816615,
+   "detecta_con_reposicion": 0.9751906026902003,
+   "necesarias_sin_repetir": 4.909313020983041,
+   "puntos_que_quedan": 6.203578614544409
+  },
+  {
+   "fallos": 3,
+   "funciones": 19499,
+   "p": 0.4814093030411816,
+   "tres_partido_p": 6.286527514231499,
+   "detecta_con_reposicion": 0.9832236520012634,
+   "necesarias_sin_repetir": 3.348787117288066,
+   "puntos_que_quedan": 6.286527514231499
+  },
+  {
+   "fallos": 4,
+   "funciones": 16021,
+   "p": 0.6311715872916795,
+   "tres_partido_p": 4.791086698707946,
+   "detecta_con_reposicion": 0.9950931411847869,
+   "necesarias_sin_repetir": 2.9621122277011422,
+   "puntos_que_quedan": 6.3881155982772615
+  },
+  {
+   "fallos": 5,
+   "funciones": 7652,
+   "p": 0.7722164140094093,
+   "tres_partido_p": 3.911761630946159,
+   "detecta_con_reposicion": 0.9986344054977286,
+   "necesarias_sin_repetir": 1.9844485101934135,
+   "puntos_que_quedan": 6.519602718243596
+  },
+  {
+   "fallos": 6,
+   "funciones": 1938,
+   "p": 0.8993808049535603,
+   "tres_partido_p": 3.3521671826625385,
+   "detecta_con_reposicion": 0.999706649577124,
+   "necesarias_sin_repetir": 1.7043343653250773,
+   "puntos_que_quedan": 6.704334365325077
+  },
+  {
+   "fallos": 7,
+   "funciones": 195,
+   "p": 1.0,
+   "tres_partido_p": 3.0,
+   "detecta_con_reposicion": 1.0,
+   "necesarias_sin_repetir": 1.0,
+   "puntos_que_quedan": 7.0
+  }
+ ],
+ "coste": [
+  {
+   "comprobaciones": 1,
+   "dentro": 10.928331466965286,
+   "fuera_detectada": "16 (hay que leer la tabla entera)"
+  },
+  {
+   "comprobaciones": 2,
+   "dentro": 11.928331466965286,
+   "fuera_detectada": "16 (hay que leer la tabla entera)"
+  },
+  {
+   "comprobaciones": 4,
+   "dentro": 13.928331466965286,
+   "fuera_detectada": "16 (hay que leer la tabla entera)"
+  },
+  {
+   "comprobaciones": 8,
+   "dentro": 16.0,
+   "fuera_detectada": "16 (hay que leer la tabla entera)"
+  }
+ ]
+}

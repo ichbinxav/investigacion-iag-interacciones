@@ -1,0 +1,17 @@
+{
+ "prueba": "politicas_rescore",
+ "programa": "politicas_contexto/rescore.py",
+ "sha_programa": "8652f811ea9f9fad",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 1.6,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+gptq 459383592 {'g_idx': 983040, 'qweight': 178913280, 'qzeros': 1397760, 'model.embed_tokens.weight': 272269312, 'weight': 86016, 'scales': 5591040, 'bias': 55296, 'model.norm.weight': 1792}
+embed==f16(orig bf16) primeras 20000 filas True
+H0 valor f16 10.50245140461242 valores distintos 3884 frac 3 bits bajos=0 0.997868287117132
+H exp f16 2.571356734345264
+subnormales 0.0032725685956116863
+corr con original 0.9871454365534342 err rel 0.02608779
+qzeros constantes 168 de 168 0x77777777 g_idx triviales 168
+awq 730652248 {'qweight': 178913280, 'qzeros': 1397760, 'lm_head.weight': 272269312, 'model.embed_tokens.weight': 272269312, 'weight': 86016, 'scales': 5591040, 'bias': 55296, 'model.norm.weight': 1792}
+cabeza==embed True
+embed==f16(orig bf16) primeras 20000 filas True
+corr con original 0.9548428065354696 err rel 0.095326185

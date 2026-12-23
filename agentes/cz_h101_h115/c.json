@@ -1,0 +1,26 @@
+{
+ "minima": {
+  "4": 156,
+  "3": 128,
+  "5": 48,
+  "None": 51,
+  "8": 1,
+  "7": 3,
+  "6": 13
+ },
+ "ops": {
+  "rev": "afin",
+  "flip": "afin",
+  "rot": "afin",
+  "shift": "choca",
+  "gray": "afin",
+  "prefixxor": "afin",
+  "paritymask": "choca",
+  "dropzeros": "acorta",
+  "tail": "acorta",
+  "init": "acorta",
+  "swap": "afin",
+  "orprev": "choca",
+  "andprev": "choca"
+ }
+}

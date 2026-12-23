@@ -1,0 +1,6 @@
+X0 720 {'frio_L': 58.4, 'reuso_L': 16.6, 'frio_arbol': 33.2, 'reuso_arbol': 13.0, 'reuso_acum': 9.7} reuso_L/frio_L 71.6 [65.8; 76.9] reuso_acum/frio_arbol 70.6 [67.4; 73.7] 
+W1 548 {'frio_L': 118.3, 'reuso_L': 109.8, 'frio_arbol': 109.7, 'reuso_arbol': 109.4, 'reuso_acum': 109.4} reuso_L/frio_L 7.2 [5.8; 8.6] reuso_acum/frio_arbol 0.2 [-0.1; 0.5] 
+W2 661 {'frio_L': 333.0, 'reuso_L': 330.0, 'frio_arbol': 329.9, 'reuso_arbol': 330.0, 'reuso_acum': 330.0} reuso_L/frio_L 0.9 [0.6; 1.2] reuso_acum/frio_arbol -0.0 [-0.1; 0.0] 
+R100 559 {'frio_L': 191.6, 'reuso_L': 112.2, 'frio_arbol': 132.5, 'reuso_arbol': 105.4, 'reuso_acum': 101.3} reuso_L/frio_L 41.5 [36.0; 46.1] reuso_acum/frio_arbol 23.5 [20.5; 26.6] 
+R300 589 {'frio_L': 352.2, 'reuso_L': 274.6, 'frio_arbol': 296.6, 'reuso_arbol': 269.9, 'reuso_acum': 264.9} reuso_L/frio_L 22.0 [18.6; 25.1] reuso_acum/frio_arbol 10.7 [9.1; 12.4] 
+M300 633 {'frio_L': 297.0, 'reuso_L': 244.8, 'frio_arbol': 268.7, 'reuso_arbol': 244.2, 'reuso_acum': 239.7} reuso_L/frio_L 17.6 [14.8; 20.2] reuso_acum/frio_arbol 10.8 [9.3; 12.4] 

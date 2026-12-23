@@ -1,0 +1,27 @@
+A 5 rondas | por id  2553.0 encargos, evita   18.0 ( 0.70 %),   27.00 USD | azar media  2549.9 encargos, evita   21.1 ( 0.82 %),   31.61 USD min-max evitados 8 38
+A 10 rondas | por id  2520.0 encargos, evita   51.0 ( 1.98 %),   76.50 USD | azar media  2505.9 encargos, evita   65.1 ( 2.53 %),   97.65 USD min-max evitados 56 76
+A 20 rondas | por id  2506.0 encargos, evita   65.0 ( 2.53 %),   97.50 USD | azar media  2479.1 encargos, evita   91.9 ( 3.57 %),  137.85 USD min-max evitados 77 102
+A 50 rondas | por id  2486.0 encargos, evita   85.0 ( 3.31 %),  127.50 USD | azar media  2459.8 encargos, evita  111.2 ( 4.33 %),  166.80 USD min-max evitados 93 123
+A2 5 rondas | por id  2552.0 encargos, evita   19.0 ( 0.74 %),   28.50 USD | azar media  2567.6 encargos, evita    3.4 ( 0.13 %),    5.08 USD min-max evitados 0 16
+A2 10 rondas | por id  2535.0 encargos, evita   36.0 ( 1.40 %),   54.00 USD | azar media  2491.1 encargos, evita   79.9 ( 3.11 %),  119.85 USD min-max evitados 52 96
+A2 20 rondas | por id  2485.0 encargos, evita   86.0 ( 3.35 %),  129.00 USD | azar media  2462.1 encargos, evita  108.9 ( 4.24 %),  163.35 USD min-max evitados 93 129
+A2 50 rondas | por id  2435.0 encargos, evita  136.0 ( 5.29 %),  204.00 USD | azar media  2433.9 encargos, evita  137.1 ( 5.33 %),  205.65 USD min-max evitados 126 158
+
+B. corte fijo de participantes (orden por id | azar, media de 20)
+  2414: ahorra 6.1 % | conserva 99.96 | 99.94 %  acierto oficial 99.23  votos minimos por imagen 34
+  2368: ahorra 7.9 % | conserva 99.93 | 99.92 %  acierto oficial 99.20  votos minimos por imagen 33
+  2200: ahorra 14.4 % | conserva 99.86 | 99.89 %  acierto oficial 99.25  votos minimos por imagen 29
+  2057: ahorra 20.0 % | conserva 99.86 | 99.87 %  acierto oficial 99.21  votos minimos por imagen 27
+  1800: ahorra 30.0 % | conserva 99.81 | 99.83 %  acierto oficial 99.18  votos minimos por imagen 26
+  1500: ahorra 41.7 % | conserva 99.76 | 99.76 %  acierto oficial 99.18  votos minimos por imagen 21
+  1285: ahorra 50.0 % | conserva 99.74 | 99.72 %  acierto oficial 99.19  votos minimos por imagen 19
+  1000: ahorra 61.1 % | conserva 99.72 | 99.62 %  acierto oficial 99.12  votos minimos por imagen 17
+  771: ahorra 70.0 % | conserva 99.68 | 99.51 %  acierto oficial 99.08  votos minimos por imagen 13
+  514: ahorra 80.0 % | conserva 99.45 | 99.31 %  acierto oficial 99.00  votos minimos por imagen 9
+  257: ahorra 90.0 % | conserva 98.83 | 98.10 %  acierto oficial 98.43  votos minimos por imagen 2
+acierto oficial con todos los votos 99.22 empates 4
+
+Reparto imagen a imagen (orden por id | 20 al azar)
+  | C | votos 278424 (45.9 % menos) = 1392 encargos, conserva 100.00 %, acierto oficial 99.22 % | votos 278830 (45.8 % menos) = 1394 encargos, conserva 100.00 %, acierto oficial 99.22 % | parametros | []
+  | D | votos 34012 (93.4 % menos) = 170 encargos, conserva 99.62 %, acierto oficial 99.05 % | votos 39642 (92.3 % menos) = 198 encargos, conserva 99.60 %, acierto oficial 99.08 % | parametros | [3. 3.]
+  | E | votos 110000 (78.6 % menos) = 550 encargos, conserva 99.56 %, acierto oficial 99.07 % | votos 142250 (72.3 % menos) = 711 encargos, conserva 99.49 %, acierto oficial 99.04 % | parametros | [11. 11.]

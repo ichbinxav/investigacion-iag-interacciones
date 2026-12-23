@@ -1,0 +1,50 @@
+{
+ "HANDOFF.md": {
+  "bytes": 3902,
+  "sha256": "b40dc09bc60479ab0a737f5b108a100d9d27e4072675f6283a2b9fe1fb0cb7d8"
+ },
+ "outputs/Benchmarks/Mac_Qwen/INFORME_LOCAL.md": {
+  "bytes": 4306,
+  "sha256": "8fe44780adc0638f4774d244dd520c50fdfd7f33acb1589528b078bb42ec8ae6"
+ },
+ "outputs/Benchmarks/Mac_Qwen/Interacciones/B.jsonl": {
+  "bytes": 56282,
+  "sha256": "0bddb278ee2b3125369c76f93e91c18bd900a4d19e4f366830c212ab672bacfe"
+ },
+ "outputs/Benchmarks/Mac_Qwen/Interacciones/run.log": {
+  "bytes": 587,
+  "sha256": "79fa70d2a42a4bcc2235770185789a278aa82db2c3c8bd344a84a5e44d2d3a0c"
+ },
+ "outputs/Benchmarks/Mac_Qwen/Interacciones/status.json": {
+  "bytes": 138,
+  "sha256": "b3bdcba48acc220172585002eefed9bab9193dc2c9da2d380e50e6d5079621d0"
+ },
+ "outputs/Benchmarks/Mac_Qwen/WeightLab_barrido/dev/b3-m00/run.log": {
+  "bytes": 374,
+  "sha256": "777e06ca84dd11978c2650f2040e36cc30f32d70b7d53c16a986250704618251"
+ },
+ "outputs/Benchmarks/Mac_Qwen/WeightLab_barrido/status.json": {
+  "bytes": 107,
+  "sha256": "5cdfcd5f5ecd03187c8939e02d9a5364f20461f22ead174331607df6c337c503"
+ },
+ "outputs/Benchmarks/Mac_Qwen/avance.json": {
+  "bytes": 1447,
+  "sha256": "1b5a187ec19108ac9332f38550f0f1e6029e64f93b03b2469cfddecbe18d5df3"
+ },
+ "outputs/Benchmarks/Mac_Qwen/ejemplos_perdidos.json": {
+  "bytes": 4900,
+  "sha256": "cd804d2db8796f7023cf585b1ee7ac54c1920d8aff33c39cbe1b3a2a2b28bb17"
+ },
+ "outputs/Benchmarks/Mac_Qwen/panel.html": {
+  "bytes": 4767,
+  "sha256": "107254fba6dcad781175407c91d87c54e17e8129858f0ec47b61fd9a098862aa"
+ },
+ "outputs/Benchmarks/Mac_Qwen/resumen.json": {
+  "bytes": 16095,
+  "sha256": "37ed29ca83a72bde4c4ede616b72d641caacf1fbadee855107543d07df2548fa"
+ },
+ "work/mac_campaign/entregar_avance.py": {
+  "bytes": 6558,
+  "sha256": "1f53f4f594ce23b70efd303b7f40aaebec97fde93386e44e3a3206f30c5a6273"
+ }
+}

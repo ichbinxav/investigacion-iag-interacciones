@@ -1,0 +1,12 @@
+tramo final n 7 modo 72 0.296 us, rival 0.355 us, diferencia 0.059 us = 1.4 pasos de reloj de 0,0417 us; valores distintos del modo 72: 6; repeticiones 7
+tramo final n 8 modo 72 0.575 us, rival 1.139 us, diferencia 0.564 us = 13.5 pasos de reloj de 0,0417 us; valores distintos del modo 72: 17; repeticiones 7
+tramo final n 9 modo 72 1.164 us, rival 5.943 us, diferencia 4.780 us = 114.6 pasos de reloj de 0,0417 us; valores distintos del modo 72: 36; repeticiones 5
+BFS 0 4 medida con 200.000 / 200 veces la de 1.000 = 7.58 | con 20.000: 3.43
+BFS 0 16 medida con 200.000 / 200 veces la de 1.000 = 8.18 | con 20.000: 2.35
+BFS 0 64 medida con 200.000 / 200 veces la de 1.000 = 5.61 | con 20.000: 1.89
+BFS 0 256 medida con 200.000 / 200 veces la de 1.000 = 2.73 | con 20.000: 1.08
+BFS 1 4 medida con 200.000 / 200 veces la de 1.000 = 5.53 | con 20.000: 2.12
+BFS 1 16 medida con 200.000 / 200 veces la de 1.000 = 6.87 | con 20.000: 2.13
+BFS 1 64 medida con 200.000 / 200 veces la de 1.000 = 4.98 | con 20.000: 1.61
+BFS 1 256 medida con 200.000 / 200 veces la de 1.000 = 4.38 | con 20.000: 1.00
+amortizacion [842, 1470, 3351, 5811, 1055, 1835, 3977, 7690]

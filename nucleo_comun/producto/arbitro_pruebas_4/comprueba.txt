@@ -1,0 +1,7 @@
+matriz p=0.005 {"matriz": 0.13522002300665018, "n": 16, "rival": 0.1016, "ahorro_nuevo": 0.1643700787401574}
+matriz p=0.01 {"matriz": 0.15438782746464638, "n": 16, "rival": 0.139, "ahorro_nuevo": 0.22805755395683458}
+matriz p=0.02 {"matriz": 0.21197919180979685, "n": 16, "rival": 0.2092, "ahorro_nuevo": 0.27151051625239}
+matriz p=0.05 {"matriz": 0.379843737992181, "n": 9, "rival": 0.377, "ahorro_nuevo": 0.23580901856763925}
+matriz p=0.1 {"matriz": 0.5833070685471856, "n": 7, "rival": 0.5863, "ahorro_nuevo": 0.1899635278262055}
+suelo nulo exacto {"0.001": 1706, "0.01": 1150}
+salida 142

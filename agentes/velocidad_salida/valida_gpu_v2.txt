@@ -1,0 +1,21 @@
+[turno] empieza 05:49:47
+{"formato": "mix", "entradas": 1, "error_max": 1.1682510375976562e-05, "misma_primera": "1/1", "logit_max": 18.54, "pasa": true, "modo": "gpu2"}
+{"formato": "mix", "entradas": 16, "error_max": 9.5367431640625e-06, "misma_primera": "16/16", "logit_max": 28.51, "pasa": true, "modo": "gpu2"}
+{"formato": "mix_rama", "entradas": 1, "error_max": 1.1682510375976562e-05, "misma_primera": "1/1", "logit_max": 18.54, "pasa": true, "modo": "gpu2"}
+{"formato": "mix_rama", "entradas": 16, "error_max": 9.5367431640625e-06, "misma_primera": "16/16", "logit_max": 28.51, "pasa": true, "modo": "gpu2"}
+{"formato": "q5", "entradas": 1, "error_max": 9.149312973022461e-06, "misma_primera": "1/1", "logit_max": 18.7, "pasa": true, "modo": "gpu2"}
+{"formato": "q5", "entradas": 16, "error_max": 1.1444091796875e-05, "misma_primera": "16/16", "logit_max": 28.45, "pasa": true, "modo": "gpu2"}
+{"formato": "q6", "entradas": 1, "error_max": 2.8908252716064453e-06, "misma_primera": "1/1", "logit_max": 18.54, "pasa": true, "modo": "gpu2"}
+{"formato": "q6", "entradas": 16, "error_max": 1.049041748046875e-05, "misma_primera": "16/16", "logit_max": 28.43, "pasa": true, "modo": "gpu2"}
+PUERTA ABIERTA
+gpu serie 1 hecha, carga (29.91455078125, 34.8974609375, 30.11083984375)
+{"fmt": "mix", "base_MB": 5.8, "huella_carga_MB": 338.7, "huella_uso_MB": 369.7, "pico_MB": 369.7, "ultimo_ms_gpu": 4.89}
+{"fmt": "q5", "base_MB": 5.5, "huella_carga_MB": 374.8, "huella_uso_MB": 405.8, "pico_MB": 405.8, "ultimo_ms_gpu": 4.29}
+{"fmt": "q6", "base_MB": 5.4, "huella_carga_MB": 447.3, "huella_uso_MB": 478.2, "pico_MB": 478.2, "ultimo_ms_gpu": 5.25}
+{"fmt": "mix", "base_MB": 5.4, "huella_carga_MB": 338.7, "huella_uso_MB": 369.8, "pico_MB": 369.8, "ultimo_ms_gpu": 4.14}
+{"fmt": "q5", "base_MB": 5.4, "huella_carga_MB": 374.9, "huella_uso_MB": 405.9, "pico_MB": 405.9, "ultimo_ms_gpu": 6.00}
+{"fmt": "q6", "base_MB": 5.3, "huella_carga_MB": 447.3, "huella_uso_MB": 478.3, "pico_MB": 478.3, "ultimo_ms_gpu": 7.39}
+{"fmt": "mix", "base_MB": 5.4, "huella_carga_MB": 338.8, "huella_uso_MB": 369.8, "pico_MB": 369.8, "ultimo_ms_gpu": 4.14}
+{"fmt": "q5", "base_MB": 5.4, "huella_carga_MB": 374.9, "huella_uso_MB": 405.9, "pico_MB": 405.9, "ultimo_ms_gpu": 4.02}
+{"fmt": "q6", "base_MB": 5.4, "huella_carga_MB": 447.3, "huella_uso_MB": 478.3, "pico_MB": 478.3, "ultimo_ms_gpu": 6.13}
+[turno] acaba 05:51:14 codigo 0

@@ -1,0 +1,8 @@
+﻿orden;caso;opcion_1;opcion_2;respuesta_arbitro;arbitro;nota
+22;C567803;pedir datos;rechazar;pedir datos;R2;
+29;C773370;pedir datos;rechazar;rechazar;R2;
+46;C857313;aceptar;rechazar;rechazar;R2;
+62;C050181;aceptar;NS;aceptar;R2;
+67;C047255;rechazar;aceptar;aceptar;R2;
+72;C674703;pedir datos;aceptar;aceptar;R2;
+96;C266565;rechazar;pedir datos;rechazar;R2;

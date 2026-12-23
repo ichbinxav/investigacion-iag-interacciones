@@ -1,0 +1,6 @@
+Escrito antes de medir. Pregunta: ¿la biblioteca aprendida ayuda a una búsqueda bidireccional?
+Semillas nuevas 5000-5019, 3 dominios, tareas y reglas de biblioteca de COGNITION_01 sin ajustar (16 macros, 128 contadores).
+Brazos: bidi (sin memoria), biblio (macros aprendidas + básicas), azar (16 macros al azar), mixto (mitad del presupuesto sin memoria y mitad con biblioteca).
+Presupuestos 100, 200, 500 y 2000. El trabajo de construir macros se suma aparte.
+Medida principal: aciertos en transferencia + novedad. La memoria aporta si el intervalo del 95 % por mundo de (mixto - bidi) queda entero por encima de 0 a presupuesto 200.
+Los demás presupuestos y brazos son descriptivos.

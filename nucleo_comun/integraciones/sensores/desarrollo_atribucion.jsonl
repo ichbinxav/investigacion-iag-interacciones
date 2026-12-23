@@ -1,0 +1,7 @@
+{"serie": "concrete", "crudo": [27, 11], "tipo": ["12", "16"], "mitad": [29, 6], "adaptive": [23, 6], "seg": 1.0}
+{"serie": "wine", "crudo": [23, 53], "tipo": ["tabla", "tabla"], "mitad": [22, 33], "adaptive": [25, 33], "seg": 0.8}
+{"serie": "abalone", "crudo": [72, 22], "tipo": ["6", "tabla"], "mitad": [52, 22], "adaptive": [47, 25], "seg": 3.1}
+{"serie": "air", "crudo": [175, 140], "tipo": ["tabla", "tabla"], "mitad": [106, 95], "adaptive": [114, 107], "seg": 4.5}
+{"serie": "power", "crudo": [246, 251], "tipo": ["tabla", "tabla"], "mitad": [217, 216], "adaptive": [216, 214], "seg": 5.0}
+{"serie": "bike", "crudo": [789, 428], "tipo": ["tabla", "tabla"], "mitad": [386, 331], "adaptive": [567, 473], "seg": 5.3}
+{"serie": "temperaturas", "crudo": [2034, 138], "tipo": ["tabla", "tabla"], "mitad": [593, 103], "adaptive": [388, 103], "seg": 5.2}

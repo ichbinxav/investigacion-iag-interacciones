@@ -1,0 +1,17 @@
+cadena: 0 mundos, 0 vidas
+cerca: 20 mundos, 2 vidas
+   nueva             428 obs, no llega  8,  2.7 s |
+   agente            659 obs, no llega 14,  7.0 s |  /nueva 1.53
+   memoria           400 obs, no llega  6,  7.5 s |  /nueva 0.94
+   inventora_otra    452 obs, no llega  8, 11.5 s |  /nueva 1.06
+   inventora         164 obs, no llega  2,  5.2 s |  /nueva 0.38  /agente 0.25  /memoria 0.40  /inventora_otra 0.35  /referencia 1.67
+   referencia        101 obs, no llega  0,  1.3 s |  /nueva 0.22
+decide: 0 mundos, 0 vidas
+indice: 0 mundos, 0 vidas
+TODOS: 20 mundos, 2 vidas
+   nueva             428 obs, no llega  8,  2.7 s |
+   agente            659 obs, no llega 14,  7.0 s |  /nueva 1.53
+   memoria           400 obs, no llega  6,  7.5 s |  /nueva 0.94
+   inventora_otra    452 obs, no llega  8, 11.5 s |  /nueva 1.06
+   inventora         164 obs, no llega  2,  5.2 s |  /nueva 0.38  /agente 0.25  /memoria 0.40  /inventora_otra 0.35  /referencia 1.67
+   referencia        101 obs, no llega  0,  1.3 s |  /nueva 0.22

@@ -1,0 +1,17 @@
+todas las funciones 2 puntos -> {0,1}: certificar cuesta {2}
+todas las funciones 3 puntos -> {0,1}: certificar cuesta {3}
+todas las funciones 4 puntos -> {0,1}: certificar cuesta {4}
+si el conjunto de llegada tiene 1 solo valor, cuesta 0 (hipotesis que falta: al menos 2 valores)
+PHI-56-58: 30300/300 = 101.0 puntos por funcion; exceso 30903-30300 = 603 = 2.01 por funcion (+1.99 %); resto 31907-30903 = 1004 = 10.04 por funcion aleatoria; tabla de las 400 = 40400
+factorizacion por R: 3000 casos, equivalencia exacta (es un 'si y solo si')
+afines mod 5 (25), Q de 1 puntos: separan 0 de 5
+afines mod 5 (25), Q de 2 puntos: separan 10 de 10
+afines mod 5 (25), Q de 3 puntos: separan 10 de 10
+tamano de llegada: fuera de la imagen rho^-1 no existe; p.ej. con Q de 3 puntos hay 125 valores y solo 25 son de la familia
+L_ij <= D_ij: 0 violaciones en 40000; la cota se alcanza en 40000/40000; si B esta mal (3 veces corta): 9278 violaciones
+decide con L>0: 7.8% de los pares; con cotas separadas por candidato: 1.8%
+poda en 20000 casos, veces que mata al mejor: incumbente completo 0; incumbente parcial 4080; con costes negativos 945
+funciones 'aguja' n=8: cota techo(log2 8) = 3, optimo real 7, voraz 7
+400 familias al azar: el optimo alcanza la cota log en 325; el voraz es peor que el optimo en peor caso en 12 y en media en 91; peor cociente de medias 1.308
+contraejemplo del voraz: q=3, optimo (peor,suma)=(2, 11), voraz=(3, 13), hipotesis: ['012201', '012202', '022122', '100110', '112101', '222121']
+cobertura de pares: el voraz usa mas puntos que el optimo en 89/300; tamano fijo optimo medio 4.25, adaptativo optimo (peor caso) 4.00

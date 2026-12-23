@@ -1,0 +1,10 @@
+Por separado, riesgo .05/29: media, minimo de documentos 29
+ cola 0.1 con 0..3 fallos [61, 83, 102, 119]
+ cola 0.05 con 0..3 fallos [125, 169, 208, 243]
+KL/(oscilacion^2/8), maximo en 20000 casos 0.999998255796573
+mix_337 KLx1000 max documento calibrado 1.443 | documentos de fuera por encima: 52 de 100 {'fr': 3, 'de': 9, 'ja': 14, 'ru': 20, 'codigo': 6}
+   cota 95% de media de min(KL,.02), x1000 {'en': np.float64(3.1), 'es': np.float64(2.76), 'zh': np.float64(3.1), 'ko': np.float64(2.64), 'ar': np.float64(2.64), 'hi': np.float64(2.38), 'fr': np.float64(5.12), 'de': np.float64(5.24), 'ja': np.float64(5.8), 'ru': np.float64(8.4), 'codigo': np.float64(5.08)}
+q5im KLx1000 max documento calibrado 2.010 | documentos de fuera por encima: 0 de 100 {'fr': 0, 'de': 0, 'ja': 0, 'ru': 0, 'codigo': 0}
+   cota 95% de media de min(KL,.02), x1000 {'en': np.float64(3.5), 'es': np.float64(3.48), 'zh': np.float64(3.62), 'ko': np.float64(3.26), 'ar': np.float64(3.16), 'hi': np.float64(2.88), 'fr': np.float64(5.2), 'de': np.float64(5.2), 'ja': np.float64(5.78), 'ru': np.float64(7.48), 'codigo': np.float64(4.94)}
+q4im KLx1000 max documento calibrado 6.710 | documentos de fuera por encima: 0 de 100 {'fr': 0, 'de': 0, 'ja': 0, 'ru': 0, 'codigo': 0}
+   cota 95% de media de min(KL,.02), x1000 {'en': np.float64(6.78), 'es': np.float64(6.38), 'zh': np.float64(6.46), 'ko': np.float64(5.4), 'ar': np.float64(5.24), 'hi': np.float64(4.84), 'fr': np.float64(7.8), 'de': np.float64(7.72), 'ja': np.float64(7.6), 'ru': np.float64(8.96), 'codigo': np.float64(6.88)}

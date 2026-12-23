@@ -1,0 +1,8 @@
+1e-05 0-199 original falsas 8 en 200000 de 3 universos; detecta 200 retraso mediana, p95, max 1.0 1.0 2
+1e-05 0-199 con palanca falsas 4 en 200000 de 2 universos; detecta 200 retraso mediana, p95, max 1.0 1.0 2
+1e-05 200-599 original falsas 174 en 400000 de 14 universos; detecta 400 retraso mediana, p95, max 1.0 1.0 2
+1e-05 200-599 con palanca falsas 23 en 400000 de 6 universos; detecta 400 retraso mediana, p95, max 1.0 1.0 2
+0.001 0-199 original falsas 21 en 200000 de 6 universos; detecta 200 retraso mediana, p95, max 1.0 3.0 5
+0.001 0-199 con palanca falsas 11 en 200000 de 1 universos; detecta 200 retraso mediana, p95, max 1.0 3.0 5
+0.001 200-599 original falsas 184 en 400000 de 8 universos; detecta 400 retraso mediana, p95, max 1.0 3.0 8
+0.001 200-599 con palanca falsas 14 en 400000 de 2 universos; detecta 400 retraso mediana, p95, max 1.0 3.0 8

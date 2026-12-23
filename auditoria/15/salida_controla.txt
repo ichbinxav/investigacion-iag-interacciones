@@ -1,0 +1,26 @@
+ANTES
+defectos presentes 20 de 20
+  - H90: «con 16 no fallo ninguno»
+  - faltan XV, XX, XLIV, LI, LVIII, LIX
+  - Q22 sin decir que falla con ruido
+  - 83 % sin decir que es la misma vara
+  - BM25 mas barato, omitido
+  - WL28: 0,8 % del modelo, omitido
+  - 12 preguntas donde bastan 7
+  - automejora «sin construir»
+  - ventanas, no citada
+  - phi_core, no citado
+  - (R) sobre cifras del refutador, sin avisar
+  - H65: rutas mas largas, omitido
+  - 5 comprobaciones sin su condicion
+  - no revisadas: faltan H70 y H100
+  - 579 sin decir que es Jordan y 3 bits
+  - INV: 445 de 450 «no aparece»
+  - INV: solo faltan XXXIII y XLIII sin decir lo demas
+  - INV: filas sin decir como se cuentan
+  - INV: 1/(f+1) sin su contraejemplo
+  - INV: 0 % sin decir que es con 3 bits
+enlaces rotos 0
+DESPUES
+defectos presentes 0 de 20
+enlaces rotos 0

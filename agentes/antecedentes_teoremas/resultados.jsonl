@@ -1,0 +1,6 @@
+{"modo": "todo", "canales": 1, "k_max": 1, "familias_etiquetadas": 1, "clases": 1, "demandas": 2, "clases_que_fallan": 0, "fallos": []}
+{"modo": "todo", "canales": 2, "k_max": 1, "familias_etiquetadas": 2, "clases": 2, "demandas": 7, "clases_que_fallan": 0, "fallos": []}
+{"modo": "todo", "canales": 3, "k_max": 2, "familias_etiquetadas": 9, "clases": 5, "demandas": 92, "clases_que_fallan": 0, "fallos": []}
+{"modo": "todo", "canales": 4, "k_max": 3, "familias_etiquetadas": 114, "clases": 20, "demandas": 2560, "clases_que_fallan": 0, "fallos": []}
+{"modo": "todo", "canales": 5, "k_max": 4, "familias_etiquetadas": 6894, "clases": 180, "demandas": 221907, "clases_que_fallan": 0, "fallos": []}
+{"modo": "grafos", "canales": 6, "k_max": 5, "familias_etiquetadas": null, "clases": 156, "demandas": 476728, "clases_que_fallan": 1, "fallos": [{"Q": [3, 5, 6, 24, 40, 48], "ejemplos": [[[1, 1, 1, 1, 1, 1], 3, 4], [[1, 1, 1, 1, 2, 2], 4, 5], [[1, 1, 1, 1, 3, 3], 5, null]], "num": 28}]}

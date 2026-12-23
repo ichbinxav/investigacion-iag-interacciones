@@ -1,0 +1,7 @@
+contención normalizada (misma norm que EM): 966
+contención laxa (minúsculas, sin normalizar): 962
+discrepantes: 4
+  gold 'an opera' | resp 'Both Káťa Kabanová and Der ferne Klang share the same genre, being operas.'
+  gold 'L.A.' | resp 'The place of death for the director of film Spangles (1926 film) is not specifi
+  gold '"Woody" Allen' | resp 'Woody Allen has a broader range of artistic talents compared to Karen Blixen. W
+  gold 'the jack' | resp 'Jacking is a freestyle dance move in which the dancer ripples his or her torso 

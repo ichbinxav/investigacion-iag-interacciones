@@ -1,0 +1,38 @@
+total 3713627 (3205, 165)
+E vs B +26/-12 p=0.03355
+hybrid3 vs B +30/-8 p=0.000472
+hybrid10 vs B +21/-32 p=0.169
+hybrid20 vs B +17/-87 p=1.673e-12
+G vs E +5/-8 p=0.5811
+L vs E +4/-0 p=0.125
+L vs B +30/-12 p=0.007916
+prior falla 12
+PROMESA DE CALIBRACION: r fallos en 1000 de calibracion por corpus
+hibrido 0 wiki esperados 2.0 reales 17 p 0.00099 | sin contar los del filtro 8 p 0.03884
+hibrido 0 hot esperados 1.2 reales 3 p 0.16302 | sin contar los del filtro 0 p 1.0
+hibrido 1 wiki esperados 4.0 reales 21 p 0.00156 | sin contar los del filtro 12 p 0.03824
+hibrido 1 hot esperados 2.4 reales 3 p 0.38512 | sin contar los del filtro 0 p 1.0
+hibrido 3 wiki esperados 8.0 reales 24 p 0.00802 | sin contar los del filtro 15 p 0.10097
+hibrido 3 hot esperados 4.8 reales 5 p 0.46867 | sin contar los del filtro 2 p 0.8655
+hibrido 5 wiki esperados 12.0 reales 26 p 0.02711 | sin contar los del filtro 17 p 0.20521
+hibrido 5 hot esperados 7.2 reales 11 p 0.1889 | sin contar los del filtro 8 p 0.41638
+hibrido 10 wiki esperados 22.0 reales 45 p 0.00937 | sin contar los del filtro 36 p 0.06028
+hibrido 10 hot esperados 13.2 reales 17 p 0.25009 | sin contar los del filtro 14 p 0.43972
+hibrido 20 wiki esperados 42.0 reales 85 p 0.00073 | sin contar los del filtro 76 p 0.0045
+hibrido 20 hot esperados 25.3 reales 36 p 0.09076 | sin contar los del filtro 33 p 0.1617
+hibrido 30 wiki esperados 61.9 reales 100 p 0.00619 | sin contar los del filtro 91 p 0.02447
+hibrido 30 hot esperados 37.3 reales 51 p 0.07743 | sin contar los del filtro 48 p 0.12925
+todos_docs 0 wiki esperados 2.0 reales 4 p 0.19733 | sin contar los del filtro 3 p 0.29615
+todos_docs 0 hot esperados 1.2 reales 1 p 0.54649 | sin contar los del filtro 1 p 0.54649
+todos_docs 1 wiki esperados 4.0 reales 6 p 0.26307 | sin contar los del filtro 5 p 0.35095
+todos_docs 1 hot esperados 2.4 reales 4 p 0.25071 | sin contar los del filtro 4 p 0.25071
+todos_docs 3 wiki esperados 8.0 reales 9 p 0.39276 | sin contar los del filtro 8 p 0.4724
+todos_docs 3 hot esperados 4.8 reales 4 p 0.60095 | sin contar los del filtro 4 p 0.60095
+todos_docs 5 wiki esperados 12.0 reales 15 p 0.29648 | sin contar los del filtro 13 p 0.41185
+todos_docs 5 hot esperados 7.2 reales 6 p 0.62432 | sin contar los del filtro 6 p 0.62432
+todos_docs 10 wiki esperados 22.0 reales 22 p 0.48329 | sin contar los del filtro 20 p 0.58502
+todos_docs 10 hot esperados 13.2 reales 12 p 0.59113 | sin contar los del filtro 12 p 0.59113
+todos_docs 20 wiki esperados 42.0 reales 51 p 0.21134 | sin contar los del filtro 47 p 0.31946
+todos_docs 20 hot esperados 25.3 reales 22 p 0.67636 | sin contar los del filtro 22 p 0.67636
+todos_docs 30 wiki esperados 61.9 reales 59 p 0.57989 | sin contar los del filtro 54 p 0.72397
+todos_docs 30 hot esperados 37.3 reales 43 p 0.26742 | sin contar los del filtro 40 p 0.38191

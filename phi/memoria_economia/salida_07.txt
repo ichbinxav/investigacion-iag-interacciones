@@ -1,0 +1,40 @@
+== A. Exacto mod p: k=2 y 4 observaciones, 200 casos, prediccion hasta t=60
+   p=31: 200/200
+   p=1009: 200/200
+   p=10007: 200/200
+== B. k DESCONOCIDO: se acepta 'k<=2' si las observaciones extra concuerdan. % de aceptaciones FALSAS segun la verdad
+   (con 3 componentes basta 1 extra: el determinante de Hankel 3x3 es prod(u)*Vandermonde^2, nunca 0)
+   p=7 verdad=3: +0: 86.20%  +1: 0.00%  +2: 0.00%  +3: 0.00%
+   p=7 verdad=4: +0: 87.13%  +1: 13.27%  +2: 0.00%  +3: 0.00%
+   p=7 verdad=5: +0: 88.83%  +1: 11.30%  +2: 1.93%  +3: 0.00%
+   p=7 verdad=arbitraria: +0: 88.13%  +1: 12.17%  +2: 2.23%  +3: 0.07%
+   p=31 verdad=3: +0: 96.77%  +1: 0.00%  +2: 0.00%  +3: 0.00%
+   p=31 verdad=4: +0: 96.13%  +1: 3.03%  +2: 0.00%  +3: 0.00%
+   p=31 verdad=5: +0: 96.83%  +1: 3.03%  +2: 0.03%  +3: 0.00%
+   p=31 verdad=arbitraria: +0: 97.30%  +1: 3.20%  +2: 0.10%  +3: 0.00%
+   p=1009 verdad=3: +0: 99.90%  +1: 0.00%  +2: 0.00%  +3: 0.00%
+   p=1009 verdad=4: +0: 99.87%  +1: 0.17%  +2: 0.00%  +3: 0.00%
+   p=1009 verdad=5: +0: 99.83%  +1: 0.07%  +2: 0.00%  +3: 0.00%
+   p=1009 verdad=arbitraria: +0: 99.93%  +1: 0.03%  +2: 0.00%  +3: 0.00%
+== C. Reales con ruido. a_j en [0.80,1.02], separados >=0.05; error relativo mediano al predecir 10 pasos mas alla de los datos
+   N= 4 ruido=  0e+00 | Prony: 1.7e-14 | pencil k=2: 1.7e-14 | NLS k=2: 1.7e-14
+   N= 4 ruido=  1e-06 | Prony: 1.3e-04 | pencil k=2: 1.3e-04 | NLS k=2: 1.3e-04
+   N= 4 ruido=  1e-04 | Prony: 1.3e-02 | pencil k=2: 1.3e-02 | NLS k=2: 1.3e-02
+   N= 4 ruido=  1e-02 | Prony: 5.0e-01 | pencil k=2: 5.0e-01 | NLS k=2: 1.3e-01
+   N= 8 ruido=  0e+00 | Prony: 6.7e-15 | pencil k=2: 4.4e-15 | NLS k=2: 4.5e-15 | pencil k por BIC: 4.4e-15 | acierta k: 100%
+   N= 8 ruido=  1e-06 | Prony: 1.3e-05 | pencil k=2: 1.6e-05 | NLS k=2: 9.3e-06 | pencil k por BIC: 2.0e-05 | acierta k: 54%
+   N= 8 ruido=  1e-04 | Prony: 1.4e-03 | pencil k=2: 1.6e-03 | NLS k=2: 9.4e-04 | pencil k por BIC: 2.0e-03 | acierta k: 55%
+   N= 8 ruido=  1e-02 | Prony: 8.7e-02 | pencil k=2: 8.4e-02 | NLS k=2: 4.5e-02 | pencil k por BIC: 8.9e-02 | acierta k: 41%
+   N=16 ruido=  0e+00 | Prony: 1.1e-14 | pencil k=2: 2.3e-15 | NLS k=2: 2.3e-15 | pencil k por BIC: 2.3e-15 | acierta k: 100%
+   N=16 ruido=  1e-06 | Prony: 6.2e-06 | pencil k=2: 2.1e-06 | NLS k=2: 1.6e-06 | pencil k por BIC: 2.7e-06 | acierta k: 54%
+   N=16 ruido=  1e-04 | Prony: 6.3e-04 | pencil k=2: 2.1e-04 | NLS k=2: 1.6e-04 | pencil k por BIC: 2.7e-04 | acierta k: 54%
+   N=16 ruido=  1e-02 | Prony: 7.3e-02 | pencil k=2: 2.2e-02 | NLS k=2: 1.8e-02 | pencil k por BIC: 2.7e-02 | acierta k: 47%
+   N=32 ruido=  0e+00 | Prony: 1.2e-14 | pencil k=2: 1.6e-15 | NLS k=2: 1.6e-15 | pencil k por BIC: 1.6e-15 | acierta k: 100%
+   N=32 ruido=  1e-06 | Prony: 3.3e-06 | pencil k=2: 5.5e-07 | NLS k=2: 4.1e-07 | pencil k por BIC: 5.7e-07 | acierta k: 87%
+   N=32 ruido=  1e-04 | Prony: 3.5e-04 | pencil k=2: 5.5e-05 | NLS k=2: 4.1e-05 | pencil k por BIC: 5.7e-05 | acierta k: 87%
+   N=32 ruido=  1e-02 | Prony: 7.5e-02 | pencil k=2: 5.5e-03 | NLS k=2: 4.2e-03 | pencil k por BIC: 6.2e-03 | acierta k: 85%
+   N=64 ruido=  0e+00 | Prony: 2.0e-14 | pencil k=2: 1.5e-15 | NLS k=2: 1.2e-15 | pencil k por BIC: 1.5e-15 | acierta k: 100%
+   N=64 ruido=  1e-06 | Prony: 2.8e-06 | pencil k=2: 1.9e-07 | NLS k=2: 1.5e-07 | pencil k por BIC: 1.9e-07 | acierta k: 97%
+   N=64 ruido=  1e-04 | Prony: 2.8e-04 | pencil k=2: 1.9e-05 | NLS k=2: 1.5e-05 | pencil k por BIC: 1.9e-05 | acierta k: 97%
+   N=64 ruido=  1e-02 | Prony: 8.6e-02 | pencil k=2: 1.8e-03 | NLS k=2: 1.5e-03 | pencil k por BIC: 1.8e-03 | acierta k: 97%
+segundos 2.6

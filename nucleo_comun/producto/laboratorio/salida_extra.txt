@@ -1,0 +1,100 @@
+{
+ "nada_o_todo": {
+  "determinaciones": 1.4432,
+  "discrepancia": 0.0175,
+  "con_extraccion": 0.3608,
+  "rondas_medias": 0.3608,
+  "seguimientos_perdidos": 0.0547
+ },
+ "TG_o_todo": {
+  "determinaciones": 0.9017,
+  "discrepancia": 0.0172,
+  "con_extraccion": 0.3941,
+  "rondas_medias": 0.5633,
+  "seguimientos_perdidos": 0.0467
+ },
+ "secuencial": {
+  "determinaciones": 0.6923,
+  "discrepancia": 0.0177,
+  "con_extraccion": 0.4092,
+  "rondas_medias": 0.6923,
+  "seguimientos_perdidos": 0.0458
+ },
+ "sec_gana_a_nada_o_todo": [
+  199,
+  0,
+  1
+ ],
+ "con_fallos": [
+  [
+   0.01,
+   "dorfman",
+   "Se=0.98",
+   0.1981,
+   0.0474,
+   0.0
+  ],
+  [
+   0.01,
+   "tres_fases",
+   "Se=0.98",
+   0.138,
+   0.0623,
+   0.0
+  ],
+  [
+   0.01,
+   "encajado",
+   "Se=0.98",
+   0.1055,
+   0.0557,
+   0.0004
+  ],
+  [
+   0.01,
+   "encajado+confirmar",
+   "Se=0.98",
+   0.1136,
+   0.1009,
+   0.0
+  ],
+  [
+   0.05,
+   "dorfman",
+   "Se=0.98",
+   0.4191,
+   0.0449,
+   0.0
+  ],
+  [
+   0.05,
+   "tres_fases",
+   "Se=0.98",
+   0.3687,
+   0.0566,
+   0.0
+  ],
+  [
+   0.05,
+   "encajado",
+   "Se=0.98",
+   0.2806,
+   0.0641,
+   0.0015
+  ],
+  [
+   0.05,
+   "encajado+confirmar",
+   "Se=0.98",
+   0.3244,
+   0.0863,
+   0.0
+  ]
+ ],
+ "casos_sin_fallo_para_certificar_95": {
+  "0.05": 59,
+  "0.01": 299,
+  "0.001": 2995
+ }
+}
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python extra.py  3.90s user 0.26s system 35% cpu 11.819 total

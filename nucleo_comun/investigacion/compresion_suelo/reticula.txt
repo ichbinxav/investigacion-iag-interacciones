@@ -1,0 +1,8 @@
+n=2 plano medido 0.3607 teoria 0.3614 | exacto 0.3567 >= bola 0.3447 | True
+n=2 plano medido 4.0634 teoria 4.0343 | exacto 4.0399 >= bola 0.7839 | True
+n=2 plano medido 0.5709 teoria 0.5743 | exacto 0.5703 >= bola 0.3085 | True
+n=2 plano medido 0.6438 teoria 0.6490 | exacto 0.2260 >= bola 0.2151 | True
+n=3 plano medido 0.8311 teoria 0.8277 | exacto 0.4477 >= bola 0.1920 | True
+n=3 plano medido 4.2681 teoria 4.2281 | exacto 0.2021 >= bola 0.0072 | True
+n=3 plano medido 0.4215 teoria 0.4191 | exacto 0.0833 >= bola 0.0760 | True
+n=3 plano medido 2.0683 teoria 2.0755 | exacto 0.3702 >= bola 0.2207 | True

@@ -1,0 +1,7 @@
+Q13 igual al JSON: True
+[{'audit_budget': 1, 'detected': 47, 'mean_queries': 10.72}, {'audit_budget': 2, 'detected': 78, 'mean_queries': 11.15}, {'audit_budget': 4, 'detected': 99, 'mean_queries': 11.45}, {'audit_budget': 8, 'detected': 100, 'mean_queries': 11.47}, {'audit_budget': 16, 'detected': 100, 'mean_queries': 11.59}]
+Q14 igual al JSON: True
+numero de JSON historicos: 13  programas: 23
+        0.49 real         0.43 user         0.04 sys
+            81002496  maximum resident set size
+            51593792  peak memory footprint

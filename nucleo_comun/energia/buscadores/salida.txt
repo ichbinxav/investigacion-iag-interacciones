@@ -1,0 +1,48 @@
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:28: RuntimeWarning: divide by zero encountered in matmul
+  a=np.argmax(X@M.T-.5*(M*M).sum(1),1)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:28: RuntimeWarning: overflow encountered in matmul
+  a=np.argmax(X@M.T-.5*(M*M).sum(1),1)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:28: RuntimeWarning: invalid value encountered in matmul
+  a=np.argmax(X@M.T-.5*(M*M).sum(1),1)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:32: RuntimeWarning: divide by zero encountered in matmul
+  return M,np.argmax(X@M.T-.5*(M*M).sum(1),1)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:32: RuntimeWarning: overflow encountered in matmul
+  return M,np.argmax(X@M.T-.5*(M*M).sum(1),1)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:32: RuntimeWarning: invalid value encountered in matmul
+  return M,np.argmax(X@M.T-.5*(M*M).sum(1),1)
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:50: RuntimeWarning: divide by zero encountered in matmul
+  Y=P(Z); return dict(Z=np.ascontiguousarray(Z),Y=Y,F={d:ficha(Y,d,S) for d in F},C=cod(Z-mu,So),nq=len(Z),ord=np.argsort(-(Z@M.T-.5*(M*M).sum(1)),1).astype(np.int32))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:50: RuntimeWarning: overflow encountered in matmul
+  Y=P(Z); return dict(Z=np.ascontiguousarray(Z),Y=Y,F={d:ficha(Y,d,S) for d in F},C=cod(Z-mu,So),nq=len(Z),ord=np.argsort(-(Z@M.T-.5*(M*M).sum(1)),1).astype(np.int32))
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:50: RuntimeWarning: invalid value encountered in matmul
+  Y=P(Z); return dict(Z=np.ascontiguousarray(Z),Y=Y,F={d:ficha(Y,d,S) for d in F},C=cod(Z-mu,So),nq=len(Z),ord=np.argsort(-(Z@M.T-.5*(M*M).sum(1)),1).astype(np.int32))
+imagenes exacto  128 float32      None        7462.5us   1281.4uJ [1185,1325] 10.397Mi ent=40000/40000 ac=1.0000 dist=0 rec=1.000
+imagenes exacto  128 abandono     None        2683.8us    328.4uJ [320,380] 3.179Mi ent=5587/40000 ac=1.0000 dist=0 rec=1.000
+imagenes exacto  128 lotes        None         564.3us     74.0uJ [61,95] 0.767Mi ent=0/40000 ac=0.9935 dist=13 rec=0.993
+imagenes exacto  128 SQ8+repaso   30          2156.0us    449.5uJ [410,450] 5.035Mi ent=30/40000 ac=0.9985 dist=3 rec=0.998
+imagenes exacto  128 ficha+repaso (32, 640)    964.8us    146.8uJ [127,170] 1.711Mi ent=640/40000 ac=0.9945 dist=10 rec=0.995
+imagenes exacto  128 CERT         64          1550.7us    244.4uJ [191,266] 2.840Mi ent=1664/40000 ac=0.9985 dist=3 rec=0.998
+imagenes IVF       2 float32      None         211.1us     40.9uJ [10,79] 0.294Mi ent=1114/1114 ac=1.0000 dist=0 rec=0.927
+imagenes IVF       2 abandono     None         119.7us     36.9uJ [10,61] 0.183Mi ent=342/1114 ac=1.0000 dist=0 rec=0.927
+imagenes IVF       2 SQ8+repaso   20           110.2us     11.0uJ [5,41] 0.157Mi ent=20/1114 ac=0.9930 dist=12 rec=0.922
+imagenes IVF       2 ficha+repaso (64, 640)    360.3us     60.5uJ [45,67] 0.413Mi ent=620/1114 ac=0.9965 dist=7 rec=0.926
+imagenes IVF       2 CERT         16           178.5us     18.1uJ [12,62] 0.218Mi ent=625/1114 ac=0.9980 dist=4 rec=0.927
+imagenes construir PCA+ficha J 3.17 s 22.93 preparar consulta uJ 73.4 var32 0.966 t 53.4
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:22: RuntimeWarning: divide by zero encountered in matmul
+  X=X@np.linalg.qr(rng.normal(size=(D,D)))[0]
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:22: RuntimeWarning: overflow encountered in matmul
+  X=X@np.linalg.qr(rng.normal(size=(D,D)))[0]
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/energia/buscadores/prueba.py:22: RuntimeWarning: invalid value encountered in matmul
+  X=X@np.linalg.qr(rng.normal(size=(D,D)))[0]
+espectro exacto  128 float32      None        7245.1us   1271.1uJ [1163,1326] 10.398Mi ent=40000/40000 ac=1.0000 dist=0 rec=1.000
+espectro exacto  128 abandono     None        3078.7us    357.9uJ [348,414] 3.118Mi ent=5449/40000 ac=1.0000 dist=0 rec=1.000
+espectro exacto  128 lotes        None         586.8us     90.4uJ [49,99] 0.758Mi ent=0/40000 ac=1.0000 dist=0 rec=1.000
+espectro exacto  128 SQ8+repaso   15          2008.5us    419.6uJ [386,481] 5.021Mi ent=15/40000 ac=1.0000 dist=0 rec=1.000
+espectro exacto  128 ficha+repaso (64, 30)     590.0us    140.5uJ [113,178] 1.867Mi ent=30/40000 ac=0.9905 dist=10 rec=0.991
+espectro exacto  128 CERT         64          1248.8us    210.1uJ [183,231] 2.559Mi ent=606/40000 ac=1.0000 dist=0 rec=1.000
+espectro IVF       8 float32      None         742.9us    139.3uJ [100,162] 1.043Mi ent=4002/4002 ac=1.0000 dist=0 rec=0.939
+espectro IVF       8 abandono     None         347.8us     62.8uJ [57,77] 0.425Mi ent=773/4002 ac=1.0000 dist=0 rec=0.939
+espectro IVF       8 SQ8+repaso   15           323.4us     32.7uJ [20,59] 0.512Mi ent=15/4002 ac=1.0000 dist=0 rec=0.939
+espectro IVF       8 ficha+repaso (64, 30)      28.7us     24.5uJ [0,28] 0.206Mi ent=30/4002 ac=0.9950 dist=7 rec=0.937
+espectro IVF       8 CERT         64           418.0us     50.9uJ [19,82] 0.349Mi ent=386/4002 ac=1.0000 dist=0 rec=0.939
+espectro construir PCA+ficha J 2.89 s 29.57 preparar consulta uJ 81.35 var32 0.682 t 113.6

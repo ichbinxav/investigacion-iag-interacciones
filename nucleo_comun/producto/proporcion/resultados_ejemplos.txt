@@ -1,0 +1,4 @@
+ventanas | python: ACEPTADO {"basta": true, "coste_leido": 1854, "coste_total": 2000, "suelo": 1700, "minimo_exacto": false} | js: ACEPTADO {"basta":true,"coste_leido":1854,"suelo":1700}
+digitos | python: ACEPTADO {"basta": true, "coste_leido": 39, "coste_total": 64, "suelo": 30, "minimo_exacto": false} | js: ACEPTADO {"basta":true,"coste_leido":39,"suelo":30}
+sellado | python: ACEPTADO {"basta": true, "coste_leido": 39, "coste_total": 64, "suelo": 30, "minimo_exacto": false} | js: ACEPTADO {"basta":true,"coste_leido":39,"suelo":30}
+riesgo | python: ACEPTADO {"basta": true, "muestra": 1000, "fallos": 2, "suelo_muestra": 298} | js: ACEPTADO {"basta":true,"muestra":1000,"fallos":2,"suelo_muestra":298}

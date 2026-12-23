@@ -1,0 +1,8 @@
+tipo n funciones | metodo: evaluaciones de f / ms (mediana)
+aleatoria   n=  101 funciones= 20 | directo: 1,800,958 / 176.9 | ciclo: 7,870 / 1.7 | cache_punto: 6,777 / 1.4 | grafo: 1,180 / 0.7 | duplicacion: 2,020 / 1.4
+permutacion n=  101 funciones= 20 | directo: 1,801,800 / 168.3 | ciclo: 26,841 / 5.2 | cache_punto: 23,222 / 4.2 | grafo: 1,986 / 0.8 | duplicacion: 2,020 / 1.4
+cuadratica  n= 1009 funciones= 20 | directo: 1,819,759 / 154.0 | ciclo: 23,622 / 4.3 | cache_punto: 23,252 / 4.0 | grafo: 4,423 / 2.2 | duplicacion: 20,180 / 7.5
+permutacion n= 1009 funciones= 20 | directo: 1,782,574 / 151.0 | ciclo: 353,848 / 58.7 | cache_punto: 348,470 / 50.4 | grafo: 19,444 / 6.1 | duplicacion: 20,180 / 7.1
+cuadratica  n= 1009 funciones=600 | directo: 1,812,441 / 156.4 | ciclo: 23,190 / 4.6 | cache_punto: 23,190 / 4.2 | grafo: 23,190 / 10.8 | duplicacion: 605,400 / 244.5
+permutacion n= 1009 funciones=600 | directo: 1,840,880 / 158.3 | ciclo: 300,096 / 50.8 | cache_punto: 300,096 / 45.9 | grafo: 300,096 / 109.3 | duplicacion: 605,400 / 252.1
+permutacion n=10007 funciones= 60 | directo: 1,798,526 / 185.1 | ciclo: 1,488,344 / 286.5 | cache_punto: 2,968,985 / 483.4 | grafo: 539,319 / 197.7

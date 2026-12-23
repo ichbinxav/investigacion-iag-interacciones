@@ -1,0 +1,98 @@
+{
+ "PHI-124": {
+  "afin+productos": {
+   "voraz media,max (censo de las 761)": [
+    4.360052562417871,
+    5
+   ],
+   "azar util media,max": [
+    4.456964520367937,
+    8
+   ],
+   "azar util: % de arranques con max<=5": 0.0,
+   "diseno fijo voraz media,max": [
+    4.361366622864652,
+    6
+   ],
+   "orden de lista media,max": [
+    27.54796320630749,
+    56
+   ],
+   "segundos arbol completo voraz / azar": [
+    0.017590999999999996,
+    0.0104536
+   ]
+  },
+  "aleatoria": {
+   "voraz media,max (censo de las 761)": [
+    4.35742444152431,
+    5
+   ],
+   "azar util media,max": [
+    4.843823915900131,
+    7
+   ],
+   "azar util: % de arranques con max<=5": 0.0,
+   "diseno fijo voraz media,max": [
+    4.8436268068331145,
+    7
+   ],
+   "orden de lista media,max": [
+    5.026281208935611,
+    9
+   ],
+   "segundos arbol completo voraz / azar": [
+    0.018572000000000033,
+    0.014717850000000001
+   ]
+  }
+ },
+ "PHI-121 rival": {
+  "6": {
+   "leyes acertadas de 600 (OMP, 20 monomios)": 334,
+   "ms por ley": 0.29649999999997734
+  },
+  "10": {
+   "leyes acertadas de 600 (OMP, 20 monomios)": 484,
+   "ms por ley": 0.2514999999999601
+  },
+  "15": {
+   "leyes acertadas de 600 (OMP, 20 monomios)": 554,
+   "ms por ley": 0.24599999999996847
+  },
+  "20": {
+   "leyes acertadas de 600 (OMP, 20 monomios)": 577,
+   "ms por ley": 0.24500000000005073
+  }
+ },
+ "PHI-127": {
+  "serie autonoma de 512: % NO identificable (xor, and)": [
+   8.928571428571429,
+   70.17857142857143
+  ],
+  "serie autonoma: % que acaba constante (xor, and)": [
+   3.2142857142857144,
+   91.96428571428571
+  ],
+  "entradas libres, 56 hipotesis: voraz media,max / azar media,max / cota log2": [
+   5.8464285714285715,
+   7,
+   8.583928571428572,
+   42,
+   5.807354922057604
+  ],
+  "controles al azar aceptados % tras n observaciones": {
+   "4": 90.14999999999999,
+   "8": 18.15,
+   "12": 1.625,
+   "16": 0.1,
+   "24": 0.0
+  },
+  "control dificil (1 excepcion de 256) aceptado % tras n": {
+   "16": 94.55,
+   "64": 75.5,
+   "256": 37.5,
+   "512": 13.45
+  }
+ }
+}

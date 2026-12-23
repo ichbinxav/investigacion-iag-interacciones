@@ -1,0 +1,34 @@
+dos automatas de n estados que difieren se separan con una palabra de longitud <= 2n-2: maximo visto {2: 2, 3: 4, 4: 4} cota {2: 2, 3: 4, 4: 6}
+sin cota de estados: para cada L hay dos automatas iguales en todas las palabras de longitud < L y distintos en L (comprobado L=3,6,10)
+BIC 'crudo', ruido 0: acierta 42/300, terminos de mas 258, faltan 0
+BIC 'suelo', ruido 0: acierta 300/300, terminos de mas 0, faltan 0
+BIC 'crudo', ruido 0.001: acierta 279/300, terminos de mas 21, faltan 0
+BIC 'suelo', ruido 0.001: acierta 279/300, terminos de mas 21, faltan 0
+BIC 'sigma', ruido 0.001: acierta 280/300, terminos de mas 20, faltan 0
+BIC con error exactamente cero: N*log(0) = -inf para todo modelo que contenga al verdadero: empate a -infinito, k deja de contar
+OMP, contraejemplo exacto y=a+b con un tercer termino casi igual a a+b: elige (0, 2) ; la busqueda exhaustiva (0, 1)
+  biblioteca de 9 terminos con x, sen x, x^3; amplitud 0.3: OMP acierta 189/300, exhaustiva 300/300 (sin ruido, k=2 dado)
+  biblioteca de 9 terminos con x, sen x, x^3; amplitud 1.0: OMP acierta 213/300, exhaustiva 300/300 (sin ruido, k=2 dado)
+  biblioteca de 9 terminos con x, sen x, x^3; amplitud 3.0: OMP acierta 274/300, exhaustiva 300/300 (sin ruido, k=2 dado)
+derivada cero y sin embargo depende:
+  dominio en dos trozos, f=0 si x<0, 1 si x>0: derivada maxima 0.0 valores [0.0, 1.0]
+  dominio CONEXO con un corte (plano sin {x>=0,y=0}), g=x^2 si x>0,y>0 y 0 si no: |dg/dy| max 0.0  pero g(0.5,0.5)= 0.25  g(0.5,-0.5)= 0.0
+  modulo 5, x^5 tiene derivada formal 5x^4 = 0 y es la funcion [0, 1, 2, 3, 4]
+  datos sobre una curva x2=x1^2: rango de [x1,x2,x1^2] = 2 -> f=x2 y f=x1^2 no se distinguen sin intervenir
+z'=cx: residuo del modelo con un retardo, t>=1: 0.0e+00; en t=0 hace falta z0 (error 0.50)
+escala no identificable: con x'=..+g z, z'=c x solo se ve el producto g*c (g=1,c=.15 y g=3,c=.05 dan la misma x)
+  z'=cx+0.0z: RMSE con 1 ret. 8.4e-17, 2 ret. 1.2e-16, 4 ret. 2.1e-16, 8 ret. 8.4e-17 | un retardo de x, sen x y u: 1.1e-16
+  z'=cx+0.3z: RMSE con 1 ret. 1.2e-02, 2 ret. 3.6e-03, 4 ret. 3.2e-04, 8 ret. 2.6e-06 | un retardo de x, sen x y u: 3.9e-16
+  z'=cx+0.6z: RMSE con 1 ret. 2.2e-02, 2 ret. 1.3e-02, 4 ret. 4.7e-03, 8 ret. 6.0e-04 | un retardo de x, sen x y u: 2.5e-16
+  z'=cx+0.9z: RMSE con 1 ret. 1.9e-02, 2 ret. 1.7e-02, 4 ret. 1.4e-02, 8 ret. 9.0e-03 | un retardo de x, sen x y u: 1.0e-15
+seno frente a x - x^3/6, y frente a la mejor a*x+b*x^3 ajustada; datos necesarios para separarlos con ruido s (3 sigmas):
+  |x|<=0.1: |sen - Taylor| max 8.3e-08 (cota A^5/120 = 8.3e-08); mejor cubica RMSE 3.2e-09; N con s=1e-3: 880,376,132,716; eligiendo solo el punto de mayor desacuerdo: 81,254,450,478
+  |x|<=0.3: |sen - Taylor| max 2.0e-05 (cota A^5/120 = 2.0e-05); mejor cubica RMSE 7.7e-07; N con s=1e-3: 15,001,391; eligiendo solo el punto de mayor desacuerdo: 1,386,099
+  |x|<=1.0: |sen - Taylor| max 8.1e-03 (cota A^5/120 = 8.3e-03); mejor cubica RMSE 3.1e-04; N con s=1e-3: 96; eligiendo solo el punto de mayor desacuerdo: 9
+  |x|<=2.0: |sen - Taylor| max 2.4e-01 (cota A^5/120 = 2.7e-01); mejor cubica RMSE 8.8e-03; N con s=1e-3: 1; eligiendo solo el punto de mayor desacuerdo: 1
+  |x|<=3.0: |sen - Taylor| max 1.6e+00 (cota A^5/120 = 2.0e+00); mejor cubica RMSE 5.5e-02; N con s=1e-3: 1; eligiendo solo el punto de mayor desacuerdo: 1
+Henon: x(t+1)=1-1.4x^2+0.3x(t-1) coincide con el mapa de dos variables, error 4.4e-16, |x|<=1.28
+campo de 32 nodos, inicio al azar en [0,1]: acaba en u=1 300/300, se escapa a -infinito 0/300
+campo de 32 nodos, inicio al azar en [-0.5,0.5]: acaba en u=1 12/300, se escapa a -infinito 288/300
+campo de 32 nodos, inicio al azar en [-1,1]: acaba en u=1 2/300, se escapa a -infinito 298/300
+campo de 32 nodos, inicio al azar en [-2,2]: acaba en u=1 1/300, se escapa a -infinito 299/300

@@ -1,0 +1,3 @@
+selector semilla 1: aprende con 1101 en 5 s; prueba 472; elegida regla {'rasgo': 0, 'signo': 1, 'umbral': 5.0, 'accion': 'ampliar'}
+  núcleo      coste   478.27  ahorro 0.562  fallos 0.0021
+  un tamaño para todas coste   478.27  ahorro 0.562  fallos 0.0021  5.0  núcleo/rival 1.000 [1.000, 1.000]

@@ -1,0 +1,3 @@
+12 circuitos de 5 bits al azar: distancia media 8.25, transiciones medias 170970, CPU media 75 ms (documento: 20 circuitos en 78,56 ms = 3,9 ms cada uno)
+planos 35; otra base del mismo plano da la misma cota en 35/35
+cota media: 6 parejas 4.418, 35 planos 4.641, distancia real 5.685; mejora en 21.6 % de las matrices

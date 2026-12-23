@@ -1,0 +1,6 @@
+EM: full 116 E 123 perdidas 70 ganadas 77
+de las perdidas por EM, cuantas siguen conteniendo la respuesta: 56 de 70
+fallos reales (ni EM ni contencion): 14
+  gold: 'Kind Hearts and Coronets' -> E: 'The Skindles hotel appears in the film Kind Hearts and Coronets.'
+  gold: 'Howard University Hospital' -> E: 'Howard University Hospital is known for serving the African American community including 
+  gold: 'November 10, 2017' -> E: 'The song "...Ready for It?" is from Taylor Swift\'s album "Reputation" and was released o

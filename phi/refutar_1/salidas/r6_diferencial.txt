@@ -1,0 +1,16 @@
+<string>:54: RuntimeWarning: divide by zero encountered in matmul
+<string>:54: RuntimeWarning: overflow encountered in matmul
+<string>:54: RuntimeWarning: invalid value encountered in matmul
+<string>:56: RuntimeWarning: divide by zero encountered in matmul
+<string>:56: RuntimeWarning: overflow encountered in matmul
+<string>:56: RuntimeWarning: invalid value encountered in matmul
+circuits {'states': 168, 'total_gates': 579, 'max_gates': 6}
+differential {'queries': 125, 'full_queries': 128, 'survivors': 1, 'optimal_cost': -62}
+active {'trials': 100, 'queries': 300, 'max_queries': 3, 'hypotheses': 125}
+hidden {'features': ['x', 'lag', 'sin', 'input'], 'coefficients': [0.40000000000000024, 0.1499999999999999, 0.19999999999999993, 0.999999999999999], 'test_rmse': 3.087177299688754e-16}
+estrategias iguales en 0.0 {'lista': (126.47333333333333, 121, 128), 'salta iguales': (126.16, 120, 128), 'mayor desacuerdo': (126.28, 120, 128)} de 128
+estrategias iguales en 0.8 {'lista': (124.52666666666667, 108, 128), 'salta iguales': (119.76, 108, 128), 'mayor desacuerdo': (110.16666666666667, 95, 123)} de 128
+estrategias iguales en 0.95 {'lista': (121.54, 98, 128), 'salta iguales': (82.80666666666667, 61, 102), 'mayor desacuerdo': (68.04, 38, 93)} de 128
+        6.15 real         6.07 user         0.04 sys
+            34619392  maximum resident set size
+            21692872  peak memory footprint

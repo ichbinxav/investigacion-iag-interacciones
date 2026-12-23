@@ -1,0 +1,13 @@
+[turno] empieza 09:02:21
+  H self_attn.q_proj huella 643 MB, maxima 643 MB
+  H self_attn.o_proj huella 715 MB, maxima 715 MB
+  H mlp.gate_proj huella 715 MB, maxima 715 MB
+  H mlp.down_proj huella 1055 MB, maxima 1055 MB
+  fin cuantizar huella 1183 MB, maxima 1236 MB
+comp4 capa 0 15 s huella 1183 MB, maxima 1236 MB
+  fin cuantizar huella 1193 MB, maxima 1289 MB
+comp4 capa 1 29 s huella 1193 MB, maxima 1289 MB
+comp4 capa 2 44 s huella 1144 MB, maxima 1289 MB
+comp4 ensayo (cal reservada) PPL 11634424.5569 62 s huella 1080 MB, maxima 1374 MB
+comp4 FIN bytes 23124480 t 62 huella 1081 MB, maxima 1374 MB
+[turno] acaba 09:03:24 codigo 0

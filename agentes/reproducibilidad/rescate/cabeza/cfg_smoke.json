@@ -1,0 +1,31 @@
+[
+ {
+  "name": "ref_bf16",
+  "reference": true,
+  "target_bits": 16.0
+ },
+ {
+  "name": "trellis_3",
+  "trellis": true,
+  "target_bits": 3,
+  "spec": [
+   [
+    0,
+    151936,
+    3
+   ]
+  ]
+ },
+ {
+  "name": "escalar_2p5",
+  "trellis": false,
+  "target_bits": 2.5,
+  "spec": [
+   [
+    0,
+    151936,
+    2.5
+   ]
+  ]
+ }
+]

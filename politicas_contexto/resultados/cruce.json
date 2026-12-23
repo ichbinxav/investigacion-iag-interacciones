@@ -1,0 +1,29 @@
+{
+ "todas": {
+  "cov_ok_acierto": 2076,
+  "cov_ok_fallo": 2968,
+  "cov_falta_acierto": 367,
+  "cov_falta_fallo": 1239,
+  "perd_cov_ok": 166,
+  "perd_cov_falta": 128,
+  "base_ok": 1748
+ },
+ "seleccion": {
+  "cov_ok_acierto": 1705,
+  "cov_ok_fallo": 2409,
+  "cov_falta_acierto": 8,
+  "cov_falta_fallo": 78,
+  "perd_cov_ok": 128,
+  "perd_cov_falta": 0,
+  "base_ok": 1104
+ },
+ "recuperacion": {
+  "cov_ok_acierto": 371,
+  "cov_ok_fallo": 559,
+  "cov_falta_acierto": 359,
+  "cov_falta_fallo": 1161,
+  "perd_cov_ok": 38,
+  "perd_cov_falta": 128,
+  "base_ok": 644
+ }
+}

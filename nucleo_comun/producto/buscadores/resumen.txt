@@ -1,0 +1,3 @@
+digitos mejor 22012 cas/plano=0.076 cas/int8=0.294 cas/mejor=1.058 cas/min=1.338 min/mejor=0.790 f32 cas/min=1.171 cota/rival listas=0.802
+decreciente mejor 131144 cas/plano=0.039 cas/int8=0.157 cas/mejor=0.925 cas/min=1.471 min/mejor=0.629 f32 cas/min=1.391 cota/rival listas=0.954
+isotropo mejor 239744.0 cas/plano=0.253 cas/int8=1.002 cas/mejor=3.236 cas/min=1.004 min/mejor=3.223 f32 cas/min=1.000 cota/rival listas=1.004

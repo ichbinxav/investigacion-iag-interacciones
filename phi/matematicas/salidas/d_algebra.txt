@@ -1,0 +1,17 @@
+PHI-22: 5036 sistemas (n,m<=3), 3131 compatibles, todos con 2^(n-r) soluciones; 1905 incompatibles (0)
+composicion afin: exhaustiva en Z_4, Z_5, Z_7 (f despues de g); PHI-59-61: 42^2+28^2 = 2548
+Prony: 2k observaciones, exactas y k CONOCIDO: 600/600 recuperadas (k=1..4)
+degenerados: a repetido -> None (Hankel singular); un peso nulo da lo mismo
+k desconocido: 4 numeros AL AZAR admiten siempre una recurrencia de orden 2; el 5.o la desmiente en 999/1000
+  ruido relativo en los datos -> error relativo a 5 pasos vista (k=2, mediana de 400):
+   bases (1.0, 0.5) 1e-10->3.2e-09; 1e-06->2.9e-05; 1e-04->3.1e-03; 1e-02->2.7e-01
+   bases (1.0, 0.95) 1e-10->1.3e-08; 1e-06->1.2e-04; 1e-04->9.4e-03; 1e-02->6.9e-02
+diferencias de orden d+1 anulan grado d: bien (paso constante). Ojo: modulo 5, CUALQUIER funcion se anula con orden 5 (no informa): True
+periodicidad: exacta si f^p(x)=x; 66% de los puntos de funciones al azar NO cumplen esa hipotesis (tienen cola) y ahi la regla sin cola falla 90782 veces; con cola incluida, 0 fallos en 192000
+duplicacion: correcta hasta t=1500, composiciones <= 2*piso(log2 t), maximo 18
+coste fisico: tabla de M estados -> M lecturas por composicion; un solo punto x a t pasos cuesta t. Compensa solo si t > ~1,5*M*log2 t:
+   M=100: a partir de t ~ 1614
+   M=1009: a partir de t ~ 22034
+   M=1000000: a partir de t ~ 38490318
+   numeros enteros: 3^t ocupa ['t=100: 159 bits', 't=1000: 1585 bits', 't=10000: 15850 bits'] -> el coste en bits no es log t
+cadenas de adicion n<=256: cota log2 valida siempre, exacta en 37/256; piso(log2 n)+techo(log2 unos(n)) (Knuth-Stolarsky) exacta en 218/256; sumas: cota 1793, K-S 2105, optimo 2143, binario 2315

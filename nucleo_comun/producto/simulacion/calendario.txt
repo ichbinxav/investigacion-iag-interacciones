@@ -1,0 +1,6 @@
+T=6 D=1 inicio=2: señales 191, desacuerdos 0, alguien lee menos 0
+T=7 D=1 inicio=2: señales 533, desacuerdos 0, alguien lee menos 0
+T=7 D=0 inicio=1: señales 305, desacuerdos 0, alguien lee menos 0
+T=7 D=2 inicio=1: señales 305, desacuerdos 0, alguien lee menos 0
+T=7 D=1 inicio=1: señales 305, desacuerdos 0, alguien lee menos 0
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python   0.09s user 0.01s system 91% cpu 0.105 total

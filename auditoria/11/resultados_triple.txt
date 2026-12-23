@@ -1,0 +1,22 @@
+
+n 4 d 4 acciones por clase 400
+doble puerta sobre permutacion | lecturas pub 18.1 mat 19.0 | pub  77.0 % [72.6; 80.9] | pub+4  58.5 % [53.6; 63.2] | pub+16  26.2 % [22.2; 30.8] | pub=gasto  66.2 % [61.5; 70.7] | mat-sin 100.0 % [99.0; 100.0] | mat   0.0 % [0.0; 1.0] | mat+16   0.0 % [0.0; 1.0]
+doble puerta sobre identidad | lecturas pub 39.2 mat 19.0 | pub   6.5 % [4.5; 9.4] | pub+4   2.0 % [1.0; 3.9] | pub+16   0.8 % [0.3; 2.2] | pub=gasto   5.5 % [3.7; 8.2] | mat-sin 100.0 % [99.0; 100.0] | mat   0.0 % [0.0; 1.0] | mat+16   0.0 % [0.0; 1.0]
+suma de dos (x_j+x_k=b) | lecturas pub 17.4 mat 18.3 | pub  68.5 % [63.8; 72.9] | pub+4  16.8 % [13.4; 20.7] | pub+16   0.8 % [0.3; 2.2] | pub=gasto  42.2 % [37.5; 47.1] | mat-sin 100.0 % [99.0; 100.0] | mat  18.2 % [14.8; 22.3] | mat+16   0.0 % [0.0; 1.0]
+tabla de tres al azar | lecturas pub 18.3 mat 18.9 | pub  24.5 % [20.5; 28.9] | pub+4   1.0 % [0.4; 2.5] | pub+16   0.0 % [0.0; 1.0] | pub=gasto  10.8 % [8.1; 14.2] | mat-sin  49.0 % [44.1; 53.9] | mat  13.8 % [10.7; 17.5] | mat+16   0.0 % [0.0; 1.0]
+un solo estado distinto | lecturas pub 17.4 mat 16.2 | pub  93.8 % [90.9; 95.7] | pub+4  93.0 % [90.1; 95.1] | pub+16  86.0 % [82.3; 89.1] | pub=gasto  93.5 % [90.6; 95.5] | mat-sin 100.0 % [99.0; 100.0] | mat  93.5 % [90.6; 95.5] | mat+16  89.2 % [85.8; 91.9]
+
+n 5 d 4 acciones por clase 400
+doble puerta sobre permutacion | lecturas pub 27.6 mat 28.0 | pub  81.2 % [77.1; 84.8] | pub+4  66.2 % [61.5; 70.7] | pub+16  40.2 % [35.6; 45.1] | pub=gasto  71.8 % [67.1; 75.9] | mat-sin 100.0 % [99.0; 100.0] | mat   0.0 % [0.0; 1.0] | mat+16   0.0 % [0.0; 1.0]
+doble puerta sobre identidad | lecturas pub 66.8 mat 28.0 | pub   4.8 % [3.1; 7.3] | pub+4   2.5 % [1.4; 4.5] | pub+16   0.8 % [0.3; 2.2] | pub=gasto   4.2 % [2.7; 6.7] | mat-sin 100.0 % [99.0; 100.0] | mat   0.0 % [0.0; 1.0] | mat+16   0.0 % [0.0; 1.0]
+suma de dos (x_j+x_k=b) | lecturas pub 33.9 mat 27.8 | pub  22.8 % [18.9; 27.1] | pub+4   5.0 % [3.3; 7.6] | pub+16   0.0 % [0.0; 1.0] | pub=gasto  12.2 % [9.4; 15.8] | mat-sin 100.0 % [99.0; 100.0] | mat   3.8 % [2.3; 6.1] | mat+16   0.0 % [0.0; 1.0]
+tabla de tres al azar | lecturas pub 27.2 mat 27.9 | pub  20.8 % [17.1; 25.0] | pub+4   0.0 % [0.0; 1.0] | pub+16   0.0 % [0.0; 1.0] | pub=gasto   7.2 % [5.1; 10.2] | mat-sin  34.5 % [30.0; 39.3] | mat   6.8 % [4.7; 9.6] | mat+16   0.0 % [0.0; 1.0]
+un solo estado distinto | lecturas pub 26.3 mat 25.1 | pub  97.2 % [95.1; 98.5] | pub+4  96.5 % [94.2; 97.9] | pub+16  95.0 % [92.4; 96.7] | pub=gasto  97.2 % [95.1; 98.5] | mat-sin 100.0 % [99.0; 100.0] | mat  96.8 % [94.5; 98.1] | mat+16  94.5 % [91.8; 96.3]
+
+n 7 d 3 acciones por clase 400
+doble puerta sobre permutacion | lecturas pub 51.7 mat 51.0 | pub  86.0 % [82.3; 89.1] | pub+4  80.5 % [76.3; 84.1] | pub+16  61.8 % [56.9; 66.4] | pub=gasto  83.8 % [79.8; 87.0] | mat-sin 100.0 % [99.0; 100.0] | mat   0.0 % [0.0; 1.0] | mat+16   0.0 % [0.0; 1.0]
+doble puerta sobre identidad | lecturas pub 95.6 mat 51.0 | pub   2.2 % [1.2; 4.2] | pub+4   1.2 % [0.5; 2.9] | pub+16   0.2 % [0.0; 1.4] | pub=gasto   2.0 % [1.0; 3.9] | mat-sin 100.0 % [99.0; 100.0] | mat   0.0 % [0.0; 1.0] | mat+16   0.0 % [0.0; 1.0]
+suma de dos (x_j+x_k=b) | lecturas pub 65.6 mat 51.0 | pub  18.2 % [14.8; 22.3] | pub+4   4.8 % [3.1; 7.3] | pub+16   0.0 % [0.0; 1.0] | pub=gasto  14.2 % [11.2; 18.0] | mat-sin 100.0 % [99.0; 100.0] | mat   0.8 % [0.3; 2.2] | mat+16   0.0 % [0.0; 1.0]
+tabla de tres al azar | lecturas pub 50.3 mat 51.0 | pub  16.0 % [12.7; 19.9] | pub+4   0.0 % [0.0; 1.0] | pub+16   0.0 % [0.0; 1.0] | pub=gasto   4.8 % [3.1; 7.3] | mat-sin  28.2 % [24.1; 32.9] | mat   5.0 % [3.3; 7.6] | mat+16   0.0 % [0.0; 1.0]
+un solo estado distinto | lecturas pub 53.1 mat 49.2 | pub  86.8 % [83.1; 89.7] | pub+4  85.0 % [81.2; 88.2] | pub+16  81.8 % [77.7; 85.2] | pub=gasto  86.8 % [83.1; 89.7] | mat-sin 100.0 % [99.0; 100.0] | mat  87.8 % [84.2; 90.6] | mat+16  84.2 % [80.4; 87.5]
+$PY sondeos.py $S/h90 triple 400  5.59s user 0.08s system 23% cpu 24.256 total

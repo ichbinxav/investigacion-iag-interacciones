@@ -1,0 +1,20 @@
+Escrito 2026-12-23 05:24:18 +0100, antes de ejecutar ningun programa de esta carpeta.
+EXITO de cada afirmacion: demostracion completa + cero discrepancias con un minimax exacto que no usa la formula.
+FRACASO: un solo caso en que el minimax difiera. Se publica el caso.
+RIVAL FUERTE: el minimax exacto (optimo sobre todas las estrategias y todos los adversarios), no una estrategia fija.
+Apuestas previas:
+ A1 No binario: Q=C_{f+1}+f y la estrella (vecino = cambia un solo canal a cualquier otro simbolo) siguen siendo ciertas. En la rama y fuera de S, m-1 preguntas NO bastan con 3 simbolos; con m basta y el teorema se salva.
+ A2 Rondas: no hace falta que todas las combinaciones sean posibles; basta una estrella completa. El reciproco falla: A={{1,2}}, S={00,11}.
+ A3 Cota general: Q >= max_x T_{f+1}(x)+f, T_r(x)=minimo de preguntas que separan x de cada otro estado al menos r veces. No siempre sera igualdad.
+ A4 Duplicados: fundir canales iguales y aplicar la formula al cociente.
+ A5 Costes: la formula ingenua (f+1)suma+f*max(c) es falsa. Preguntas de un canal, producto completo, costes ascendentes c1<=c2..: conjetura Q=(f+1)*suma + f*max_l(c_l - suma_{j<l} c_j). La cota inferior (f+1)*suma+f*c1 si esta demostrada.
+ A6 Averia persistente (f preguntas rotas, repetir no sirve): D_{f+1}+f (coberturas sin repetir) es cota inferior; se busca un caso donde no se alcance.
+ A7 f=0: el reciproco de la estrella falla; buscar el caso menor.
+
+Segunda tanda, escrita 2026-12-23 05:25:43 +0100 despues de ver la primera y antes de ejecutar pruebas2.py:
+ B1 La formula de costes (A5) paso 1020/1020; ahora tengo demostracion. Debe valer tambien con S que contenga estrella y con 3 simbolos.
+ B2 Prediccion en contra: con costes desiguales el "solo si" de la estrella falla. Caso previsto: S = camino {000,001,011,111,110} x {0,1}, costes (1,1,1,4), f=1: coste 15 = formula, sin estrella.
+ B3 Averia persistente: D_{f+1}+f demostrado para f=1; buscar fallo con f=2 y 3 canales, y f=3 y 2 canales.
+ B4 Estrategia de cancelacion ejecutada contra todos los adversarios (3 simbolos mas respuesta fuera del alfabeto): siempre acierta y nunca pasa de C_{f+1}+f.
+ B5 Costes con preguntas por grupos: C^c_{f+1}+f*min(c) <= Q <= C^c_{f+1}+f*max(c); prevista falta de igualdad en ambos extremos.
+ B6 Rama y fuera de S con 3 simbolos: m-1 preguntas no bastan (S={(1,0),(2,0),(0,1),(0,2)}).

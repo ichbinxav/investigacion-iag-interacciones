@@ -1,0 +1,35 @@
+1. ids tras los ejemplos: [('+', 16930), ('-', 6913)] | ids puntuados por run63.py: + 10, - 12
+2. reparto original, 1600 de examen: (aciertos, aciertos de full sin corregir que se pierden)
+   full 0 912 0
+   full ajustado 1179 151
+   full mediana 1182 169
+   short 0 1408 20
+   short ajustado 1456 86
+   short mediana 1455 61
+   zero 0 1082 461
+   zero ajustado 1255 133
+   zero mediana 1265 143
+   short pierde de full ajustado 311 34
+   escalera zero-short ajustada 1456 46.76
+   cascada original perdidos 9 0
+3. 300 repartos 400/1600 (solapados: mide estabilidad, no significacion): media [5%, 95%]
+   full 0 915.5 [901. 931.]
+   full ajustado 1162.6 [1125. 1183.]
+   full mediana 1168.2 [1151.95 1183.05]
+   short 0 1412.2 [1402. 1423.]
+   short ajustado 1454.8 [1439. 1465.]
+   short mediana 1454.8 [1440.95 1467.05]
+   zero 0 1075.2 [1062.   1089.05]
+   zero ajustado 1247.5 [1231.95 1261.  ]
+   zero mediana 1255.2 [1244.   1268.05]
+   short pierde de full ajustado 321.1 [300.95 358.  ]
+   escalera zero-short ajustada 1450.0 [1428.95 1464.  ]
+   cascada original perdidos 4.3 [ 0. 16.]
+   cascada original sin perdidas en 65 de 300
+   teoria: P(>=9 perdidas en 1600 con el maximo de 400) = 0.134
+4. puerta de cache (coste $, preguntas comprimidas, perdidas)
+   0 0 original (0.160264, 143, 5) corregida (0.160264, 143, 5)
+   0.5 0 original (0.142465, 102, 3) corregida (0.142428, 103, 3)
+   0.8 0 original (0.091862, 23, 1) corregida (0.091859, 24, 1)
+   0.8 0.8 original (0.050231, 143, 5) corregida (0.050231, 143, 5)
+   0.95 0.95 original (0.0296, 143, 5) corregida (0.0296, 143, 5)

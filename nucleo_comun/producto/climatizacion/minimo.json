@@ -1,0 +1,14 @@
+{
+ "lento": {
+  "minimo_lect_dia": 39.2,
+  "max_zona": 91.0,
+  "prueba_py": 41.7,
+  "decisiones_distintas": 0
+ },
+ "rapido": {
+  "minimo_lect_dia": 176.7,
+  "max_zona": 227.7,
+  "prueba_py": 195.6,
+  "decisiones_distintas": 0
+ }
+}

@@ -1,0 +1,7 @@
+4 bits comps: 64 est., FP16 por grupo                       error 0.00507  bpw 4.1250  a igual tamano 0.00603  (1.000)  5 s
+4 bits 64 est., FP16 por grupo, estado encadenado           error 0.00507  bpw 4.1250  a igual tamano 0.00603  (1.000)  9 s
+4 bits 64 est., escala comun (FP16 por fila)                error 0.00503  bpw 4.0179  a igual tamano 0.00516  (0.855)  11 s
+4 bits 64 est., escala comun, encadenado                    error 0.00505  bpw 4.0179  a igual tamano 0.00518  (0.859)  11 s
+4 bits codigo EXL3 (ventana 16), escala comun, encadenado   error 0.00542  bpw 4.0179  a igual tamano 0.00556  (0.921)  52 s
+4 bits codigo EXL3, tesela de 256 circular                  error 0.00451  bpw 4.0357  a igual tamano 0.00474  (0.787)  77 s
+limite 0.00390625

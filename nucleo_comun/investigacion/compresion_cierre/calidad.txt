@@ -1,0 +1,20 @@
+## potencia: n minimo y malos admitidos k para que apruebe con prob>=0,9
+un idioma, riesgo 5 % | n por k [59, 93, 124, 153, 181, 208] | {0.0025: (93, 1), 0.005: (93, 1), 0.01: (153, 3), 0.02: (311, 9)}
+lista de 29, cada idioma con prob .9 | n por k [125, 169, 208, 243, 277, 309] | {0.0025: (169, 1), 0.005: (208, 2), 0.01: (309, 5), 0.02: (678, 18)}
+lista de 29, pasan los 29 a la vez | n por k [125, 169, 208, 243, 277, 309] | {0.0025: (243, 3), 0.005: (340, 6), 0.01: (515, 12), 0.02: None}
+todo o nada, 29 a la vez | n por k [59, 93, 124, 153, 181, 208] | {0.0025: (153, 3), 0.005: (181, 4), 0.01: (286, 8), 0.02: (647, 23)}
+0 malos de 236 -> cota 95 % 0.012613554601181853
+## WaterSIC/QTIP: bits equivalentes con la pendiente de la propia tabla e intervalo por redondeo
+{'3 b': (0.31, 0.41), '4 b': (0.48, 0.66)}
+## fila de entrada enorme: a que tiende la prediccion (tablas 0,5B, entrada y salida separadas)
+ficha 39472 perdida en 4000 continuaciones al azar: min 35.0 p1 65.5 p5 77.5 mediana 104.1
+ficha 43092 perdida en 4000 continuaciones al azar: min 56.7 p1 70.2 p5 76.1 mediana 90.9
+ficha 39422 perdida en 4000 continuaciones al azar: min 53.7 p1 61.1 p5 65.1 mediana 74.1
+ficha 1486 perdida en 4000 continuaciones al azar: min 21.7 p1 83.2 p5 85.7 mediana 91.1
+ficha 69927 perdida en 4000 continuaciones al azar: min 0.0 p1 74.3 p5 82.0 mediana 99.8
+ficha 16738 perdida en 4000 continuaciones al azar: min 39.7 p1 58.8 p5 64.1 mediana 74.7
+## juguete: bloque pre-norma con atencion y MLP; la salida en v tiende al limite
+escala 1 distancia al limite 9.94e+00 texto sin v identico True
+escala 100.0 distancia al limite 6.60e-01 texto sin v identico True
+escala 10000.0 distancia al limite 6.22e-03 texto sin v identico True
+escala 1000000.0 distancia al limite 6.48e-05 texto sin v identico True

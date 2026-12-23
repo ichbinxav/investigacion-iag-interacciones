@@ -1,0 +1,10 @@
+episodes 1920 grupos; {101} repeticiones
+ metrica 0 [42.958, 150.017, 54.492, 57.833] [(71.36, 70.74, 72.03, 'reglas ganadas 30/30'), (21.17, 19.44, 22.81, 'reglas ganadas 30/30'), (25.72, 24.01, 27.44, 'reglas ganadas 30/30')]
+ metrica 1 [54.275, 1649.875, 100.192, 94.283] [(96.71, 96.63, 96.78, 'reglas ganadas 30/30'), (45.83, 45.28, 46.44, 'reglas ganadas 30/30'), (42.43, 41.78, 43.11, 'reglas ganadas 30/30')]
+ metrica 2 [204.158, 41886.933, 6324.558, 591.292] [(99.51, 99.51, 99.52, 'reglas ganadas 30/30'), (96.77, 96.75, 96.79, 'reglas ganadas 30/30'), (65.47, 65.25, 65.67, 'reglas ganadas 30/30')]
+ metrica 3 [232.458, 7491.483, 543.092, 409.408] [(96.9, 96.82, 96.96, 'reglas ganadas 30/30'), (57.2, 56.11, 58.15, 'reglas ganadas 30/30'), (43.22, 42.62, 43.86, 'reglas ganadas 30/30')]
+actual 1920 grupos; {17} repeticiones
+ metrica 0 [2.123, 2.115, 2.721, 3.546] [(-0.34, -3.35, 2.64, 'reglas ganadas 13/30'), (21.98, 19.87, 24.06, 'reglas ganadas 30/30'), (40.14, 38.54, 41.7, 'reglas ganadas 30/30')]
+ metrica 1 [2.067, 8.62, 2.737, 3.551] [(76.02, 75.27, 76.78, 'reglas ganadas 30/30'), (24.49, 22.49, 26.58, 'reglas ganadas 30/30'), (41.79, 40.24, 43.39, 'reglas ganadas 30/30')]
+ metrica 2 [122.358, 33052.075, 5163.003, 440.476] [(99.63, 99.62, 99.64, 'reglas ganadas 30/30'), (97.63, 97.58, 97.68, 'reglas ganadas 30/30'), (72.22, 71.7, 72.8, 'reglas ganadas 30/30')]
+ metrica 3 [124.237, 125.874, 157.979, 202.489] [(1.3, -1.43, 3.94, 'reglas ganadas 17/30'), (21.36, 19.62, 23.07, 'reglas ganadas 30/30'), (38.64, 37.32, 39.99, 'reglas ganadas 30/30')]

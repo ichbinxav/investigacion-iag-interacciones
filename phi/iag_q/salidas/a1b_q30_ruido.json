@@ -1,0 +1,38 @@
+[
+ {
+  "estropeadas": 0,
+  "regla": 56,
+  "gauss": 100,
+  "prange": 100,
+  "ms_regla": 1.7442841605225112,
+  "ms_prange": 0.11061168042942882,
+  "intentos_prange": 1.0
+ },
+ {
+  "estropeadas": 1,
+  "regla": 25,
+  "gauss": 0,
+  "prange": 100,
+  "ms_regla": 2.7322842001740355,
+  "ms_prange": 0.21108171029482037,
+  "intentos_prange": 2.01
+ },
+ {
+  "estropeadas": 3,
+  "regla": 17,
+  "gauss": 0,
+  "prange": 96,
+  "ms_regla": 2.805932519841008,
+  "ms_prange": 0.783285769430222,
+  "intentos_prange": 7.82
+ },
+ {
+  "estropeadas": 5,
+  "regla": 17,
+  "gauss": 0,
+  "prange": 79,
+  "ms_regla": 2.7063033601734787,
+  "ms_prange": 1.5755645403987728,
+  "intentos_prange": 16.12
+ }
+]

@@ -1,0 +1,259 @@
+{
+ "preguntas": 27,
+ "distintas": 0,
+ "comparadas": 432,
+ "familias": {
+  "stable": {
+   "direct": [
+    3200.0,
+    704.0
+   ],
+   "groups": [
+    861.2,
+    176.0
+   ],
+   "adaptive": [
+    350.98,
+    55.0
+   ],
+   "lindstrom": [
+    1350.0,
+    297.0
+   ],
+   "hibrido": [
+    320.55,
+    55.0
+   ],
+   "adaptive-lindstrom total": [
+    -999.02,
+    -1003.52,
+    -994.35
+   ],
+   "adaptive-lindstrom final": [
+    -242.0,
+    -242.0,
+    -242.0
+   ],
+   "hibrido-lindstrom total": [
+    -1029.45,
+    -1034.85,
+    -1023.42
+   ],
+   "hibrido-lindstrom final": [
+    -242.0,
+    -242.0,
+    -242.0
+   ]
+  },
+  "exception": {
+   "direct": [
+    3200.0,
+    704.0
+   ],
+   "groups": [
+    883.2,
+    198.0
+   ],
+   "adaptive": [
+    383.02,
+    87.05
+   ],
+   "lindstrom": [
+    1350.0,
+    297.0
+   ],
+   "hibrido": [
+    352.6,
+    87.05
+   ],
+   "adaptive-lindstrom total": [
+    -966.98,
+    -971.4,
+    -962.33
+   ],
+   "adaptive-lindstrom final": [
+    -209.95,
+    -210.25,
+    -209.68
+   ],
+   "hibrido-lindstrom total": [
+    -997.4,
+    -1002.85,
+    -991.4
+   ],
+   "hibrido-lindstrom final": [
+    -209.95,
+    -210.22,
+    -209.68
+   ]
+  },
+  "pair": {
+   "direct": [
+    3200.0,
+    704.0
+   ],
+   "groups": [
+    861.2,
+    176.0
+   ],
+   "adaptive": [
+    482.98,
+    187.0
+   ],
+   "lindstrom": [
+    1350.0,
+    297.0
+   ],
+   "hibrido": [
+    573.55,
+    308.0
+   ],
+   "adaptive-lindstrom total": [
+    -867.02,
+    -871.45,
+    -862.38
+   ],
+   "adaptive-lindstrom final": [
+    -110.0,
+    -110.0,
+    -110.0
+   ],
+   "hibrido-lindstrom total": [
+    -776.45,
+    -781.85,
+    -770.42
+   ],
+   "hibrido-lindstrom final": [
+    11.0,
+    11.0,
+    11.0
+   ]
+  },
+  "mixture": {
+   "direct": [
+    3200.0,
+    704.0
+   ],
+   "groups": [
+    861.2,
+    176.0
+   ],
+   "adaptive": [
+    482.98,
+    187.0
+   ],
+   "lindstrom": [
+    1350.0,
+    297.0
+   ],
+   "hibrido": [
+    573.55,
+    308.0
+   ],
+   "adaptive-lindstrom total": [
+    -867.02,
+    -871.42,
+    -862.25
+   ],
+   "adaptive-lindstrom final": [
+    -110.0,
+    -110.0,
+    -110.0
+   ],
+   "hibrido-lindstrom total": [
+    -776.45,
+    -781.85,
+    -770.4
+   ],
+   "hibrido-lindstrom final": [
+    11.0,
+    11.0,
+    11.0
+   ]
+  },
+  "drift": {
+   "direct": [
+    3200.0,
+    704.0
+   ],
+   "groups": [
+    1326.1,
+    640.9
+   ],
+   "adaptive": [
+    991.88,
+    695.9
+   ],
+   "lindstrom": [
+    1350.0,
+    297.0
+   ],
+   "hibrido": [
+    617.55,
+    352.0
+   ],
+   "adaptive-lindstrom total": [
+    -358.12,
+    -364.18,
+    -351.95
+   ],
+   "adaptive-lindstrom final": [
+    398.9,
+    394.68,
+    403.18
+   ],
+   "hibrido-lindstrom total": [
+    -732.45,
+    -737.85,
+    -726.5
+   ],
+   "hibrido-lindstrom final": [
+    55.0,
+    55.0,
+    55.0
+   ]
+  },
+  "unstructured": {
+   "direct": [
+    3200.0,
+    704.0
+   ],
+   "groups": [
+    3200.0,
+    704.0
+   ],
+   "adaptive": [
+    3200.0,
+    704.0
+   ],
+   "lindstrom": [
+    1350.0,
+    297.0
+   ],
+   "hibrido": [
+    1350.0,
+    297.0
+   ],
+   "adaptive-lindstrom total": [
+    1850.0,
+    1850.0,
+    1850.0
+   ],
+   "adaptive-lindstrom final": [
+    407.0,
+    407.0,
+    407.0
+   ],
+   "hibrido-lindstrom total": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "hibrido-lindstrom final": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ }
+}

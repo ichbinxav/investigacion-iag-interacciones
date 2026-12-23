@@ -1,0 +1,179 @@
+{
+ "directa": {
+  "barrido": {
+   "media": 64.0,
+   "p95": 64.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "K_fijo": {
+   "media": 26.0,
+   "p95": 26.0,
+   "fallos": 8,
+   "riesgo_pct": 0.267,
+   "K": 26
+  },
+  "umbral_prevision": {
+   "media": 10.03,
+   "p95": 17.0,
+   "fallos": 17,
+   "riesgo_pct": 0.567
+  },
+  "jerarquico_8+8": {
+   "media": 16.0,
+   "riesgo_pct": 7.4
+  },
+  "certificado_orden_aprendido": {
+   "media": 5.601,
+   "p95": 13.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "certificado_sin_aprender": {
+   "media": 33.712,
+   "p95": 62.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "certificado_minimo_a_posteriori": {
+   "media": 2.024,
+   "p95": 2.0
+  },
+  "riesgo_con_energia": {
+   "media": 5.506,
+   "p95": 13.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "certificado_error_0.5dB": {
+   "media": 5.921,
+   "p95": 14.0,
+   "fallos": 0,
+   "llega_al_barrido_pct": 0.0
+  },
+  "union_haces_certificado": {
+   "1": 4.6,
+   "4": 16.11,
+   "16": 41.14
+  }
+ },
+ "rebotes": {
+  "barrido": {
+   "media": 64.0,
+   "p95": 64.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "K_fijo": {
+   "media": 7.0,
+   "p95": 7.0,
+   "fallos": 3,
+   "riesgo_pct": 0.1,
+   "K": 7
+  },
+  "umbral_prevision": {
+   "media": 4.611,
+   "p95": 8.0,
+   "fallos": 6,
+   "riesgo_pct": 0.2
+  },
+  "jerarquico_8+8": {
+   "media": 16.0,
+   "riesgo_pct": 7.067
+  },
+  "certificado_orden_aprendido": {
+   "media": 4.084,
+   "p95": 7.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "certificado_sin_aprender": {
+   "media": 25.451,
+   "p95": 29.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "certificado_minimo_a_posteriori": {
+   "media": 3.25,
+   "p95": 6.0
+  },
+  "riesgo_con_energia": {
+   "media": 3.263,
+   "p95": 6.0,
+   "fallos": 1,
+   "riesgo_pct": 0.033
+  },
+  "certificado_error_0.5dB": {
+   "media": 7.571,
+   "p95": 18.0,
+   "fallos": 0,
+   "llega_al_barrido_pct": 1.2
+  },
+  "union_haces_certificado": {
+   "1": 3.08,
+   "4": 5.77,
+   "16": 7.08
+  }
+ },
+ "disperso": {
+  "barrido": {
+   "media": 64.0,
+   "p95": 64.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "K_fijo": {
+   "media": 8.0,
+   "p95": 8.0,
+   "fallos": 33,
+   "riesgo_pct": 1.1,
+   "K": 8
+  },
+  "umbral_prevision": {
+   "media": 5.165,
+   "p95": 11.0,
+   "fallos": 23,
+   "riesgo_pct": 0.767
+  },
+  "jerarquico_8+8": {
+   "media": 16.0,
+   "riesgo_pct": 23.9
+  },
+  "certificado_orden_aprendido": {
+   "media": 6.606,
+   "p95": 12.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "certificado_sin_aprender": {
+   "media": 34.373,
+   "p95": 63.0,
+   "fallos": 0,
+   "riesgo_pct": 0.0
+  },
+  "certificado_minimo_a_posteriori": {
+   "media": 4.779,
+   "p95": 9.0
+  },
+  "riesgo_con_energia": {
+   "media": 3.996,
+   "p95": 9.0,
+   "fallos": 17,
+   "riesgo_pct": 0.567
+  },
+  "certificado_error_0.5dB": {
+   "media": 15.594,
+   "p95": 65.0,
+   "fallos": 0,
+   "llega_al_barrido_pct": 7.3
+  },
+  "union_haces_certificado": {
+   "1": 5.61,
+   "4": 10.36,
+   "16": 13.47
+  }
+ },
+ "teorema_casos": 4678,
+ "teorema_discrepancias": 0,
+ "segundos": 8.6
+}

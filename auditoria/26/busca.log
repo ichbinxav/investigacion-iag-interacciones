@@ -1,0 +1,12 @@
+actual votos 4.846 discrepa 0.343 error 0.900
+reglas posibles 9184 cribadas al azar 9184
+  votos 4.745 discrepa 0.343 error 0.887 ((4, 6, 10, 15, 20), (3, 4, 5, 3, 0))
+  votos 4.745 discrepa 0.343 error 0.887 ((4, 6, 10, 15, 20), (4, 4, 5, 3, 0))
+  votos 4.752 discrepa 0.343 error 0.887 ((4, 6, 12, 15, 20), (3, 4, 4, 3, 0))
+  votos 4.752 discrepa 0.343 error 0.887 ((4, 6, 12, 15, 20), (4, 4, 4, 3, 0))
+  votos 4.769 discrepa 0.340 error 0.897 ((4, 6, 10, 15, 20), (3, 4, 5, 4, 0))
+  votos 4.769 discrepa 0.340 error 0.897 ((4, 6, 10, 15, 20), (4, 4, 5, 4, 0))
+  votos 4.771 discrepa 0.343 error 0.900 ((4, 6, 12, 15, 20), (3, 4, 4, 4, 0))
+  votos 4.771 discrepa 0.343 error 0.900 ((4, 6, 12, 15, 20), (4, 4, 4, 4, 0))
+  votos 4.773 discrepa 0.343 error 0.887 ((4, 6, 12, 15, 20), (3, 4, 5, 3, 0))
+  votos 4.773 discrepa 0.343 error 0.887 ((4, 6, 12, 15, 20), (4, 4, 5, 3, 0))

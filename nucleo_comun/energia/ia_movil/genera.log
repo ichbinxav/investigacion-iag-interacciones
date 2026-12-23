@@ -1,0 +1,10 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+W1223 10:40:27.976000 16093 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:01<07:34,  1.57s/it]Loading weights: 100%|██████████| 290/290 [00:01<00:00, 183.40it/s]
+carga mps 9.8
+0 12.2
+24 22.0
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/torch/nn/modules/module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+corte por tiempo 48
+{} ms; total 28.1

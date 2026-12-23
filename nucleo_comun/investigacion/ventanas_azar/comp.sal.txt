@@ -1,0 +1,7 @@
+peor perdida / w (cota 3): 1.0 aciertos 150 fallos 0 t 1
+Teorema A hasta w 3 cadenas 13 malas 0 t 1
+Teorema A hasta w 4 cadenas 58 malas 0 t 1
+Teorema A hasta w 5 cadenas 319 malas 0 t 1
+Teorema A hasta w 6 cadenas 1085 malas 0 t 1
+Teorema A hasta w 7 cadenas 4778 malas 0 t 1
+Teorema A hasta w 8 cadenas 15599 malas 0 t 1

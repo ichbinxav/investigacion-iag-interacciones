@@ -1,0 +1,61 @@
+[08:06:23] cargando modelo
+W1222 08:06:30.956000 54823 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 5083.35it/s]
+[08:06:35] dev: 48 ventanas x 256 tokens  sha=8e6c032881b6
+[08:06:35] 169 tensores elegibles, 494,032,768 parametros
+[08:07:05] calibracion hecha
+[08:07:13] plan listo: 176.67 MB = 2.9998 bits/peso (objetivo 3.0), holgura 13833 B
+[08:07:13] 49 grupos definidos; se sondean 49: ['embed', 'L00.attn', 'L00.mlp', 'L01.attn', 'L01.mlp', 'L02.attn'] ...
+[08:07:13] bytes_base 185248455
+
+real	1m10.601s
+user	0m23.653s
+sys	0m8.825s
+[08:07:27] RONDA 1 completa 41 cambios; suma -3.7181 real -3.6906 validacion % [-97.51, -97.52, -97.5] aceptada
+[08:07:30] RONDA 2 completa 24 cambios; suma -0.6399 real -0.5765 validacion % [-43.73, -43.94, -43.52] aceptada
+[08:07:32] RONDA 3 prudente 5 cambios; suma -0.0226 real -0.0201 validacion % [-1.96, -2.32, -1.6] aceptada
+[08:07:34] RONDA 4 completa 2 cambios; suma -0.0056 real -0.0047 validacion % [-0.4, -0.74, -0.06] aceptada
+[08:07:36] RONDA 5 completa 3 cambios; suma -0.004 real -0.0044 validacion % [-0.49, -0.84, -0.14] aceptada
+[08:07:38] RONDA 6 completa 3 cambios; suma -0.0053 real -0.0036 validacion % [-0.31, -0.66, 0.05] RECHAZADA
+[08:07:40] RONDA 7 completa 2 cambios; suma -0.005 real -0.0095 validacion % [-0.82, -1.16, -0.48] aceptada
+[08:07:41] RONDA 8 prudente 0 cambios; suma 0 real 0.0 validacion % [0.0, 0.0, 0.0] RECHAZADA
+[08:07:41] FIN None
+[08:07:41] fase rondas terminada 17 s
+[08:07:46] una_ronda_nueva suma -7.3083 real -7.1395 PPL validacion 784.689 {'L00.attn': 1, 'L00.mlp': -1, 'L01.attn': 1, 'L01.mlp': -1, 'L02.attn': 1, 'L02.mlp': -1, 'L03.attn': 1, 'L03.mlp': -1, 'L04.attn': 1, 'L04.mlp': 1, 'L05.attn': 1, 'L05.mlp': -1, 'L06.attn': 1, 'L06.mlp': -1, 'L07.attn': 1, 'L07.mlp': 1, 'L08.attn': 1, 'L08.mlp': -1, 'L09.attn': 1, 'L09.mlp': -1, 'L10.attn': 1, 'L11.attn': 1, 'L11.mlp': -1, 'L12.attn': 1, 'L12.mlp': 1, 'L13.attn': 1, 'L13.mlp': -1, 'L14.attn': 1, 'L14.mlp': 1, 'L15.attn': 1, 'L15.mlp': -1, 'L16.attn': 1, 'L16.mlp': -1, 'L17.attn': 1, 'L17.mlp': 1, 'L18.attn': 1, 'L18.mlp': -1, 'L19.attn': 1, 'L19.mlp': -1, 'L20.attn': 1, 'L20.mlp': -1, 'L21.attn': 1, 'L21.mlp': -1, 'L22.attn': 1, 'L22.mlp': -1, 'L23.attn': 1, 'L23.mlp': 1}
+[08:07:46] una_pasada_extrapolada suma -8.9273 real -8.72 PPL validacion 161.63 {'L00.attn': 2, 'L00.mlp': -1, 'L01.attn': 2, 'L01.mlp': -1, 'L02.attn': 2, 'L02.mlp': -1, 'L03.attn': 2, 'L03.mlp': -1, 'L04.attn': 3, 'L04.mlp': 1, 'L05.attn': 3, 'L05.mlp': -1, 'L06.attn': 2, 'L06.mlp': -1, 'L07.attn': 3, 'L07.mlp': -1, 'L08.attn': 2, 'L08.mlp': -1, 'L09.attn': 3, 'L09.mlp': -1, 'L10.attn': 3, 'L10.mlp': -1, 'L11.attn': 3, 'L11.mlp': -1, 'L12.attn': 3, 'L12.mlp': -1, 'L13.attn': 3, 'L13.mlp': -1, 'L14.attn': 2, 'L14.mlp': -1, 'L15.attn': 3, 'L15.mlp': -1, 'L16.attn': 2, 'L16.mlp': -1, 'L17.attn': 3, 'L18.attn': 2, 'L18.mlp': -1, 'L19.attn': 2, 'L19.mlp': -1, 'L20.attn': 3, 'L20.mlp': -1, 'L21.attn': 2, 'L21.mlp': -1, 'L22.attn': 3, 'L22.mlp': -1, 'L23.attn': 2, 'L23.mlp': 1}
+[08:07:46] una_pasada_medida suma -8.9412 real -8.7872 PPL validacion 150.986 {'L00.attn': 2, 'L00.mlp': -2, 'L01.attn': 3, 'L01.mlp': -2, 'L02.attn': 2, 'L02.mlp': -2, 'L03.attn': 2, 'L03.mlp': -2, 'L04.attn': 3, 'L04.mlp': 1, 'L05.attn': 3, 'L05.mlp': -1, 'L06.attn': 2, 'L06.mlp': -1, 'L07.attn': 3, 'L08.attn': 3, 'L08.mlp': -1, 'L09.attn': 3, 'L09.mlp': -1, 'L10.attn': 3, 'L11.attn': 3, 'L11.mlp': -1, 'L12.attn': 3, 'L12.mlp': -1, 'L13.attn': 3, 'L13.mlp': -1, 'L14.attn': 2, 'L15.attn': 3, 'L15.mlp': -1, 'L16.attn': 3, 'L16.mlp': -1, 'L17.attn': 3, 'L18.attn': 2, 'L18.mlp': -1, 'L19.attn': 2, 'L19.mlp': -1, 'L20.attn': 3, 'L20.mlp': -1, 'L21.attn': 2, 'L21.mlp': -2, 'L22.attn': 3, 'L22.mlp': -1, 'L23.attn': 2, 'L23.mlp': 1}
+[08:07:47] fase controles terminada 5 s
+reanudar en 12 trozos da el mismo final
+[(1, 91, True, True, 0), (2, 84, True, True, 82), (3, 77, True, True, 77), (4, 30, False, True, 30), (5, 32, False, True, 31), (6, 21, False, False, 21), (7, 75, True, True, 75), (8, 12, False, False, 11)] tope de 8 rondas
+
+real	1m47.736s
+user	0m59.936s
+sys	0m2.378s
+W1222 08:09:22.862000 55172 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+mochila = fuerza bruta en 200 casos
+bytes partida (CPU) 185248455 grupos 48
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:00<03:55,  1.23it/s]Loading weights:  39%|███▊      | 112/290 [00:00<00:01, 151.99it/s]Loading weights:  52%|█████▏    | 152/290 [00:01<00:01, 135.17it/s]Loading weights:  63%|██████▎   | 183/290 [00:01<00:00, 158.92it/s]Loading weights:  73%|███████▎  | 211/290 [00:01<00:00, 125.06it/s]Loading weights:  80%|████████  | 232/290 [00:01<00:00, 136.06it/s]Loading weights:  88%|████████▊ | 255/290 [00:02<00:00, 150.20it/s]Loading weights:  95%|█████████▌| 276/290 [00:02<00:00, 136.02it/s]Loading weights: 100%|██████████| 290/290 [00:02<00:00, 125.27it/s]
+/private/tmp/claude-501/s/042050857586/scratchpad/cabeza/lib/codec.py:18: RuntimeWarning: divide by zero encountered in matmul
+  v=c&1;p=np.pad(v,((0,0),(2,0)));j=(c//2)*4+COSET[p[:,:128]*2+p[:,1:129],v];return ((table(b)[j]*s)@H)*SIGN/128
+/private/tmp/claude-501/s/042050857586/scratchpad/cabeza/lib/codec.py:18: RuntimeWarning: overflow encountered in matmul
+  v=c&1;p=np.pad(v,((0,0),(2,0)));j=(c//2)*4+COSET[p[:,:128]*2+p[:,1:129],v];return ((table(b)[j]*s)@H)*SIGN/128
+/private/tmp/claude-501/s/042050857586/scratchpad/cabeza/lib/codec.py:18: RuntimeWarning: invalid value encountered in matmul
+  v=c&1;p=np.pad(v,((0,0),(2,0)));j=(c//2)*4+COSET[p[:,:128]*2+p[:,1:129],v];return ((table(b)[j]*s)@H)*SIGN/128
+bits 2 ida y vuelta 4.470348358154297e-07 error relativo 0.2959
+bits 3 ida y vuelta 2.384185791015625e-07 error relativo 0.1525
+bits 4 ida y vuelta 8.940696716308594e-08 error relativo 0.0777
+bits 5 ida y vuelta 1.1920928955078125e-07 error relativo 0.0395
+bits 6 ida y vuelta 1.1920928955078125e-07 error relativo 0.02
+cuantizar todo 81.5 s
+delta -315392
+[08:11:01] mini partida PPL 29.0685 bytes 185248455 8.75 s
+[08:11:08] mini q PPL 27.8433 bytes 184933063 7.5 s
+[08:11:19] mini L07 PPL 26.1782 bytes 186882759 11.1 s
+[np.float64(3.369655132293701), np.float64(3.3265931606292725), np.float64(3.26492702960968)]
+modelo restaurado exacto
+lote 1 frente a 8 0.0
+
+real	2m42.884s
+user	3m0.479s
+sys	0m10.160s
+FIN 0

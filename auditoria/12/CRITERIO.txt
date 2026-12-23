@@ -1,0 +1,7 @@
+Escrito antes de medir (auditoria 12, H91-H107).
+A. H95-H96 (memoria de conceptos): la memoria "ayuda" solo si, contando la biblioteca una vez por mundo, las 4 tareas ocupan menos que sin memoria (IC 95 % por mundo sin cero).
+   Mejora: codificacion por medios bytes, mismo programa, decodificador propio y vuelta exacta a las 512 entradas. Vale si baja los bytes en relacionado y novedoso, y se compara tambien con memoria en la MISMA codificacion.
+B. H105 (338 instrucciones nuevas): contar clases distintas salvo componer delante/detras con las operaciones H91 en flujo y biyectivas (identidad, flip, gray, prefixxor). Es cota superior de las realmente independientes.
+C. H100: intervalos agrupando por las 30 reglas (no por 120 escenarios). La ventaja se mantiene si no toca cero.
+D. H91/H97: ventaja separada por dominio (listas / bits). La afirmacion comun se sostiene si el signo es el mismo y el IC no toca cero en ambos.
+E. H97 join_final: repetir los mundos que quepan en 40 s por orden, comparar contadores exactos.

@@ -1,0 +1,2 @@
+Fijado antes de medir otras matrices. Se eligio solo con 0.q_proj (256 filas), por error ponderado de calibracion a igual tamano.
+Principal: kb=0 (sin escala por grupo: fila x columna). Segundo: kb=2, paso 0,12. Prueba: 0.{k,v,o,g,u} compensado y puntuado en ensayo; 12 y 23, las 7 matrices, sin compensar.

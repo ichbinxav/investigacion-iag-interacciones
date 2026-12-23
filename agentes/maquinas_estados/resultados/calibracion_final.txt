@@ -1,0 +1,12 @@
+semilla 900001
+una     compacto   179.1 anterior   473.4 atomos/consulta    25.1 largo 7.43 abst 0 sin_corregir 40/40 | publicado (173, 407, 31.8)  3s
+dos     compacto   127.3 anterior   411.3 atomos/consulta    33.7 largo 6.72 abst 0 sin_corregir 40/40 | publicado (147, 392, 41.0)  2s
+ancha   compacto   286.8 anterior  1076.0 atomos/consulta   507.8 largo 6.65 abst 0 sin_corregir 40/40 | publicado (354, 1304, 468)  17s
+perfil  compacto   729.4 anterior  2575.8 atomos/consulta     7.7 largo 7.71 abst 0 sin_corregir 0/40 | publicado (983, 3117, 8.55)  5s
+tarde   compacto   365.4 anterior  1074.5 atomos/consulta    44.8 largo 8.87 abst 0 sin_corregir 0/40 | publicado (435, 1087, 16.8)  4s
+semilla 13003133
+una     compacto   168.0 anterior   432.9 atomos/consulta    40.3 largo 7.29 abst 0 sin_corregir 40/40 | publicado (173, 407, 31.8)  1s
+dos     compacto   100.6 anterior   282.9 atomos/consulta    34.6 largo 6.12 abst 0 sin_corregir 40/40 | publicado (147, 392, 41.0)  1s
+ancha   compacto   268.8 anterior  1008.5 atomos/consulta   265.6 largo 6.26 abst 0 sin_corregir 40/40 | publicado (354, 1304, 468)  9s
+perfil  compacto   916.4 anterior  3885.9 atomos/consulta     8.1 largo 8.12 abst 0 sin_corregir 0/40 | publicado (983, 3117, 8.55)  7s
+tarde   compacto   295.9 anterior   897.8 atomos/consulta    64.3 largo 9.25 abst 0 sin_corregir 0/40 | publicado (435, 1087, 16.8)  5s

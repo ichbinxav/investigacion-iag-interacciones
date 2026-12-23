@@ -1,0 +1,27 @@
+fichas de calibracion {'en': 162228, 'es': 193473, 'zh': 150414}
+examen en % de fichas en filas a 2 bits: {'publicado (id)': 0.99, 'azar': 3.4, 'por escritura': 1.87}
+examen es % de fichas en filas a 2 bits: {'publicado (id)': 0.48, 'azar': 1.13, 'por escritura': 0.74}
+examen zh % de fichas en filas a 2 bits: {'publicado (id)': 3.41, 'azar': 2.21, 'por escritura': 0.27}
+noticias en % de fichas en filas a 2 bits: {'publicado (id)': 0.76, 'azar': 4.18, 'por escritura': 1.67}
+noticias es % de fichas en filas a 2 bits: {'publicado (id)': 0.57, 'azar': 1.33, 'por escritura': 1.03}
+noticias zh % de fichas en filas a 2 bits: {'publicado (id)': 3.69, 'azar': 2.08, 'por escritura': 0.21}
+% de filas no vistas a 2 bits por clase
+  latina       filas  94615 no vistas  69904 {'publicado (id)': 27, 'azar': 51, 'por escritura': 42}
+  han          filas  25876 no vistas  16367 {'publicado (id)': 99, 'azar': 51, 'por escritura': 0}
+  sin_letras   filas   8726 no vistas   8286 {'publicado (id)': 41, 'azar': 50, 'por escritura': 100}
+  cyrillic     filas   4142 no vistas   3892 {'publicado (id)': 89, 'azar': 50, 'por escritura': 100}
+  arabic       filas   3978 no vistas   3926 {'publicado (id)': 99, 'azar': 51, 'por escritura': 100}
+  hangul       filas   3567 no vistas   3531 {'publicado (id)': 95, 'azar': 51, 'por escritura': 100}
+  hebrew       filas   3179 no vistas   3164 {'publicado (id)': 100, 'azar': 51, 'por escritura': 100}
+  thai         filas   2549 no vistas   2495 {'publicado (id)': 99, 'azar': 52, 'por escritura': 100}
+  trozo_utf8   filas   1457 no vistas   1052 {'publicado (id)': 60, 'azar': 49, 'por escritura': 100}
+  hiragana     filas   1075 no vistas    947 {'publicado (id)': 97, 'azar': 53, 'por escritura': 100}
+  katakana     filas    568 no vistas    394 {'publicado (id)': 98, 'azar': 51, 'por escritura': 0}
+  mathematical filas    434 no vistas    433 {'publicado (id)': 100, 'azar': 52, 'por escritura': 100}
+  vacia        filas    271 no vistas    271 {'publicado (id)': 100, 'azar': 45, 'por escritura': 100}
+  greek        filas    232 no vistas    191 {'publicado (id)': 95, 'azar': 57, 'por escritura': 100}
+codec 2 bits: bytes True error max descodificado-devuelto 5.21540641784668e-08 error relativo 0.2964
+codec 3 bits: bytes True error max descodificado-devuelto 3.725290298461914e-08 error relativo 0.1524
+codec 4 bits: bytes True error max descodificado-devuelto 3.725290298461914e-08 error relativo 0.0776
+codec 5 bits: bytes True error max descodificado-devuelto 4.470348358154297e-08 error relativo 0.0394
+codec 6 bits: bytes True error max descodificado-devuelto 3.91155481338501e-08 error relativo 0.0199

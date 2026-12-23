@@ -1,0 +1,17 @@
+{
+ "prueba": "ideas_sintetico",
+ "programa": "tres_ideas/sintetico.py",
+ "sha_programa": "93f5c8423276f67c",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 16.4,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

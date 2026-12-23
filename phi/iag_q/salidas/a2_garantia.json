@@ -1,0 +1,61 @@
+{
+ "1": {
+  "0.25": {
+   "nuevas": 2023,
+   "original": {
+    "preguntas": 158334,
+    "errores": 342,
+    "aprendidas": 1691,
+    "memoria": 1691,
+    "peor_tarea": 81,
+    "seg": 0.9301972910034237
+   },
+   "mejor": {
+    "preguntas": 143844,
+    "errores": 226,
+    "aprendidas": 1805,
+    "memoria": 1805,
+    "peor_tarea": 65,
+    "seg": 3.5961782920057885
+   }
+  },
+  "0.05": {
+   "nuevas": 2023,
+   "original": {
+    "preguntas": 184581,
+    "errores": 41,
+    "aprendidas": 1982,
+    "memoria": 1982,
+    "peor_tarea": 85,
+    "seg": 1.0443327079992741
+   },
+   "mejor": {
+    "preguntas": 153963,
+    "errores": 55,
+    "aprendidas": 1968,
+    "memoria": 1968,
+    "peor_tarea": 65,
+    "seg": 3.937697750006919
+   }
+  },
+  "0.01": {
+   "nuevas": 2023,
+   "original": {
+    "preguntas": 190393,
+    "errores": 11,
+    "aprendidas": 2012,
+    "memoria": 2012,
+    "peor_tarea": 83,
+    "seg": 0.9848253340023803
+   },
+   "mejor": {
+    "preguntas": 159254,
+    "errores": 12,
+    "aprendidas": 2011,
+    "memoria": 2011,
+    "peor_tarea": 65,
+    "seg": 3.561901791996206
+   }
+  }
+ }
+}

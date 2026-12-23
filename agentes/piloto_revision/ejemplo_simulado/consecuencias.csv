@@ -1,0 +1,5 @@
+﻿tipo;que_pasa_si_falla;quien_lo_sufre;se_puede_deshacer;cuanto_se_tarda_en_notar;coste;grave;siempre_persona;quien_lo_decidio
+baja;se corta el servicio a quien no lo pidió;;;;20;si;si;
+devolucion;se paga de más;;;;3;si;no;
+consulta;respuesta inútil;;;;1;no;no;
+direccion;el paquete llega tarde;;;;2,5;no;no;

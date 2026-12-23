@@ -1,0 +1,4 @@
+modo0 p0.1 d1 -0.0090 d0 0.8190 [13 k3 m1] [1a k1 m3] [14 k1 m2] [7 k3 m1] [c k1 m2] [b k2 m2] [18 k2 m1] 
+total 41053 fallos general 1 (-0.0090) OR 0 (0.0000) iguales 0 (0.0000)
+total 13509 fallos general 0 (0.0000) OR 0 (0.0000) iguales 0 (0.0000)
+total 2709 fallos general 0 (0.0000) OR 0 (0.0000) iguales 0 (0.0000)

@@ -1,0 +1,23 @@
+T1 caso a caso: 132 cadenas, 0 violaciones
+T3 medir junto <= sumar cotas: 2080 casos, 0 violaciones; cociente mínimo 1.0
+T4 cota agrupada: 3952 configuraciones; peor (prob. de fallo / delta): (0.9971206004214974, 0.2, 2, 12, (11, 11)) | sin el tope (t+1)/(mn): (0.9971206004214974, 0.2, 2, 12, (11, 11))
+tabla n m fallos_por_paso | suma con delta/m | agrupada (muestras indep. de n) | directa sin solape | directa con solape total
+1000 2 0 0.736% 0.299% 0.299% 0.299%
+1000 2 3 1.748% 1.183% 1.181% 0.774%
+1000 3 0 1.226% 0.299% 0.299% 0.299%
+1000 3 3 2.793% 1.569% 1.565% 0.774%
+1000 5 0 2.297% 0.299% 0.299% 0.299%
+1000 5 3 5.005% 2.308% 2.300% 0.774%
+3000 2 0 0.246% 0.100% 0.100% 0.100%
+3000 2 3 0.584% 0.395% 0.394% 0.258%
+3000 3 0 0.409% 0.100% 0.100% 0.100%
+3000 3 3 0.933% 0.523% 0.523% 0.258%
+3000 5 0 0.767% 0.100% 0.100% 0.100%
+3000 5 3 1.672% 0.770% 0.769% 0.258%
+T5 independencia 0.01 3 suma 0.03 producto 0.029701 mejora relativa 0.01
+T5 independencia 0.001 3 suma 0.003 producto 0.002997 mejora relativa 0.001
+T5 independencia 0.01 10 suma 0.1 producto 0.095618 mejora relativa 0.0438
+T5 independencia 0.1 3 suma 0.30000000000000004 producto 0.271 mejora relativa 0.0967
+T2 revisión: base 0 solo comprimir 0 solo menos revisión 1/200 ambas 3/200 suma de aumentos 1/200 aumento real 3/200 sinergia 1/100
+T2 revisión: base 0 solo comprimir 0 solo menos revisión 0 ambas 1/10 suma de aumentos 0 aumento real 1/10 sinergia 1/10
+WeightLab nats: cabeza 1.837 cuerpo 6.041 suma 7.879 medido junto 6.269 interacción -1.609

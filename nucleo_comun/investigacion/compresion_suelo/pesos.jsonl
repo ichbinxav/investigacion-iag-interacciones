@@ -1,0 +1,25 @@
+{"capa": 0, "m": "mlp.gate_proj", "forma": [4864, 896], "col": 0.0039, "fila": 0.065, "forma_marginal": 0.001, "curtosis": 3.2262, "cov_extra": 0.0332, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 0, "m": "mlp.up_proj", "forma": [4864, 896], "col": 0.0052, "fila": 0.0025, "forma_marginal": 0.0038, "curtosis": 3.6479, "cov_extra": -0.039, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 0, "m": "mlp.down_proj", "forma": [4864, 896], "col": 0.0206, "fila": 0.0022, "forma_marginal": 0.0064, "curtosis": 3.8784, "cov_extra": -0.0462, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 0, "m": "self_attn.q_proj", "forma": [896, 896], "col": 0.1356, "fila": 0.472, "forma_marginal": 0.0023, "curtosis": 3.3946}
+{"capa": 0, "m": "self_attn.o_proj", "forma": [896, 896], "col": 0.1646, "fila": 0.0795, "forma_marginal": 0.0002, "curtosis": 3.1596}
+{"capa": 6, "m": "mlp.gate_proj", "forma": [4864, 896], "col": 0.0035, "fila": 0.0345, "forma_marginal": 0.0066, "curtosis": 4.4893, "cov_extra": 0.0101, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 6, "m": "mlp.up_proj", "forma": [4864, 896], "col": 0.0093, "fila": 0.0084, "forma_marginal": 0.0058, "curtosis": 4.042, "cov_extra": -0.0298, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 6, "m": "mlp.down_proj", "forma": [4864, 896], "col": 0.038, "fila": 0.01, "forma_marginal": 0.0081, "curtosis": 4.6111, "cov_extra": 0.0075, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 6, "m": "self_attn.q_proj", "forma": [896, 896], "col": 0.0038, "fila": 0.2412, "forma_marginal": 0.0033, "curtosis": 3.4552}
+{"capa": 6, "m": "self_attn.o_proj", "forma": [896, 896], "col": 0.0386, "fila": 0.1929, "forma_marginal": 0.0035, "curtosis": 3.4997}
+{"capa": 12, "m": "mlp.gate_proj", "forma": [4864, 896], "col": 0.0041, "fila": 0.0897, "forma_marginal": 0.0066, "curtosis": 3.9175, "cov_extra": 0.0377, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 12, "m": "mlp.up_proj", "forma": [4864, 896], "col": 0.0062, "fila": 0.0243, "forma_marginal": 0.0077, "curtosis": 4.0265, "cov_extra": -0.0037, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 12, "m": "mlp.down_proj", "forma": [4864, 896], "col": 0.0811, "fila": 0.0262, "forma_marginal": 0.0083, "curtosis": 5.2284, "cov_extra": 0.0409, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 12, "m": "self_attn.q_proj", "forma": [896, 896], "col": 0.0123, "fila": 0.2129, "forma_marginal": 0.0004, "curtosis": 3.2347}
+{"capa": 12, "m": "self_attn.o_proj", "forma": [896, 896], "col": 0.0456, "fila": 0.1869, "forma_marginal": 0.0029, "curtosis": 3.4273}
+{"capa": 18, "m": "mlp.gate_proj", "forma": [4864, 896], "col": 0.0005, "fila": 0.0491, "forma_marginal": 0.0023, "curtosis": 3.4072, "cov_extra": 0.0161, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 18, "m": "mlp.up_proj", "forma": [4864, 896], "col": 0.0042, "fila": 0.0102, "forma_marginal": 0.0018, "curtosis": 3.3326, "cov_extra": -0.0059, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 18, "m": "mlp.down_proj", "forma": [4864, 896], "col": 0.0403, "fila": 0.0118, "forma_marginal": 0.0031, "curtosis": 3.5476, "cov_extra": 0.003, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 18, "m": "self_attn.q_proj", "forma": [896, 896], "col": 0.0174, "fila": 0.1634, "forma_marginal": 0.0072, "curtosis": 3.7373}
+{"capa": 18, "m": "self_attn.o_proj", "forma": [896, 896], "col": 0.0538, "fila": 0.0684, "forma_marginal": 0.0031, "curtosis": 3.5817}
+{"capa": 23, "m": "mlp.gate_proj", "forma": [4864, 896], "col": 0.0058, "fila": 0.038, "forma_marginal": 0.0018, "curtosis": 3.3167, "cov_extra": 0.026, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 23, "m": "mlp.up_proj", "forma": [4864, 896], "col": 0.0113, "fila": 0.0167, "forma_marginal": 0.0015, "curtosis": 3.2949, "cov_extra": 0.0129, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 23, "m": "mlp.down_proj", "forma": [4864, 896], "col": 0.0136, "fila": 0.0345, "forma_marginal": 0.0054, "curtosis": 3.9174, "cov_extra": -0.0229, "shrink": 0.4, "coste_cov": 0.5647}
+{"capa": 23, "m": "self_attn.q_proj", "forma": [896, 896], "col": 0.0987, "fila": 0.3606, "forma_marginal": 0.0063, "curtosis": 3.6809}
+{"capa": 23, "m": "self_attn.o_proj", "forma": [896, 896], "col": 0.0801, "fila": 0.1216, "forma_marginal": 0.0156, "curtosis": 4.346}

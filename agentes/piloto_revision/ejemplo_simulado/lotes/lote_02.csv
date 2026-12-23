@@ -1,0 +1,401 @@
+﻿id;tipo;decision;confianza
+C020000;direccion;pedir datos;0,9896
+C020001;consulta;aceptar;0,9857
+C020002;consulta;rechazar;0,9735
+C020003;baja;rechazar;1,0000
+C020004;consulta;aceptar;0,9865
+C020005;devolucion;rechazar;0,9964
+C020006;direccion;rechazar;0,9960
+C020007;devolucion;pedir datos;0,9939
+C020008;direccion;aceptar;0,9884
+C020009;consulta;aceptar;0,9152
+C020010;direccion;aceptar;0,9758
+C020011;devolucion;pedir datos;0,9934
+C020012;devolucion;aceptar;0,9980
+C020013;direccion;rechazar;0,9899
+C020014;consulta;pedir datos;0,9744
+C020015;devolucion;pedir datos;0,9449
+C020016;consulta;rechazar;0,9993
+C020017;consulta;pedir datos;0,9997
+C020018;devolucion;pedir datos;0,9918
+C020019;baja;pedir datos;0,9914
+C020020;consulta;rechazar;0,9825
+C020021;direccion;aceptar;0,9941
+C020022;direccion;pedir datos;0,9857
+C020023;devolucion;pedir datos;0,9562
+C020024;consulta;pedir datos;0,8207
+C020025;consulta;pedir datos;0,9551
+C020026;consulta;rechazar;0,9979
+C020027;devolucion;pedir datos;1,0000
+C020028;consulta;pedir datos;0,9645
+C020029;consulta;aceptar;0,9988
+C020030;devolucion;pedir datos;0,9739
+C020031;devolucion;rechazar;0,9942
+C020032;devolucion;rechazar;0,9893
+C020033;devolucion;pedir datos;0,9689
+C020034;direccion;rechazar;0,9981
+C020035;direccion;rechazar;0,9275
+C020036;direccion;pedir datos;0,9812
+C020037;consulta;pedir datos;0,9817
+C020038;direccion;rechazar;0,9376
+C020039;consulta;aceptar;0,9998
+C020040;consulta;pedir datos;0,9176
+C020041;direccion;rechazar;0,9641
+C020042;direccion;pedir datos;0,9887
+C020043;direccion;rechazar;0,9860
+C020044;consulta;rechazar;0,9750
+C020045;consulta;pedir datos;0,9861
+C020046;direccion;rechazar;1,0000
+C020047;devolucion;rechazar;0,9673
+C020048;direccion;rechazar;0,9999
+C020049;direccion;aceptar;0,9318
+C020050;baja;aceptar;0,8967
+C020051;direccion;aceptar;0,8958
+C020052;consulta;aceptar;0,9991
+C020053;devolucion;aceptar;0,8963
+C020054;consulta;aceptar;0,8981
+C020055;baja;pedir datos;0,9736
+C020056;consulta;rechazar;0,9797
+C020057;consulta;pedir datos;0,9618
+C020058;devolucion;rechazar;0,9892
+C020059;devolucion;aceptar;0,9999
+C020060;consulta;aceptar;0,9949
+C020061;devolucion;aceptar;0,8612
+C020062;consulta;rechazar;0,9988
+C020063;consulta;pedir datos;0,8982
+C020064;consulta;aceptar;0,9891
+C020065;direccion;pedir datos;0,9877
+C020066;direccion;aceptar;0,9932
+C020067;consulta;pedir datos;0,9999
+C020068;consulta;pedir datos;0,9180
+C020069;direccion;pedir datos;0,9816
+C020070;devolucion;pedir datos;0,9985
+C020071;consulta;rechazar;0,9523
+C020072;direccion;rechazar;0,9976
+C020073;consulta;rechazar;0,9713
+C020074;direccion;pedir datos;0,9991
+C020075;devolucion;rechazar;0,9709
+C020076;consulta;pedir datos;0,9875
+C020077;direccion;aceptar;0,9971
+C020078;consulta;aceptar;0,9369
+C020079;direccion;rechazar;0,9958
+C020080;consulta;aceptar;0,9922
+C020081;direccion;aceptar;0,9533
+C020082;consulta;pedir datos;0,9998
+C020083;consulta;rechazar;1,0000
+C020084;consulta;aceptar;0,9658
+C020085;consulta;rechazar;0,9606
+C020086;consulta;rechazar;0,9913
+C020087;direccion;rechazar;0,9960
+C020088;devolucion;rechazar;0,9261
+C020089;consulta;pedir datos;0,9988
+C020090;consulta;pedir datos;0,9569
+C020091;devolucion;aceptar;0,9202
+C020092;consulta;aceptar;0,9443
+C020093;direccion;rechazar;0,9909
+C020094;consulta;aceptar;0,9978
+C020095;devolucion;aceptar;0,9705
+C020096;consulta;pedir datos;0,9293
+C020097;consulta;rechazar;0,9911
+C020098;consulta;rechazar;0,9869
+C020099;consulta;pedir datos;1,0000
+C020100;direccion;rechazar;0,9413
+C020101;direccion;pedir datos;0,9843
+C020102;devolucion;rechazar;0,9925
+C020103;direccion;pedir datos;0,9961
+C020104;direccion;rechazar;0,9944
+C020105;consulta;pedir datos;0,9401
+C020106;consulta;aceptar;0,9048
+C020107;consulta;pedir datos;0,8910
+C020108;consulta;rechazar;0,9993
+C020109;devolucion;aceptar;0,9611
+C020110;consulta;aceptar;0,9686
+C020111;consulta;pedir datos;0,9958
+C020112;direccion;pedir datos;0,9853
+C020113;direccion;pedir datos;0,9958
+C020114;devolucion;aceptar;0,9643
+C020115;direccion;pedir datos;0,9388
+C020116;devolucion;aceptar;0,9573
+C020117;baja;aceptar;0,9498
+C020118;consulta;pedir datos;1,0000
+C020119;devolucion;aceptar;0,8940
+C020120;consulta;pedir datos;0,9825
+C020121;direccion;rechazar;1,0000
+C020122;direccion;aceptar;0,9424
+C020123;direccion;pedir datos;0,9958
+C020124;direccion;aceptar;0,9997
+C020125;direccion;aceptar;0,9560
+C020126;consulta;pedir datos;0,9975
+C020127;direccion;pedir datos;0,8874
+C020128;consulta;aceptar;0,9999
+C020129;consulta;pedir datos;0,9668
+C020130;direccion;aceptar;0,9868
+C020131;direccion;rechazar;0,9602
+C020132;consulta;rechazar;0,8198
+C020133;devolucion;rechazar;0,9502
+C020134;direccion;aceptar;0,8889
+C020135;devolucion;rechazar;0,9432
+C020136;consulta;rechazar;0,9974
+C020137;direccion;aceptar;0,9994
+C020138;consulta;aceptar;0,8532
+C020139;consulta;rechazar;0,9888
+C020140;consulta;aceptar;0,9987
+C020141;consulta;aceptar;0,9665
+C020142;consulta;pedir datos;0,8743
+C020143;consulta;rechazar;0,9982
+C020144;consulta;rechazar;0,9963
+C020145;devolucion;pedir datos;0,9988
+C020146;consulta;pedir datos;0,9982
+C020147;consulta;rechazar;0,9691
+C020148;direccion;rechazar;0,9858
+C020149;consulta;rechazar;0,9929
+C020150;devolucion;pedir datos;0,9759
+C020151;consulta;aceptar;0,9971
+C020152;direccion;aceptar;0,9962
+C020153;direccion;rechazar;0,9721
+C020154;devolucion;aceptar;0,9314
+C020155;direccion;aceptar;0,8501
+C020156;devolucion;pedir datos;0,9930
+C020157;consulta;aceptar;0,9950
+C020158;consulta;aceptar;0,9648
+C020159;consulta;pedir datos;0,9930
+C020160;devolucion;pedir datos;0,9975
+C020161;devolucion;aceptar;0,9226
+C020162;direccion;pedir datos;0,9498
+C020163;consulta;aceptar;0,9825
+C020164;direccion;aceptar;0,9911
+C020165;consulta;aceptar;0,9829
+C020166;consulta;pedir datos;0,9369
+C020167;consulta;pedir datos;0,9800
+C020168;devolucion;aceptar;0,9976
+C020169;consulta;aceptar;0,9915
+C020170;devolucion;pedir datos;0,9979
+C020171;consulta;rechazar;0,9879
+C020172;direccion;pedir datos;0,9910
+C020173;consulta;rechazar;0,9456
+C020174;consulta;aceptar;0,9737
+C020175;devolucion;pedir datos;1,0000
+C020176;baja;rechazar;0,9958
+C020177;devolucion;aceptar;0,8909
+C020178;devolucion;rechazar;0,9426
+C020179;consulta;aceptar;0,9881
+C020180;consulta;pedir datos;0,9929
+C020181;consulta;rechazar;0,9981
+C020182;consulta;pedir datos;0,9965
+C020183;consulta;rechazar;0,9995
+C020184;consulta;rechazar;0,9955
+C020185;consulta;pedir datos;0,9709
+C020186;consulta;rechazar;0,9726
+C020187;consulta;aceptar;0,9685
+C020188;devolucion;rechazar;0,9703
+C020189;consulta;aceptar;0,9249
+C020190;devolucion;rechazar;0,9949
+C020191;consulta;rechazar;0,8459
+C020192;consulta;aceptar;0,9950
+C020193;baja;aceptar;0,9973
+C020194;direccion;aceptar;0,9759
+C020195;direccion;pedir datos;1,0000
+C020196;devolucion;aceptar;0,9493
+C020197;direccion;aceptar;0,9824
+C020198;consulta;aceptar;1,0000
+C020199;direccion;rechazar;0,9938
+C020200;direccion;aceptar;0,9982
+C020201;consulta;pedir datos;0,9749
+C020202;consulta;aceptar;0,9428
+C020203;devolucion;pedir datos;0,9994
+C020204;consulta;rechazar;0,7271
+C020205;consulta;rechazar;0,9978
+C020206;direccion;pedir datos;0,9951
+C020207;direccion;aceptar;0,9872
+C020208;consulta;pedir datos;0,9797
+C020209;consulta;aceptar;0,9998
+C020210;direccion;pedir datos;0,9992
+C020211;devolucion;rechazar;0,9481
+C020212;consulta;pedir datos;0,9646
+C020213;devolucion;rechazar;0,9979
+C020214;consulta;aceptar;0,9367
+C020215;devolucion;rechazar;0,9695
+C020216;consulta;pedir datos;0,9525
+C020217;consulta;pedir datos;0,9974
+C020218;consulta;rechazar;0,9915
+C020219;direccion;aceptar;0,9918
+C020220;direccion;pedir datos;0,9923
+C020221;consulta;pedir datos;0,9690
+C020222;devolucion;aceptar;0,9336
+C020223;direccion;aceptar;0,8262
+C020224;direccion;rechazar;0,8562
+C020225;consulta;rechazar;0,9928
+C020226;devolucion;rechazar;0,9732
+C020227;consulta;rechazar;0,9929
+C020228;consulta;aceptar;0,9702
+C020229;direccion;aceptar;0,9951
+C020230;consulta;pedir datos;0,9331
+C020231;consulta;pedir datos;0,9995
+C020232;direccion;aceptar;0,9726
+C020233;devolucion;rechazar;0,9707
+C020234;consulta;rechazar;0,9467
+C020235;devolucion;aceptar;0,9562
+C020236;direccion;pedir datos;0,9954
+C020237;devolucion;aceptar;0,9900
+C020238;devolucion;aceptar;0,9735
+C020239;direccion;aceptar;0,9967
+C020240;consulta;pedir datos;0,9995
+C020241;direccion;rechazar;0,9874
+C020242;devolucion;pedir datos;1,0000
+C020243;devolucion;aceptar;0,9793
+C020244;consulta;rechazar;0,9515
+C020245;consulta;aceptar;0,9694
+C020246;devolucion;rechazar;0,9978
+C020247;consulta;pedir datos;0,9983
+C020248;direccion;rechazar;0,9562
+C020249;consulta;pedir datos;0,9941
+C020250;direccion;aceptar;0,9367
+C020251;devolucion;rechazar;0,9981
+C020252;consulta;rechazar;0,9851
+C020253;devolucion;rechazar;0,9965
+C020254;devolucion;rechazar;0,9716
+C020255;devolucion;aceptar;0,8910
+C020256;consulta;rechazar;0,9908
+C020257;consulta;pedir datos;0,9968
+C020258;devolucion;pedir datos;1,0000
+C020259;direccion;rechazar;0,9648
+C020260;direccion;aceptar;0,9985
+C020261;consulta;rechazar;0,9532
+C020262;consulta;aceptar;0,9983
+C020263;consulta;pedir datos;0,8701
+C020264;consulta;pedir datos;0,9999
+C020265;consulta;aceptar;1,0000
+C020266;consulta;aceptar;0,9909
+C020267;consulta;rechazar;0,9926
+C020268;direccion;aceptar;0,9717
+C020269;devolucion;rechazar;0,9410
+C020270;consulta;pedir datos;0,9643
+C020271;consulta;rechazar;0,9970
+C020272;consulta;pedir datos;0,9992
+C020273;consulta;pedir datos;0,9750
+C020274;baja;pedir datos;0,8310
+C020275;direccion;pedir datos;0,9994
+C020276;consulta;aceptar;0,9609
+C020277;direccion;pedir datos;0,8354
+C020278;consulta;pedir datos;0,9959
+C020279;consulta;pedir datos;0,9813
+C020280;consulta;rechazar;0,9903
+C020281;baja;rechazar;0,9944
+C020282;direccion;pedir datos;0,9592
+C020283;direccion;pedir datos;0,9727
+C020284;consulta;aceptar;0,8339
+C020285;direccion;pedir datos;0,9923
+C020286;direccion;rechazar;0,9835
+C020287;baja;aceptar;0,9262
+C020288;devolucion;pedir datos;1,0000
+C020289;consulta;aceptar;0,9104
+C020290;devolucion;aceptar;0,9912
+C020291;consulta;pedir datos;0,9937
+C020292;consulta;pedir datos;0,9042
+C020293;direccion;rechazar;0,9999
+C020294;consulta;aceptar;0,9915
+C020295;consulta;rechazar;0,9773
+C020296;devolucion;rechazar;0,9906
+C020297;direccion;aceptar;0,9767
+C020298;devolucion;pedir datos;0,9690
+C020299;devolucion;pedir datos;0,9959
+C020300;direccion;pedir datos;1,0000
+C020301;devolucion;rechazar;0,9998
+C020302;direccion;pedir datos;0,9905
+C020303;devolucion;aceptar;0,9999
+C020304;consulta;pedir datos;0,9603
+C020305;direccion;pedir datos;0,9270
+C020306;consulta;aceptar;0,8707
+C020307;consulta;pedir datos;0,9854
+C020308;consulta;pedir datos;0,8928
+C020309;direccion;rechazar;0,9940
+C020310;devolucion;aceptar;0,9977
+C020311;direccion;aceptar;0,9586
+C020312;consulta;pedir datos;0,9649
+C020313;devolucion;rechazar;0,9384
+C020314;direccion;pedir datos;0,9971
+C020315;devolucion;rechazar;0,9746
+C020316;devolucion;pedir datos;0,9988
+C020317;devolucion;rechazar;0,9725
+C020318;baja;rechazar;0,9751
+C020319;devolucion;rechazar;0,9980
+C020320;devolucion;pedir datos;0,9925
+C020321;direccion;pedir datos;0,9480
+C020322;consulta;pedir datos;0,9761
+C020323;direccion;pedir datos;0,9802
+C020324;consulta;pedir datos;0,9990
+C020325;consulta;pedir datos;0,9990
+C020326;consulta;rechazar;0,9490
+C020327;consulta;pedir datos;0,9738
+C020328;devolucion;pedir datos;0,9865
+C020329;devolucion;aceptar;0,9829
+C020330;consulta;rechazar;0,9974
+C020331;direccion;pedir datos;0,9963
+C020332;direccion;rechazar;0,9960
+C020333;direccion;rechazar;0,9860
+C020334;consulta;rechazar;0,8811
+C020335;devolucion;rechazar;0,9986
+C020336;consulta;pedir datos;0,9073
+C020337;consulta;rechazar;0,8817
+C020338;consulta;rechazar;0,9979
+C020339;devolucion;aceptar;0,9433
+C020340;consulta;pedir datos;0,9897
+C020341;devolucion;pedir datos;0,9477
+C020342;consulta;pedir datos;0,9924
+C020343;direccion;rechazar;0,9755
+C020344;consulta;rechazar;0,9632
+C020345;consulta;aceptar;0,9930
+C020346;consulta;rechazar;0,9901
+C020347;direccion;rechazar;0,9993
+C020348;consulta;pedir datos;0,9759
+C020349;consulta;pedir datos;0,9549
+C020350;consulta;aceptar;0,8715
+C020351;consulta;pedir datos;0,9999
+C020352;consulta;pedir datos;0,9995
+C020353;devolucion;aceptar;0,9918
+C020354;consulta;aceptar;0,9901
+C020355;direccion;pedir datos;0,9036
+C020356;consulta;pedir datos;0,9696
+C020357;consulta;rechazar;0,8872
+C020358;direccion;pedir datos;0,9986
+C020359;consulta;rechazar;0,9957
+C020360;direccion;aceptar;0,7630
+C020361;direccion;aceptar;0,9747
+C020362;direccion;rechazar;0,9997
+C020363;consulta;pedir datos;0,9639
+C020364;consulta;aceptar;0,9828
+C020365;consulta;rechazar;0,9998
+C020366;devolucion;rechazar;0,9618
+C020367;devolucion;pedir datos;0,9799
+C020368;consulta;pedir datos;0,9996
+C020369;devolucion;aceptar;0,9878
+C020370;consulta;rechazar;0,9954
+C020371;direccion;pedir datos;0,9878
+C020372;direccion;aceptar;0,9874
+C020373;direccion;pedir datos;0,9815
+C020374;direccion;pedir datos;0,9971
+C020375;consulta;aceptar;0,9314
+C020376;consulta;aceptar;0,9711
+C020377;consulta;aceptar;0,9980
+C020378;consulta;pedir datos;0,9989
+C020379;consulta;rechazar;0,9615
+C020380;consulta;rechazar;0,9704
+C020381;consulta;aceptar;0,9585
+C020382;consulta;aceptar;0,9937
+C020383;direccion;pedir datos;0,9939
+C020384;consulta;aceptar;0,8337
+C020385;consulta;pedir datos;0,9997
+C020386;consulta;rechazar;0,9945
+C020387;consulta;pedir datos;0,9819
+C020388;baja;pedir datos;0,9765
+C020389;consulta;pedir datos;0,9999
+C020390;devolucion;rechazar;0,9991
+C020391;consulta;pedir datos;0,8771
+C020392;direccion;rechazar;0,8968
+C020393;consulta;aceptar;0,9873
+C020394;consulta;pedir datos;0,9935
+C020395;devolucion;aceptar;0,9997
+C020396;devolucion;aceptar;0,8869
+C020397;devolucion;pedir datos;0,9990
+C020398;consulta;pedir datos;0,9991
+C020399;consulta;rechazar;0,8518

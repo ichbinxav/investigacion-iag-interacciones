@@ -1,0 +1,25 @@
+W1222 10:02:21.800000 67399 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+codec_b2 ventanas 512 sha 1eceebd6b8ed
+capa 5 53 s (codificar 5 )
+capa 11 107 s (codificar 11 )
+capa 17 170 s (codificar 16 )
+capa 23 249 s (codificar 22 )
+{'brazo': 'codec_b2', 'split': 'dev', 'ini': 152, 'n': 512, 'sha': '1eceebd6b8edee5e3c08d67bd71fb1c7c032008f415f7ef8faeeaad173ba16ed', 'ppl': 112.07793676379796, 'bytes_capas': 95680512, 'seg': 375, 'MB': 2599}
+      378.38 real       690.06 user         5.13 sys
+          2725265408  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              203370  page reclaims
+                  72  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+              377582  involuntary context switches
+       2598419518851  instructions retired
+       1288278765925  cycles elapsed
+          1428261624  peak memory footprint

@@ -1,0 +1,146 @@
+{
+ "iag_q01": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 0.2,
+  "salida": "Hypotheses: 128 Correct: 128 Mean measurements: 7 Full scan: 8 Savings: 0.125\n"
+ },
+ "iag_q02": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 0.3,
+  "salida": "{'rank': 12, 'errors': 0, 'training': 2560, 'test_cost': 120000, 'total': 122560, 'baseline': 642560, 'saving': 0.8092629482071714, 'break_even': 49.23076923076923}\nshift detected on full audits: 10000\n"
+ },
+ "iag_q03": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 4.2,
+  "salida": "degree 1 inconsistent\ndegree 2 validation bit errors 0\ntest bit errors 0 state errors 0\naudit 1 detection 0.0169 theory 0.017857142857142856 saving 0.8275953389830508\naudit 4 detection 0.0717 theory 0.07142857142857142 saving 0.7824537750385208\naudit 8 detection 0.1431 theory 0.14285714285714285 saving 0.7222650231124808\naudit 16 detection 0.2816 theory 0.2857142857142857 saving 0.6018875192604006\nno audit saving 0.8426425269645609\nrotating 1 max delay 56 mean 28.5\nrotating 4 max delay 14 mean 7.5\nrotating 8 max delay 7 mean 4.0\nrotating 16 max delay 4 mean 2.2857142857142856\n"
+ },
+ "iag_q04": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 8.6,
+  "salida": "blind search None seconds 8.344901084899902\ncontrolled degree 3 errors 0\nchange detection 7 relearn validation errors 0 future errors 0\n"
+ },
+ "iag_q05": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 0.4,
+  "salida": "trials 100 mean 7.55 histogram (array([6, 7, 8, 9]), array([31,  5, 42, 22])) max 9\n"
+ },
+ "iag_q06": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 0.7,
+  "salida": "degree 1 rank 17 features 17 consistent False\ndegree 2 rank 137 features 137 consistent True\ntest state errors 0\ncost 176384 baseline 656384 saving 0.7312792511700468\nBell signature 1 1\nBell signature -1 1\nBell signature 1 -1\nBell signature -1 -1\n"
+ },
+ "iag_q07": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 1.8,
+  "salida": "rank 15 settings 360 15 max coefficient error 6.08378221385807e-16 max prediction error 1.9984014443252818e-15 condition 3.676194917897805\ndt 0.01 coefficient error 4.270185849764019e-05\ndt 0.001 coefficient error 4.270295146380221e-07\n"
+ },
+ "iag_q09_q12": {
+  "estado": "funciona",
+  "contra_json": [
+   [
+    "/Q09/max_error",
+    1.1476930517062556e-14,
+    6.63358257213531e-15
+   ]
+  ],
+  "seg": 4.8,
+  "salida": ""
+ },
+ "iag_q13": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 1.4,
+  "salida": ""
+ },
+ "iag_q14": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 0.6,
+  "salida": ""
+ },
+ "iag_q08": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 6.3,
+  "salida": "1000 [(0.47063437563038973, 44), (0.5241408547437216, 40)]\n10000 [(0.15493383772041483, 50), (0.15104934811546195, 50)]\n100000 [(0.04768102476789819, 50), (0.05500111936870597, 50)]\nrank 15 configurations 540\n"
+ },
+ "iag_q15": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 0.9,
+  "salida": ""
+ },
+ "iag_q16": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 0.2,
+  "salida": ""
+ },
+ "iag_q17": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 2.7,
+  "salida": ""
+ },
+ "iag_q18": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 3.9,
+  "salida": ""
+ },
+ "iag_q19": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 0.2,
+  "salida": ""
+ },
+ "iag_q21": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 40.2,
+  "salida": ""
+ },
+ "iag_q22": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 7.8,
+  "salida": ""
+ },
+ "iag_q23_q25": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 8.3,
+  "salida": ""
+ },
+ "iag_q26": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 0.6,
+  "salida": ""
+ },
+ "iag_q27": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 1.0,
+  "salida": "tasks 600 max relative error 7.15531871530427e-13 max validation residual 3.0656369364397424e-13 costs (10560, 1696) seconds 0.772335210001529\nnegative control relative error 0.9481343824716413\n"
+ },
+ "iag_q29": {
+  "estado": "funciona",
+  "contra_json": "sin JSON guardado",
+  "seg": 8.7,
+  "salida": "oscillator 2 2.2492931846216476e-12 [((0, 2), -1.0), ((2, 0), -1.0)]\nquartic 4 9.27100908789867e-12 [((0, 2), -1.0), ((4, 0), -0.5)]\nexponential 2 2.127228144747871e-12 [((1, 1), -1.0)]\nnonconservative no invariant accepted through degree 6\n"
+ },
+ "iag_q30": {
+  "estado": "funciona",
+  "contra_json": "igual",
+  "seg": 21.3,
+  "salida": ""
+ }
+}

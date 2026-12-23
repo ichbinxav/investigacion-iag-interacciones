@@ -1,0 +1,47 @@
+== circuitos
+GL(3,2): 168 matrices, suma optima 579 niveles [1, 6, 24, 51, 60, 24, 2]
+GL(4,2): 20160 aplicaciones 241920 suma optima 114610
+  n=3: Gauss con intercambio=3 812; con 1 XOR 684; lo mismo eligiendo entre la matriz y su traspuesta 628; optimo 579. Ahorro 28.7 / 15.4 / 7.8 %
+  n=4: Gauss con intercambio=3 178752; con 1 XOR 153984; lo mismo eligiendo entre la matriz y su traspuesta 140538; optimo 114610. Ahorro 35.9 / 25.6 / 18.4 %
+8 bits radio 3: [1, 56, 1904, 50316] 52277
+== logicas
+monoides cerrados de 28 funciones hallados al azar: 1581
+  (coordenadas minimas, nº de permutaciones, cumple el XOR) -> cuantos
+   (3, 1, False) 308
+   (3, 2, False) 98
+   (3, 3, False) 4
+   (3, 4, False) 8
+   (3, 4, True) 4
+   (3, 6, False) 5
+   (3, 6, True) 4
+   (3, 8, True) 3
+   (3, 24, True) 1
+   (4, 1, False) 1018
+   (4, 2, False) 115
+   (4, 4, False) 10
+   (4, 8, False) 3
+== rango
+rangos [lo,hi] compatibles (|z|<2 en las cuatro): 297 lo de 0 a 2150 ; hi de 8800 a 11800
+  ejemplos [(1300, 9900, np.float64(0.88)), (1200, 10000, np.float64(0.89)), (1150, 10100, np.float64(0.9)), (1350, 9800, np.float64(0.9)), (1400, 9700, np.float64(0.9)), (1100, 10200, np.float64(0.92))]
+== recurrencia
+4 observaciones, verdad con k componentes. % aceptado: (A) Hankel no singular, como el revisor; (B) ademas exige DOS razones distintas y no nulas en el cuerpo
+  p=31 k=2: A 100.0 %   B 100.0 %
+  p=31 k=3: A 97.0 %   B 39.7 %
+  p=31 k=4: A 96.8 %   B 42.3 %
+  p=1009 k=2: A 100.0 %   B 100.0 %
+  p=1009 k=3: A 99.9 %   B 49.3 %
+  p=1009 k=4: A 99.9 %   B 50.1 %
+  p=10007 k=2: A 100.0 %   B 100.0 %
+  p=10007 k=3: A 100.0 %   B 52.1 %
+  p=10007 k=4: A 100.0 %   B 51.3 %
+  reales, k=3 con razones en [0,3 1,1]: A 100 %  B (dos razones reales positivas <1,5) 92.8 %
+== lstar
+consultas de L* con oraculo por cada 40 automatas de 7 estados (documento 4.994)
+  2 letras, clasico: 2328
+  2 letras, busqueda binaria: 1746
+  3 letras, clasico: 4194
+  3 letras, busqueda binaria: 3043
+  4 letras, clasico: 5962
+  4 letras, busqueda binaria: 4374
+  5 letras, clasico: 7823
+  5 letras, busqueda binaria: 5713

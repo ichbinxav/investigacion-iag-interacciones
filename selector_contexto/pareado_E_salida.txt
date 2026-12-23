@@ -1,0 +1,6 @@
+E: 40.0% | BM25 dos documentos: 34.0% | TODO: 26.2% (400 preguntas con los tres)
+  E frente a BM25                     400 preguntas: acierto  +6.0 [ +1.2 a +10.8] | coste  +39.8% [ +32.4 a  +47.8]
+  E frente a BM25, mitad de medir     203 preguntas: acierto  +1.5 [ -4.9 a  +7.9] | coste  +43.4% [ +33.1 a  +54.9]
+  E frente a BM25, la otra mitad      197 preguntas: acierto +10.7 [ +4.1 a +17.3] | coste  +36.5% [ +25.6 a  +48.4]
+  E frente a TODO                     400 preguntas: acierto +13.8 [ +9.5 a +18.0] | coste  -55.1% [ -57.1 a  -53.0]
+  E frente a TODO, las 3.205         3205 preguntas: acierto +11.5 [+10.0 a +13.0] | coste  -54.7% [ -55.4 a  -54.0]

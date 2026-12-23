@@ -1,0 +1,9 @@
+cambios 0 error 0.0 reaprende 0.0 coste medio 12
+cambios 1 error 0.0 reaprende 0.0 coste medio 12
+cambios 2 error 0.0 reaprende 1.0 coste medio 64.0
+cambios 3 error 0.034333333333333334 reaprende 0.9656666666666667 coste medio 62.214666666666666
+cambios 4 error 0.00016666666666666666 reaprende 0.9998333333333334 coste medio 63.99133333333333
+cambios 5 error 0.03266666666666666 reaprende 0.9673333333333334 coste medio 62.30133333333333
+        0.63 real         0.54 user         0.07 sys
+            76890112  maximum resident set size
+            47333952  peak memory footprint

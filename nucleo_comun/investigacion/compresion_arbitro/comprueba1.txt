@@ -1,0 +1,20 @@
+textos 340 calibrados 240 fuera 100 | sin parecidos 236 88
+mix_337 max cal 1.443 max cal sin parecidos 1.443 | fuera por encima 52 | sin parecidos {'fr': (3, 20), 'de': (9, 20), 'ja': (12, 17), 'ru': (11, 11), 'codigo': (6, 20)} | fuera por encima de 2,01 13 | media por idioma {'en': 0.99, 'es': 0.61, 'zh': 0.93, 'ko': 0.53, 'ar': 0.52, 'hi': 0.24, 'fr': 1.28, 'de': 1.42, 'ja': 1.38, 'ru': 2.4, 'codigo': 1.23}
+q5im max cal 2.01 max cal sin parecidos 2.01 | fuera por encima 0 | sin parecidos {'fr': (0, 20), 'de': (0, 20), 'ja': (0, 17), 'ru': (0, 11), 'codigo': (0, 20)} | fuera por encima de 2,01 0 | media por idioma {'en': 1.43, 'es': 1.41, 'zh': 1.5, 'ko': 1.21, 'ar': 1.1, 'hi': 0.79, 'fr': 1.36, 'de': 1.38, 'ja': 1.35, 'ru': 1.0, 'codigo': 1.04}
+q4im max cal 6.71 max cal sin parecidos 6.71 | fuera por encima 0 | sin parecidos {'fr': (0, 20), 'de': (0, 20), 'ja': (0, 17), 'ru': (0, 11), 'codigo': (0, 20)} | fuera por encima de 2,01 98 | media por idioma {'en': 5.11, 'es': 4.68, 'zh': 4.71, 'ko': 3.62, 'ar': 3.45, 'hi': 2.99, 'fr': 4.65, 'de': 4.53, 'ja': 3.72, 'ru': 3.23, 'codigo': 3.46}
+
+potencia de la regla de 169 (como mucho 1 malo) segun la proporcion real de malos
+0 169/1: 1 | los 29 a la vez: 1 | 125/0: 1 | 208/2: 1
+0.001 169/1: 0.987 | los 29 a la vez: 0.69 | 125/0: 0.882 | 208/2: 0.999
+0.0025 169/1: 0.933 | los 29 a la vez: 0.132 | 125/0: 0.731 | 208/2: 0.984
+0.005 169/1: 0.793 | los 29 a la vez: 0.001 | 125/0: 0.534 | 208/2: 0.913
+0.01 169/1: 0.495 | los 29 a la vez: 0.0 | 125/0: 0.285 | 208/2: 0.655
+0.02 169/1: 0.146 | los 29 a la vez: 0.0 | 125/0: 0.08 | 208/2: 0.213
+
+riesgo exacto de la prueba de la media en otras distribuciones de dos puntos, media justo M
+peor (riesgo, bajo, alto, n) (0.004564748303897401, -0.005, 0.1, 20) 4
+
+rejilla reticular con entropia ideal, tasa alta: bits hasta R(D) {'Z': 0.2546, 'E8': 0.146, 'Leech': 0.0839} | ECTCQ 8 estados, 0,5 dB = 0.083
+log2 4864! = 52564.10048304438 bits/peso con signos 0.00385179460013551
+distancia EXL3 emulado, suelo/sinperdida [0.1012 0.116  0.0736 0.0767] con escalas 4 bits 0.141 de 4,025: 0.035
+nuestro/EXL3 a igual tasa en ruido blanco 3 bits 1.0738555933055387 a igual tamano 1.2335361535344374 (medido en KL: 0,969 y 1,112)

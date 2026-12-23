@@ -1,0 +1,29 @@
+{'matriz': 'L0.q_proj', 'min_rel': 0.0017, 'negativos': 0, 'tal cual': [0.981, 0.639], 'suelo |min|': [0.981, 0.639], 'suma |min|': [0.957, 0.61], 'suma 1%': [0.852, 0.494], 'dif_logdet_fit_res_bits': 0.0301}
+{'matriz': 'L12.v_proj', 'min_rel': 0.0051, 'negativos': 0, 'tal cual': [0.409, 0.377], 'suelo |min|': [0.409, 0.377], 'suma |min|': [0.373, 0.336], 'suma 1%': [0.34, 0.302], 'dif_logdet_fit_res_bits': 0.02842}
+{'matriz': 'L23.o_proj', 'min_rel': -0.00119, 'negativos': 2, 'tal cual': [0.845, 0.867], 'suelo |min|': [0.845, 0.867], 'suma |min|': [0.825, 0.836], 'suma 1%': [0.688, 0.665], 'dif_logdet_fit_res_bits': 0.08562}
+{'matriz': 'L23.up_proj', 'min_rel': 0.0, 'negativos': 0, 'tal cual': [0.469, 0.483], 'suelo |min|': [0.469, 0.483], 'suma |min|': [0.469, 0.483], 'suma 1%': [0.428, 0.441], 'dif_logdet_fit_res_bits': 0.06315}
+{'matriz': 'L23.o_proj', 'pesos': 'real', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0181), 'ecm': 0.1347, 'margen': np.float64(0.845), 'margen_ciego': np.float64(0.7978)} 5
+{'matriz': 'L23.o_proj', 'pesos': 'real', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0118), 'ecm': 0.1354, 'margen': np.float64(0.5645), 'margen_ciego': np.float64(0.5283)} 5
+{'matriz': 'L23.o_proj', 'pesos': 'real', 'b': 3, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0044), 'ecm': 0.0353, 'margen': np.float64(0.8685), 'margen_ciego': np.float64(0.8568)} 6
+{'matriz': 'L23.o_proj', 'pesos': 'real', 'b': 3, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0027), 'ecm': 0.0354, 'margen': np.float64(0.5325), 'margen_ciego': np.float64(0.5269)} 7
+{'matriz': 'L23.o_proj', 'pesos': 'gauss', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0183), 'ecm': 0.1344, 'margen': np.float64(0.8519), 'margen_ciego': np.float64(0.8045)} 7
+{'matriz': 'L23.o_proj', 'pesos': 'gauss', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.012), 'ecm': 0.1352, 'margen': np.float64(0.5765), 'margen_ciego': np.float64(0.5398)} 8
+{'matriz': 'L23.o_proj', 'pesos': 'gauss', 'b': 3, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0044), 'ecm': 0.0353, 'margen': np.float64(0.878), 'margen_ciego': np.float64(0.8661)} 9
+{'matriz': 'L23.o_proj', 'pesos': 'gauss', 'b': 3, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0028), 'ecm': 0.0354, 'margen': np.float64(0.535), 'margen_ciego': np.float64(0.5294)} 9
+{'matriz': 'L0.q_proj', 'pesos': 'real', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0217), 'ecm': 0.1307, 'margen': np.float64(0.9798), 'margen_ciego': np.float64(0.9408)} 10
+{'matriz': 'L0.q_proj', 'pesos': 'real', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0195), 'ecm': 0.1317, 'margen': np.float64(0.9066), 'margen_ciego': np.float64(0.8711)} 11
+{'matriz': 'L0.q_proj', 'pesos': 'real', 'b': 3, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0033), 'ecm': 0.0337, 'margen': np.float64(0.638), 'margen_ciego': np.float64(0.6353)} 11
+{'matriz': 'L0.q_proj', 'pesos': 'real', 'b': 3, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0028), 'ecm': 0.034, 'margen': np.float64(0.5178), 'margen_ciego': np.float64(0.5157)} 12
+{'matriz': 'L0.q_proj', 'pesos': 'gauss', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0108), 'ecm': 0.1138, 'margen': np.float64(0.4896), 'margen_ciego': np.float64(0.4717)} 12
+{'matriz': 'L0.q_proj', 'pesos': 'gauss', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0091), 'ecm': 0.1151, 'margen': np.float64(0.3704), 'margen_ciego': np.float64(0.3564)} 13
+{'matriz': 'L0.q_proj', 'pesos': 'gauss', 'b': 3, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0026), 'ecm': 0.0298, 'margen': np.float64(0.4757), 'margen_ciego': np.float64(0.4738)} 13
+{'matriz': 'L0.q_proj', 'pesos': 'gauss', 'b': 3, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0022), 'ecm': 0.03, 'margen': np.float64(0.3434), 'margen_ciego': np.float64(0.342)} 14
+{'matriz': 'L23.up_proj', 'pesos': 'real', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0315), 'ecm': 0.1027, 'margen': np.float64(0.47), 'margen_ciego': np.float64(0.4632)} 15
+{'matriz': 'L23.up_proj', 'pesos': 'real', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.022), 'ecm': 0.1031, 'margen': np.float64(0.2104), 'margen_ciego': np.float64(0.2067)} 16
+{'matriz': 'L23.up_proj', 'pesos': 'real', 'b': 3, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.008), 'ecm': 0.0268, 'margen': np.float64(0.485), 'margen_ciego': np.float64(0.4844)} 16
+{'matriz': 'L23.up_proj', 'pesos': 'real', 'b': 3, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0055), 'ecm': 0.0269, 'margen': np.float64(0.2113), 'margen_ciego': np.float64(0.211)} 17
+{'matriz': 'L23.up_proj', 'pesos': 'gauss', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0316), 'ecm': 0.1026, 'margen': np.float64(0.4723), 'margen_ciego': np.float64(0.4654)} 17
+{'matriz': 'L23.up_proj', 'pesos': 'gauss', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0221), 'ecm': 0.1031, 'margen': np.float64(0.2135), 'margen_ciego': np.float64(0.2097)} 18
+{'matriz': 'L23.up_proj', 'pesos': 'gauss', 'b': 3, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.008), 'ecm': 0.0268, 'margen': np.float64(0.4836), 'margen_ciego': np.float64(0.483)} 19
+{'matriz': 'L23.up_proj', 'pesos': 'gauss', 'b': 3, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0055), 'ecm': 0.0269, 'margen': np.float64(0.2108), 'margen_ciego': np.float64(0.2105)} 19
+../../turno.sh /bin/zsh -c './corre.sh ruidoH.py; ./corre.sh descomp2.py'  12.16s user 1.61s system 1% cpu 13:55.74 total

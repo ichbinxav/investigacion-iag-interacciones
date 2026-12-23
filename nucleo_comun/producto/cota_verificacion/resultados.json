@@ -1,0 +1,270 @@
+{
+ "1": {
+  "casos": 207,
+  "violaciones": 0,
+  "gemelos_mediana": 3.0,
+  "gemelos_max": 8,
+  "fraccion_cota_media": 0.674718196457327,
+  "peor_U_sobre_C": 3.0,
+  "umbral": {
+   "5,2": [
+    4,
+    10,
+    10
+   ],
+   "6,3": [
+    4,
+    20,
+    20
+   ],
+   "7,3": [
+    5,
+    35,
+    35
+   ]
+  }
+ },
+ "2a": {
+  "casos": 40,
+  "violaciones": 0,
+  "tv_media": 0.17036590717946723,
+  "gemelo_medio": 0.17036590717946723
+ },
+ "2b": [
+  {
+   "bits": 12,
+   "n": 32,
+   "visto": 0.06,
+   "aprox": 0.059,
+   "techo": 0.061,
+   "z": 0.1
+  },
+  {
+   "bits": 12,
+   "n": 64,
+   "visto": 0.2075,
+   "aprox": 0.218,
+   "techo": 0.246,
+   "z": -0.5
+  },
+  {
+   "bits": 12,
+   "n": 128,
+   "visto": 0.61,
+   "aprox": 0.629,
+   "techo": 0.992,
+   "z": -0.8
+  },
+  {
+   "bits": 12,
+   "n": 256,
+   "visto": 0.9825,
+   "aprox": 0.981,
+   "techo": 1,
+   "z": 0.2
+  },
+  {
+   "bits": 16,
+   "n": 128,
+   "visto": 0.0675,
+   "aprox": 0.06,
+   "techo": 0.062,
+   "z": 0.6
+  },
+  {
+   "bits": 16,
+   "n": 256,
+   "visto": 0.2275,
+   "aprox": 0.22,
+   "techo": 0.249,
+   "z": 0.3
+  },
+  {
+   "bits": 16,
+   "n": 512,
+   "visto": 0.6325,
+   "aprox": 0.631,
+   "techo": 0.998,
+   "z": 0.0
+  },
+  {
+   "bits": 16,
+   "n": 1024,
+   "visto": 0.99,
+   "aprox": 0.982,
+   "techo": 1,
+   "z": 1.2
+  },
+  {
+   "bits": 20,
+   "n": 512,
+   "visto": 0.055,
+   "aprox": 0.06,
+   "techo": 0.062,
+   "z": -0.5
+  },
+  {
+   "bits": 20,
+   "n": 1024,
+   "visto": 0.245,
+   "aprox": 0.221,
+   "techo": 0.25,
+   "z": 1.2
+  },
+  {
+   "bits": 20,
+   "n": 2048,
+   "visto": 0.6325,
+   "aprox": 0.632,
+   "techo": 1.0,
+   "z": 0.0
+  },
+  {
+   "bits": 20,
+   "n": 4096,
+   "visto": 0.9875,
+   "aprox": 0.982,
+   "techo": 1,
+   "z": 0.9
+  }
+ ],
+ "3_hojas_20": {
+  "hojas": 20,
+  "acierto_arbol": 0.764182424916574,
+  "resueltas": 300,
+  "sin_resolver": 0,
+  "medias": {
+   "camino": 4.663333333333333,
+   "minimo": 4.663333333333333,
+   "borrado": 4.663333333333333,
+   "suelo_disjunto": 4.66,
+   "techo_disjunto": 5.066666666666666
+  },
+  "camino_ya_minimo": 1.0,
+  "borrado_es_minimo": 1.0,
+  "suelo_disj_exacto": 0.9966666666666667,
+  "gemelos": [
+   5.0,
+   7.0,
+   7.0
+  ],
+  "s": [
+   1.0,
+   2.0,
+   2.0
+  ],
+  "nodos": [
+   5.0,
+   7.0,
+   10.0
+  ],
+  "ms_buscar": [
+   0.031,
+   0.057,
+   13.573
+  ],
+  "ms_verificar": [
+   0.003,
+   0.005,
+   15.452
+  ],
+  "bloques": [
+   6.0,
+   7.0,
+   9.0
+  ],
+  "cota_bollobas": [
+   6.0,
+   21.0,
+   21.0
+  ],
+  "violaciones": 0
+ },
+ "3_hojas_todas": {
+  "hojas": 110,
+  "acierto_arbol": 0.8309232480533927,
+  "resueltas": 300,
+  "sin_resolver": 0,
+  "medias": {
+   "camino": 7.213333333333333,
+   "minimo": 7.196666666666666,
+   "borrado": 7.196666666666666,
+   "suelo_disjunto": 7.196666666666666,
+   "techo_disjunto": 8.49
+  },
+  "camino_ya_minimo": 0.9833333333333333,
+  "borrado_es_minimo": 1.0,
+  "suelo_disj_exacto": 1.0,
+  "gemelos": [
+   8.0,
+   10.0,
+   11.0
+  ],
+  "s": [
+   2.0,
+   2.0,
+   4.0
+  ],
+  "nodos": [
+   8.0,
+   12.0,
+   19.0
+  ],
+  "ms_buscar": [
+   0.073,
+   0.137,
+   17.839
+  ],
+  "ms_verificar": [
+   0.006,
+   0.01,
+   0.015
+  ],
+  "bloques": [
+   11.0,
+   17.0,
+   28.0
+  ],
+  "cota_bollobas": [
+   28.0,
+   55.0,
+   330.0
+  ],
+  "violaciones": 0
+ },
+ "4": {
+  "pixeles": [
+   12,
+   50,
+   13,
+   53,
+   3
+  ],
+  "gemelos_por_paso": [
+   [
+    1,
+    26596
+   ],
+   [
+    2,
+    1927
+   ],
+   [
+    3,
+    144
+   ],
+   [
+    4,
+    7
+   ],
+   [
+    5,
+    0
+   ]
+  ],
+  "acierto_examen": 0.5239154616240267,
+  "acierto_64": 0.9844271412680756,
+  "gemelos_en_examen": 2,
+  "gemelos_en_todo": 3
+ }
+}

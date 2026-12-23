@@ -1,0 +1,24 @@
+[turno] empieza 08:57:00
+comp3 capa 0 17 s rss 1824 MB, mps 9 MB
+comp3 capa 1 35 s rss 1865 MB, mps 9 MB
+comp3 ensayo (cal reservada) PPL 9630493.6623 50 s rss 2061 MB, mps 9 MB
+comp3 FIN bytes 11688960 t 50 rss 2061 MB, mps 9 MB
+       49.94 real        29.89 user         1.79 sys
+          2161049600  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              165794  page reclaims
+                  88  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  20  voluntary context switches
+               47051  involuntary context switches
+        192158955311  instructions retired
+         59844797591  cycles elapsed
+          2720942648  peak memory footprint
+[turno] acaba 08:57:50 codigo 0

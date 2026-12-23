@@ -1,0 +1,21 @@
+{
+ "prueba": "vectores_examen",
+ "programa": "vectores_05B/analiza2.py",
+ "sha_programa": "dc2d77b98a1b6eab",
+ "rutas_cambiadas": [],
+ "args": [
+  "512"
+ ],
+ "codigo": 0,
+ "segundos": 1.8,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "out/examen.json",
+   "publicado": "vectores_05B/out/examen.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

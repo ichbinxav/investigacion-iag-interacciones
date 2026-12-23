@@ -1,0 +1,25 @@
+n=1..40: con techo(log2(n+1)) consultas se distinguen los n+1 casos, INCLUIDO 'no ha cambiado nada'; con una menos no caben
+si se SABE que cambio exactamente uno bastan techo(log2 n); solo ahorra cuando n es potencia de 2: [1, 2, 4, 8, 16, 32, 64, 128]
+  n=1: minimo exhaustivo 1, formula 1
+  n=2: minimo exhaustivo 2, formula 2
+  n=3: minimo exhaustivo 2, formula 2
+  n=4: minimo exhaustivo 3, formula 3
+  n=5: minimo exhaustivo 3, formula 3
+
+ n | consultas | doble cambio: arreglo EQUIVOCADO sin aviso | detectado | consultas con aviso garantizado | cota para corregir dos | reaprender
+   7 |  3 | 100.0% |   0.0% |  4 |  5 | 7
+   8 |  4 |  75.0% |  25.0% |  4 |  6 | 8
+  15 |  4 | 100.0% |   0.0% |  5 |  7 | 15
+  16 |  5 |  87.5% |  12.5% |  5 |  8 | 16
+  31 |  5 | 100.0% |   0.0% |  6 |  9 | 31
+  32 |  6 |  93.8% |   6.2% |  6 | 10 | 32
+  63 |  6 | 100.0% |   0.0% |  7 | 11 | 63
+  64 |  7 |  96.9% |   3.1% |  7 | 12 | 64
+ 100 |  7 |  79.8% |  20.2% |  8 | 13 | 100
+ 127 |  7 | 100.0% |   0.0% |  8 | 13 | 127
+ 128 |  8 |  98.4% |   1.6% |  8 | 14 | 128
+1000 | 10 |  97.7% |   2.3% | 11 | 19 | 1000
+n=64, tres cambios con SECDED (7 consultas): arreglo equivocado sin aviso 100.0%; cada comprobacion al azar extra lo divide por 2
+n=100, tres cambios con SECDED (8 consultas): arreglo equivocado sin aviso 79.1%; cada comprobacion al azar extra lo divide por 2
+n=64: entradas al azar, media 7.36, p95 11, frente a 7 eligiendo
+n=1000: entradas al azar, media 11.29, p95 15, frente a 10 eligiendo

@@ -1,0 +1,75 @@
+$ iniciar -> Carpeta creada. Rellene config.json, consecuencias.csv y controles.csv, y deje los lotes en lotes/lote_01.csv, etc.
+$ preparar 1 -> RECHAZADO: No se encuentra /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/lotes/lote_01.csv.
+$ preparar 1 -> Tanda 1: 400 casos, 106 a revisar -> colas/cola_01.csv
+$ cerrar 1 -> RECHAZADO: Falta la respuesta del caso 1. «No lo sé» se escribe NS y pasa al árbitro.
+$ cerrar 1 -> 13 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_01.csv y repita «cerrar».
+$ cerrar 1 -> Tanda 1 cerrada: 5 errores (0 graves) en 100 casos revisados.
+$ preparar 2 -> Tanda 2: 400 casos, 106 a revisar -> colas/cola_02.csv
+$ preparar 2 -> RECHAZADO: La tanda 2 ya está sorteada.
+$ cerrar 2 -> 16 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_02.csv y repita «cerrar».
+$ cerrar 2 -> Tanda 2 cerrada: 4 errores (1 graves) en 100 casos revisados.
+$ preparar 3 -> Tanda 3: 400 casos, 106 a revisar -> colas/cola_03.csv
+$ cerrar 3 -> 13 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_03.csv y repita «cerrar».
+$ cerrar 3 -> Tanda 3 cerrada: 3 errores (0 graves) en 100 casos revisados.
+$ preparar 4 -> Tanda 4: 400 casos, 106 a revisar -> colas/cola_04.csv
+$ cerrar 4 -> 15 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_04.csv y repita «cerrar».
+$ cerrar 4 -> Tanda 4 cerrada: 3 errores (0 graves) en 100 casos revisados.
+$ preparar 5 -> Tanda 5: 400 casos, 106 a revisar -> colas/cola_05.csv
+$ cerrar 5 -> 7 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_05.csv y repita «cerrar».
+$ cerrar 5 -> Tanda 5 cerrada: 0 errores (0 graves) en 100 casos revisados.
+$ preparar 6 -> RECHAZADO: Antes de la semana 2 hay que ejecutar «aprender».
+$ certificar 1 -> # Certificado de la semana 1: CUMPLE
+
+Cliente: EJEMPLO SIMULADO, no es un cliente. Sistema: sistema inventado. Emitido: 23/12/2026.
+
+**Qué se afirma.** De los 2000 casos de la semana, 200 se eligieron a propósito y los revisó una persona. En los otros 1800, después de corregir lo encontrado, quedan **como mucho 22 errores graves (1.22 %)**. Tolerancia acordada: 2.00 %.
+Errores de cualquier tipo en esos 1800 casos: como mucho 70 (3.89 %).
+
+**Con qué seguridad.** 95 % para cada una de las dos cifras: si se repitiera el sorteo muchas veces, cada cota quedaría corta en no más de 1 de cada 20.
+
+**En qué se basa.** 300 casos al azar entre esos 1800, con 0 errores graves y 5 en total. El revisor detectó 30 de 30 controles; se cuenta con que detecta al menos el 85.8 %.
+Errores encontrados y corregidos en toda la semana: 15, de ellos 1 graves, en 500 casos revisados. Errores por cada 100 revisados: 6,9 en los elegidos por riesgo y 1,7 en los elegidos al azar.
+
+**Qué no se afirma.** No dice que no quede ningún error. No cubre los casos revisados por una persona (también puede equivocarse), otros sistemas, otros datos ni semanas futuras. Los controles deben ser errores reales del sistema que no se descubrieron revisando casos; si son inventados, el 95 % deja de estar garantizado.
+Si no se cumple, no se repite el cálculo hasta que salga: se sigue con una semana nueva, que tiene su propio certificado.
+
+Regla usada: fija: 1 - confianza. Cierre del registro: `0726f7abdfa789f16eddc33bc261a800d59df395c458d96efcd35b33f9dc4100`.
+$ aprender -> Regla congelada (fija: 1 - confianza). Tabla para la reunión: informes/tabla_por_tipo.csv
+$ aprender -> RECHAZADO: La regla ya está congelada.
+$ preparar 6 -> Tanda 6: 400 casos, 106 a revisar -> colas/cola_06.csv
+$ cerrar 6 -> 15 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_06.csv y repita «cerrar».
+$ cerrar 6 -> Tanda 6 cerrada: 6 errores (1 graves) en 100 casos revisados.
+$ preparar 7 -> Tanda 7: 400 casos, 106 a revisar -> colas/cola_07.csv
+$ cerrar 7 -> 14 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_07.csv y repita «cerrar».
+$ cerrar 7 -> Tanda 7 cerrada: 5 errores (0 graves) en 100 casos revisados.
+$ certificar 2 -> RECHAZADO: SIN CERTIFICADO: 2 de 5 tandas cerradas. No se enseñan cifras parciales.
+$ preparar 8 -> Tanda 8: 400 casos, 106 a revisar -> colas/cola_08.csv
+$ cerrar 8 -> 15 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_08.csv y repita «cerrar».
+$ cerrar 8 -> Tanda 8 cerrada: 8 errores (2 graves) en 100 casos revisados.
+$ preparar 9 -> Tanda 9: 400 casos, 106 a revisar -> colas/cola_09.csv
+$ cerrar 9 -> 16 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_09.csv y repita «cerrar».
+$ cerrar 9 -> Tanda 9 cerrada: 7 errores (1 graves) en 100 casos revisados.
+$ preparar 10 -> Tanda 10: 400 casos, 106 a revisar -> colas/cola_10.csv
+$ cerrar 10 -> 12 discrepancias: que otra persona rellene /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/colas/arbitraje_10.csv y repita «cerrar».
+$ cerrar 10 -> Tanda 10 cerrada: 1 errores (1 graves) en 100 casos revisados.
+$ certificar 2 -> # Certificado de la semana 2: CUMPLE
+
+Cliente: EJEMPLO SIMULADO, no es un cliente. Sistema: sistema inventado. Emitido: 23/12/2026.
+
+**Qué se afirma.** De los 2000 casos de la semana, 200 se eligieron a propósito y los revisó una persona. En los otros 1800, después de corregir lo encontrado, quedan **como mucho 20 errores graves (1.11 %)**. Tolerancia acordada: 2.00 %.
+Errores de cualquier tipo en esos 1800 casos: como mucho 79 (4.39 %).
+
+**Con qué seguridad.** 95 % para cada una de las dos cifras: si se repitiera el sorteo muchas veces, cada cota quedaría corta en no más de 1 de cada 20.
+
+**En qué se basa.** 300 casos al azar entre esos 1800, con 0 errores graves y 7 en total. El revisor detectó 60 de 60 controles; se cuenta con que detecta al menos el 92.6 %.
+Errores encontrados y corregidos en toda la semana: 27, de ellos 5 graves, en 500 casos revisados. Errores por cada 100 revisados: 11,0 en los elegidos por riesgo y 2,3 en los elegidos al azar.
+
+**Qué no se afirma.** No dice que no quede ningún error. No cubre los casos revisados por una persona (también puede equivocarse), otros sistemas, otros datos ni semanas futuras. Los controles deben ser errores reales del sistema que no se descubrieron revisando casos; si son inventados, el 95 % deja de estar garantizado.
+Si no se cumple, no se repite el cálculo hasta que salga: se sigue con una semana nueva, que tiene su propio certificado.
+
+Regla usada: fija: 1 - confianza. Cierre del registro: `0e4d9338e9884b67f9bdacd68607fed80a56fe9b518855dc6a03d20eecd8c827`.
+$ certificar 2 -> RECHAZADO: Ya existe /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/certificados/certificado_semana_2.md; un certificado no se recalcula.
+$ certificar 2 -> RECHAZADO: config.json o consecuencias.csv no son los que se usaron en la semana.
+VERDAD (solo se sabe por ser simulado): quedan 30 errores, 1 graves
+$ certificar 2 -> RECHAZADO: /Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/piloto_revision/ejemplo_simulado/privado/resultado_07.csv ha cambiado después de cerrar la tanda.
+$ certificar 1 -> RECHAZADO: El registro está alterado: no se puede continuar.

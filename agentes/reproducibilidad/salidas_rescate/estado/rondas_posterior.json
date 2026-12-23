@@ -1,0 +1,17 @@
+{
+ "prueba": "rondas_posterior",
+ "programa": "rondas_05B/posterior.py",
+ "sha_programa": "8acf86cedeacd699",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.3,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

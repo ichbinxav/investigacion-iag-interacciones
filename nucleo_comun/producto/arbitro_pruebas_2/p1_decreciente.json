@@ -1,0 +1,23 @@
+{
+ "norma4B_desde8": {
+  "bytes": 127268.6,
+  "minimo": 82390.66666666667,
+  "fijo_nivel1": 72000,
+  "fallos": 0,
+  "n": 60
+ },
+ "norma1B_desde8": {
+  "bytes": 101452.01666666666,
+  "minimo": 62704.4,
+  "fijo_nivel1": 54000,
+  "fallos": 0,
+  "n": 60
+ },
+ "norma1B_desde6": {
+  "bytes": 99421.83333333333,
+  "minimo": 52690.73333333333,
+  "fijo_nivel1": 42000,
+  "fallos": 0,
+  "n": 60
+ }
+}

@@ -1,0 +1,4 @@
+random 20 | bidireccional ms 5.48 exp 1238 | A* ms 17.38 exp 2969 cota 482 | ahorro tiempo de A* -217.1 % [-336.1, -140.9] | ahorro exp+cota -178.9 % [-196.1, -160.9] | repetidas de 50: metas 1.2 salidas 0.4
+reset 20 | bidireccional ms 0.51 exp 293 | A* ms 1.77 exp 325 cota 491 | ahorro tiempo de A* -244.1 % [-485.9, -88.0] | ahorro exp+cota -179.0 % [-189.2, -169.2] | repetidas de 50: metas 0.8 salidas 0.6
+grid 20 | bidireccional ms 4.97 exp 1150 | A* ms 7.57 exp 1224 cota 664 | ahorro tiempo de A* -52.1 % [-251.9, 28.1] | ahorro exp+cota -64.1 % [-67.0, -61.0] | repetidas de 50: metas 0.9 salidas 0.1
+grid49 6 | bidireccional ms 51.32 exp 5877 | A* ms 84.62 exp 8033 cota 1008 | ahorro tiempo de A* -64.9 % [-152.7, -1.9] | ahorro exp+cota -53.8 % [-72.6, -41.5] | repetidas de 50: metas 0.2 salidas 0.0

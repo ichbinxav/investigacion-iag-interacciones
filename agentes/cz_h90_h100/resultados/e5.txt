@@ -1,0 +1,6 @@
+consultas activas / cota inferior n^2 por accion
+ind 7 3 activo 13320 uno a uno 24570 cota 13230 exceso sobre la cota 0.7 % robusto 18051
+ind 5 4 activo 9132 uno a uno 23400 cota 9000 exceso sobre la cota 1.5 % robusto 14418
+pairs 4 4 activo 7291 uno a uno 16104 cota 6720 exceso sobre la cota 8.5 % robusto 10918
+chain 4 4 activo 7999 uno a uno 16992 cota 7200 exceso sobre la cota 11.1 % robusto 13345
+regla triple: mundos 100 avisa por si solo 80 falso en silencio segun estados extra por accion {0: 20, 1: 18, 2: 12, 4: 6, 8: 3, 16: 0} transiciones de las acciones afectadas mal predichas: media 6.2 %

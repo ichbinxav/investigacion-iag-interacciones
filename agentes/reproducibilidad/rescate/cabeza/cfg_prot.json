@@ -1,0 +1,133 @@
+[
+ {
+  "name": "ref_bf16",
+  "reference": true,
+  "target_bits": 16.0
+ },
+ {
+  "name": "uniforme_3",
+  "trellis": true,
+  "target_bits": 3.0,
+  "spec": [
+   [
+    "id",
+    0,
+    151936,
+    3,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "prot_cola_id",
+  "trellis": true,
+  "target_bits": 3.0,
+  "spec": [
+   [
+    "id",
+    0,
+    24576,
+    2,
+    0
+   ],
+   [
+    "id",
+    24576,
+    151936,
+    3,
+    24576
+   ]
+  ]
+ },
+ {
+  "name": "prot_cabeza_id",
+  "trellis": true,
+  "target_bits": 3.0,
+  "spec": [
+   [
+    "id",
+    0,
+    24576,
+    4,
+    0
+   ],
+   [
+    "id",
+    24576,
+    151936,
+    2,
+    102784
+   ]
+  ]
+ },
+ {
+  "name": "prot_cabeza_id_fuerte",
+  "trellis": true,
+  "target_bits": 3.0,
+  "spec": [
+   [
+    "id",
+    0,
+    24576,
+    6,
+    0
+   ],
+   [
+    "id",
+    24576,
+    151936,
+    2,
+    53632
+   ]
+  ]
+ },
+ {
+  "name": "prot_cabeza_frec",
+  "trellis": true,
+  "target_bits": 3.0,
+  "spec": [
+   [
+    "frec",
+    0,
+    8192,
+    6,
+    0
+   ],
+   [
+    "frec",
+    8192,
+    40273,
+    4,
+    0
+   ],
+   [
+    "frec",
+    40273,
+    151936,
+    2,
+    55006
+   ]
+  ]
+ },
+ {
+  "name": "prot_cola_frec",
+  "trellis": true,
+  "target_bits": 3.0,
+  "spec": [
+   [
+    "frec",
+    0,
+    40273,
+    2,
+    0
+   ],
+   [
+    "frec",
+    40273,
+    151936,
+    3,
+    40273
+   ]
+  ]
+ }
+]

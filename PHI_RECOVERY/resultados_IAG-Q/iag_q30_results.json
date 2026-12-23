@@ -1,0 +1,25 @@
+{
+  "training_candidates": 41,
+  "weights": [
+    0.0049027558482142115,
+    0.023909629329020462,
+    1.2835510601610145,
+    0.550203383317674
+  ],
+  "baseline_test": [
+    5,
+    142.97,
+    10.23
+  ],
+  "selected_test": [
+    56,
+    93.39,
+    4.18
+  ],
+  "test_count": 100,
+  "metrics": [
+    "solved",
+    "mean_iterations",
+    "mean_unsatisfied_constraints"
+  ]
+}

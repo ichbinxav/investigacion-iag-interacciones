@@ -1,0 +1,22 @@
+{
+ "prueba": "vocab_curva",
+ "programa": "M/rescate/cabeza/curva.py",
+ "sha_programa": "4f876cba223c0fb6",
+ "rutas_cambiadas": [
+  [
+   "/private/tmp/claude-501/s/042050857586/scratchpad/cabeza",
+   1
+  ]
+ ],
+ "args": [],
+ "codigo": 0,
+ "segundos": 3.1,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "out/curva.png",
+   "publicado": "resultados_vocabulario_05B/curva.png",
+   "nivel": "IDENTICO"
+  }
+ ]
+}

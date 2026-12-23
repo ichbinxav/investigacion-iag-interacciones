@@ -1,0 +1,13 @@
+[turno] empieza 08:57:55
+inicio                             huella 0.158 asignada 0.000 driver 0.000
+mps abierto                        huella 0.166 asignada 0.000 driver 0.009
+12 MLP directas                    huella 0.339 asignada 0.107 driver 0.143
+sincronizado                       huella 0.339 asignada 0.107 driver 0.143
+cache vacia                        huella 0.339 asignada 0.107 driver 0.143
+archivo cerrado                    huella 0.339 asignada 0.107 driver 0.143
+liberado                           huella 0.339 asignada 0.000 driver 0.009
+12 MLP con clon y sincronia        huella 0.348 asignada 0.107 driver 0.143
+cache vacia                        huella 0.348 asignada 0.107 driver 0.143
+30 reescrituras sin sincronia      huella 0.350 asignada 0.107 driver 0.143
+sincronia y cache vacia            huella 0.350 asignada 0.107 driver 0.143
+[turno] acaba 08:57:57 codigo 0

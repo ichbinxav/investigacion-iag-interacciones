@@ -1,0 +1,8 @@
+3 FP16 por grupo 139776000 menos EXL3: 4491264
+3 kb=0 134798400 menos EXL3: -486336
+3 kb=0 y o_proj con kb=2 134836032 menos EXL3: -448704
+3 kb=2 135497280 menos EXL3: 212544
+4 FP16 por grupo 184504320 menos EXL3: 4491264
+4 kb=0 179526720 menos EXL3: -486336
+4 kb=0 y o_proj con kb=2 179564352 menos EXL3: -448704
+4 kb=2 180225600 menos EXL3: 212544

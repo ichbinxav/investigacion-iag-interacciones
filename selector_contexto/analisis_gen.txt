@@ -1,0 +1,42 @@
+contexto completo desde la campana: 3205
+
+== Reglas a garantia del 2 % y contexto completo (400 preguntas)
+  brazo           acierto   exacta   entrada   USD/1000
+  UMBRAL            40.0%     3.8%       767     1.7257
+  FIJO              35.0%     3.2%       938     2.0686
+  TODO              31.2%     3.0%      1200     2.5866
+  UMBRAL frente a FIJO: acierto +5.0 puntos [+1.5 a +8.5] | coste -16.6% [-18.7 a -14.3] | gana 35 pierde 15
+  UMBRAL frente a TODO: acierto +8.8 puntos [+5.0 a +12.5] | coste -33.3% [-35.3 a -31.3] | gana 49 pierde 14
+  FIJO frente a TODO: acierto +3.8 puntos [+0.8 a +6.8] | coste -20.0% [-21.2 a -18.9] | gana 27 pierde 12
+  UMBRAL: con toda la evidencia 390 preguntas, acierto 40.0%; sin ella 10, acierto 40.0%
+
+== Las que ademas tienen respuestas de los planes historicos (174 preguntas)
+  brazo           acierto   exacta   entrada   USD/1000
+  UMBRAL            39.1%     4.6%       736     1.6650
+  FIJO              33.3%     4.0%       941     2.0710
+  hist_I            40.8%     4.0%       390     0.9694
+  hist_D            40.8%     3.4%       408     1.0043
+  hist_prior        42.0%     3.4%       554     1.2951
+  hist_bm25_docs    39.7%     7.5%       298     0.7736
+  TODO              25.3%     4.0%      1204     2.5863
+  UMBRAL frente a FIJO: acierto +5.7 puntos [+1.1 a +10.3] | coste -19.6% [-23.1 a -16.1] | gana 14 pierde 4
+  UMBRAL frente a hist_I: acierto -1.7 puntos [-8.6 a +5.2] | coste +71.8% [+57.7 a +87.1] | gana 17 pierde 20
+  UMBRAL frente a hist_D: acierto -1.7 puntos [-8.0 a +5.2] | coste +65.8% [+53.1 a +79.4] | gana 15 pierde 18
+  UMBRAL frente a hist_prior: acierto -2.9 puntos [-8.6 a +2.9] | coste +28.6% [+19.8 a +38.0] | gana 11 pierde 16
+  UMBRAL frente a hist_bm25_docs: acierto -0.6 puntos [-6.9 a +5.7] | coste +115.2% [+102.0 a +128.9] | gana 16 pierde 17
+  UMBRAL frente a TODO: acierto +13.8 puntos [+8.0 a +19.5] | coste -35.6% [-38.8 a -32.4] | gana 27 pierde 3
+  FIJO frente a hist_I: acierto -7.5 puntos [-13.8 a -1.1] | coste +113.6% [+96.2 a +132.6] | gana 10 pierde 23
+  FIJO frente a hist_D: acierto -7.5 puntos [-13.8 a -1.7] | coste +106.2% [+90.4 a +123.3] | gana 9 pierde 22
+  FIJO frente a hist_prior: acierto -8.6 puntos [-14.4 a -2.9] | coste +59.9% [+48.5 a +72.5] | gana 6 pierde 21
+  FIJO frente a hist_bm25_docs: acierto -6.3 puntos [-13.2 a +0.6] | coste +167.7% [+153.1 a +183.3] | gana 13 pierde 24
+  FIJO frente a TODO: acierto +8.0 puntos [+3.4 a +13.2] | coste -19.9% [-21.8 a -18.2] | gana 17 pierde 3
+  hist_I frente a hist_D: acierto +0.0 puntos [-3.4 a +2.9] | coste -3.5% [-5.8 a -1.0] | gana 4 pierde 4
+  hist_I frente a hist_prior: acierto -1.1 puntos [-6.9 a +4.0] | coste -25.2% [-29.2 a -21.2] | gana 11 pierde 13
+  hist_I frente a hist_bm25_docs: acierto +1.1 puntos [-6.3 a +8.6] | coste +25.3% [+14.5 a +37.3] | gana 22 pierde 20
+  hist_I frente a TODO: acierto +15.5 puntos [+9.2 a +21.8] | coste -62.5% [-65.5 a -59.2] | gana 32 pierde 5
+  hist_D frente a hist_prior: acierto -1.1 puntos [-6.3 a +4.0] | coste -22.5% [-26.7 a -18.4] | gana 9 pierde 11
+  hist_D frente a hist_bm25_docs: acierto +1.1 puntos [-6.3 a +8.6] | coste +29.8% [+19.4 a +41.6] | gana 21 pierde 19
+  hist_D frente a TODO: acierto +15.5 puntos [+9.8 a +21.3] | coste -61.2% [-64.1 a -57.9] | gana 29 pierde 2
+  hist_prior frente a hist_bm25_docs: acierto +2.3 puntos [-4.0 a +8.6] | coste +67.4% [+54.6 a +81.6] | gana 18 pierde 14
+  hist_prior frente a TODO: acierto +16.7 puntos [+10.9 a +23.0] | coste -49.9% [-53.5 a -46.2] | gana 31 pierde 2
+  hist_bm25_docs frente a TODO: acierto +14.4 puntos [+7.5 a +21.3] | coste -70.1% [-71.9 a -68.2] | gana 33 pierde 8

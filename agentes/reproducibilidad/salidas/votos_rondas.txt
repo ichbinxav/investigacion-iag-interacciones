@@ -1,0 +1,5 @@
+rondas (0.5, 0.625, 0.75, 0.875) 5 rondas: evita por id 41 | azar [72, 49, 71, 47, 61] media 60.0
+rondas (0.7, 0.8, 0.87, 0.93) 5 rondas: evita por id 50 | azar [105, 73, 103, 82, 77] media 88.0
+rondas (0.8, 0.85, 0.9, 0.95) 5 rondas: evita por id 58 | azar [115, 80, 101, 94, 98] media 97.6
+rondas (0.85, 0.89, 0.92, 0.95) 5 rondas: evita por id 57 | azar [118, 86, 104, 96, 95] media 99.8
+rondas (0.88, 0.91, 0.94, 0.97) 5 rondas: evita por id 59 | azar [116, 78, 99, 92, 90] media 95.0

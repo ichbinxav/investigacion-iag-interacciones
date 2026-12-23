@@ -1,0 +1,54 @@
+--- T 1 referencia por red 256
+A1_activo       interv  3.835 lect  46.355 coste   235.72 ahorro   7.92 dif vs activo [0.00,0.00] suma 47143
+A2_azar192      interv  7.155 lect  60.800 coste   303.28 ahorro -18.47 dif vs activo [63.51,71.65] suma 60656
+A3_azar_fresco  interv  6.920 lect  60.165 coste   298.88 ahorro -16.75 dif vs activo [59.42,66.90] suma 59777
+A4_plan3        interv  2.995 lect  34.240 coste   210.16 ahorro  17.91 dif vs activo [-27.32,-23.73] suma 42032
+A5_plan2        interv  2.000 lect  32.000 coste   192.00 ahorro  25.00 dif vs activo [-45.26,-42.09] suma 38400
+A6_perezoso     interv  0.000 lect  60.430 coste   188.43 ahorro  26.39 dif vs activo [-48.36,-46.27] suma 37686
+A7_enlaces      interv  1.000 lect  16.000 coste   160.00 ahorro  37.50 dif vs activo [-77.26,-74.09] suma 32000
+A8_leyes        interv  0.000 lect   0.000 coste   128.00 ahorro  50.00 dif vs activo [-109.26,-106.09] suma 25600
+--- T 2 referencia por red 384
+A1_activo       interv  3.835 lect  46.355 coste   235.72 ahorro  38.62 dif vs activo [0.00,0.00] suma 47143
+A2_azar192      interv  7.155 lect  60.800 coste   303.28 ahorro  21.02 dif vs activo [63.51,71.65] suma 60656
+A3_azar_fresco  interv  6.920 lect  60.165 coste   298.88 ahorro  22.17 dif vs activo [59.42,66.90] suma 59777
+A4_plan3        interv  2.995 lect  34.240 coste   210.16 ahorro  45.27 dif vs activo [-27.32,-23.73] suma 42032
+A5_plan2        interv  2.000 lect  32.000 coste   192.00 ahorro  50.00 dif vs activo [-45.26,-42.09] suma 38400
+A6_perezoso     interv  0.000 lect  61.990 coste   189.99 ahorro  50.52 dif vs activo [-46.87,-44.67] suma 37998
+A7_enlaces      interv  1.000 lect  16.000 coste   160.00 ahorro  58.33 dif vs activo [-77.26,-74.09] suma 32000
+A8_leyes        interv  0.000 lect   0.000 coste   128.00 ahorro  66.67 dif vs activo [-109.26,-106.09] suma 25600
+--- T 4 referencia por red 640
+A1_activo       interv  3.835 lect  46.355 coste   235.72 ahorro  63.17 dif vs activo [0.00,0.00] suma 47143
+A2_azar192      interv  7.155 lect  60.800 coste   303.28 ahorro  52.61 dif vs activo [63.51,71.65] suma 60656
+A3_azar_fresco  interv  6.920 lect  60.165 coste   298.88 ahorro  53.30 dif vs activo [59.42,66.90] suma 59777
+A4_plan3        interv  2.995 lect  34.240 coste   210.16 ahorro  67.16 dif vs activo [-27.32,-23.73] suma 42032
+A5_plan2        interv  2.000 lect  32.000 coste   192.00 ahorro  70.00 dif vs activo [-45.26,-42.09] suma 38400
+A6_perezoso     interv  0.000 lect  63.710 coste   191.71 ahorro  70.05 dif vs activo [-45.24,-42.81] suma 38342
+A7_enlaces      interv  1.000 lect  16.000 coste   160.00 ahorro  75.00 dif vs activo [-77.26,-74.09] suma 32000
+A8_leyes        interv  0.000 lect   0.000 coste   128.00 ahorro  80.00 dif vs activo [-109.26,-106.09] suma 25600
+--- T 8 referencia por red 1152
+A1_activo       interv  3.835 lect  46.355 coste   235.72 ahorro  79.54 dif vs activo [0.00,0.00] suma 47143
+A2_azar192      interv  7.155 lect  60.800 coste   303.28 ahorro  73.67 dif vs activo [63.51,71.65] suma 60656
+A3_azar_fresco  interv  6.920 lect  60.165 coste   298.88 ahorro  74.06 dif vs activo [59.42,66.90] suma 59777
+A4_plan3        interv  2.995 lect  34.240 coste   210.16 ahorro  81.76 dif vs activo [-27.32,-23.73] suma 42032
+A5_plan2        interv  2.000 lect  32.000 coste   192.00 ahorro  83.33 dif vs activo [-45.26,-42.09] suma 38400
+A6_perezoso     interv  0.000 lect  65.295 coste   193.29 ahorro  83.22 dif vs activo [-43.79,-41.11] suma 38659
+A7_enlaces      interv  1.000 lect  16.000 coste   160.00 ahorro  86.11 dif vs activo [-77.26,-74.09] suma 32000
+A8_leyes        interv  0.000 lect   0.000 coste   128.00 ahorro  88.89 dif vs activo [-109.26,-106.09] suma 25600
+--- T 16 referencia por red 2176
+A1_activo       interv  3.835 lect  46.355 coste   235.72 ahorro  89.17 dif vs activo [0.00,0.00] suma 47143
+A2_azar192      interv  7.155 lect  60.800 coste   303.28 ahorro  86.06 dif vs activo [63.51,71.65] suma 60656
+A3_azar_fresco  interv  6.920 lect  60.165 coste   298.88 ahorro  86.26 dif vs activo [59.42,66.90] suma 59777
+A4_plan3        interv  2.995 lect  34.240 coste   210.16 ahorro  90.34 dif vs activo [-27.32,-23.73] suma 42032
+A5_plan2        interv  2.000 lect  32.000 coste   192.00 ahorro  91.18 dif vs activo [-45.26,-42.09] suma 38400
+A6_perezoso     interv  0.000 lect  65.560 coste   193.56 ahorro  91.10 dif vs activo [-43.56,-40.82] suma 38712
+A7_enlaces      interv  1.000 lect  16.000 coste   160.00 ahorro  92.65 dif vs activo [-77.26,-74.09] suma 32000
+A8_leyes        interv  0.000 lect   0.000 coste   128.00 ahorro  94.12 dif vs activo [-109.26,-106.09] suma 25600
+--- T 32 referencia por red 4224
+A1_activo       interv  3.835 lect  46.355 coste   235.72 ahorro  94.42 dif vs activo [0.00,0.00] suma 47143
+A2_azar192      interv  7.155 lect  60.800 coste   303.28 ahorro  92.82 dif vs activo [63.51,71.65] suma 60656
+A3_azar_fresco  interv  6.920 lect  60.165 coste   298.88 ahorro  92.92 dif vs activo [59.42,66.90] suma 59777
+A4_plan3        interv  2.995 lect  34.240 coste   210.16 ahorro  95.02 dif vs activo [-27.32,-23.73] suma 42032
+A5_plan2        interv  2.000 lect  32.000 coste   192.00 ahorro  95.45 dif vs activo [-45.26,-42.09] suma 38400
+A6_perezoso     interv  0.000 lect  65.590 coste   193.59 ahorro  95.42 dif vs activo [-43.53,-40.79] suma 38718
+A7_enlaces      interv  1.000 lect  16.000 coste   160.00 ahorro  96.21 dif vs activo [-77.26,-74.09] suma 32000
+A8_leyes        interv  0.000 lect   0.000 coste   128.00 ahorro  96.97 dif vs activo [-109.26,-106.09] suma 25600

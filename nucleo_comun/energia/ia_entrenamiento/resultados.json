@@ -1,0 +1,288 @@
+{
+ "n_ajuste": 36,
+ "n_examen": 37,
+ "n_sint": 15,
+ "ref_epocas": 490.0,
+ "A": {
+  "tabla_ajuste": [
+   [
+    0.1,
+    "margen 0.02 decreciente",
+    28,
+    0.931
+   ],
+   [
+    0.1,
+    "margen 0.02 igual",
+    28,
+    0.931
+   ],
+   [
+    0.1,
+    "margen 0.04 decreciente",
+    28,
+    0.931
+   ],
+   [
+    0.101,
+    "margen 0.04 igual",
+    28,
+    0.931
+   ],
+   [
+    0.104,
+    "margen 0.07 decreciente",
+    27,
+    0.914
+   ],
+   [
+    0.106,
+    "margen 0.1 decreciente",
+    26,
+    0.897
+   ],
+   [
+    0.106,
+    "margen 0.07 igual",
+    27,
+    0.914
+   ],
+   [
+    0.109,
+    "margen 0.1 igual",
+    25,
+    0.878
+   ],
+   [
+    0.113,
+    "margen 0.15 decreciente",
+    26,
+    0.897
+   ],
+   [
+    0.121,
+    "margen 0.15 igual",
+    25,
+    0.878
+   ],
+   [
+    0.127,
+    "margen 0.2 decreciente",
+    22,
+    0.819
+   ],
+   [
+    0.151,
+    "margen 0.2 igual",
+    22,
+    0.819
+   ],
+   [
+    0.172,
+    "margen 0.02 desde época 3",
+    23,
+    0.839
+   ],
+   [
+    0.178,
+    "margen 0.04 desde época 3",
+    22,
+    0.819
+   ],
+   [
+    0.188,
+    "margen 0.07 desde época 3",
+    22,
+    0.819
+   ],
+   [
+    0.198,
+    "margen 0.1 desde época 3",
+    22,
+    0.819
+   ],
+   [
+    0.22,
+    "margen 0.15 desde época 3",
+    20,
+    0.776
+   ],
+   [
+    0.252,
+    "margen 0.2 desde época 3",
+    18,
+    0.73
+   ]
+  ],
+  "elegida": null
+ },
+ "B": {
+  "tabla_ajuste": [
+   [
+    0.098,
+    "1 época, quedan 1",
+    29,
+    0.946
+   ],
+   [
+    0.13,
+    "sucesiva factor 4",
+    23,
+    0.839
+   ],
+   [
+    0.135,
+    "sucesiva factor 3",
+    23,
+    0.839
+   ],
+   [
+    0.152,
+    "1 época, quedan 2",
+    23,
+    0.839
+   ],
+   [
+    0.168,
+    "3 épocas, quedan 1",
+    24,
+    0.859
+   ],
+   [
+    0.205,
+    "1 época, quedan 3",
+    18,
+    0.73
+   ],
+   [
+    0.217,
+    "3 épocas, quedan 2",
+    18,
+    0.73
+   ],
+   [
+    0.256,
+    "sucesiva factor 4 desde época 3",
+    14,
+    0.63
+   ],
+   [
+    0.259,
+    "1 época, quedan 4",
+    16,
+    0.681
+   ],
+   [
+    0.261,
+    "sucesiva factor 2",
+    9,
+    0.491
+   ],
+   [
+    0.267,
+    "3 épocas, quedan 3",
+    15,
+    0.656
+   ],
+   [
+    0.269,
+    "sucesiva factor 3 desde época 3",
+    14,
+    0.63
+   ],
+   [
+    0.316,
+    "3 épocas, quedan 4",
+    11,
+    0.549
+   ],
+   [
+    0.366,
+    "1 época, quedan 6",
+    6,
+    0.396
+   ],
+   [
+    0.415,
+    "3 épocas, quedan 6",
+    7,
+    0.429
+   ],
+   [
+    0.419,
+    "sucesiva factor 2 desde época 3",
+    8,
+    0.46
+   ],
+   [
+    0.527,
+    "1 época, quedan 9",
+    4,
+    0.327
+   ],
+   [
+    0.563,
+    "3 épocas, quedan 9",
+    4,
+    0.327
+   ]
+  ],
+  "elegida": null
+ },
+ "habituales_en_examen": {
+  "1 época, quedan 1": {
+   "coste": 0.0984,
+   "fallos": 23,
+   "n": 37,
+   "fallo_sup95": 0.7547,
+   "perdida_media_pts": 11.622,
+   "peor_pts": 56.0
+  },
+  "1 época, quedan 3": {
+   "coste": 0.2054,
+   "fallos": 16,
+   "n": 37,
+   "fallo_sup95": 0.5801,
+   "perdida_media_pts": 3.264,
+   "peor_pts": 15.75
+  },
+  "sucesiva factor 3": {
+   "coste": 0.1347,
+   "fallos": 21,
+   "n": 37,
+   "fallo_sup95": 0.7068,
+   "perdida_media_pts": 3.885,
+   "peor_pts": 21.75
+  },
+  "sucesiva factor 2": {
+   "coste": 0.2608,
+   "fallos": 13,
+   "n": 37,
+   "fallo_sup95": 0.4995,
+   "perdida_media_pts": 1.926,
+   "peor_pts": 13.0
+  }
+ },
+ "azar": {
+  "2": {
+   "coste": 0.111,
+   "fallos": 27,
+   "perdida": 15.26
+  },
+  "3": {
+   "coste": 0.167,
+   "fallos": 24,
+   "perdida": 7.66
+  },
+  "6": {
+   "coste": 0.333,
+   "fallos": 17,
+   "perdida": 2.06
+  },
+  "9": {
+   "coste": 0.5,
+   "fallos": 10,
+   "perdida": 0.91
+  }
+ }
+}

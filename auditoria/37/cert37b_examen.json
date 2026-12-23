@@ -1,0 +1,84 @@
+{
+ "n": 3000,
+ "m2": {
+  "bits": 2.607,
+  "ic_por_texto": [
+   2.583,
+   2.632
+  ],
+  "p90": 3.099,
+  "mal": 0,
+  "a16": 841,
+  "violaciones": 0,
+  "quedan_media": [
+   94865.4,
+   7535.1,
+   67.2,
+   5.9,
+   2.3,
+   1.5
+  ]
+ },
+ "m3": {
+  "bits": 2.55,
+  "ic_por_texto": [
+   2.536,
+   2.565
+  ],
+  "p90": 2.964,
+  "mal": 0,
+  "a16": 619,
+  "violaciones": 0,
+  "quedan_media": [
+   30261.6,
+   467.5,
+   12.1,
+   3.1,
+   1.7,
+   1.3
+  ]
+ },
+ "m4": {
+  "bits": 2.72,
+  "ic_por_texto": [
+   2.715,
+   2.726
+  ],
+  "p90": 2.843,
+  "mal": 0,
+  "a16": 472,
+  "violaciones": 1,
+  "quedan_media": [
+   7547.6,
+   67.1,
+   5.9,
+   2.3,
+   1.5,
+   1.2
+  ]
+ },
+ "r3niv": {
+  "repaso1": {
+   "aciertos": 2305,
+   "bits": 1.933
+  },
+  "repaso4": {
+   "aciertos": 2874,
+   "bits": 1.934
+  },
+  "repaso16": {
+   "aciertos": 2989,
+   "bits": 1.935
+  },
+  "repaso64": {
+   "aciertos": 2999,
+   "bits": 1.94
+  },
+  "repaso256": {
+   "aciertos": 3000,
+   "bits": 1.96
+  },
+  "peor_puesto": 94
+ },
+ "textos": 340
+}

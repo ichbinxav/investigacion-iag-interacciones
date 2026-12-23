@@ -1,0 +1,26 @@
+{
+ "prueba": "nuevos_f",
+ "programa": "compensacion_05B/textos_nuevos/analiza_f.py",
+ "sha_programa": "a49d7efbe3aa957f",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 1.7,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "compensacion_05B/textos_nuevos/analisis_f.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  },
+  {
+   "que": "analisis_f.json",
+   "publicado": "compensacion_05B/textos_nuevos/analisis_f.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

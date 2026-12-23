@@ -1,0 +1,11 @@
+preguntas distintas con evidencia incompleta en la familia de selección: 26
+pares: 86
+de esas preguntas, en cuántas acierta el contexto completo (contención): 1 de 26
+  gold '2016 Oklahoma Sooners football team' | full: 'Gene Chizik coached the 2011 Auburn Tigers football team.' | 7 políticas
+  gold 'Broad Peak' | full: 'Broad Peak is higher than Nanda Devi.' | 3 políticas
+  gold 'yes' | full: 'No, the magazines Bon Appétit and Dirty Linen are not from  | 11 políticas
+  gold 'stroke' | full: "Neville Chamberlain's father, Joseph Chamberlain, died of c | 10 políticas
+  gold 'yes' | full: 'No, William G. Gray and Simon May were not from the same co | 6 políticas
+  gold 'South Africa' | full: 'Durban' | 6 políticas
+  gold 'Warwickshire' | full: 'Berlin' | 4 políticas
+  gold 'Neha Sharma' | full: 'Based on the information provided:\n\n- Anushka Shetty appe | 2 políticas

@@ -1,0 +1,19 @@
+votos acumulados (3, 5, 8, 12, 20) ventaja 3 | por id: votos 34926, conserva 99.63, acierto 99.05 | azar: votos 35301, conserva 99.53, acierto 99.04 | por imagen 3.5
+votos acumulados (3, 5, 8, 12, 20) ventaja 4 | por id: votos 57499, conserva 99.72, acierto 99.12 | azar: votos 58118, conserva 99.62, acierto 99.12 | por imagen 5.8
+votos acumulados (3, 5, 8, 12, 20) ventaja 5 | por id: votos 59223, conserva 99.72, acierto 99.12 | azar: votos 59811, conserva 99.62, acierto 99.12 | por imagen 6.0
+votos acumulados (4, 7, 12, 20) ventaja 3 | por id: votos 46336, conserva 99.67, acierto 99.09 | azar: votos 46720, conserva 99.58, acierto 99.09 | por imagen 4.7
+votos acumulados (4, 7, 12, 20) ventaja 4 | por id: votos 47881, conserva 99.72, acierto 99.12 | azar: votos 48283, conserva 99.60, acierto 99.11 | por imagen 4.8
+votos acumulados (4, 7, 12, 20) ventaja 5 | por id: votos 75217, conserva 99.72, acierto 99.12 | azar: votos 75775, conserva 99.62, acierto 99.12 | por imagen 7.6
+votos acumulados (5, 10, 20) ventaja 3 | por id: votos 53495, conserva 99.66, acierto 99.07 | azar: votos 53885, conserva 99.55, acierto 99.09 | por imagen 5.4
+votos acumulados (5, 10, 20) ventaja 4 | por id: votos 60505, conserva 99.71, acierto 99.13 | azar: votos 61295, conserva 99.62, acierto 99.12 | por imagen 6.1
+votos acumulados (5, 10, 20) ventaja 5 | por id: votos 61665, conserva 99.71, acierto 99.11 | azar: votos 62619, conserva 99.62, acierto 99.12 | por imagen 6.3
+votos acumulados (5, 15) ventaja 3 | por id: votos 54270, conserva 99.61, acierto 99.02 | azar: votos 54558, conserva 99.51, acierto 99.04 | por imagen 5.5
+votos acumulados (5, 15) ventaja 4 | por id: votos 66370, conserva 99.63, acierto 99.04 | azar: votos 67754, conserva 99.54, acierto 99.06 | por imagen 6.8
+votos acumulados (5, 15) ventaja 5 | por id: votos 66370, conserva 99.63, acierto 99.04 | azar: votos 67754, conserva 99.54, acierto 99.06 | por imagen 6.8
+fijo 3 votos | id conserva 98.29 acierto 97.97 | azar conserva 98.29 acierto 97.96
+fijo 5 votos | id conserva 98.90 acierto 98.43 | azar conserva 98.86 acierto 98.54
+fijo 7 votos | id conserva 99.30 acierto 98.82 | azar conserva 99.16 acierto 98.78
+fijo 9 votos | id conserva 99.41 acierto 98.98 | azar conserva 99.32 acierto 98.92
+fijo 11 votos | id conserva 99.56 acierto 99.07 | azar conserva 99.40 acierto 98.99
+fijo 15 votos | id conserva 99.64 acierto 99.05 | azar conserva 99.54 acierto 99.06
+fijo 20 votos | id conserva 99.73 acierto 99.13 | azar conserva 99.62 acierto 99.12

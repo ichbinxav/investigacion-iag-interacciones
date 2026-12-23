@@ -1,0 +1,21 @@
+[103] estados de la tabla de una pareja: 930; formula (2^n-1)(2^n-2) = 930; x10 parejas = 9300
+[103] |GL(5,2)| = 9999360; las 10 tablas guardan 9300 (si se guardan por separado) o 930 (una sola, renombrando cables); preparacion 3.5 ms
+L= 8 semilla 102: distancia media 5.40; nodos IDA* 66229
+    todas       consultas  662490 (  0.00 % menos)     945.2 ms (con preparacion)
+    perezosa    consultas  162284 ( 75.50 % menos)     271.2 ms (con preparacion)
+    adaptativa  consultas  116189 ( 82.46 % menos)     211.1 ms (con preparacion)
+    filas+ad    consultas   31081 ( 95.31 % menos)      96.6 ms (con preparacion)
+    rival bidireccional sin tablas: 214417 puertas aplicadas,     89.2 ms
+L= 8 semilla 103: distancia media 5.40; nodos IDA* 59837
+    todas       consultas  598570 (  0.00 % menos)     885.9 ms (con preparacion)
+    perezosa    consultas  156204 ( 73.90 % menos)     263.7 ms (con preparacion)
+    adaptativa  consultas  106429 ( 82.22 % menos)     194.0 ms (con preparacion)
+    filas+ad    consultas   30452 ( 94.91 % menos)      92.5 ms (con preparacion)
+    rival bidireccional sin tablas: 138430 puertas aplicadas,     57.0 ms
+L= 8 semilla  42: distancia media 5.25; nodos IDA* 35785
+    todas       consultas  358050 (  0.00 % menos)     528.8 ms (con preparacion)
+    perezosa    consultas   82852 ( 76.86 % menos)     145.7 ms (con preparacion)
+    adaptativa  consultas   62497 ( 82.55 % menos)     110.6 ms (con preparacion)
+    filas+ad    consultas   22541 ( 93.70 % menos)      70.4 ms (con preparacion)
+    rival bidireccional sin tablas: 139953 puertas aplicadas,     58.4 ms
+documento: 28.800 -> 3.330 consultas (-88,44 %), 123,86 -> 78,56 ms (-36,57 %)

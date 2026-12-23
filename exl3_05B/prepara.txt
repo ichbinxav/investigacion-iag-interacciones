@@ -1,0 +1,12 @@
+bos 151643 eos 151645 vocabulario 151665
+{'c4': (1338229, '2daf1ef16e02dbd3'), 'code': (1357117, '12a80d96af7e16b3'), 'multilingual': (293500, '68182e06506ead0d'), 'technical': (350054, '7cac2a0ddd7bc4db'), 'wiki': (2093275, 'd53fe0aeadf3355e'), 'tiny': (261689, '51449c33b579f8b1')}
+calibracion (250, 2048) {'c4': 37, 'code': 37, 'multilingual': 18, 'technical': 18, 'wiki': 92, 'tiny': 9, 'azar': 39}
+secuencias de 24 en los textos de EXL3 1428698
+en con 257 fichas 140 libres 65 sin solape con EXL3 65
+es con 257 fichas 139 libres 63 sin solape con EXL3 63
+zh con 257 fichas 139 libres 65 sin solape con EXL3 65
+noticias quitadas por solape 0
+examen (283, 257) pares repetidos 0
+ids_cal 1d4936fb9c69389488cd72f3bf345263b3cdf67d0ff0c1f446d0f87eaecc2a07
+ids_examen 082057a7eb0090d76497bfd2f513ac2278a3dcf807e35dd4c58a0c574dad2e1a
+ids_ensayo cb304adb642c1041bf46454762f51efad21b9ae0470f1bf20309a2d8534e9344

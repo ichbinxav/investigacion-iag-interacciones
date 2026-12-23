@@ -1,0 +1,1 @@
+{"acierto": 1.0, "liston": 0.58, "seg": 2.47, "estado": "fiable", "ley": "x0+ = +2.003*1 +1.68*sen(2.53*x0 + 1.25*u0 + -0.643) -0.9575*cos(1.25*x0 + 3.8*u0 + -0.361) (ruido 0.5); x1+ = +7*1 (ruido 1e-09); mem se apagan con 0.5, 0.8, 0.95, 1", "lenguaje": "continuo", "avisos": [], "errores": [], "tipo": "mixta", "k": 6, "arreglo": "vigila", "reloj": 27.3}

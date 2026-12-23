@@ -1,0 +1,50 @@
+tau_aprendido {'palabras': 101, 'fallos': 0, 'respuestas_con_fallo': 0, 'abiertas_media': 7.663366336633663, 'mediana': 1.0, 'p99': 44.0, 'max': 388, 'bytes_rel': 0.32893932700978606} 2.1259069442749023
+tau_1 {'palabras': 41, 'fallos': 0, 'respuestas_con_fallo': 0, 'abiertas_media': 41448.04878048781, 'mediana': 22331.0, 'p99': 143144.6, 'max': 143183, 'bytes_rel': 0.6016882832423522} 5.384780168533325
+{
+ "T": 0.0,
+ "tau": 0.2197894267708659,
+ "k_fijo": 16,
+ "respuestas_ajuste": 32,
+ "respuestas_examen": 32,
+ "palabras_ajuste": 2866,
+ "palabras_examen": 2911,
+ "fallos_examen_todas": {
+  "palabras": 1,
+  "respuestas": 1
+ },
+ "tau_aprendido": {
+  "palabras": 101,
+  "fallos": 0,
+  "respuestas_con_fallo": 0,
+  "abiertas_media": 7.663366336633663,
+  "mediana": 1.0,
+  "p99": 44.0,
+  "max": 388,
+  "bytes_rel": 0.32893932700978606
+ },
+ "tau_1": {
+  "palabras": 41,
+  "fallos": 0,
+  "respuestas_con_fallo": 0,
+  "abiertas_media": 41448.04878048781,
+  "mediana": 22331.0,
+  "p99": 143144.6,
+  "max": 143183,
+  "bytes_rel": 0.6016882832423522
+ },
+ "k_fijo_res": {
+  "fallos": 0,
+  "respuestas_con_fallo": 0,
+  "bytes_rel": 0.32899419638678273
+ },
+ "solo_resumen": {
+  "iguales": 0.9058742700103057
+ },
+ "ms": {
+  "completa": 22.176,
+  "resumen": 8.625,
+  "abrir": 0.51
+ },
+ "razon_tiempo": 0.5029607445912069
+}
+s 8.838549137115479

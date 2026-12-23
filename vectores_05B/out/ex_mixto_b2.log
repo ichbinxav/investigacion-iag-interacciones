@@ -1,0 +1,31 @@
+W1222 11:22:11.029000 76845 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+mixto_b2 ventanas 512 sha 1eceebd6b8ed
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: divide by zero encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: overflow encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: invalid value encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+capa 5 328 s (codificar 214 )
+capa 11 617 s (codificar 403 )
+capa 17 829 s (codificar 570 )
+capa 23 1040 s (codificar 737 )
+{'brazo': 'mixto_b2', 'split': 'dev', 'ini': 152, 'n': 512, 'sha': '1eceebd6b8edee5e3c08d67bd71fb1c7c032008f415f7ef8faeeaad173ba16ed', 'ppl': 77.66448325301506, 'bytes_capas': 95471616, 'seg': 1121, 'MB': 2296}
+     1130.45 real      2555.93 user        15.07 sys
+          2407694336  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              892427  page reclaims
+                 235  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                4374  voluntary context switches
+              780743  involuntary context switches
+      14424166558468  instructions retired
+       4572008869767  cycles elapsed
+          1427082000  peak memory footprint

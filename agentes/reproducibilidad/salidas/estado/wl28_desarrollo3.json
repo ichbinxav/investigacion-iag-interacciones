@@ -1,0 +1,21 @@
+{
+ "prueba": "wl28_desarrollo3",
+ "programa": "wl28_salida/ver2.py",
+ "sha_programa": "fda8cab4ec8581e3",
+ "rutas_cambiadas": [],
+ "args": [
+  "desarrollo3.npz"
+ ],
+ "codigo": 0,
+ "segundos": 4.5,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "wl28_salida/desarrollo3.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

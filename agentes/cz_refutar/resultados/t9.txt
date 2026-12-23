@@ -1,0 +1,2 @@
+preguntas 27 monedas 64 suma de unos 1..26 = 60 | descifrable para las 2^64 filas: True
+un conteo con error +-1 en 4000 filas al azar: avisa al descifrar 87.7 %, da una fila falsa sin aviso 12.3 %

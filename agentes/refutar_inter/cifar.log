@@ -1,0 +1,1 @@
+{'error sistema': np.float64(0.0224), '1 persona discrepa en errores': np.float64(0.7392), 'persona Y arbitro (lo medido)': np.float64(0.5838), 'persona O segunda': np.float64(0.8872), 'queda corregido de verdad': np.float64(0.4837), 'falsa alarma 1': np.float64(0.0435), 'falsa alarma Y': np.float64(0.0071), 'error de una persona sola': np.float64(0.0514)}

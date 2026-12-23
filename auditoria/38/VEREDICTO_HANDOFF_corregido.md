@@ -1,0 +1,9 @@
+# Sustituye al apartado "Veredicto a esta hora" del HANDOFF (el original no se ha tocado)
+
+- **Interacciones, Qwen2.5-0.5B-Instruct.** Objetivo: más del 60 % de ahorro de entrada y ningún acierto perdido. Ninguna política lo cumple con coincidencia exacta, pero por razones distintas:
+  - 15 de las 21 no llegan al 60 % en las 3.205 preguntas con el prompt real (E 59,12 %, B 58,75 %, L 58,66 %). Basta para descartarlas, sin mirar las respuestas.
+  - Las otras seis (bm25_docs 72,56 %, I 65,16 %, D 63,46 %, F 62,26 %, C 61,49 %, J 61,27 %) solo se han probado en 8 preguntas. Las descarta una sola, wiki:7766, en la que contestan bien pero con una frase. Es un descarte formal, no una medida de calidad.
+  - E, completa: 116 aciertos con todo el contexto y 123 con E; 70 perdidos y 77 ganados (McNemar p = 0,62, no hay diferencia). Si se cuenta que la respuesta contenga la correcta: 945 y 1.304, 138 perdidos y 497 ganados. E acierta más en conjunto, pero sigue perdiendo aciertos.
+- **WeightLab, Qwen2.5-0.5B-Instruct.** Objetivo sin cumplir en desarrollo; prueba reservada sin hacer. Perplejidad en las mismas 6.144 posiciones: BF16 17,06; AWQ 20,53; GPTQ 20,57; mejor WL22 a 2,5 bits 77,45 (4,5 veces BF16), a 2,75 bits 46,50, a 3 bits 35,16 (17 de 32 máscaras). El control interno de 4 bits no se midió en desarrollo.
+- **Tamaños.** El archivo AWQ ocupa 11,83 bits por parámetro porque guarda dos veces la misma tabla de vocabulario; sin la copia son 7,42 (GPTQ 7,44). Ambos dejan el vocabulario en 16 bits y solo comprimen el 72,4 % de los pesos, a unos 4,16-4,18 bits. WL22 comprime también el vocabulario e incluye 0,19 bits de tokenizador y configuración: no son presupuestos iguales.
+- El barrido se lanzó aunque el piloto había saltado su propio umbral de parada (1,52 y 5,82 frente a 1,5).

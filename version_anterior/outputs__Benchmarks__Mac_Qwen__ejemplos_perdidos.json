@@ -1,0 +1,128 @@
+{
+  "E": {
+    "id": "hot:6327",
+    "gold": "Kind Hearts and Coronets",
+    "respuesta_completa": "Kind Hearts and Coronets",
+    "respuesta_comprimida": "The Skindles hotel appears in the film Kind Hearts and Coronets."
+  },
+  "B": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "L": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "A": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "C": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "D": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "prior": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "crossfit": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "bm25_docs": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, followed by Vinashak – Destroyer."
+  },
+  "A_bm25": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, followed by Vinashak – Destroyer."
+  },
+  "A_tfidf": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, followed by Vinashak – Destroyer."
+  },
+  "A_rrf": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, followed by Vinashak – Destroyer."
+  },
+  "B_bm25": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, followed by Vinashak – Destroyer."
+  },
+  "B_tfidf": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, followed by Vinashak – Destroyer."
+  },
+  "B_rrf": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, followed by Vinashak – Destroyer."
+  },
+  "F": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "G": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "H": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "I": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  },
+  "J": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, followed by Vinashak – Destroyer."
+  },
+  "K": {
+    "id": "wiki:7766",
+    "gold": "Bulldog Drummond'S Bride",
+    "respuesta_completa": "Bulldog Drummond's Bride",
+    "respuesta_comprimida": "Bulldog Drummond's Bride was released first, released in 1939."
+  }
+}

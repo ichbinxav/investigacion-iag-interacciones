@@ -1,0 +1,23 @@
+aciertos exactos de 150 (%). Documento: 19/30 = 63 %. Ruido 1e-5, 300 pasos
+ entrada ±0.2: 7 terminos, u dentro, BIC exhaustivo: 73 | 7 terminos, u dentro, OMP: 30 | 7 terminos, u dentro, OMP con marcha atras: 65 | 4 terminos, u restada, BIC exhaustivo: 66 | 4 terminos, u restada, OMP: 35 | 4 terminos, u restada, OMP con marcha atras: 66
+ entrada ±0.5: 7 terminos, u dentro, BIC exhaustivo: 92 | 7 terminos, u dentro, OMP: 36 | 7 terminos, u dentro, OMP con marcha atras: 93 | 4 terminos, u restada, BIC exhaustivo: 95 | 4 terminos, u restada, OMP: 38 | 4 terminos, u restada, OMP con marcha atras: 95
+ entrada ±1: 7 terminos, u dentro, BIC exhaustivo: 92 | 7 terminos, u dentro, OMP: 38 | 7 terminos, u dentro, OMP con marcha atras: 94 | 4 terminos, u restada, BIC exhaustivo: 97 | 4 terminos, u restada, OMP: 40 | 4 terminos, u restada, OMP con marcha atras: 97
+ entrada ±2: 7 terminos, u dentro, BIC exhaustivo: 92 | 7 terminos, u dentro, OMP: 39 | 7 terminos, u dentro, OMP con marcha atras: 94 | 4 terminos, u restada, BIC exhaustivo: 97 | 4 terminos, u restada, OMP: 37 | 4 terminos, u restada, OMP con marcha atras: 97
+si OMP acertara el 38 % (su maximo), probabilidad de 19 o mas de 30: 0.004324044443451735
+  uniforme    acierto con 20/40/80: 44.1 / 53.6 / 63.9 | declara 15 %, error al declarar 2.2 %
+  extremos    acierto con 20/40/80: 55.7 / 66.5 / 75.3 | declara 31 %, error al declarar 1.3 %
+  sostenidas  acierto con 20/40/80: 54.7 / 65.3 / 74.9 | declara 32 %, error al declarar 1.7 %
+  escalera    acierto con 20/40/80: 51.9 / 55.6 / 61.1 | declara 10 %, error al declarar 0.7 %
+  desacuerdo  acierto con 20/40/80: 65.2 / 76.5 / 87.2 | declara 55 %, error al declarar 1.2 %
+  desacuerdo menos sostenidas, N=80: +12.3 ± 2.5 puntos
+  desacuerdo menos escalera, N=80: +26.1 ± 2.7 puntos
+  VERDAD FUERA de las tres (tanh 1,6x): con N=80 declara una ley (falsa) con peso > 0,95 el 99 % (desacuerdo) y el 90 % (sostenidas)
+./corre.sh r4_dinamica.py desacuerdo 1  2.03s user 0.14s system 98% cpu 2.204 total
+  uniforme    acierto con 20/40/80: 43.7 / 52.7 / 62.3 | declara 14 %, error al declarar 1.9 %
+  extremos    acierto con 20/40/80: 55.1 / 65.5 / 76.5 | declara 32 %, error al declarar 2.3 %
+  sostenidas  acierto con 20/40/80: 53.9 / 65.1 / 75.9 | declara 30 %, error al declarar 3.1 %
+  escalera    acierto con 20/40/80: 51.4 / 56.7 / 62.3 | declara 11 %, error al declarar 0.6 %
+  desacuerdo  acierto con 20/40/80: 65.8 / 76.8 / 85.1 | declara 52 %, error al declarar 0.4 %
+  desacuerdo menos sostenidas, N=80: +9.1 ± 2.5 puntos
+  desacuerdo menos escalera, N=80: +22.8 ± 2.8 puntos
+  VERDAD FUERA de las tres (tanh 1,6x): con N=80 declara una ley (falsa) con peso > 0,95 el 100 % (desacuerdo) y el 89 % (sostenidas)

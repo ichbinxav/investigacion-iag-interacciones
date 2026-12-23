@@ -1,0 +1,42 @@
+{'casos': 46464, 'violaciones': 0, 'decisiones_mal': 0, 'cota_justa': 1104, 'max_exceso': 6}
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:219: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: divide by zero encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: overflow encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:356: RuntimeWarning: invalid value encountered in matmul
+  X_grad = X.T @ grad_pointwise
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/precision/prueba.py:71: RuntimeWarning: divide by zero encountered in matmul
+  def uni(X,b): s=p-b;return ((X>>s)*(1<<s)+((1<<s)-1)/2)@a>=th
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/precision/prueba.py:71: RuntimeWarning: overflow encountered in matmul
+  def uni(X,b): s=p-b;return ((X>>s)*(1<<s)+((1<<s)-1)/2)@a>=th
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/precision/prueba.py:71: RuntimeWarning: invalid value encountered in matmul
+  def uni(X,b): s=p-b;return ((X>>s)*(1<<s)+((1<<s)-1)/2)@a>=th
+cancer {'examen': 191, 'total': 360, 'exacto': np.float64(55.73298429319372), 'exacto_mal': 0, 'por_planos': 82.93193717277487, 'minimo_C': np.float64(42.455497382198956), 'cota_media': np.float64(114.86387434554973), 'violaciones': 0, 'p95': 116.0, 'uniforme': 150, 'uniforme_mal': 0, 'fijo_optimo': 192, 'fijo_mal': 0, 'cascada': 23.0, 'cascada_param': [23, 1334213.5], 'cascada_mal': 3}
+sint_iguales {'examen': 300, 'total': 256, 'exacto': np.float64(128.96), 'exacto_mal': 0, 'por_planos': 142.82666666666665, 'minimo_C': np.float64(95.65333333333334), 'cota_media': np.float64(188.57666666666665), 'violaciones': 0, 'p95': 201.0, 'uniforme': 224, 'uniforme_mal': 1, 'fijo_optimo': 245, 'fijo_mal': 1, 'cascada': 113.86666666666667, 'cascada_param': [92, 6400.0], 'cascada_mal': 0}
+sint_decrecientes {'examen': 300, 'total': 256, 'exacto': np.float64(49.17), 'exacto_mal': 0, 'por_planos': 118.08, 'minimo_C': np.float64(36.526666666666664), 'cota_media': np.float64(112.05), 'violaciones': 0, 'p95': 110.0, 'uniforme': 224, 'uniforme_mal': 1, 'fijo_optimo': 137, 'fijo_mal': 0, 'cascada': 52.57333333333333, 'cascada_param': [47, 8008.5], 'cascada_mal': 3}
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: divide by zero encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: overflow encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: invalid value encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/precision/prueba.py:107: RuntimeWarning: divide by zero encountered in matmul
+  s=4-D;Lx=(X>>s)<<s;w=(1<<s)-1;s0=Lx@W.T+c;ap[D]=((Lx+w/2)@W.T+c).argmax(1)==ref
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/precision/prueba.py:107: RuntimeWarning: overflow encountered in matmul
+  s=4-D;Lx=(X>>s)<<s;w=(1<<s)-1;s0=Lx@W.T+c;ap[D]=((Lx+w/2)@W.T+c).argmax(1)==ref
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/precision/prueba.py:107: RuntimeWarning: invalid value encountered in matmul
+  s=4-D;Lx=(X>>s)<<s;w=(1<<s)-1;s0=Lx@W.T+c;ap[D]=((Lx+w/2)@W.T+c).argmax(1)==ref
+{'total': 4, 'exacto_por_planos': 3.010016694490818, 'reparto': [0, 0, 98, 397, 104], 'fijo': 4, 'fijo_mal': 0, 'fallos_ajuste': [538, 78, 17, 3, 0], 'fallos_examen': [533, 85, 23, 6, 0]}
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python prueba.p  6.37s user 0.30s system 28% cpu 23.491 total

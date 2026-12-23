@@ -1,0 +1,7 @@
+PHI-71..73: evolucionado +41.47% protegido +24.75% | el seguro ahorra frente a usar solo el evolucionado 12034 (11.8%) y evita 40% de la perdida
+PHI-74..76: protegido +24.96% compartido +10.05% tiempo +25.8% +37.9%
+para ganar una carrera 4:1 el experimento tiene que ser mas de 4 veces mas rapido que la base: no ganar NO significa ser siempre peor
+PHI-41/42: 1-903/1347 = 0.3296213808463252 | PHI-51: 0.4685855416474728 0.06801125703564737 | PHI-68: 1.417902399568617 | 1.809/0.0109 = 165.96330275229357 | PHI-95 812->579 0.2869458128078818 684->579 0.1535087719298246
+        0.41 real         0.33 user         0.06 sys
+            76791808  maximum resident set size
+            47252032  peak memory footprint

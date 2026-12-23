@@ -1,0 +1,25 @@
+DEMOSTRACION, comprobada en las 9435 funciones con las macros del documento: minimo F(F+1)/2=44,514,330; base 104,871,318 (R=60,356,988); con macros 161,751,527 (+54.2 %); ganado 1,179,982 - perdido 58,060,191 = -56,880,209 <= R: True
+  funciones que salen antes con macros: 1211 de 9435
+  semilla 0: macros ['2x2+0x+0']; evolucionar 3,455,279; abandonando pronto 2,436,782; con banco comun por lenguaje 519,098
+  semilla 1: macros ['2x2+0x+1']; evolucionar 3,453,507; abandonando pronto 2,395,251; con banco comun por lenguaje 534,068
+  semilla 2: macros ['2x2+0x+2', '1x2+1x+4']; evolucionar 5,424,800; abandonando pronto 3,449,362; con banco comun por lenguaje 1,095,189
+  semilla 3: macros ['0x2+2x+4']; evolucionar 3,608,109; abandonando pronto 2,551,054; con banco comun por lenguaje 625,281
+  semilla 4: macros ['0x2+4x+2', '4x2+1x+4']; evolucionar 3,876,814; abandonando pronto 2,517,580; con banco comun por lenguaje 693,687
+  semilla 5: macros ['0x2+2x+4', '1x2+0x+2']; evolucionar 6,419,698; abandonando pronto 4,099,404; con banco comun por lenguaje 1,090,169
+  semilla 6: macros ['0x2+2x+4', '2x2+4x+2', '1x2+0x+2']; evolucionar 7,107,124; abandonando pronto 4,383,503; con banco comun por lenguaje 1,333,934
+  semilla 7: macros ['0x2+4x+2']; evolucionar 6,597,870; abandonando pronto 4,212,983; con banco comun por lenguaje 1,287,491
+  semilla 8: macros ['2x2+0x+1', '0x2+2x+2', '4x2+1x+4']; evolucionar 8,105,611; abandonando pronto 5,200,120; con banco comun por lenguaje 1,440,139
+  semilla 9: macros ['0x2+4x+4']; evolucionar 3,271,709; abandonando pronto 2,226,163; con banco comun por lenguaje 482,954
+evolucionar, media 5,132,052; PHI-70 abandonando pronto 3,347,220 (-35 %), misma eleccion; banco comun 910,201 (-82 %)
+== Macros EVOLUCIONADAS por nosotros, 60 tareas por casilla, 10 semillas
+  examen, misma familia sin macros 40,260; con macros 53,632 (+33 %); protegido 1:1 67,155 (+67 %); protegido 4:1 50,106 (+24 %); interruptor 53,234 (+32 %); eleccion perfecta 33,577 (-17 %); BANCO COMUN sin macros 4,501 (-89 %); banco comun con macros 7,519 (-81 %) | las macros empeoran en 8/10 semillas
+  N1 sin esos bloques  sin macros 9,812; con macros 20,338 (+107 %); protegido 1:1 16,919 (+72 %); protegido 4:1 12,165 (+24 %); interruptor 16,458 (+68 %); eleccion perfecta 8,460 (-14 %); BANCO COMUN sin macros 1,177 (-88 %); banco comun con macros 3,510 (-64 %) | las macros empeoran en 9/10 semillas
+  N2 al azar           sin macros 682,588; con macros 932,343 (+37 %); protegido 1:1 1,284,786 (+88 %); protegido 4:1 850,848 (+25 %); interruptor 887,195 (+30 %); eleccion perfecta 642,393 (-6 %); BANCO COMUN sin macros 27,478 (-96 %); banco comun con macros 42,154 (-94 %) | las macros empeoran en 10/10 semillas
+  N3 otras macros      sin macros 11,057; con macros 20,906 (+89 %); protegido 1:1 19,811 (+79 %); protegido 4:1 13,799 (+25 %); interruptor 15,255 (+38 %); eleccion perfecta 9,905 (-10 %); BANCO COMUN sin macros 1,094 (-90 %); banco comun con macros 2,580 (-77 %) | las macros empeoran en 10/10 semillas
+== Macros del documento, x+2 y 4x^2
+  examen, misma familia sin macros 40,260; con macros 53,891 (+34 %); protegido 1:1 75,474 (+87 %); protegido 4:1 50,348 (+25 %); interruptor 54,387 (+35 %); eleccion perfecta 37,737 (-6 %); BANCO COMUN sin macros 4,501 (-89 %); banco comun con macros 6,755 (-83 %) | las macros empeoran en 10/10 semillas
+  N1 sin esos bloques  sin macros 9,812; con macros 16,968 (+73 %); protegido 1:1 18,289 (+86 %); protegido 4:1 12,287 (+25 %); interruptor 13,660 (+39 %); eleccion perfecta 9,144 (-7 %); BANCO COMUN sin macros 1,177 (-88 %); banco comun con macros 2,224 (-77 %) | las macros empeoran en 10/10 semillas
+  N2 al azar           sin macros 682,588; con macros 1,037,786 (+52 %); protegido 1:1 1,353,981 (+98 %); protegido 4:1 853,258 (+25 %); interruptor 876,235 (+28 %); eleccion perfecta 676,990 (-1 %); BANCO COMUN sin macros 27,478 (-96 %); banco comun con macros 44,902 (-93 %) | las macros empeoran en 10/10 semillas
+  N3 otras macros      sin macros 11,057; con macros 21,684 (+96 %); protegido 1:1 20,865 (+89 %); protegido 4:1 13,841 (+25 %); interruptor 14,544 (+32 %); eleccion perfecta 10,432 (-6 %); BANCO COMUN sin macros 1,094 (-90 %); banco comun con macros 3,293 (-70 %) | las macros empeoran en 10/10 semillas
+no ahorra ni en su familia: no se amortiza nunca
+Agotar el espacio entero sin macros, una vez y para siempre: 28,308 composiciones

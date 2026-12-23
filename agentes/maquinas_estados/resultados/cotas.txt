@@ -1,0 +1,3 @@
+cota 5 automatas 128 errores 0 {'compacto': (10697, 1.0), 'TTT:Wp+:azar': (8061, 1.327), 'TTT:HSI:azar': (8213, 1.302), 'L*:HSI:azar': (10068, 1.062)} completos
+cota 6 automatas 172 errores 0 {'compacto': (25138, 1.0), 'TTT:Wp+:azar': (21550, 1.166), 'TTT:HSI:azar': (22093, 1.138), 'L*:HSI:azar': (24745, 1.016)} completos
+cota 8 automatas 30 errores 0 {'compacto': (21878, 1.0), 'TTT:Wp+:azar': (20343, 1.075), 'TTT:HSI:azar': (20515, 1.066), 'L*:HSI:azar': (21094, 1.037)} completos

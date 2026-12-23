@@ -1,0 +1,49 @@
+[    18s] entrada torch.Size([400, 512, 3584])
+[    63s] capa 0 norma 13.66
+[    99s] capa 1 norma 19.09
+[   175s] capa 2 norma 25.3
+[   281s] capa 3 norma 49.65
+[   375s] capa 4 norma 59.0
+[   463s] capa 5 norma 63.35
+[   558s] capa 6 norma 69.0
+[   662s] capa 7 norma 74.83
+[   778s] capa 8 norma 79.73
+[   930s] capa 9 norma 82.74
+[  1093s] capa 10 norma 85.07
+[  1236s] capa 11 norma 87.35
+[  1365s] capa 12 norma 88.99
+[  1490s] capa 13 norma 92.42
+[  1632s] capa 14 norma 95.77
+[  1775s] capa 15 norma 100.42
+[  1914s] capa 16 norma 103.03
+[  2035s] capa 17 norma 105.89
+[  2152s] capa 18 norma 110.93
+[  2278s] capa 19 norma 125.63
+[  2374s] capa 20 norma 142.95
+[  2469s] capa 21 norma 168.91
+[  2578s] capa 22 norma 205.4
+[  2686s] capa 23 norma 255.18
+[  2808s] capa 24 norma 316.39
+[  2918s] capa 25 norma 385.6
+[  3045s] capa 26 norma 457.75
+[  3177s] capa 27 norma 662.09
+[  3250s] salida filas 8192
+[  3309s] salida filas 16384
+[  3366s] salida filas 24576
+[  3442s] salida filas 32768
+[  3511s] salida filas 40960
+[  3562s] salida filas 49152
+[  3618s] salida filas 57344
+[  3683s] salida filas 65536
+[  3744s] salida filas 73728
+[  3807s] salida filas 81920
+[  3861s] salida filas 90112
+[  3922s] salida filas 98304
+[  3985s] salida filas 106496
+[  4045s] salida filas 114688
+[  4103s] salida filas 122880
+[  4162s] salida filas 131072
+[  4225s] salida filas 139264
+[  4287s] salida filas 147456
+[  4321s] salida filas 152064
+{"filas4_iguales": 0.6560687387436323, "error_rel": {"fp16": 0.0, "wl27": 0.11677149304119815, "int4": 0.13896430000852045, "q5k": 0.03793867719840592}, "ppl": {"fp16": 6.479127407073975, "wl27": 6.520086288452148, "int4": 6.646145343780518, "q5k": 6.506004333496094}}

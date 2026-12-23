@@ -1,0 +1,5 @@
+tabla minima: 106 casos, de 930 estados y 18600 transiciones en 5 bits, 6.9 ms de CPU; con exceso 1: 51
+4 bits: 210 estados proyectados, errores 0, casos sin cubrir 0; construir la tabla grande de UNA pareja: 0.00 s de CPU y 2520 transiciones
+6 bits: 3906 estados proyectados, errores 0, casos sin cubrir 0; construir la tabla grande de UNA pareja: 0.04 s de CPU y 117180 transiciones
+7 bits: 16002 estados proyectados, errores 0, casos sin cubrir 0; construir la tabla grande de UNA pareja: 0.22 s de CPU y 672084 transiciones
+8 bits: 64770 estados proyectados, errores 0, casos sin cubrir 0; construir la tabla grande de UNA pareja: 1.29 s de CPU y 3627120 transiciones

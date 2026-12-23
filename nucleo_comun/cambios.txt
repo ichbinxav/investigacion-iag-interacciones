@@ -1,0 +1,4 @@
+{"prueba": "sin estructura", "app": "votos", "tipo": "tabla", "coste_entre_referencia": 0.9582304955445862, "tasa": 0.005149330587023687, "permitido": 0.01}
+{"prueba": "sin estructura", "app": "documentos", "tipo": "tabla", "coste_entre_referencia": 0.9959120630180713, "tasa": 0.013480392156862746, "permitido": 0.02}
+{"prueba": "cambio", "app": "votos", "falsas_alarmas": 0, "de": 40, "casos_hasta_avisar": {"mediana": 5000.0, "p90": 5000.0, "max": 5000}, "fallos_antes_de_avisar": {"mediana": 172.5, "max": 198.0}, "tasa_tras_el_cambio": 0.03442340791738382, "tasa_normal": 0.004119464469618949, "sobrecoste_auditoria": 0.7021615281501341}
+{"prueba": "cambio", "app": "documentos", "falsas_alarmas": 1, "de": 40, "casos_hasta_avisar": {"mediana": 427.0, "p90": 625.0, "max": 970}, "fallos_antes_de_avisar": {"mediana": 109.0, "max": 228.0}, "tasa_tras_el_cambio": 0.2689950980392157, "tasa_normal": 0.014093137254901961, "sobrecoste_auditoria": 0.02138834175755533}

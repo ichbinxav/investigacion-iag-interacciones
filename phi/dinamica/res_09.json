@@ -1,0 +1,154 @@
+{
+ "dentro | n=40 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 2.33,
+  "RMSE mediano": 0.000111,
+  "nodos con aviso %": 0.0,
+  "redes con aviso %": 0.0,
+  "s por red": 0.03
+ },
+ "dentro | n=80 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.17,
+  "RMSE mediano": 0.000105,
+  "nodos con aviso %": 0.0,
+  "redes con aviso %": 0.0,
+  "s por red": 0.063
+ },
+ "dentro | n=160 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.17,
+  "RMSE mediano": 0.000101,
+  "nodos con aviso %": 0.0,
+  "redes con aviso %": 0.0,
+  "s por red": 0.044
+ },
+ "dentro | n=320 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.0,
+  "RMSE mediano": 0.000101,
+  "nodos con aviso %": 0.0,
+  "redes con aviso %": 0.0,
+  "s por red": 0.042
+ },
+ "dentro | n=320 | MC completo": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.0,
+  "RMSE mediano": 0.000101,
+  "nodos con aviso %": 0.0,
+  "redes con aviso %": 0.0,
+  "s por red": 0.01
+ },
+ "dentro | n=640 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.3,
+  "RMSE mediano": 0.0001,
+  "nodos con aviso %": 0.6,
+  "redes con aviso %": 10.0,
+  "s por red": 0.044
+ },
+ "dentro | n=640 | MC completo": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.0,
+  "RMSE mediano": 0.0001,
+  "nodos con aviso %": 0.6,
+  "redes con aviso %": 10.0,
+  "s por red": 0.013
+ },
+ "tanh | n=320 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 1.0,
+  "RMSE mediano": 0.0134,
+  "nodos con aviso %": 100.0,
+  "redes con aviso %": 100.0,
+  "s por red": 0.039
+ },
+ "tanh | n=320 | MC completo": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.0,
+  "RMSE mediano": 0.0135,
+  "nodos con aviso %": 100.0,
+  "redes con aviso %": 100.0,
+  "s por red": 0.009
+ },
+ "tanh | n=640 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 1.17,
+  "RMSE mediano": 0.013,
+  "nodos con aviso %": 100.0,
+  "redes con aviso %": 100.0,
+  "s por red": 0.051
+ },
+ "tanh | n=640 | MC completo": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.17,
+  "RMSE mediano": 0.0131,
+  "nodos con aviso %": 100.0,
+  "redes con aviso %": 100.0,
+  "s por red": 0.014
+ },
+ "seno | n=320 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 2.17,
+  "RMSE mediano": 0.00448,
+  "nodos con aviso %": 100.0,
+  "redes con aviso %": 100.0,
+  "s por red": 0.042
+ },
+ "seno | n=320 | MC completo": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.0,
+  "RMSE mediano": 0.00446,
+  "nodos con aviso %": 100.0,
+  "redes con aviso %": 100.0,
+  "s por red": 0.008
+ },
+ "seno | n=640 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 3.83,
+  "RMSE mediano": 0.00405,
+  "nodos con aviso %": 100.0,
+  "redes con aviso %": 100.0,
+  "s por red": 0.051
+ },
+ "seno | n=640 | MC completo": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.17,
+  "RMSE mediano": 0.00408,
+  "nodos con aviso %": 100.0,
+  "redes con aviso %": 100.0,
+  "s por red": 0.014
+ },
+ "oculto | n=320 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.0,
+  "RMSE mediano": 0.0279,
+  "nodos con aviso %": 7.8,
+  "redes con aviso %": 33.3,
+  "s por red": 0.038
+ },
+ "oculto | n=320 | MC completo": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.0,
+  "RMSE mediano": 0.0279,
+  "nodos con aviso %": 6.7,
+  "redes con aviso %": 33.3,
+  "s por red": 0.008
+ },
+ "oculto | n=640 | voraz": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.33,
+  "RMSE mediano": 0.0262,
+  "nodos con aviso %": 18.9,
+  "redes con aviso %": 100.0,
+  "s por red": 0.04
+ },
+ "oculto | n=640 | MC completo": {
+  "aristas halladas %": 100.0,
+  "aristas falsas por red": 0.0,
+  "RMSE mediano": 0.0268,
+  "nodos con aviso %": 18.9,
+  "redes con aviso %": 100.0,
+  "s por red": 0.01
+ }
+}

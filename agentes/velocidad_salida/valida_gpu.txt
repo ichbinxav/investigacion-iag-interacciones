@@ -1,0 +1,11 @@
+[turno] empieza 05:37:51
+{"formato": "mix", "entradas": 1, "error_max": 1.1682510375976562e-05, "misma_primera": "1/1", "logit_max": 18.54, "pasa": true, "modo": "gpu"}
+{"formato": "mix", "entradas": 16, "error_max": 9.5367431640625e-06, "misma_primera": "16/16", "logit_max": 28.51, "pasa": true, "modo": "gpu"}
+{"formato": "mix_rama", "entradas": 1, "error_max": 1.1682510375976562e-05, "misma_primera": "1/1", "logit_max": 18.54, "pasa": true, "modo": "gpu"}
+{"formato": "mix_rama", "entradas": 16, "error_max": 9.5367431640625e-06, "misma_primera": "16/16", "logit_max": 28.51, "pasa": true, "modo": "gpu"}
+{"formato": "q5", "entradas": 1, "error_max": 9.149312973022461e-06, "misma_primera": "1/1", "logit_max": 18.7, "pasa": true, "modo": "gpu"}
+{"formato": "q5", "entradas": 16, "error_max": 1.1444091796875e-05, "misma_primera": "16/16", "logit_max": 28.45, "pasa": true, "modo": "gpu"}
+{"formato": "q6", "entradas": 1, "error_max": 2.8908252716064453e-06, "misma_primera": "1/1", "logit_max": 18.54, "pasa": true, "modo": "gpu"}
+{"formato": "q6", "entradas": 16, "error_max": 1.049041748046875e-05, "misma_primera": "16/16", "logit_max": 28.43, "pasa": true, "modo": "gpu"}
+PUERTA ABIERTA
+[turno] acaba 05:37:58 codigo 0

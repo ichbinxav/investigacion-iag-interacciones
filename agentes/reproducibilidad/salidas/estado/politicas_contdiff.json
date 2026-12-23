@@ -1,0 +1,17 @@
+{
+ "prueba": "politicas_contdiff",
+ "programa": "politicas_contexto/contdiff.py",
+ "sha_programa": "368e86359c218a6f",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 5.0,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

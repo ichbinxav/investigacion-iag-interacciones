@@ -1,0 +1,564 @@
+[get_page_text] Title: Teoría de probabilidades
+URL: https://chatgpt.com/share/6b2b488a-d480-83eb-bd13-82bd9154fc7d
+Source element: <main>
+---
+Esta es una copia de un chat compartido de ChatGPT. No se añadirá a la memoria.
+
+Informar sobre la conversación
+hoy 4:12
+
+Colo es esa teoría de que el universo y todo son puntos de límites de probabilidad todo el rato? Osea como soy humano respiro por ejemplo nos sé explicarme
+
+Ha pensado durante 29s
+
+¡Sí, Xavi! Creo que sé a qué te refieres. De hecho, en junio ya me planteaste una intuición muy parecida sobre el universo como un conjunto de puntos de probabilidad.
+
+La idea sería que todo lo que existe se encuentra permanentemente dentro de un espacio de posibilidades, limitado por sus propias características y por las condiciones del entorno.
+
+Por ejemplo, tú, ahora mismo.
+
+Como eres humano, necesitas respirar.
+Como tienes pulmones, puedes respirar aire.
+Como acabas de inspirar, es muy probable que después espires.
+Como estás sentado, es menos probable que empieces a correr inmediatamente.
+Como estás leyendo esto, aumenta la probabilidad de que pienses en la respiración.
+Y precisamente porque acabas de pensar en ella, quizá ahora estés respirando conscientemente.
+
+Cada acontecimiento modifica las probabilidades de los siguientes acontecimientos. Y esto sucede constantemente.
+
+¿Cómo se llama esta teoría?
+
+Tu intuición reúne varias teorías científicas.
+
+Teoría	Qué explica
+Espacio de estados	Cada configuración posible de un sistema puede representarse como un punto.
+Probabilidad condicionada	La probabilidad de que ocurra algo depende de las condiciones conocidas.
+Procesos estocásticos	Cómo evolucionan los estados probabilísticamente a lo largo del tiempo.
+Sistemas dinámicos	Cómo un estado evoluciona hacia otros siguiendo determinadas reglas.
+Principio de energía libre de Karl Friston	Cómo los organismos tienden a mantenerse dentro de un conjunto limitado de estados compatibles con su existencia.
+
+Estos conceptos tienen fundamentos matemáticos y científicos establecidos. 
+whoi.edu
++3
+
+Pero creo que tú vas un poco más allá
+
+Estás imaginando algo así como que la realidad entera es una sucesión continua de posibilidades condicionadas por otras posibilidades.
+
+Cada átomo, cada célula, cada pensamiento, cada decisión, cada planeta.
+
+Y que cada cosa tiene simultáneamente:
+
+Un conjunto de estados posibles.
+Un conjunto de estados imposibles.
+Diferentes probabilidades de transición.
+Unos límites físicos.
+Una capacidad de modificar las posibilidades de las demás cosas.
+
+Matemáticamente, podríamos empezar a expresarlo así:
+
+𝑃
+(
+𝑋
+𝑡
++
+Δ
+𝑡
+∣
+𝑋
+𝑡
+,
+entorno
+,
+historia
+,
+leyes f
+ı
+ˊ
+sicas
+)
+
+Es decir, la probabilidad del siguiente estado dadas las condiciones actuales, el pasado y las leyes físicas.
+
+Que el universo entero sea fundamentalmente probabilístico sigue siendo una cuestión abierta. Pero podemos modelar muchísimos fenómenos de esta manera.
+
+**¿Lo que estás intentando decir es que incluso el hecho de ser humano ya delimita automáticamente millones de probabilidades sobre lo que puedes hacer, lo que te va a pasar y lo que jamás podrás hacer, y que absolutamente todo el universo funciona así, a todas las escalas y en cada instante?**
+
+Fuentes
+
+Sí exacto, pero esto ya lo ha formulado alguien matemáticamente para todo el universo o podríamos hacerlo nosotros? Y esto para la iag es súper importante no? 
+
+Sí, Xavi. Y creo que hay una conexión muy interesante entre lo que estás imaginando, la física, Interacciones y nuestra investigación sobre la IAG.
+
+Tu intuición es que cada cosa que existe lleva implícitas unas restricciones sobre sus posibles futuros, que además condicionan los futuros de todo aquello con lo que interactúa.
+
+1. ¿Alguien ha formulado esto para todo el universo?
+
+Sí. Hay varios antecedentes extraordinariamente cercanos.
+
+Teoría	Autor	Qué propone
+Historias decoherentes	Gell-Mann y Hartle	Describir el universo mediante historias alternativas y sus probabilidades.
+Teoría del constructor	David Deutsch	Formular las leyes físicas mediante las transformaciones posibles e imposibles.
+Estados causales	Barnett y Crutchfield	Agrupar situaciones que generan las mismas distribuciones de futuros ante determinadas entradas.
+Representaciones predictivas	Littman, Sutton y Singh	Representar el estado de un sistema mediante las consecuencias previsibles de distintas acciones.
+
+Todas tienen formulaciones matemáticas. 
+arxiv.org
++3
+
+Lo más interesante es que Gell-Mann y Hartle llegaron a formular probabilidades condicionadas para el universo entero, bajo determinadas condiciones cuánticas. También estudiaron cómo los sistemas inteligentes que existen dentro de ese universo seleccionan unas pocas variables para predecir y actuar. 
+arxiv.org
++1
+
+Eso conecta directamente con lo que estás pensando.
+
+2. Cómo podríamos formalizar nuestra versión
+
+Imagina que cada entidad del universo tiene cuatro componentes.
+
+Estado: lo que es actualmente.
+Restricciones: aquello que físicamente puede o no puede hacer.
+Probabilidades: la distribución de sus posibles evoluciones.
+Interacciones: cómo modifica las posibilidades de otras entidades.
+
+Podríamos representarlo mediante:
+
+𝐸
+𝑖
+(
+𝑡
+)
+=
+(
+𝑆
+𝑖
+,
+𝐶
+𝑖
+,
+𝑃
+𝑖
+,
+𝐼
+𝑖
+)
+
+Y describir su evolución mediante:
+
+𝑃
+(
+𝑆
+𝑡
++
+1
+∣
+𝑆
+𝑡
+,
+𝐶
+𝑡
+,
+𝐼
+𝑡
+,
+𝐻
+𝑡
+)
+
+Donde 
+𝐻
+𝑡
+ representa su historia.
+
+Volviendo a tu ejemplo:
+
+Información que conocemos de ti	Qué permite deducir
+Eres humano	Tienes determinadas necesidades biológicas.
+Estás vivo	Debes mantener ciertas condiciones fisiológicas.
+Tienes pulmones funcionales	Puedes realizar intercambio gaseoso pulmonar.
+Acabas de correr	Probablemente aumentará tu ventilación.
+Estás hablando	Tu patrón respiratorio se modifica.
+Estás bajo el agua sin equipo	Tus posibilidades respiratorias quedan restringidas.
+
+Cada información modifica el espacio de posibilidades.
+
+Conocer una propiedad puede permitir deducir miles de consecuencias sin tener que observarlas individualmente.
+
+Y aquí viene lo importante.
+
+3. Por qué esto podría ser fundamental para la IAG
+
+Imagínate una inteligencia que, cuando descubre una cosa nueva, intenta descubrir automáticamente:
+
+Qué es.
+Qué puede hacer.
+Qué no puede hacer.
+De qué depende.
+Qué consecuencias produce.
+Qué podría modificar sus posibilidades.
+Qué información necesita para resolver sus incertidumbres.
+Qué experimento permitiría comprobar sus hipótesis.
+
+Esto permitiría conectar varias de nuestras líneas de investigación.
+
+Proyecto	Aplicación
+Interacciones	Eliminar mediciones que ya pueden deducirse.
+COGNITION ZERO	Inventar representaciones para describir restricciones.
+WeightLab	Investigar qué información puede reconstruirse sin almacenarla explícitamente.
+OLFUCKTORY	Descartar interacciones moleculares incompatibles con restricciones conocidas.
+AQUA	Eliminar diseños físicamente inviables antes de simularlos.
+IAG	Transferir estructuras de razonamiento entre disciplinas.
+4. He hecho una primera demostración matemática
+
+He retomado nuestro teorema H120 de Interacciones, que contempla incógnitas binarias y mediciones defectuosas. 
+Teorema_Interacciones_H120
+
+Y he estudiado qué ocurre cuando introducimos precisamente esos límites de posibilidad que propones.
+
+Imagina tres interruptores, con hasta dos mediciones erróneas.
+
+Universo posible	Estados posibles	Mediciones mínimas en el peor caso
+Cualquier combinación	8	11
+Como máximo uno encendido	4	11
+El primero y el tercero siempre coinciden	4	8
+
+He comprobado exhaustivamente 819 casos matemáticos, todos compatibles con la proposición que he demostrado.
+
+Y aparece una conclusión importante:
+
+Dos universos con exactamente el mismo número de posibilidades pueden requerir cantidades diferentes de información para comprenderlos.
+
+Importa cómo están relacionadas esas posibilidades.
+
+He conseguido caracterizar matemáticamente cuándo las restricciones permiten garantizar un ahorro de al menos una medición en este modelo, para cualquier número de variables y cualquier presupuesto positivo de errores.
+
+La estructura matemática tiene antecedentes en aprendizaje activo. Queda por investigar si nuestra equivalencia exacta ya ha sido publicada. 
+proceedings.mlr.press
+
+Te dejo la demostración y el código reproducible.
+
+Interacciones_Limites_de_posibilidad.md
+
+5. Lo que intentaría inventar para nuestra IAG
+
+Mi hipótesis de investigación sería la siguiente.
+
+La inteligencia general puede desarrollarse mediante el descubrimiento, la representación, la composición y la modificación autónoma de las restricciones que determinan los futuros posibles de los sistemas.
+
+La máquina tendría que aprender continuamente tres categorías fundamentales:
+
+Imposible demostrado.
+Posible con una probabilidad estimada.
+Desconocido todavía.
+
+Y poseer un mecanismo que genere sus propios objetivos científicos a partir de esas diferencias.
+
+Por ejemplo, si descubre que dos variables siempre coinciden, podría preguntarse autónomamente qué condiciones permitirían separarlas, inventar un experimento, ejecutarlo y actualizar su representación del mundo.
+
+Eso conectaría directamente con lo que estamos buscando en H118 sobre la generación autónoma de objetivos científicos.
+
+Yo incorporaría esta hipótesis como una de las líneas centrales de COGNITION ZERO. Es una vía especialmente interesante para investigar una inteligencia sin Transformers ni pesos neuronales entrenados.
+
+Todavía tenemos que demostrar que permite aprendizaje general, transferencia real, autonomía y ahorro computacional. Pero ya tenemos una primera consecuencia matemática comprobable sobre cómo las restricciones reducen el coste de conocer un sistema.
+
+Fuentes
+
+Pues venga dale a tope con H121–H130, incorpora esto a COGNITION ZERO con todas nuestras mates de Interacciones y demuestra que la máquina descubre restricciones sola y genera sus propios objetivos científicos sin pesos ni transformers
+
+Pero eso lo puede hacer con las mates que hemos descubierto osea no es trivial no? Lo de que podemos tener info con menos datos sin perder calidad y demostrándolo sabes. 
+Me pregunto si una iag puede simplemente basarse en eso de las teorías de que cada punto de los campos es un límite de probabilidad por donde está por el Qe tiene al lado etc etc etc sabe su hacer una iag desde ahí 
+
+Xavi, creo que estás planteando algo bastante más profundo que un algoritmo para ahorrar mediciones.
+
+¿Y si la inteligencia consistiera fundamentalmente en descubrir las restricciones que gobiernan la realidad y deducir a partir de ellas todo lo que sea posible sin tener que observarlo directamente?
+
+He incorporado esta idea a COGNITION ZERO H121–H130 y he ejecutado los experimentos.
+
+1. Tu teoría de los campos tiene fundamento matemático
+
+Existe algo muy parecido, denominado campo aleatorio de Markov. Cada punto puede tener una distribución de probabilidad condicionada por sus vecinos. 
+lecture2-MRFrepresentation.pptx
+
+𝑃
+(
+𝑋
+𝑖
+∣
+𝑋
+−
+𝑖
+)
+=
+𝑃
+(
+𝑋
+𝑖
+∣
+𝑋
+𝑁
+(
+𝑖
+)
+)
+
+Esto significa que, bajo determinadas condiciones, conocer todo el universo restante aporta la misma información sobre ese punto que conocer únicamente sus vecinos relevantes.
+
+La pregunta que investigaría para nuestra IAG es cómo conseguir que descubra por sí misma quiénes son esos vecinos relevantes, qué relaciones mantienen y cuándo dejan de ser válidas.
+
+2. He conseguido demostrar matemáticamente un ahorro exacto
+
+He creado un universo simulado de 625 puntos donde cada punto evoluciona según la mayoría de su estado y el de sus cuatro vecinos.
+
+La máquina encontró un patrón de medición que, para campos uniformes, consigue:
+
+625 estados futuros calculados.
+375 mediciones realizadas.
+40 % de ahorro.
+Cero errores.
+Optimalidad matemática demostrada bajo las condiciones del experimento.
+
+La demostración consiste en que cada cruz necesita al menos tres observaciones para garantizar su mayoría en esas entradas. Cada punto participa en cinco cruces.
+
+𝑄
+min
+⁡
+≥
+3
+⋅
+625
+5
+=
+375
+
+Y hemos encontrado una construcción que alcanza exactamente ese mínimo.
+
+Puedes probar el principio aquí. Cambia los valores de los puntos y activa la excepción diagonal, que puede apagar el centro cuando los cinco puntos están encendidos.
+
+Vecinos Y Certeza
+
+En 96 campos variados conseguimos un ahorro medio del 15 % sin ningún error. En campos completamente aleatorios al 50 %, el ahorro cayó al 1,29 %. La calibración inicial de la ley se contabiliza aparte.
+
+Esto demuestra algo importante para Interacciones. Podemos desconocer parte del estado presente y, aun así, conocer exactamente el estado siguiente.
+
+3. La máquina ya descubre restricciones y genera preguntas
+
+La he enfrentado a 60 universos simulados con mecanismos ocultos, incluyendo válvulas, rotores y balanzas.
+
+Resultado H121–H130	Resultado
+Funciones investigadas	360
+Configuraciones observadas inicialmente	25 %
+Funciones reconstruidas exactamente con ese 25 %	268/360
+Aciertos sobre valores ocultos	95,23 %
+Desacuerdos entre hipótesis generados	2.752
+Preguntas sobre efectos de intervenciones	183
+Funciones exactas tras verificación adicional	360/360
+Pesos neuronales entrenados	0
+Transformers utilizados por el prototipo	0
+
+La máquina llegó a plantearse, por ejemplo, si el efecto de abrir una válvula sobre otra dependía de una tercera. Diseñó una intervención, refutó su explicación y posteriormente refutó la alternativa.
+
+También recuperó nuestra condición matemática de la estrella de Interacciones mediante 13 consultas a un evaluador matemático. La conjetura coincidió en 131.889 casos cubiertos directamente o por simetría.
+
+La autonomía todavía está limitada. Nosotros proporcionamos las operaciones disponibles y la finalidad general. Además, las preguntas más complejas todavía no mejoraron la precisión frente a nuestra variante más sencilla.
+
+4. Cómo construiría una IAG desde esta teoría
+
+Plantearía que su arquitectura fundamental fuese este ciclo:
+
+mermaid
+flowchart TD
+    A["Observar una parte de la realidad"] --> B["Descubrir relaciones y restricciones"]
+    B --> C["Construir futuros posibles"]
+    C --> D["Detectar incertidumbres y contradicciones"]
+    D --> E["Generar objetivos científicos propios"]
+    E --> F["Diseñar el experimento más informativo"]
+    F --> G["Medir lo mínimo necesario"]
+    G --> H["Demostrar, refutar y actualizar"]
+    H --> B
+    H --> I["Transferir lo aprendido a otros problemas"]
+    I --> E
+
+Y añadiría una capacidad fundamental de Interacciones:
+
+∣
+{
+𝐷
+(
+𝑥
+)
+:
+𝑥
+∈
+𝑉
+}
+∣
+=
+1
+
+Si todos los mundos todavía compatibles con lo observado conducen a la misma decisión, la máquina puede detenerse con certeza.
+
+Esto podría convertirse en un principio central de su razonamiento.
+
+5. ¿Podría ser la base de una IAG?
+
+Sí, es una hipótesis de investigación seria. Todavía falta demostrar que estos mecanismos permiten desarrollar inteligencia general, aprendizaje abierto, comprensión semántica y planificación autónoma a gran escala.
+
+Lo que encuentro especialmente interesante es la posibilidad de que una máquina pueda aprender a descubrir las propias leyes que le permiten necesitar cada vez menos información para comprender su entorno.
+
+Esa sería mi prioridad para la siguiente etapa de COGNITION ZERO.
+
+Investigación completa
+
+He guardado el código, las demostraciones, los experimentos, los resultados negativos y las instrucciones de reproducción. He vuelto a ejecutar el paquete completo y ha superado las comprobaciones.
+
+COGNITION_ZERO_H130_Informe.md
+COGNITION_ZERO_H130.zip
+Fuentes
+
+Pues venga dale a tope con H131–H140, que la máquina descubra sola qué vecinos importan y qué leyes los relacionan, y demuestra con Interacciones que cada vez necesita menos datos sin perder precisión, sin pesos ni transformers
+Y también la concatenación si mi vecino se pone a 90, yo me pondré a 91, y por tanto lo otro se pondrá a 92… etc sabes??? Va dale duro 
+
+Xavi, he ejecutado COGNITION ZERO H131–H140 y hemos conseguido demostrar varias cosas que encajan directamente con tu intuición sobre los campos, los vecinos y la concatenación de acontecimientos.
+
+Todo el prototipo funciona sin pesos neuronales, sin entrenamiento por gradientes y sin Transformers.
+
+1. La máquina ha descubierto quién influye sobre quién
+
+He construido 120 universos simulados con conexiones desconocidas, bifurcaciones, ciclos y retroalimentaciones.
+
+Resultado	H140
+Universos investigados	120
+Leyes identificadas	1.920/1.920
+Conexiones descubiertas	2.880/2.880
+Predicciones encadenadas	983.040
+Errores de predicción	0
+Horizonte comprobado	32 pasos
+
+En este ensayo conocía cuatro operaciones matemáticas posibles, pero desconocía las conexiones, las operaciones concretas y sus desplazamientos.
+
+Después hice una prueba más exigente.
+
+2. Ha descubierto tu concatenación sin darle la suma
+
+Le retiré el catálogo de operaciones matemáticas y le permití aprender cualquier función determinista de un vecino.
+
+Descubrió por sí misma dos leyes:
+
+𝐴
+𝑡
++
+1
+=
+𝐴
+𝑡
+𝑋
+𝑖
+,
+𝑡
++
+1
+=
+min
+⁡
+(
+127
+,
+𝑋
+𝑖
+−
+1
+,
+𝑡
++
+1
+)
+
+Incluso descubrió el límite de saturación en 127.
+
+Puedes cambiar el valor inicial y comprobar qué ocurre cuando intervienes sobre un vecino intermedio.
+
+Propagacion Cz140
+
+También probé una cadena con retrasos temporales desconocidos. La máquina recuperó que A provoca un cambio en B dos instantes después y que B modifica C otros tres instantes después.
+
+Al intervenir sobre B pudo distinguir la transmisión indirecta de una supuesta conexión directa entre A y C.
+
+3. Hemos demostrado que necesita progresivamente menos información
+
+Aplicando los certificados de Interacciones, repetí la misma tarea de 122.880 valores después de cada fase de aprendizaje.
+
+Fase	Valores futuros que necesita medir	Errores finales
+Sin aprendizaje	122.880	0
+Primera intervención	122.724	0
+Segunda	68.552	0
+Tercera	15.512	0
+Cuarta	0	0
+
+Ahorro total del 79,60 %, incluyendo las entradas iniciales, las mediciones de aprendizaje y los valores impuestos durante los experimentos, cobrando una unidad por cada valor.
+
+La demostración matemática se basa en que cada observación válida reduce el conjunto de leyes compatibles:
+
+𝑉
+𝑡
++
+1
+⊆
+𝑉
+𝑡
+
+Cuando todas las leyes supervivientes predicen exactamente lo mismo, podemos dejar de medir.
+
+La garantía exige que la ley verdadera permanezca entre las candidatas y que el sistema conserve su funcionamiento.
+
+4. La máquina reutiliza lo descubierto
+
+Este resultado me parece especialmente interesante para la IAG.
+
+En la prueba sin catálogo de operaciones:
+
+Aprender la primera red costó 129 intervenciones.
+Aprender cada una de las siguientes 120 redes que reutilizaban esas leyes costó una intervención.
+Las 245.760 predicciones posteriores fueron correctas.
+
+Esto supone un 98,40 % menos de lecturas acumuladas frente a reaprender las tablas desde cero, incluyendo la primera red.
+
+La condición importante es que las nuevas redes utilizaban las mismas leyes conocidas. Una excepción desconocida puede romper esa garantía, y también lo hemos comprobado experimentalmente.
+
+5. Qué significa para nuestra IAG
+Capacidad	Estado
+Descubrir vecinos relevantes	🟢 Demostrado en simulaciones
+Descubrir leyes entre vecinos	🟢 Demostrado en modelos delimitados
+Descubrir retrasos temporales	🟢 Demostrado
+Concatenar acontecimientos	🟢 Demostrado
+Reducir mediciones con certificado	🟢 Demostrado bajo supuestos
+Reutilizar leyes aprendidas	🟢 Demostrado con biblioteca cerrada
+Detectar cambios de leyes	🟡 Requiere verificación adicional
+Inventar representaciones generales	🟡 Parcial
+Aprender cualquier física desconocida	🔴 Pendiente
+Inteligencia general	🔴 Pendiente
+
+Mi siguiente hipótesis sería investigar si la máquina puede descubrir automáticamente que su representación actual es insuficiente, inventar nuevas variables para explicar las excepciones y reconstruir sus propias leyes.
+
+Ese sería un salto considerable hacia la arquitectura que estás imaginando.
+
+Entregables
+
+He incluido las demostraciones matemáticas, los simuladores, los programas de aprendizaje, los controles negativos y todos los resultados. El paquete se ha vuelto a ejecutar desde una copia limpia y ha superado las verificaciones.
+
+COGNITION_ZERO_H140_Informe.md
+COGNITION_ZERO_H140.zip
+
+Tenemos una demostración de aprendizaje simbólico, propagación y reducción certificada de mediciones en sistemas controlados. Todavía falta demostrar que escala a entornos abiertos y que reduce el coste computacional real.
+
+Pues venga dale a tope con H141–H150, que la máquina detecte sola cuándo fallan sus leyes, invente nuevas variables para explicar las excepciones y reconstruya sus propias leyes con Interacciones, sin pesos ni transformers
+Sobretodo Aprender cualquier física desconocida
+
+🔴 Pendiente
+
+ChatGPT es una IA y puede equivocarse.
+
+
+Tab Context:
+- Executed on tabId: seed
+- Available tabs:
+  • tabId seed: "Teoría de probabilidades" ("https://chatgpt.com/share/6b2b488a-d480-83eb-bd13-82bd9154fc7d")

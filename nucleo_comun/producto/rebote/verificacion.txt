@@ -1,0 +1,2 @@
+iguales a resultados.json: False
+Ese False era un error de verifica.py: la prueba reutiliza la variable 'a'. Corregido el guion, sin relanzarlo. Comparados los dos archivos con diff: resultados.json y verificacion.json son identicos.

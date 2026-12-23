@@ -1,0 +1,16 @@
+aritmetica afin mod 31: 3 operadores, conjunto 31, distancia media 7.14; aprender inversos cuesta 93
+    una direccion                                106732 evaluaciones     164.9 ms
+    reversible (aprender + bidireccional)         16935 evaluaciones      28.4 ms
+    rival mapa (una anchura por inicio)            2790 evaluaciones       4.5 ms
+logica 3 bits: 12 operadores, conjunto 8, distancia media 5.99; aprender inversos cuesta 96
+    una direccion                              12093837 evaluaciones    9285.9 ms
+    reversible (aprender + bidireccional)        504048 evaluaciones     418.1 ms
+    rival mapa (una anchura por inicio)          483840 evaluaciones     407.7 ms
+permutaciones S7: 2 operadores, conjunto 7, distancia media 16.80; aprender inversos cuesta 14
+    una direccion                                444386 evaluaciones     410.7 ms
+    reversible (aprender + bidireccional)         56810 evaluaciones      45.2 ms
+    rival mapa (una anchura por inicio)           10080 evaluaciones       9.7 ms
+TOTAL una direccion                              12644955 evaluaciones (  0.00 % menos)    9861.5 ms
+TOTAL reversible (aprender + bidireccional)        577793 evaluaciones ( 95.43 % menos)     491.7 ms
+TOTAL rival mapa (una anchura por inicio)          496710 evaluaciones ( 96.07 % menos)     421.9 ms
+documento: 826.836 -> 129.348 evaluaciones (-84,36 %), 160,5 -> 32,2 ms

@@ -1,0 +1,5 @@
+rango de una puerta E: 4  rango de E-I: 1 | rango<=filas siempre: True | filas<=distancia: True | medias [3.14985119 3.73333333 5.68501984]
+indistinguibilidad con un solo valor de llegada: 0 consultas; con 2, n consultas (argumento directo)
+        0.59 real         0.52 user         0.06 sys
+            81084416  maximum resident set size
+            51774040  peak memory footprint

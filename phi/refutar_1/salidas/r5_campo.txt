@@ -1,0 +1,7 @@
+inicio en (0, 1) escapan 0 acaban en 1: 4000 de 4000
+inicio en (-0.5, 0.5) escapan 3855 acaban en 1: 145 de 4000
+inicio en (-0.1, 0.1) escapan 3625 acaban en 1: 375 de 4000
+inicio en (0, 0.5) escapan 0 acaban en 1: 4000 de 4000
+        8.26 real         8.11 user         0.07 sys
+            40992768  maximum resident set size
+            27836896  peak memory footprint

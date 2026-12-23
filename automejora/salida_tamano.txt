@@ -1,0 +1,17 @@
+Probabilidad (%) de pasar, con dispersion baja / media / alta
+16 vidas, ahorro verdadero  0 %: Cerca 0/0/0 | Sexto (4 tipos) 0/0/0 | Segunda vida 1/1/1
+16 vidas, ahorro verdadero 10 %: Cerca 24/14/6 | Sexto (4 tipos) 20/9/3 | Segunda vida 18/10/6
+16 vidas, ahorro verdadero 15 %: Cerca 84/49/22 | Sexto (4 tipos) 75/34/14 | Segunda vida 59/28/15
+16 vidas, ahorro verdadero 25 %: Cerca 100/98/80 | Sexto (4 tipos) 100/92/63 | Segunda vida 100/84/55
+16 vidas, ahorro verdadero 40 %: Cerca 100/100/100 | Sexto (4 tipos) 100/100/99 | Segunda vida 100/100/99
+24 vidas, ahorro verdadero  0 %: Cerca 0/0/0 | Sexto (4 tipos) 0/0/0 | Segunda vida 1/1/1
+24 vidas, ahorro verdadero 10 %: Cerca 25/22/11 | Sexto (4 tipos) 22/14/6 | Segunda vida 27/12/8
+24 vidas, ahorro verdadero 15 %: Cerca 92/72/41 | Sexto (4 tipos) 89/54/26 | Segunda vida 79/41/23
+24 vidas, ahorro verdadero 25 %: Cerca 100/100/96 | Sexto (4 tipos) 100/98/84 | Segunda vida 100/96/76
+24 vidas, ahorro verdadero 40 %: Cerca 100/100/100 | Sexto (4 tipos) 100/100/100 | Segunda vida 100/100/100
+32 vidas, ahorro verdadero  0 %: Cerca 0/0/0 | Sexto (4 tipos) 0/0/0 | Segunda vida 1/1/1
+32 vidas, ahorro verdadero 10 %: Cerca 25/25/18 | Sexto (4 tipos) 24/18/10 | Segunda vida 34/16/10
+32 vidas, ahorro verdadero 15 %: Cerca 95/81/59 | Sexto (4 tipos) 95/67/39 | Segunda vida 90/52/30
+32 vidas, ahorro verdadero 25 %: Cerca 100/100/99 | Sexto (4 tipos) 100/100/94 | Segunda vida 100/99/87
+32 vidas, ahorro verdadero 40 %: Cerca 100/100/100 | Sexto (4 tipos) 100/100/100 | Segunda vida 100/100/100
+Control sin biblioteca (24 vidas con, 12 sin): ahorro 0 %: 3/2/2 | ahorro 15 %: 81/46/28 | ahorro 25 %: 100/90/68 | ahorro 40 %: 100/100/99

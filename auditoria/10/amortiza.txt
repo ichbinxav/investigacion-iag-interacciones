@@ -1,0 +1,8 @@
+0 4 cruce 947 consultas | a 1.000: cociente 8 us, BFS 10 us | a 20.000: 109 y 653
+0 16 cruce 1286 consultas | a 1.000: cociente 14 us, BFS 9 us | a 20.000: 114 y 429
+0 64 cruce 2684 consultas | a 1.000: cociente 38 us, BFS 11 us | a 20.000: 137 y 411
+0 256 cruce 5606 consultas | a 1.000: cociente 144 us, BFS 29 us | a 20.000: 271 y 631
+1 4 cruce 1024 consultas | a 1.000: cociente 12 us, BFS 12 us | a 20.000: 99 y 497
+1 16 cruce 1590 consultas | a 1.000: cociente 24 us, BFS 12 us | a 20.000: 145 y 523
+1 64 cruce 3180 consultas | a 1.000: cociente 74 us, BFS 19 us | a 20.000: 193 y 617
+1 256 cruce 9097 consultas | a 1.000: cociente 296 us, BFS 46 us | a 20.000: 570 y 907

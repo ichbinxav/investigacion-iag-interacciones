@@ -1,0 +1,5 @@
+cada programa se usa   1 veces: directo   60.2 ms, compilar y reutilizar   99.2 ms (+65 %)
+cada programa se usa   2 veces: directo   59.6 ms, compilar y reutilizar   51.1 ms (-14 %)
+cada programa se usa   3 veces: directo   60.2 ms, compilar y reutilizar   36.4 ms (-39 %)
+cada programa se usa  10 veces: directo   78.0 ms, compilar y reutilizar   16.1 ms (-79 %)
+cada programa se usa 100 veces: directo   76.3 ms, compilar y reutilizar    5.3 ms (-93 %)

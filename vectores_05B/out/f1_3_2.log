@@ -1,0 +1,76 @@
+W1222 09:17:15.173000 60753 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+fit sha f4368b918447
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (228100 > 131072). Running this sequence through the model will result in indexing errors
+res sha daaf9a692dca
+capa 0 2.4 s
+capa 1 2.4 s
+capa 2 2.4 s
+capa 3 2.4 s
+capa 4 2.4 s
+capa 5 2.3 s
+capa 6 2.3 s
+capa 7 2.3 s
+capa 8 2.2 s
+capa 9 9.0 s
+capa 10 12.9 s
+capa 11 12.8 s
+capa 12 32.8 s
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:13: RuntimeWarning: divide by zero encountered in matmul
+  Hr=cargaH('res'); den=float(((W@Hr)*W).sum()); w2=float((W**2).sum())
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:13: RuntimeWarning: overflow encountered in matmul
+  Hr=cargaH('res'); den=float(((W@Hr)*W).sum()); w2=float((W**2).sum())
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:13: RuntimeWarning: invalid value encountered in matmul
+  Hr=cargaH('res'); den=float(((W@Hr)*W).sum()); w2=float((W**2).sum())
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:18: RuntimeWarning: divide by zero encountered in matmul
+  E=W-Y;r=dict(matriz=corta(n),forma=[R,C],b=b,metodo=met,bytes=int(by),bits_peso=by*8/(R*C),limite_codec=cont,limite_codec_diag=cont+2*C,err_rel=float(np.sqrt((E**2).sum()/w2)),ecm_rel=float((E**2).sum()/w2),pond_res=float(((E@Hr)*E).sum()/den),seg=round(time.time()-t0,1),**k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:18: RuntimeWarning: overflow encountered in matmul
+  E=W-Y;r=dict(matriz=corta(n),forma=[R,C],b=b,metodo=met,bytes=int(by),bits_peso=by*8/(R*C),limite_codec=cont,limite_codec_diag=cont+2*C,err_rel=float(np.sqrt((E**2).sum()/w2)),ecm_rel=float((E**2).sum()/w2),pond_res=float(((E@Hr)*E).sum()/den),seg=round(time.time()-t0,1),**k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:18: RuntimeWarning: invalid value encountered in matmul
+  E=W-Y;r=dict(matriz=corta(n),forma=[R,C],b=b,metodo=met,bytes=int(by),bits_peso=by*8/(R*C),limite_codec=cont,limite_codec_diag=cont+2*C,err_rel=float(np.sqrt((E**2).sum()/w2)),ecm_rel=float((E**2).sum()/w2),pond_res=float(((E@Hr)*E).sum()/den),seg=round(time.time()-t0,1),**k)
+L12.down_proj  b2 codec actual                             bytes   1157632 (2.125) ecm 0.08744 pond 0.08335 0.7s
+L12.down_proj  b2 codec actual + diag                      bytes   1167360 (2.143) ecm 0.12081 pond 0.08151 0.8s
+L12.down_proj  b2 rejilla 4 est. r=1 tabla aprendida + diag bytes   1167360 (2.143) ecm 0.11675 pond 0.07892 1.0s
+L12.down_proj  b2 rejilla 8 est. r=1 tabla aprendida + diag bytes   1167360 (2.143) ecm 0.11045 pond 0.07494 0.9s
+L12.down_proj  b2 rejilla 16 est. r=1 tabla aprendida + diag bytes   1167360 (2.143) ecm 0.10656 pond 0.07228 0.9s
+L12.down_proj  b2 rejilla 64 est. r=1 tabla aprendida + diag bytes   1167360 (2.143) ecm 0.10088 pond 0.06830 2.7s
+L12.down_proj  b2 rejilla 256 est. r=1 tabla aprendida + diag bytes   1167360 (2.143) ecm 0.09754 pond 0.06546 7.9s
+L12.down_proj  b2 rejilla 64 est. r=2 tabla aprendida + diag bytes   1167360 (2.143) ecm 0.10746 pond 0.07300 10.8s
+L12.down_proj  b2 TCQ 8 est. tabla actual + diag           bytes   1167360 (2.143) ecm 0.11600 pond 0.07847 1.0s
+L12.down_proj  b2 TCQ 16 est. tabla actual + diag          bytes   1167360 (2.143) ecm 0.11414 pond 0.07744 1.2s
+L12.down_proj  b2 TCQ 64 est. tabla actual + diag          bytes   1167360 (2.143) ecm 0.11122 pond 0.07606 2.5s
+L12.down_proj  b2 E8P en contenedor del codec + diag       bytes   1167360 (2.143) ecm 0.12213 pond 0.08256 3.4s
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:22: RuntimeWarning: divide by zero encountered in matmul
+  U,Q=mt.rota2(R,C);Z=vq.f4(U@WW@Q.T);s=float(Z.std());return vq.f4(U.T@(q(Z/s)*s)@Q)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:22: RuntimeWarning: overflow encountered in matmul
+  U,Q=mt.rota2(R,C);Z=vq.f4(U@WW@Q.T);s=float(Z.std());return vq.f4(U.T@(q(Z/s)*s)@Q)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/fase1.py:22: RuntimeWarning: invalid value encountered in matmul
+  U,Q=mt.rota2(R,C);Z=vq.f4(U@WW@Q.T);s=float(Z.std());return vq.f4(U.T@(q(Z/s)*s)@Q)
+L12.down_proj  b2 QuIP# E8P: Hadamard doble, escala unica  bytes   1089540 (2.000) ecm 0.09140 pond 0.08713 2.7s
+L12.down_proj  b2 QuIP# E8P doble + diag                   bytes   1099268 (2.018) ecm 0.12634 pond 0.08667 2.6s
+L12.down_proj  b2 rejilla 64 est. doble, escala unica + diag bytes   1099268 (2.018) ecm 0.10347 pond 0.06986 2.5s
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: divide by zero encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: overflow encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+/private/tmp/claude-501/s/042050857586/scratchpad/vectores/lib/metodos.py:30: RuntimeWarning: invalid value encountered in matmul
+  a=((c**2).sum(1)[None]-2*P@c.T).argmin(1);n=np.bincount(a,pes,k)
+L12.down_proj  b2 AQLM 2x256 propio (peso diagonal)        bytes   1099520 (2.018) ecm 0.10814 pond 0.07393 396.0s
+L12.down_proj  b2 AQLM 2x256, 9 juegos por tramo de columnas bytes   1165056 (2.139) ecm 0.10066 pond 0.06839 255.1s
+      789.42 real      2014.49 user        15.99 sys
+          1959772160  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              252180  page reclaims
+                 558  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                3263  voluntary context switches
+             1249830  involuntary context switches
+       5898477761857  instructions retired
+       2263846259141  cycles elapsed
+          1238485560  peak memory footprint

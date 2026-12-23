@@ -1,0 +1,65 @@
+modelo, calibracion (mascara decimal, lectura) 0 [(7, 3)]
+3 1 0 2 2 2 2
+3 2 0 2 2 2 2
+4 1 0 2 2 2 2
+4 2 0 3 3 3 3
+4 3 0 2 2 2 2
+5 1 0 3 3 3 3
+5 2 0 3 3 4 3
+5 3 0 3 3 4 3
+5 4 0 3 3 3 3
+6 1 0 3 3 3 3
+6 2 0 4 4 4 4
+6 3 0 4 4 4 4
+6 4 0 4 4 4 4
+6 5 0 3 3 3 3
+modelo, calibracion (mascara decimal, lectura) 1 [(7, 5)]
+3 1 1 2 2 2 2
+3 2 1 2 2 2 2
+4 1 1 2 2 2 2
+4 2 1 2 2 3 2
+4 3 1 2 2 2 2
+5 1 1 3 3 3 3
+5 2 1 3 3 3 3
+5 3 1 2 2 2 2
+5 4 1 2 2 2 2
+6 1 1 3 3 3 3
+6 2 1 3 4 4 4
+6 3 1 3 3 3 3
+6 4 1 2 2 2 2
+6 5 1 2 2 2 2
+modelo, calibracion (mascara decimal, lectura) 2 [(7, 1)]
+3 1 2 2 2 2 2
+3 2 2 2 2 2 2
+4 1 2 2 2 2 2
+4 2 2 3 3 3 3
+4 3 2 2 2 2 2
+5 1 2 3 3 3 3
+5 2 2 3 3 4 3
+5 3 2 3 3 4 3
+5 4 2 2 2 2 2
+6 1 2 3 3 3 3
+6 2 2 4 4 4 4
+6 3 2 4 4 4 4
+6 4 2 4 4 4 4
+6 5 2 2 3 2 2
+modelo, calibracion (mascara decimal, lectura) 3 [(7, 2)]
+3 1 3 2 2 2 2
+3 2 3 2 2 2 2
+4 1 3 2 2 2 2
+4 2 3 3 3 3 3
+4 3 3 2 2 2 2
+5 1 3 3 3 3 3
+5 2 3 3 3 4 3
+5 3 3 3 3 4 3
+5 4 3 3 3 3 3
+6 1 3 3 3 3 3
+6 2 3 4 4 4 4
+6 3 3 4 4 5 4
+6 4 3 4 4 4 4
+6 5 3 3 3 3 3
+medias de peores casos [2.75, 2.7857142857142856, 2.9107142857142856, 2.767857142857143]
+victorias estrictas frente al mejor 1
+1 bancos, lecturas ambiguas 2
+2 bancos, lecturas ambiguas 2
+3 bancos, lecturas ambiguas 0

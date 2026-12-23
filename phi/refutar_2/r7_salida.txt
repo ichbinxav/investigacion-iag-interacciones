@@ -1,0 +1,11 @@
+objetivo 95 % de acierto con los n del revisor (b=0,2, ruido 0,01):
+  ±2: optimo n=137: 96.7 % | azar n=353: 96.5 % | azar con n=137: 87.0 %
+  ±3: optimo n=4: 50.0 % | azar n=10: 91.0 % | azar con n=4: 68.8 %
+  regla 3,19e-4*A^5 en A=0.5: 9.969e-06, exacto 9.875e-06; la regla pide -2 % de datos de error
+  regla 3,19e-4*A^5 en A=1: 3.190e-04, exacto 3.070e-04; la regla pide -7 % de datos de error
+  regla 3,19e-4*A^5 en A=2: 1.021e-02, exacto 8.743e-03; la regla pide -27 % de datos de error
+  regla 3,19e-4*A^5 en A=3: 7.752e-02, exacto 5.448e-02; la regla pide -51 % de datos de error
+  estable : elegido entre 16 -26.8 %, GreedyDual sin aprender -23.5 % frente a LRU (diferencia -3.2 ± 0.4)
+  deriva  : elegido entre 16 -11.0 %, GreedyDual sin aprender -13.9 % frente a LRU (diferencia +2.9 ± 0.2)
+  plana   : elegido entre 16 -13.5 %, GreedyDual sin aprender -9.8 % frente a LRU (diferencia -3.6 ± 0.3)
+  rafagas : elegido entre 16 -17.9 %, GreedyDual sin aprender -17.9 % frente a LRU (diferencia +0.0 ± 0.1)

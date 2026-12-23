@@ -1,0 +1,29 @@
+
+GL(2,2): 6 estados = formula; transiciones del mapa 12; suma de distancias 9, maxima 3; 0 ms
+  medias: {'rango': 1.167, 'filas': 1.333, 'max(rango,filas)': 1.333, 'max(filas,columnas)': 1.333} distancia real 1.5 | exactas: {'rango': '83%', 'filas': '83%', 'max(rango,filas)': '83%', 'max(filas,columnas)': '83%'}
+  rango <= filas SIEMPRE (la cota de rango sobra).  Gauss total: {'abajo+suma': 9, 'abajo+cambio': 11, 'jordan+suma': 9, 'jordan+cambio': 11}
+
+GL(3,2): 168 estados = formula; transiciones del mapa 1008; suma de distancias 579, maxima 6; 0 ms
+  medias: {'rango': 2.149, 'filas': 2.571, 'max(rango,filas)': 2.571, 'max(filas,columnas)': 2.75} distancia real 3.446 | exactas: {'rango': '22%', 'filas': '35%', 'max(rango,filas)': '35%', 'max(filas,columnas)': '47%'}
+  rango <= filas SIEMPRE (la cota de rango sobra).  Gauss total: {'abajo+suma': 684, 'abajo+cambio': 812, 'jordan+suma': 684, 'jordan+cambio': 812}
+  rank(AB-I)<=rank(A-I)+rank(B-I): True | rango de una puerta E: 3  rango de E-I: 1
+  estados por proyeccion: {42} x 3 = 126
+  d_P(AP) <= d(A) siempre; ademas d_P(AP) = min{d(B): BP=AP} (igualdad comprobada)
+  P y PQ (Q invertible): mismas distancias, comprobado con los 5 Q no triviales de GL(2,2)
+  heuristica media: 3 pares de columnas 3.173 (exacta 74%); los 7 subespacios 3.226 (exacta 79%)
+  las mismas 3 tablas consultadas con A, A^T, A^-1 y A^-T: media 3.280 (exacta 85%), sin mas memoria
+  puertas por la DERECHA y proyeccion de columnas: 2 de 6 puertas no estan definidas en AP; usando solo las visibles la 'cota' supera a la distancia real en 144/168 matrices
+  con puertas por la derecha y proyeccion de FILAS la cota vuelve a ser valida
+
+GL(4,2): 20160 estados = formula; transiciones del mapa 241920; suma de distancias 114610, maxima 9; 72 ms
+  medias: {'rango': 3.15, 'filas': 3.733, 'max(rango,filas)': 3.733, 'max(filas,columnas)': 3.893} distancia real 5.685 | exactas: {'rango': '2%', 'filas': '5%', 'max(rango,filas)': '5%', 'max(filas,columnas)': '9%'}
+  rango <= filas SIEMPRE (la cota de rango sobra).  Gauss total: {'abajo+suma': 153984, 'abajo+cambio': 178752, 'jordan+suma': 153984, 'jordan+cambio': 178752}
+  estados por proyeccion: {210} x 6 = 1260
+  d_P(AP) <= d(A) siempre; ademas d_P(AP) = min{d(B): BP=AP} (igualdad comprobada)
+  P y PQ (Q invertible): mismas distancias, comprobado con los 5 Q no triviales de GL(2,2)
+  heuristica media: 6 pares de columnas 4.418 (exacta 17%); los 35 subespacios 4.641 (exacta 26%)
+  las mismas 6 tablas consultadas con A, A^T, A^-1 y A^-T: media 4.719 (exacta 30%), sin mas memoria
+  puertas por la DERECHA y proyeccion de columnas: 4 de 12 puertas no estan definidas en AP; usando solo las visibles la 'cota' supera a la distancia real en 19584/20160 matrices
+  con puertas por la derecha y proyeccion de FILAS la cota vuelve a ser valida
+
+PHI-99-101: 15*14 = 210 estados por proyeccion, C(4,2) = 6 | PHI-102-103: C(5,2)*31*30 = 9300 | PHI-95-98: 20160*12 = 241920 | 330504/12 = 27542.0

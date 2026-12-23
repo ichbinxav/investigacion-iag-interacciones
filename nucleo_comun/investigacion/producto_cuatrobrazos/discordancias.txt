@@ -1,0 +1,10 @@
+claves ['id', 'domain', 'index', 'question', 'gold', 'titles', 'sentences', 'support', 'plans']
+E    -full      todas     n=3205 0.416 0.301 dif=+0.1148 disc=0.2028 dt=0.436 tokens 0.409
+E    -full      hot       n=1205 0.370 0.284 dif=+0.0863 disc=0.1975 dt=0.436 tokens 0.432
+E    -full      wiki      n=2000 0.444 0.312 dif=+0.1320 disc=0.2060 dt=0.434 tokens 0.389
+E    -prior     todas     n= 400 0.400 0.407 dif=-0.0075 disc=0.1175 dt=0.343 tokens 0.830
+E    -I         todas     n= 350 0.406 0.420 dif=-0.0143 disc=0.0657 dt=0.256 tokens 1.183
+E    -C         todas     n= 400 0.400 0.410 dif=-0.0100 disc=0.0850 dt=0.292 tokens 1.063
+E    -bm25_docs todas     n= 400 0.400 0.340 dif=+0.0600 disc=0.2250 dt=0.471 tokens 1.492
+prior-full      todas     n= 400 0.407 0.263 dif=+0.1450 disc=0.2000 dt=0.424 tokens 0.490
+cortadas a 32:  {'full': np.float64(0.378), 'E': np.float64(0.396), 'prior': np.float64(0.362), 'I': np.float64(0.366), 'C': np.float64(0.36), 'bm25_docs': np.float64(0.352)}

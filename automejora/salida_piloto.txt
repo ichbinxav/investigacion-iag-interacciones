@@ -1,0 +1,9 @@
+30 mundos completos de 6 vidas; cortes (30, 60, 120, 240, 480)
+Nueva (sin memoria)  acierto  63.1  86.7  94.3  97.2  99.8 | en leyes de la biblioteca  42.5  61.0  81.7  91.2  99.4 | s de calculo 0.0 0.6 2.3 3.4 5.3
+memoria actual       acierto  63.1  85.9  94.8  98.6  99.8 | en leyes de la biblioteca  42.5  59.7  83.4  95.4  99.3 | s de calculo 0.0 0.6 2.3 3.5 5.3
+rival elegido        acierto  66.0  83.6  88.7  92.8  96.4 | en leyes de la biblioteca  41.2  54.1  63.6  76.7  88.2 | s de calculo 0.9 1.2 1.0 0.9 0.9
+Nueva (sin memoria)  coste hasta el 95 %: 133 observaciones (media geometrica); no llega en 0 de 30
+memoria actual       coste hasta el 95 %: 125 observaciones (media geometrica); no llega en 0 de 30
+rival elegido        coste hasta el 95 %: 335 observaciones (media geometrica); no llega en 6 de 30
+memoria actual frente a Nueva (sin memoria): cuesta x0.94 [0.83 a 1.06]; desviacion del log por mundo 0.27, entre vidas 0.12
+Nueva (sin memoria) frente a rival elegido: cuesta x0.40 [0.30 a 0.53]; desviacion del log por mundo 0.90, entre vidas 0.27

@@ -1,0 +1,26 @@
+CRITERIO ESCRITO ANTES DE MEDIR (23-12-2026). Clave h101_h115.
+Semillas nuevas: base 910000000 + bloque. Ninguna coincide con las publicadas.
+A. REUTILIZACION (H106-H107). Rival: una palabra larga al azar (20, 40, 80 bits) repetida hasta que
+   queden solo candidatos equivalentes, sin elegirla con cuidado. Tareas: las mismas 338 instrucciones y
+   100 maquinas nuevas. Metrica: preguntas y bits enviados. Si el rival largo usa menos preguntas que el
+   metodo activo, la ventaja del 45,29 % se declara debida a un rival debil (palabras cortas).
+   Se da tambien el coste total sumando el aprendizaje de la biblioteca y el rival en frio.
+B. REGLAS RARAS (H101 rare, 29/200). Rival: anadir UNA palabra de De Bruijn de orden 16 con reduccion
+   del contraejemplo por biseccion. Metrica: maquinas exactas, preguntas y bits. Exito del rival: >=190/200.
+C. LOS 51 SIN CONCLUSION (H105). Decision exacta con el producto de cuatro copias: afin en toda longitud
+   o testigo de longitud minima. Se comprueba ademas por fuerza bruta la lista de 13 operaciones con n=3..9.
+D. PRUEBA CIEGA (H115). 
+   D1 replica con semillas nuevas, 60 mundos con 1-3 controladores, politica ampliada: certificados con IC 95 %.
+   D2 sin la ventaja de diseno (a y b ya no caen a ramas distintas por construccion): 60 mundos, automata al
+      azar no constante y minimizable, mismas politicas. Hipotesis: baja de forma apreciable.
+   D3 rama cuyo efecto no toca la primera celda: 20 mundos. Se mide si se abstiene o entrega error callado.
+   D4 rival clasico: L* de Rivest-Schapire con arbol de discriminacion, mismas pruebas de contraste.
+      Gana si certifica al menos lo mismo con menos preguntas.
+   D5 linea base: aciertos de respuestas triviales en los programas finales (vacio, ultimo argumento cargado,
+      modelo sin controladores).
+E. PALABRA SECRETA (stress 0/40). Rival: prueba en grupo, muchos argumentos en un solo programa, palabra de
+   longitud 9 y 10 (4^9, 4^10). Se cuentan preguntas y pasos. Cota: sin agrupar, q preguntas aciertan con
+   probabilidad <= q/4^k.
+F. CONEXIONES CON UN FALLO (H110). Rival: marcas distintas en vez de bits, dos rondas y una tercera si
+   discrepan. Se comparan rondas, ejecuciones fisicas e historial necesario.
+Los intervalos son de Wilson (proporciones) o remuestreo por mundo (medias). Lo desfavorable se cuenta igual.

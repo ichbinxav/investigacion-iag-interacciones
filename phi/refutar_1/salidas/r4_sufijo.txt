@@ -1,0 +1,5 @@
+N 4000 {'sufijo': (0.045, '1.0x'), 'matrices enteras (rival del revisor)': (2.0037, '44.5x'), 'matrices float64 (BLAS)': (0.4413, '9.8x'), 'matrices float32 (BLAS)': (0.3757, '8.3x'), 'celdas + dos productos 16x16': (0.0733, '1.6x')}
+N 64000 {'sufijo': (0.3753, '1.0x'), 'matrices enteras (rival del revisor)': (95.6395, '254.8x'), 'matrices float64 (BLAS)': (4.7407, '12.6x'), 'matrices float32 (BLAS)': (3.9334, '10.5x'), 'celdas + dos productos 16x16': (0.4376, '1.2x')}
+        4.88 real         4.56 user         0.14 sys
+           107216896  maximum resident set size
+            76644976  peak memory footprint

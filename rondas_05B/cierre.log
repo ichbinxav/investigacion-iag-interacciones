@@ -1,0 +1,175 @@
+control una_pasada_medida {'partida': (185250503, '70bb4e6868ce52ea'), 'sencillo': (185236167, 'd970a26eb13ad255'), 'una_ronda_nueva': (185227975, 'b55506632ecea5d6'), 'una_pasada_extrapolada': (185227975, '8516341167443862'), 'una_pasada_medida': (185227975, 'eb65afab67e5408a'), 'rondas': (185121479, 'e61b7b2501dc35dc')}
+b54a9d14ac8f13748670dc8f1e1a3afdb3aa314c3b0821b56f6d0dd4e87e1e96  brazos.json
+651be8b32f7f02c0780702c1739fa83b5de78724b400aa620ed588d124d7f8ae  examen.py
+repartos congelados 2026-12-22 15:32:08
+[turno] empieza 15:54:15
+{
+ "control_principal": "una_pasada_medida",
+ "brazos": {
+  "original": {
+   "ppl": 23.857413736169296,
+   "bytes": null,
+   "bits_por_peso": 16.0
+  },
+  "partida": {
+   "ppl": 49.769000044174376,
+   "bytes": 185250503,
+   "bits_por_peso": 2.9998091624562035
+  },
+  "sencillo": {
+   "ppl": 44.39617984210237,
+   "bytes": 185236167,
+   "bits_por_peso": 2.999577015911625
+  },
+  "una_ronda_nueva": {
+   "ppl": 44.21799071042499,
+   "bytes": 185227975,
+   "bits_por_peso": 2.999444360743294
+  },
+  "una_pasada_extrapolada": {
+   "ppl": 44.56730112295728,
+   "bytes": 185227975,
+   "bits_por_peso": 2.999444360743294
+  },
+  "una_pasada_medida": {
+   "ppl": 43.98271633957293,
+   "bytes": 185227975,
+   "bits_por_peso": 2.999444360743294
+  },
+  "rondas": {
+   "ppl": 42.92151572485115,
+   "bytes": 185121479,
+   "bits_por_peso": 2.9977198435549925
+  }
+ },
+ "pares": {
+  "rondas / sencillo": {
+   "cambio_pct": [
+    -3.3216013686221513,
+    -3.701153519968181,
+    -2.936593225277284
+   ],
+   "ventanas_mejor": 392,
+   "n": 512
+  },
+  "rondas / una_pasada_medida": {
+   "cambio_pct": [
+    -2.412767339171773,
+    -2.7560995126010956,
+    -2.0581826490934207
+   ],
+   "ventanas_mejor": 373,
+   "n": 512
+  },
+  "sencillo / partida": {
+   "cambio_pct": [
+    -10.795515677034206,
+    -11.248679817875706,
+    -10.338183200593532
+   ],
+   "ventanas_mejor": 496,
+   "n": 512
+  },
+  "rondas / partida": {
+   "cambio_pct": [
+    -13.75853304917818,
+    -14.270812196504624,
+    -13.24126790018031
+   ],
+   "ventanas_mejor": 506,
+   "n": 512
+  },
+  "una_ronda_nueva / sencillo": {
+   "cambio_pct": [
+    -0.40136140611899407,
+    -0.8311432928153284,
+    0.02502311238978816
+   ],
+   "ventanas_mejor": 268,
+   "n": 512
+  },
+  "rondas / una_ronda_nueva": {
+   "cambio_pct": [
+    -2.9320079106809893,
+    -3.325637077773236,
+    -2.5326928501645862
+   ],
+   "ventanas_mejor": 390,
+   "n": 512
+  },
+  "rondas / una_pasada_extrapolada": {
+   "cambio_pct": [
+    -3.692809204590508,
+    -4.11860862022796,
+    -3.259184143474625
+   ],
+   "ventanas_mejor": 399,
+   "n": 512
+  },
+  "una_pasada_medida / sencillo": {
+   "cambio_pct": [
+    -0.9313042338326194,
+    -1.3588170008001388,
+    -0.5043966235283803
+   ],
+   "ventanas_mejor": 294,
+   "n": 512
+  },
+  "una_pasada_extrapolada / sencillo": {
+   "cambio_pct": [
+    0.3854414534392614,
+    -0.09538414183037913,
+    0.871542192468322
+   ],
+   "ventanas_mejor": 235,
+   "n": 512
+  },
+  "rondas / original": {
+   "cambio_pct": [
+    79.90850223542677,
+    78.11765583779675,
+    81.75371842452978
+   ],
+   "ventanas_mejor": 0,
+   "n": 512
+  },
+  "sencillo / original": {
+   "cambio_pct": [
+    86.08965889204936,
+    84.26310685417779,
+    87.95618121542566
+   ],
+   "ventanas_mejor": 0,
+   "n": 512
+  },
+  "partida / original": {
+   "cambio_pct": [
+    108.61020643122576,
+    106.32985625538218,
+    110.94360435324657
+   ],
+   "ventanas_mejor": 0,
+   "n": 512
+  }
+ }
+}
+      259.84 real        62.92 user         0.86 sys
+          1777598464  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              174977  page reclaims
+                  72  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  14  voluntary context switches
+               81594  involuntary context switches
+        846621885899  instructions retired
+        233266803876  cycles elapsed
+          1380518576  peak memory footprint
+[turno] acaba 15:58:35 codigo 0
+EXAMEN_FIN

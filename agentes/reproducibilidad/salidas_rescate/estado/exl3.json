@@ -1,0 +1,26 @@
+{
+ "prueba": "exl3",
+ "programa": "exl3_05B/analiza_x.py",
+ "sha_programa": "5b606fce31ed2647",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 1.0,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "exl3_05B/resultados/analisis.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  },
+  {
+   "que": "resultados/analisis.json",
+   "publicado": "exl3_05B/resultados/analisis.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

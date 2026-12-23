@@ -1,0 +1,32 @@
+documento: consultas 400/249/221; actualizaciones 102.400/53.553/28.993
+umbral, cota exacta |d|=B: leer todo y sumar 0.011 ms, 400 consultas
+   fijo       consultas  378 ( 5.5 % menos)  actualiz.  75,196  TODAS las operaciones 1,975,312   15.0 ms -> compensa si una consulta cuesta > 683 us
+   adaptativo consultas  181 (54.8 % menos)  actualiz.  25,344  TODAS las operaciones 1,701,791   11.3 ms -> compensa si una consulta cuesta > 52 us
+umbral, cota ajustada: leer todo y sumar 0.010 ms, 400 consultas
+   fijo       consultas  391 ( 2.3 % menos)  actualiz.  88,021  TODAS las operaciones 2,042,945   15.5 ms -> compensa si una consulta cuesta > 1,710 us
+   adaptativo consultas  275 (31.4 % menos)  actualiz.  46,188  TODAS las operaciones 2,149,797   15.6 ms -> compensa si una consulta cuesta > 125 us
+umbral, cota 3 veces holgada: leer todo y sumar 0.010 ms, 400 consultas
+   fijo       consultas  397 ( 0.6 % menos)  actualiz.  96,972  TODAS las operaciones 2,078,434   15.1 ms -> compensa si una consulta cuesta > 5,932 us
+   adaptativo consultas  330 (17.4 % menos)  actualiz.  61,388  TODAS las operaciones 2,275,793   16.1 ms -> compensa si una consulta cuesta > 232 us
+aleatoria, cota exacta |d|=B: leer todo y sumar 0.059 ms, 400 consultas
+   fijo       consultas  391 ( 2.3 % menos)  actualiz.  83,961  TODAS las operaciones 3,113,353   24.8 ms -> compensa si una consulta cuesta > 2,679 us
+   adaptativo consultas  295 (26.2 % menos)  actualiz.  44,401  TODAS las operaciones 2,267,054   17.3 ms -> compensa si una consulta cuesta > 165 us
+aleatoria, cota ajustada: leer todo y sumar 0.059 ms, 400 consultas
+   fijo       consultas  396 ( 1.0 % menos)  actualiz.  92,755  TODAS las operaciones 3,165,834   25.1 ms -> compensa si una consulta cuesta > 6,611 us
+   adaptativo consultas  359 (10.3 % menos)  actualiz.  72,506  TODAS las operaciones 2,594,238   20.4 ms -> compensa si una consulta cuesta > 495 us
+aleatoria, cota 3 veces holgada: leer todo y sumar 0.059 ms, 400 consultas
+   fijo       consultas  399 ( 0.2 % menos)  actualiz.  98,834  TODAS las operaciones 3,192,621   25.5 ms -> compensa si una consulta cuesta > 26,793 us
+   adaptativo consultas  380 ( 4.9 % menos)  actualiz.  87,189  TODAS las operaciones 2,678,596   21.4 ms -> compensa si una consulta cuesta > 1,096 us
+Perdida del elegido: en los 400 de entrenamiento y en problemas NUEVOS (poblacion de 200.000), en % del recorrido peor-mejor. 200 repeticiones, umbral
+   consultas medias del certificado: 272
+   azar n=100                         exacto   8 %  perdida entrenamiento 13.74 %  perdida en nuevos 14.56 % ± 0.92
+   azar n=200                         exacto  16 %  perdida entrenamiento  7.33 %  perdida en nuevos 11.90 % ± 0.69
+   azar n=50                          exacto   2 %  perdida entrenamiento 19.42 %  perdida en nuevos 18.57 % ± 1.03
+   certificado completo               exacto 100 %  perdida entrenamiento  0.00 %  perdida en nuevos  8.97 % ± 0.62
+   leer los 400                       exacto 100 %  perdida entrenamiento  0.00 %  perdida en nuevos  8.97 % ± 0.62
+   los n de mayor cota, n=100         exacto  24 %  perdida entrenamiento  4.56 %  perdida en nuevos 13.76 % ± 0.83
+   los n de mayor cota, n=200         exacto  55 %  perdida entrenamiento  0.98 %  perdida en nuevos 10.37 % ± 0.67
+   los n de mayor cota, n=50          exacto  10 %  perdida entrenamiento 10.77 %  perdida en nuevos 18.38 % ± 1.05
+   orden adaptativo parado en n=100   exacto  40 %  perdida entrenamiento  2.80 %  perdida en nuevos  9.91 % ± 0.71
+   orden adaptativo parado en n=200   exacto  80 %  perdida entrenamiento  0.37 %  perdida en nuevos  8.83 % ± 0.61
+   orden adaptativo parado en n=50    exacto  19 %  perdida entrenamiento  6.79 %  perdida en nuevos 12.98 % ± 0.76

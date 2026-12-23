@@ -1,0 +1,28 @@
+{
+  "sha256_config": "5e0039d262dbecee96cbb6acaa75f61e4a97613ff2b695c40ce246021d2dbdb0",
+  "config": {
+    "modelo": "/Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model",
+    "ventanas": "/private/tmp/claude-501/s/042050857586/scratchpad/decisivo/ventanas/dev_n128_L256.npz",
+    "sha256_tokens": "e065ae653641a76c87f79216f14d313e9c70730a2c84e656630552f79c321b09",
+    "particion": "dev",
+    "n_ventanas": 128,
+    "longitud": 256,
+    "dispositivo": "mps",
+    "dtype": "bfloat16",
+    "attn_implementation": "eager",
+    "transformacion": {
+      "tipo": "ninguna"
+    },
+    "semilla": 22,
+    "escalas_logit": [
+      0.85,
+      0.9,
+      0.95,
+      1.0,
+      1.05,
+      1.1,
+      1.15
+    ],
+    "codigo": "b39a93bbe03475949870217dfd1428c880c9c9b3ae22dddd147c4b8ced406133"
+  }
+}

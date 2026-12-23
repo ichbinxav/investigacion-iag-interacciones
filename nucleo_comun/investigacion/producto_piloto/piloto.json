@@ -1,0 +1,189 @@
+{
+ "enumeracion": {
+  "2+1": 0,
+  "3+2": 0,
+  "2+3": 12,
+  "4+3": 0
+ },
+ "tandas": {
+  "2+1": {
+   "votos": 2.079,
+   "desv": 0.27,
+   "ahorro": 0.307,
+   "fallos": 0,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.174,
+   "fallos_dif": 0,
+   "n_dif": 311
+  },
+  "3+2": {
+   "votos": 3.231,
+   "desv": 0.639,
+   "ahorro": 0.3539,
+   "fallos": 0,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.135,
+   "fallos_dif": 0,
+   "n_dif": 311
+  },
+  "2+3": {
+   "votos": 2.237,
+   "desv": 0.81,
+   "ahorro": 0.5525,
+   "fallos": 8,
+   "discrepa": 0.00155,
+   "ahorro_dif": 0.313,
+   "fallos_dif": 6,
+   "n_dif": 311
+  },
+  "4+3": {
+   "votos": 4.433,
+   "desv": 1.054,
+   "ahorro": 0.3668,
+   "fallos": 0,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.096,
+   "fallos_dif": 0,
+   "n_dif": 311
+  },
+  "3+4": {
+   "votos": 3.461,
+   "desv": 1.277,
+   "ahorro": 0.5056,
+   "fallos": 0,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.193,
+   "fallos_dif": 0,
+   "n_dif": 311
+  },
+  "2+5": {
+   "votos": 2.396,
+   "desv": 1.35,
+   "ahorro": 0.6578,
+   "fallos": 13,
+   "discrepa": 0.00253,
+   "ahorro_dif": 0.372,
+   "fallos_dif": 10,
+   "n_dif": 311
+  }
+ },
+ "sombra": {
+  "N": 1200,
+  "maximo": 6,
+  "certifica_por_tasa": {
+   "0.001": 0.9998,
+   "0.00155": 0.997,
+   "0.0025": 0.9667,
+   "0.004": 0.7911,
+   "0.005": 0.6063,
+   "0.01": 0.0451,
+   "0.0193": 0.0,
+   "0.0344": 0.0
+  },
+  "cota_con": {
+   "0": 0.00249,
+   "1": 0.00395,
+   "2": 0.00524,
+   "4": 0.00761,
+   "6": 0.00984,
+   "7": 0.01093
+  }
+ },
+ "vivo_alarma": {
+  "120": {
+   "para_con": 4,
+   "salta": {
+    "0.0025": 0.0,
+    "0.01": 0.033,
+    "0.02": 0.22,
+    "0.0344": 0.595,
+    "0.05": 0.856,
+    "0.1": 0.998
+   },
+   "mediana_auditados": {
+    "0.0344": 107,
+    "0.05": 74,
+    "0.1": 37
+   }
+  },
+  "300": {
+   "para_con": 7,
+   "salta": {
+    "0.0025": 0.0,
+    "0.01": 0.033,
+    "0.02": 0.394,
+    "0.0344": 0.893,
+    "0.05": 0.993,
+    "0.1": 1.0
+   },
+   "mediana_auditados": {
+    "0.0344": 194,
+    "0.05": 134,
+    "0.1": 67
+   }
+  },
+  "600": {
+   "para_con": 11,
+   "salta": {
+    "0.0025": 0.0,
+    "0.01": 0.042,
+    "0.02": 0.655,
+    "0.0344": 0.993,
+    "0.05": 1.0,
+    "0.1": 1.0
+   },
+   "mediana_auditados": {
+    "0.0344": 310,
+    "0.05": 214,
+    "0.1": 107
+   }
+  }
+ },
+ "ensayo": {
+  "banco": {
+   "calidad": 0.9933,
+   "dinero_sorteo": 0.668,
+   "dinero_t": 0.6687,
+   "vivo": 1.0,
+   "todo": 0.662,
+   "neto_medio": 0.3139
+  },
+  "banco_ruidoso": {
+   "calidad": 0.9973,
+   "dinero_sorteo": 0.39,
+   "dinero_t": 0.39,
+   "vivo": 1.0,
+   "todo": 0.39,
+   "neto_medio": 0.3119
+  },
+  "sin_ahorro_limite": {
+   "calidad": 0.9973,
+   "dinero_sorteo": 0.048,
+   "dinero_t": 0.0473,
+   "vivo": 1.0,
+   "todo": 0.048,
+   "neto_medio": 0.1969
+  },
+  "dificiles": {
+   "calidad": 0.0007,
+   "dinero_sorteo": 0.0007,
+   "dinero_t": 0.0007,
+   "vivo": 0.6453,
+   "todo": 0.0,
+   "neto_medio": 0.1304
+  },
+  "fallos_en_el_limite": {
+   "calidad": 0.044,
+   "dinero_sorteo": 0.662,
+   "dinero_t": 0.664,
+   "vivo": 0.9653,
+   "todo": 0.0307,
+   "neto_medio": 0.3141
+  }
+ },
+ "neto_antes_de_gestion": {
+  "q0": 0.5525,
+  "q10": 0.4973,
+  "q25": 0.4144
+ }
+}

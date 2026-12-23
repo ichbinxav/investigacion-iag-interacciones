@@ -1,0 +1,3 @@
+id;tipo;decision;confianza;enlace
+A-0001;factura;aprobar;0,97;
+A-0002;contrato;rechazar;0,61;

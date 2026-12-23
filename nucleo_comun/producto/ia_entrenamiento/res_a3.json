@@ -1,0 +1,64 @@
+{
+ "submuestra_0.05": {
+  "no_elige_la_mejor": 0.825,
+  "perdida_media": 10.449,
+  "p95": 27.0,
+  "max": 76
+ },
+ "submuestra_0.1": {
+  "no_elige_la_mejor": 0.697,
+  "perdida_media": 5.612,
+  "p95": 22.049999999999955,
+  "max": 53
+ },
+ "submuestra_0.172": {
+  "no_elige_la_mejor": 0.614,
+  "perdida_media": 3.249,
+  "p95": 10.0,
+  "max": 26
+ },
+ "submuestra_0.3": {
+  "no_elige_la_mejor": 0.469,
+  "perdida_media": 1.671,
+  "p95": 9.0,
+  "max": 14
+ },
+ "submuestra_0.5": {
+  "no_elige_la_mejor": 0.346,
+  "perdida_media": 0.636,
+  "p95": 5.0,
+  "max": 10
+ },
+ "historia_reparto": {
+  "parte_evaluar_lideres": 0.14222222222222222,
+  "parte_rechazos": 0.02883945124212088
+ },
+ "orden_mejor_primero": 0.06321839080459771,
+ "orden_peor_primero": 0.8473859844271413,
+ "formula": [
+  {
+   "acierto": 0.5,
+   "minimo": 0.5,
+   "primero_fallos": 0.8285245901639343,
+   "azar": 0.9606525911708254
+  },
+  {
+   "acierto": 0.7,
+   "minimo": 0.3,
+   "primero_fallos": 0.759672131147541,
+   "azar": 0.9355140186915888
+  },
+  {
+   "acierto": 0.9,
+   "minimo": 0.1,
+   "primero_fallos": 0.6908196721311475,
+   "azar": 0.8272727272727273
+  },
+  {
+   "acierto": 0.97,
+   "minimo": 0.03,
+   "primero_fallos": 0.34322580645161294,
+   "azar": 0.5888235294117647
+  }
+ ]
+}

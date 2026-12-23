@@ -1,0 +1,38 @@
+[
+ {
+  "C": 1,
+  "gamma": 0.1,
+  "fraccion_soporte": 0.507,
+  "distintas_soporte": 0,
+  "dif_max_decision": 4.802789330682344e-07,
+  "distintas_azar": 0.015307402760351318,
+  "aciertos": 0.9849435382685069
+ },
+ {
+  "C": 10,
+  "gamma": 0.1,
+  "fraccion_soporte": 0.451,
+  "distintas_soporte": 0,
+  "dif_max_decision": 7.753635680174398e-07,
+  "distintas_azar": 0.018569636135508154,
+  "aciertos": 0.9924717691342535
+ },
+ {
+  "C": 10,
+  "gamma": 0.03,
+  "fraccion_soporte": 0.387,
+  "distintas_soporte": 0,
+  "dif_max_decision": 9.668764517911654e-07,
+  "distintas_azar": 0.023086574654956084,
+  "aciertos": 0.9887076537013801
+ },
+ {
+  "C": 100,
+  "gamma": 0.01,
+  "fraccion_soporte": 0.363,
+  "distintas_soporte": 0,
+  "dif_max_decision": 1.3511184677739152e-06,
+  "distintas_azar": 0.028858218318695106,
+  "aciertos": 0.9836888331242158
+ }
+]

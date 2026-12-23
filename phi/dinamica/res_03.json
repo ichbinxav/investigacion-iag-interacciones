@@ -1,0 +1,82 @@
+{
+ "clasico + oraculo perfecto": {
+  "consultas por automata": 58.2975,
+  "consultas en 40 automatas (min-max de 10 tandas)": [
+   2176,
+   2594
+  ],
+  "simbolos por automata": 297.435,
+  "preguntas de equivalencia": 3.595,
+  "% correctos de 400": 100.0
+ },
+ "RS + oraculo perfecto": {
+  "consultas por automata": 43.645,
+  "consultas en 40 automatas (min-max de 10 tandas)": [
+   1660,
+   1839
+  ],
+  "simbolos por automata": 188.8725,
+  "preguntas de equivalencia": 4.5375,
+  "% correctos de 400": 100.0
+ },
+ "RS + 30 palabras al azar": {
+  "consultas por automata": 87.5775,
+  "consultas en 40 automatas (min-max de 10 tandas)": [
+   3324,
+   3642
+  ],
+  "simbolos por automata": 635.145,
+  "preguntas de equivalencia": 4.26,
+  "% correctos de 400": 79.75
+ },
+ "RS + 100 al azar": {
+  "consultas por automata": 149.115,
+  "consultas en 40 automatas (min-max de 10 tandas)": [
+   5757,
+   6418
+  ],
+  "simbolos por automata": 1208.4125,
+  "preguntas de equivalencia": 4.525,
+  "% correctos de 400": 95.75
+ },
+ "RS + 300 al azar": {
+  "consultas por automata": 283.9675,
+  "consultas en 40 automatas (min-max de 10 tandas)": [
+   11014,
+   11959
+  ],
+  "simbolos por automata": 2528.9775,
+  "preguntas de equivalencia": 4.585,
+  "% correctos de 400": 98.75
+ },
+ "RS + metodo W, cota 7 (exacta)": {
+  "consultas por automata": 55.47,
+  "consultas en 40 automatas (min-max de 10 tandas)": [
+   2062,
+   2495
+  ],
+  "simbolos por automata": 253.7175,
+  "preguntas de equivalencia": 4.4975,
+  "% correctos de 400": 100.0
+ },
+ "RS + metodo W, cota 9 (holgada)": {
+  "consultas por automata": 175.835,
+  "consultas en 40 automatas (min-max de 10 tandas)": [
+   6744,
+   7496
+  ],
+  "simbolos por automata": 1109.795,
+  "preguntas de equivalencia": 4.4975,
+  "% correctos de 400": 100.0
+ },
+ "RS + metodo W, cota 5 (falsa)": {
+  "consultas por automata": 30.81,
+  "consultas en 40 automatas (min-max de 10 tandas)": [
+   1193,
+   1268
+  ],
+  "simbolos por automata": 112.4125,
+  "preguntas de equivalencia": 3.245,
+  "% correctos de 400": 12.5
+ }
+}

@@ -1,0 +1,10 @@
+7 3 {'publicado': (171, 171, 171), 'diagonal': (63, 63, 63), 'adaptativo': (30, 30, 30)} mundos 40 aristas 3087
+  us total/final publicado_compartida 280.4 45.0
+  us total/final publicado_completa 275.9 44.0
+  us total/final formula 231.5 39.0
+  us total/final formula+diagonal 168.5 38.8
+5 4 {'publicado': (204, 204, 204), 'diagonal': (60, 60, 60), 'adaptativo': (32, 32, 32)} mundos 40 aristas 7500
+  us total/final publicado_compartida 259.5 45.8
+  us total/final publicado_completa 261.8 45.9
+  us total/final formula 234.1 41.6
+  us total/final formula+diagonal 169.7 42.0

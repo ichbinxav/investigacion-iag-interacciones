@@ -1,0 +1,24 @@
+politica | ahorro piloto 8 | ahorro exacto 3205 | sin plantilla de chat (29 tokens) | supera 60
+bm25_docs | 78.59 | 72.559 | 74.375 | si
+I | 69.26 | 65.163 | 66.794 | si
+D | 64.84 | 63.463 | 65.051 | si
+F | 66.25 | 62.260 | 63.818 | si
+C | 64.86 | 61.491 | 63.030 | si
+J | 61.15 | 61.274 | 62.808 | si
+E | 61.20 | 59.119 | 60.599 | NO
+B_tfidf | 62.86 | 59.095 | 60.574 | NO
+B_rrf | 62.82 | 59.088 | 60.567 | NO
+B_bm25 | 63.02 | 59.078 | 60.557 | NO
+G | 61.30 | 58.751 | 60.221 | NO
+B | 62.59 | 58.745 | 60.215 | NO
+L | 60.93 | 58.659 | 60.127 | NO
+crossfit | 59.93 | 58.605 | 60.071 | NO
+K | 61.20 | 58.574 | 60.040 | NO
+H | 60.85 | 57.821 | 59.268 | NO
+A_tfidf | 60.26 | 57.537 | 58.977 | NO
+A_rrf | 60.33 | 57.532 | 58.972 | NO
+A_bm25 | 60.33 | 57.523 | 58.963 | NO
+A | 59.93 | 57.194 | 58.625 | NO
+prior | 57.37 | 52.046 | 53.349 | NO
+superan 60 % con 8 preguntas: 18 ; con las 3.205: 6 ['bm25_docs', 'I', 'D', 'F', 'C', 'J'] ; recuentos comprobados 8124 coinciden 8124
+plantilla por pregunta en full: 28.986895475819033  en B: 28.990639625585022

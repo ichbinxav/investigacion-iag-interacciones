@@ -1,0 +1,25 @@
+PROTOCOLO.md: OK
+datos.py: OK
+preparar.py: OK
+comun.py: OK
+magro.py: OK
+rondas.py: OK
+congelar.py: OK
+examen.py: OK
+lanzar.sh: OK
+cadena.sh: OK
+ventanas.npz: OK
+[turno] empieza 08:55:31
+[08:55:35] cargando modelo
+W1222 08:55:37.560000 57659 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[08:55:38] dev: 48 ventanas x 256 tokens  sha=comprobado e
+[08:55:38] 169 tensores elegibles, 494,032,768 parametros
+[08:55:44] calibracion hecha
+[08:55:47] plan listo: 176.67 MB = 2.9998 bits/peso (objetivo 3.0), holgura 11785 B
+[08:55:47] 49 grupos definidos; se sondean 49: ['embed', 'L00.attn', 'L00.mlp', 'L01.attn', 'L01.mlp', 'L02.attn'] ...
+[08:55:47] memoria GB 2.54 bytes_base 185250503
+[turno] acaba 08:55:48 codigo 0
+[turno] empieza 08:55:49
+W1222 08:55:53.963000 57672 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[08:56:51] memoria 2.71 GB: por encima del tope, paro
+[turno] acaba 08:56:52 codigo 3

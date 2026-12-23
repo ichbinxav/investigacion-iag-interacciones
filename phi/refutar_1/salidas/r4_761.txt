@@ -1,0 +1,9 @@
+leyes 761 funciones distintas 761
+arbol voraz: media 4.35742444152431 max 5 {np.int64(4): np.int64(489), np.int64(5): np.int64(272)}
+las 5 preguntas fijas del revisor separan 761 de 761
+conjuntos fijos AL AZAR que separan las 761: {5: np.float64(0.0), 6: np.float64(0.128), 7: np.float64(0.558), 8: np.float64(0.808), 10: np.float64(0.986)}
+leyes de 3 terminos (fuera): el arbol da una ley falsa 0.9086666666666666 tras 1..5 comprobaciones [0.2214 0.0577 0.016  0.0046 0.0014]
+coste total con 3 comprobaciones siempre: 7.35742444152431  con 5: 9.35742444152431  (435 ->  735 o 935 por 100 leyes)
+        7.32 real         6.99 user         0.13 sys
+            83197952  maximum resident set size
+            53592664  peak memory footprint

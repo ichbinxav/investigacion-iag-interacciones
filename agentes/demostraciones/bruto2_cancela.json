@@ -1,0 +1,65 @@
+{
+ "cancelacion m=1 A=[(0,)] f=1": {
+  "finales_distintos": 3,
+  "estados": 13,
+  "peor": 3,
+  "cota": 3,
+  "errores": 0
+ },
+ "cancelacion m=1 A=[(0,)] f=2": {
+  "finales_distintos": 7,
+  "estados": 48,
+  "peor": 5,
+  "cota": 5,
+  "errores": 0
+ },
+ "cancelacion m=1 A=[(0,)] f=3": {
+  "finales_distintos": 13,
+  "estados": 131,
+  "peor": 7,
+  "cota": 7,
+  "errores": 0
+ },
+ "cancelacion m=2 A=[(0, 1)] f=1": {
+  "finales_distintos": 3,
+  "estados": 37,
+  "peor": 3,
+  "cota": 3,
+  "errores": 0
+ },
+ "cancelacion m=2 A=[(0, 1)] f=2": {
+  "finales_distintos": 7,
+  "estados": 354,
+  "peor": 5,
+  "cota": 5,
+  "errores": 0
+ },
+ "cancelacion m=2 A=[(0,), (1,)] f=1": {
+  "finales_distintos": 4,
+  "estados": 30,
+  "peor": 5,
+  "cota": 5,
+  "errores": 0
+ },
+ "cancelacion m=2 A=[(0, 1), (0,), (1,)] f=2": {
+  "finales_distintos": 7,
+  "estados": 354,
+  "peor": 5,
+  "cota": 5,
+  "errores": 0
+ },
+ "cancelacion m=3 A=[(0, 1), (1, 2), (0, 2)] f=1": {
+  "finales_distintos": 5,
+  "estados": 107,
+  "peor": 4,
+  "cota": 4,
+  "errores": 0
+ },
+ "cancelacion m=3 A=[(0, 1), (1, 2), (0, 2)] f=2": {
+  "finales_distintos": 17,
+  "estados": 2451,
+  "peor": 7,
+  "cota": 7,
+  "errores": 0
+ }
+}

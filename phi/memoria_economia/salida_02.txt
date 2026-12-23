@@ -1,0 +1,25 @@
+== mod 31 (PHI-41/42: 1347 y 903 instrucciones en 200 problemas; 2790 y 5580 expansiones)
+  base: estados 930 expansiones 2790 longitud media 6.830 -> 200 problemas 1366 ± 24; documento 1347 (z=-0.80)
+  base+macros: estados 930 expansiones 5580 longitud media 4.492 -> 200 problemas 898 ± 14; documento 903 (z=+0.32)
+== modulos (31, 43, 61) 200 problemas cada uno
+  base: expansiones 19188; instrucciones esperadas 4833 ± 51; documento 4838 (z=+0.09), 4824 (z=-0.18)
+  base+3 macros: expansiones 38376; instrucciones esperadas 3078 ± 27; documento 3083 (z=+0.19), 3072 (z=-0.21)
+  base+9x: expansiones 25584; instrucciones esperadas 3949 ± 36; documento 3924 (z=-0.69)
+  base+4x: expansiones 25584; instrucciones esperadas 4225 ± 44; documento 3924 (z=-6.80)
+  base+(2x+2): expansiones 25584; instrucciones esperadas 4162 ± 49; documento 3924 (z=-4.84)
+== modulos (29, 47, 59) 200 problemas cada uno
+  base: expansiones 15945; instrucciones esperadas 4520 ± 45; documento 4838 (z=+7.02), 4824 (z=+6.71)
+  base+3 macros: expansiones 31890; instrucciones esperadas 2923 ± 25; documento 3083 (z=+6.30), 3072 (z=+5.87)
+  base+9x: expansiones 21260; instrucciones esperadas 3893 ± 39; documento 3924 (z=+0.80)
+  base+4x: expansiones 21260; instrucciones esperadas 3876 ± 36; documento 3924 (z=+1.34)
+  base+(2x+2): expansiones 21260; instrucciones esperadas 3787 ± 41; documento 3924 (z=+3.36)
+== desde cero por problema (documento 1.934.913), 600 objetivos al azar, 5 semillas
+   (31, 43, 61) [1445994, 1430492, 1497889, 1443787, 1441918] media 1452016
+   (29, 47, 59) [1430962, 1426570, 1330067, 1392085, 1346402] media 1385217
+== tiempo total medido, 600 problemas (mediana de 7, intercalado), incluye preparar mapa y consultar
+  desde cero: 415.70 ms (min 407.30)
+  mapa: 5.38 ms (min 5.11)
+  mapa+3 macros: 9.21 ms (min 8.30)
+  mapa+1 macro: 7.10 ms (min 6.16)
+== criterio: en arbol, macro compensa si longitud'/longitud < log(b)/log(b+m)
+   b=3,m=3: 0.6131471927654585  documento 3083/4838 = 0.6372467961967755 ; m=1: 0.7924812503605781  documento 3924/4838 = 0.8110789582472095

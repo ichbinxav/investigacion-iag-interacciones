@@ -1,0 +1,14 @@
+ficheros auxiliares que WL22 cuenta: 0.1860 bits/param (sin LICENSE ni revision.json)
+awq publicado 11.8316 | sin la cabeza duplicada 7.4227 | + auxiliares como WL22 7.6087 | solo matrices de 4 bits 4.1562 (72.4 % de los pesos)
+gptq publicado 7.4389 | sin la cabeza duplicada 7.4389 | + auxiliares como WL22 7.6250 | solo matrices de 4 bits 4.1782 (72.4 % de los pesos)
+PPL BF16 dev 17.063544751420267
+AWQ vs BF16            +20.30 % [+18.38, +22.23]
+GPTQ vs BF16           +20.53 % [+18.36, +22.72]
+AWQ vs GPTQ            -0.19 % [-2.08, +1.89]
+b2.5-m15 vs AWQ        +277.29 % [+254.20, +302.70]
+b2.5-m15 vs BF16       +353.89 % [+327.43, +382.89]
+b2.75-m31 vs AWQ       +126.53 % [+114.65, +139.15]
+b2.75-m31 vs BF16      +172.53 % [+157.91, +187.26]
+b3-m15 vs AWQ          +71.30 % [+65.63, +77.34]
+b3-m15 vs BF16         +106.07 % [+98.58, +113.65]
+b2.5-m15 vs b2.5-m31   -0.48 % [-1.77, +0.80]

@@ -1,0 +1,17 @@
+todos los calibrados : mismo orden por error de pesos y por error ponderado en 137 de 210
+cuatro con perplejidad medida : mismo orden por error de pesos y por error ponderado en 28 de 36
+   ('comp', 'comp sin escala') 9 de 9
+   ('comp', 'GPTQ mse') 3 de 9
+   ('comp sin escala', 'GPTQ mse') 9 de 9
+   ('comp', 'GPTQ oficial') 1 de 3
+   ('comp sin escala', 'GPTQ oficial') 3 de 3
+   ('GPTQ mse', 'GPTQ oficial') 3 de 3
+('0.self_attn.o_proj', 2) {'comp': (0.54543, 0.00599, 215040), 'comp sin escala': (0.16978, 0.00353, 213248), 'GPTQ mse': (0.35043, 0.0133, 213248)}
+('0.self_attn.o_proj', 3) {'comp': (0.14645, 0.0015, 315392), 'comp sin escala': (0.04522, 0.00085, 313600), 'GPTQ mse': (0.0978, 0.00281, 313600)}
+('0.self_attn.o_proj', 4) {'comp': (0.03892, 0.00038, 415744), 'comp sin escala': (0.01191, 0.00022, 413952), 'GPTQ mse': (0.02641, 0.00069, 413952), 'GPTQ oficial': (0.02929, 0.0011, 417088)}
+('12.self_attn.q_proj', 2) {'comp': (0.34622, 0.02605, 215040), 'comp sin escala': (0.15835, 0.01648, 213248), 'GPTQ mse': (0.26389, 0.04642, 213248)}
+('12.self_attn.q_proj', 3) {'comp': (0.09598, 0.00682, 315392), 'comp sin escala': (0.04311, 0.00415, 313600), 'GPTQ mse': (0.07482, 0.01139, 313600)}
+('12.self_attn.q_proj', 4) {'comp': (0.0249, 0.00175, 415744), 'comp sin escala': (0.01135, 0.00107, 413952), 'GPTQ mse': (0.02079, 0.00299, 413952), 'GPTQ oficial': (0.02337, 0.00592, 417088)}
+('6.mlp.up_proj', 2) {'comp': (0.16556, 0.05897, 1159424), 'comp sin escala': (0.1168, 0.05685, 1157632), 'GPTQ mse': (0.20027, 0.10725, 1157632)}
+('6.mlp.up_proj', 3) {'comp': (0.05039, 0.01544, 1704192), 'comp sin escala': (0.03151, 0.01493, 1702400), 'GPTQ mse': (0.05675, 0.02914, 1702400)}
+('6.mlp.up_proj', 4) {'comp': (0.01402, 0.00399, 2248960), 'comp sin escala': (0.00824, 0.00385, 2247168), 'GPTQ mse': (0.01579, 0.00804, 2247168), 'GPTQ oficial': (0.01758, 0.01381, 2264192)}

@@ -1,0 +1,25 @@
+/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/detector/analiza.py:9: RuntimeWarning: invalid value encountered in scalar divide
+  '| ECM patr/rival', round(np.mean([x['ecm'] for x in g])/np.mean([x['ecm_rival'] for x in g]), 2), '| parte evitable de cada patrón', prec)
+sensores error de contar candidatos (puntos) medio 27.3 max 40.8 | ECM patr/rival 0.65 | parte evitable de cada patrón {'repetido': 1.0, 'sin_cambio': 0.53, 'sin_uso': 0.91, 'resto': 0.0, 'tras_decidir': 0.0}
+servicio error de contar candidatos (puntos) medio 2.6 max 5.5 | ECM patr/rival 0.16 | parte evitable de cada patrón {'repetido': 1.0, 'sin_cambio': 0.62, 'sin_uso': 0.91, 'resto': 0.03, 'tras_decidir': 0.0}
+ia error de contar candidatos (puntos) medio 4.5 max 8.3 | ECM patr/rival 0.12 | parte evitable de cada patrón {'repetido': 1.0, 'sin_cambio': 0.59, 'sin_uso': 0.9, 'resto': 0.01, 'tras_decidir': 1.0}
+almacen error de contar candidatos (puntos) medio 7.2 max 8.7 | ECM patr/rival 0.18 | parte evitable de cada patrón {'repetido': 1.0, 'sin_cambio': 0.58, 'sin_uso': 0.9, 'resto': 0.0, 'tras_decidir': 0.0}
+decisiones error de contar candidatos (puntos) medio 3.0 max 4.2 | ECM patr/rival 0.01 | parte evitable de cada patrón {'repetido': 1.0, 'sin_cambio': 0.58, 'sin_uso': 0.89, 'resto': 0.01, 'tras_decidir': 1.0}
+limpio error de contar candidatos (puntos) medio 0.2 max 0.3 | ECM patr/rival 0.01 | parte evitable de cada patrón {'repetido': 1.0, 'sin_cambio': 0.55, 'sin_uso': 0.99, 'resto': 0.0, 'tras_decidir': 0.0}
+trampa error de contar candidatos (puntos) medio 67.7 max 74.3 | ECM patr/rival nan | parte evitable de cada patrón {'repetido': 0.0, 'sin_cambio': 0.0, 'sin_uso': 0.0, 'resto': 0.0, 'tras_decidir': 0.0}
+TODOS error de contar candidatos (puntos) medio 16.1 max 74.3 | ECM patr/rival 0.21 | parte evitable de cada patrón {'repetido': 0.84, 'sin_cambio': 0.41, 'sin_uso': 0.7, 'resto': 0.01, 'tras_decidir': 1.0}
+votos: leído 100 %, parar a tiempo deja 69.5 %, suelo 57.1 %
+remedios que compensan de verdad por registro 1.66 recomendados 1.08
+gemelos: ¿registros idénticos? True  evitable: [0.121, 0.7]
+Peso de cada patrón (techo, no desperdicio): {'repetido': np.float64(0.3497), 'sin_cambio': np.float64(0.0592), 'sin_uso': np.float64(0.2254), 'resto': np.float64(0.3658), 'tras_decidir': np.float64(0.0)}
+Rellena la columna "evitable" con 0 o 1 y usa "estima".
+
+repetido          34.97 %  [ 32.65;  34.97]
+sin_cambio         3.31 %  [  1.78;   4.72]
+sin_uso           19.56 %  [ 16.04;  21.60]
+resto              2.39 %  [  0.30;   7.81]
+tras_decidir       0.00 %  [  0.00;   0.00]
+TOTAL             60.23 %  [ 56.30;  64.89]
+PROXIMO_PERIODO   60.23 %  [ 47.15;  73.31]
+
+verdad del ejemplo 60.45 %

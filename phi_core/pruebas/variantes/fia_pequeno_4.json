@@ -1,0 +1,1 @@
+{"acierto": 0.8366666666666667, "liston": 0.15666666666666668, "seg": 5.67, "estado": "fiable", "ley": "s0' = segun u0: 0> AZAR[s0] / 1> s0+1 / 2> s0+4 / 3> s0+2 / 4> s0", "lenguaje": "enteros", "avisos": [], "errores": [], "tipo": "pequeno", "k": 4, "arreglo": "fia", "reloj": 36.0}

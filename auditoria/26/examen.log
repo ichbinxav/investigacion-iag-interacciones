@@ -1,0 +1,28 @@
+
+ventaja 3, uno a uno, tope 20 | votos por imagen 3.42 | encargos de 200 para 7.000 imagenes 131
+  dentro   falla 0.52 % | igualan 12.8 votos fijos | ahorro a igual calidad 73.4 % (71.7 a 75.1); remuestreos fuera de rango 0
+  fuera    falla 0.73 % | igualan 12.3 votos fijos | ahorro a igual calidad 72.1 % (68.9 a 73.7); remuestreos fuera de rango 0
+  oficial  falla 1.01 % | igualan 11.6 votos fijos | ahorro a igual calidad 70.4 % (67.4 a 73.5); remuestreos fuera de rango 0
+
+4 tandas (4,7,12,20), ventaja 4 | votos por imagen 4.84 | encargos de 200 para 7.000 imagenes 175
+  dentro   falla 0.39 % | igualan 18.2 votos fijos | ahorro a igual calidad 73.4 % (72.2 a 74.6); remuestreos fuera de rango 0
+  fuera    falla 0.63 % | igualan 17.6 votos fijos | ahorro a igual calidad 72.4 % (69.8 a 74.4); remuestreos fuera de rango 0
+  oficial  falla 0.90 % | igualan 19.0 votos fijos | ahorro a igual calidad 74.5 % (71.6 a 75.3); remuestreos fuera de rango 0
+
+nueva (4,6,10,15,20), ventajas 4,4,5,3 | votos por imagen 4.74 | encargos de 200 para 7.000 imagenes 177
+  dentro   falla 0.39 % | igualan 18.3 votos fijos | ahorro a igual calidad 74.1 % (72.9 a 75.2); remuestreos fuera de rango 0
+  fuera    falla 0.63 % | igualan 17.7 votos fijos | ahorro a igual calidad 73.2 % (71.1 a 75.1); remuestreos fuera de rango 0
+  oficial  falla 0.90 % | igualan 17.8 votos fijos | ahorro a igual calidad 73.3 % (71.4 a 75.5); remuestreos fuera de rango 0
+
+probabilidad H1, 5 | votos por imagen 4.66 
+  dentro   falla 0.43 % | igualan 16.7 votos fijos | ahorro a igual calidad 72.1 % (68.2 a 74.3); remuestreos fuera de rango 0
+  fuera    falla 0.65 % | igualan 16.5 votos fijos | ahorro a igual calidad 71.9 % (67.5 a 75.6); remuestreos fuera de rango 0
+  oficial  falla 0.86 % | igualan 23.4 votos fijos | ahorro a igual calidad 80.1 % (74.1 a 80.8); remuestreos fuera de rango 260
+
+nueva menos 4 tandas:
+   votos -0.096 (-0.101 a -0.091)
+   dentro % -0.002 (-0.011 a 0.007)
+   fuera % -0.002 (-0.010 a 0.007)
+   oficial % 0.005 (-0.004 a 0.014)
+
+fijos: {5: [np.float64(1.11), np.float64(1.24), np.float64(1.48)], 9: [np.float64(0.68), np.float64(0.85), np.float64(1.11)], 11: [np.float64(0.59), np.float64(0.76), np.float64(1.03)], 13: [np.float64(0.52), np.float64(0.71), np.float64(0.98)], 15: [np.float64(0.46), np.float64(0.66), np.float64(0.95)], 18: [np.float64(0.4), np.float64(0.62), np.float64(0.9)], 20: [np.float64(0.37), np.float64(0.61), np.float64(0.88)], 25: [np.float64(0.29), np.float64(0.58), np.float64(0.86)]}

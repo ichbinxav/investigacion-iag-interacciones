@@ -1,0 +1,10 @@
+6 bits: 15 parejas (1 tabla), 651 subespacios de dimension 2 = (2^n-1)(2^n-2)/6 = 651, 16 tablas (orbitas) de 3906 estados cada una; preparacion XOR 0.06 s (numba, incluye compilar)
+  uniforme : XOR mejora a parejas en 99/300, a parejas+filas/col en 96/300; cota media filas/col 5.98, parejas 6.61, XOR 6.93; tiempo por matriz parejas 3 us, XOR 183 us
+      [106] fijo     : 3300 decisiones, 810751 consultas, 0.65 ms   (oraculo 797600)
+      [106] azar     : 3300 decisiones, 812347 consultas, 0.66 ms   (oraculo 797600)
+      [106] aprendido: 3300 decisiones, 803351 consultas, 5.60 ms   (oraculo 797600)
+  palabras : XOR mejora a parejas en 140/300, a parejas+filas/col en 103/300; cota media filas/col 5.43, parejas 5.67, XOR 6.02, palabra de 12 puertas (cota superior); tiempo por matriz parejas 3 us, XOR 157 us
+      [106] fijo     : 3300 decisiones, 1017597 consultas, 6.49 ms   (oraculo 991950)
+      [106] azar     : 3300 decisiones, 1010876 consultas, 1.02 ms   (oraculo 991950)
+      [106] aprendido: 3300 decisiones, 1005353 consultas, 3.05 ms   (oraculo 991950)
+documento: 600 matrices, 155 cotas mejoradas (25,8 %), 6.600 decisiones, orden aprendido sin ventaja de tiempo, preparacion 8 bits 38,48 s

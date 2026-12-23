@@ -1,0 +1,12 @@
+aritmetica mod 10007: 3 operadores, conjunto 10007, distancia media 9.59; aprender inversos cuesta 30021
+    una direccion                                782802 evaluaciones     197.0 ms
+    reversible (aprender + bidireccional)         79101 evaluaciones      21.5 ms
+    rival mapa (una anchura por inicio)         3002100 evaluaciones     840.7 ms
+registro 10 bits: 21 operadores, conjunto 1024, distancia media 8.21; aprender inversos cuesta 21504
+    una direccion                                892679 evaluaciones     155.9 ms
+    reversible (aprender + bidireccional)        262962 evaluaciones      59.4 ms
+    rival mapa (una anchura por inicio)         2085888 evaluaciones     353.8 ms
+TOTAL una direccion                               1675481 evaluaciones (  0.00 % menos)     352.8 ms
+TOTAL reversible (aprender + bidireccional)        342063 evaluaciones ( 79.58 % menos)      80.9 ms
+TOTAL rival mapa (una anchura por inicio)         5087988 evaluaciones (-203.67 % menos)    1194.5 ms
+documento: 826.836 -> 129.348 evaluaciones (-84,36 %), 160,5 -> 32,2 ms

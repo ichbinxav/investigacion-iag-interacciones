@@ -1,0 +1,122 @@
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: divide by zero encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: overflow encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: invalid value encountered in matmul
+  grad_X = grad_pointwise.T @ X
+<string>:14: RuntimeWarning: divide by zero encountered in matmul
+<string>:14: RuntimeWarning: overflow encountered in matmul
+<string>:14: RuntimeWarning: invalid value encountered in matmul
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: divide by zero encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: overflow encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: invalid value encountered in matmul
+  grad_X = grad_pointwise.T @ X
+<string>:14: RuntimeWarning: divide by zero encountered in matmul
+<string>:14: RuntimeWarning: overflow encountered in matmul
+<string>:14: RuntimeWarning: invalid value encountered in matmul
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: divide by zero encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: overflow encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: invalid value encountered in matmul
+  grad_X = grad_pointwise.T @ X
+<string>:14: RuntimeWarning: divide by zero encountered in matmul
+<string>:14: RuntimeWarning: overflow encountered in matmul
+<string>:14: RuntimeWarning: invalid value encountered in matmul
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: divide by zero encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: overflow encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: invalid value encountered in matmul
+  grad_X = grad_pointwise.T @ X
+<string>:14: RuntimeWarning: divide by zero encountered in matmul
+<string>:14: RuntimeWarning: overflow encountered in matmul
+<string>:14: RuntimeWarning: invalid value encountered in matmul
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: divide by zero encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: overflow encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:222: RuntimeWarning: invalid value encountered in matmul
+  raw_prediction = X @ weights_xp.T + intercept_xp
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: divide by zero encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: overflow encountered in matmul
+  grad_X = grad_pointwise.T @ X
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/sklearn/linear_model/_linear_loss.py:368: RuntimeWarning: invalid value encountered in matmul
+  grad_X = grad_pointwise.T @ X
+<string>:14: RuntimeWarning: divide by zero encountered in matmul
+<string>:14: RuntimeWarning: overflow encountered in matmul
+<string>:14: RuntimeWarning: invalid value encountered in matmul
+Casos sin fallo por aparato: riesgo, aparatos K, conf. conjunta 95%: por aparato / total
+0.01 1 299 299
+0.01 10 528 5280
+0.01 100 757 75700
+0.001 1 2995 2995
+0.001 10 5296 52960
+0.001 100 7598 759800
+Meses por brazo para ver un ahorro s con variacion mensual sd (5% una cola, potencia 80%)
+0.05 [(0.007, 631), (0.02, 78), (0.05, 13), (0.1, 4), (0.2, 1), (0.5, 1)]
+0.1 [(0.007, 2524), (0.02, 310), (0.05, 50), (0.1, 13), (0.2, 4), (0.5, 1)]
+Rebote: uso extra que anula un ahorro unitario s [(0.02, 0.02), (0.1, 0.111), (0.2, 0.25), (0.5, 1.0)]
+semilla 0 t0 4.0 t mezcla 6.0 media mezcla % 0.08
+  normal          acierto 0.96 | traslado 0.34% p=0.983 pix 35.3 | propio 0.34% p=0.983 pix 35.3 rival 48 (fallos 3) ahorro 26.5% | mezcla 0.0% p=1
+  luz60           acierto 0.916 | traslado 0.34% p=0.983 pix 53.2 | propio 0.34% p=0.983 pix 49.4 rival 48 (fallos 0) ahorro -2.9% | mezcla 0.0% p=1
+  ruido           acierto 0.945 | traslado 0.34% p=0.983 pix 38.7 | propio 0.34% p=0.983 pix 38.7 rival 48 (fallos 0) ahorro 19.4% | mezcla 0.0% p=1
+  corrida         acierto 0.417 | traslado 4.69% p=3.76e-11 pix 49.3 | propio 0.0% p=1 pix 62.4 rival 56 (fallos 0) ahorro -11.4% | mezcla 0.34% p=0.983
+  saturada        acierto 0.931 | traslado 1.84% p=0.0406 pix 35.4 | propio 0.17% p=0.998 pix 48.1 rival 48 (fallos 0) ahorro -0.2% | mezcla 0.17% p=0.998
+  columna_muerta  acierto 0.809 | traslado 0.0% p=1 pix 49.4 | propio 0.67% p=0.847 pix 43.8 rival 48 (fallos 3) ahorro 8.8% | mezcla 0.0% p=1
+semilla 1 t0 4.5 t mezcla 4.5 media mezcla % 0.37
+  normal          acierto 0.953 | traslado 0.34% p=0.983 pix 39.3 | propio 0.34% p=0.983 pix 39.3 rival 48 (fallos 1) ahorro 18.1% | mezcla 0.34% p=0.983
+  luz60           acierto 0.915 | traslado 0.34% p=0.983 pix 51.8 | propio 0.34% p=0.983 pix 50.4 rival 48 (fallos 2) ahorro -5.0% | mezcla 0.34% p=0.983
+  ruido           acierto 0.933 | traslado 0.17% p=0.998 pix 42.6 | propio 0.17% p=0.998 pix 45.7 rival 48 (fallos 0) ahorro 4.8% | mezcla 0.17% p=0.998
+  corrida         acierto 0.375 | traslado 0.67% p=0.847 pix 57.0 | propio 0.0% p=1 pix 61.6 rival 56 (fallos 1) ahorro -10.0% | mezcla 0.67% p=0.847
+  saturada        acierto 0.943 | traslado 0.34% p=0.983 pix 39.2 | propio 0.34% p=0.983 pix 40.8 rival 48 (fallos 1) ahorro 15.0% | mezcla 0.34% p=0.983
+  columna_muerta  acierto 0.791 | traslado 0.34% p=0.983 pix 50.2 | propio 0.0% p=1 pix 55.0 rival 48 (fallos 0) ahorro -14.6% | mezcla 0.34% p=0.983
+semilla 2 t0 4.25 t mezcla 5.25 media mezcla % 0.08
+  normal          acierto 0.953 | traslado 0.17% p=0.998 pix 38.5 | propio 0.17% p=0.998 pix 38.5 rival 48 (fallos 0) ahorro 19.8% | mezcla 0.17% p=0.998
+  luz60           acierto 0.889 | traslado 0.0% p=1 pix 56.5 | propio 0.0% p=1 pix 52.0 rival 56 (fallos 0) ahorro 7.1% | mezcla 0.0% p=1
+  ruido           acierto 0.92 | traslado 0.17% p=0.998 pix 43.3 | propio 0.17% p=0.998 pix 39.8 rival 48 (fallos 4) ahorro 17.1% | mezcla 0.0% p=1
+  corrida         acierto 0.459 | traslado 0.5% p=0.938 pix 57.2 | propio 0.5% p=0.938 pix 57.2 rival 56 (fallos 0) ahorro -2.1% | mezcla 0.0% p=1
+  saturada        acierto 0.921 | traslado 0.67% p=0.847 pix 38.5 | propio 0.34% p=0.983 pix 46.2 rival 48 (fallos 1) ahorro 3.7% | mezcla 0.34% p=0.983
+  columna_muerta  acierto 0.76 | traslado 0.34% p=0.983 pix 48.3 | propio 0.34% p=0.983 pix 48.3 rival 56 (fallos 0) ahorro 13.8% | mezcla 0.0% p=1
+semilla 3 t0 5.0 t mezcla 6.0 media mezcla % 0.06
+  normal          acierto 0.956 | traslado 0.0% p=1 pix 42.1 | propio 0.0% p=1 pix 42.1 rival 48 (fallos 0) ahorro 12.3% | mezcla 0.0% p=1
+  luz60           acierto 0.851 | traslado 0.0% p=1 pix 59.3 | propio 0.0% p=1 pix 50.2 rival 56 (fallos 0) ahorro 10.4% | mezcla 0.0% p=1
+  ruido           acierto 0.931 | traslado 0.0% p=1 pix 46.3 | propio 0.17% p=0.998 pix 39.5 rival 48 (fallos 0) ahorro 17.7% | mezcla 0.0% p=1
+  corrida         acierto 0.355 | traslado 0.67% p=0.847 pix 57.0 | propio 0.17% p=0.998 pix 61.5 rival 56 (fallos 0) ahorro -9.8% | mezcla 0.34% p=0.983
+  saturada        acierto 0.923 | traslado 0.34% p=0.983 pix 41.0 | propio 0.0% p=1 pix 48.4 rival 48 (fallos 0) ahorro -0.8% | mezcla 0.0% p=1
+  columna_muerta  acierto 0.801 | traslado 0.0% p=1 pix 52.7 | propio 0.17% p=0.998 pix 48.3 rival 56 (fallos 0) ahorro 13.8% | mezcla 0.0% p=1
+semilla 4 t0 4.75 t mezcla 5.5 media mezcla % 0.14
+  normal          acierto 0.958 | traslado 0.17% p=0.998 pix 40.0 | propio 0.17% p=0.998 pix 40.0 rival 48 (fallos 1) ahorro 16.7% | mezcla 0.0% p=1
+  luz60           acierto 0.92 | traslado 0.0% p=1 pix 58.0 | propio 0.5% p=0.938 pix 50.8 rival 56 (fallos 0) ahorro 9.3% | mezcla 0.0% p=1
+  ruido           acierto 0.963 | traslado 0.17% p=0.998 pix 44.2 | propio 0.17% p=0.998 pix 42.6 rival 48 (fallos 1) ahorro 11.2% | mezcla 0.0% p=1
+  corrida         acierto 0.417 | traslado 1.68% p=0.0808 pix 55.2 | propio 0.0% p=1 pix 61.7 rival 56 (fallos 0) ahorro -10.2% | mezcla 0.5% p=0.938
+  saturada        acierto 0.941 | traslado 0.5% p=0.938 pix 38.8 | propio 0.0% p=1 pix 46.8 rival 48 (fallos 2) ahorro 2.5% | mezcla 0.34% p=0.983
+  columna_muerta  acierto 0.759 | traslado 0.0% p=1 pix 52.4 | propio 0.0% p=1 pix 55.7 rival 48 (fallos 2) ahorro -16.0% | mezcla 0.0% p=1
+fin 0

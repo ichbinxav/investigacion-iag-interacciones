@@ -1,0 +1,42 @@
+   producto randrange semilla 12 voraz 440 en orden 3020 
+   producto sample semilla 20 voraz 439 en orden 3020 
+   producto sample semilla 32 voraz 432 en orden 3020 
+   producto np integers semilla 49 voraz 430 en orden 3020 
+   producto np integers semilla 58 voraz 432 en orden 3020 
+   producto np choice sin repetir semilla 61 voraz 433 en orden 3020 
+   producto np integers semilla 66 voraz 440 en orden 3020 
+   producto randrange semilla 71 voraz 437 en orden 3020 
+   producto randrange semilla 91 voraz 435 en orden 3024 
+   producto randrange semilla 97 voraz 429 en orden 3020 
+   producto randrange semilla 104 voraz 435 en orden 3016 
+   producto randrange semilla 106 voraz 438 en orden 3020 
+   producto randrange semilla 110 voraz 429 en orden 3020 
+   producto sample semilla 115 voraz 438 en orden 3020 
+   producto np choice sin repetir semilla 131 voraz 436 en orden 3020 
+   producto np integers(0,761)+legacy semilla 136 voraz 435 en orden 3020 <<< LAS DOS
+   grado np integers semilla 11 voraz 436 en orden 3020 
+   grado sample semilla 18 voraz 435 en orden 3016 
+   grado np choice sin repetir semilla 24 voraz 436 en orden 3020 
+   grado np integers(0,761)+legacy semilla 75 voraz 433 en orden 3020 
+   grado sample semilla 107 voraz 436 en orden 3020 
+   grado np integers semilla 149 voraz 435 en orden 3020 <<< LAS DOS
+   grado inverso np integers(0,761)+legacy semilla 57 voraz 439 en orden 3020 
+   grado inverso sample semilla 62 voraz 433 en orden 3020 
+   grado inverso np integers semilla 66 voraz 432 en orden 3020 
+   grado inverso sample semilla 73 voraz 432 en orden 3020 
+   grado inverso np integers semilla 78 voraz 431 en orden 3020 
+   grado inverso sample semilla 79 voraz 430 en orden 3020 
+   grado inverso randrange semilla 85 voraz 435 en orden 3020 <<< LAS DOS
+   grado inverso np integers semilla 103 voraz 436 en orden 3020 
+   grado inverso np integers(0,761)+legacy semilla 125 voraz 428 en orden 3020 
+   cte,lin,cuad,cruz sample semilla 8 voraz 431 en orden 3020 
+   cte,lin,cuad,cruz np integers semilla 74 voraz 430 en orden 3020 
+   cte,lin,cuad,cruz randrange semilla 91 voraz 437 en orden 3020 
+   cte,lin,cuad,cruz sample semilla 106 voraz 435 en orden 3020 <<< LAS DOS
+   cte,lin,cuad,cruz np integers semilla 144 voraz 439 en orden 3020 
+   cte,lin,cuad,cruz randrange semilla 147 voraz 433 en orden 3020 
+   cte,lin,cuad,cruz randrange semilla 152 voraz 438 en orden 3020 
+probadas 3100 aciertos dobles 4
+        0.87 real         0.75 user         0.09 sys
+            81494016  maximum resident set size
+            51298904  peak memory footprint

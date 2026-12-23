@@ -1,0 +1,17 @@
+{
+ "prueba": "rondas_resumen",
+ "programa": "rondas_05B/resumen.py",
+ "sha_programa": "2c12e08c921d62c1",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.4,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

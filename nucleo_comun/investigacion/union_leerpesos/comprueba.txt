@@ -1,0 +1,8 @@
+bola, fallos en 2000 casos: 0
+cota optima / cota de norma: media 0.9839, minimo 0.9577
+umbral, fallos en 20000: 0
+ref 16 bits6 k 7 ahorro dev 0.419 examen 0.399 calculo x1.69 a x2.34 parte de memoria minima 0.63 a 0.77
+ref 8 bits4 k 2 ahorro dev 0.158 examen 0.148 calculo x1.68 a x2.07 parte de memoria minima 0.82 a 0.88
+ref 4 bits3 k 0 ahorro dev 0.000 examen 0.000 calculo x1.00 a x1.00 parte de memoria minima nan a nan
+0,5B techo de calculo evitable por palabra 0.3053; peticion 0.0410
+7B techo de calculo evitable por palabra 0.1095; peticion 0.0352

@@ -1,0 +1,520 @@
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.034, "consultas": 597, "entrada": 4560, "salida": 18860, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.036, "consultas": 597, "entrada": 4560, "salida": 18860, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.061, "consultas": 2550, "entrada": 18771, "salida": 72467, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.057, "consultas": 584, "entrada": 4512, "salida": 18816, "rondas": 1, "fases": [13, 5, 566]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.029, "consultas": 584, "entrada": 4512, "salida": 18816, "rondas": 1, "fases": [13, 5, 566]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.028, "consultas": 581, "entrada": 4499, "salida": 18772, "rondas": 1, "fases": [12, 2, 567]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.057, "consultas": 584, "entrada": 4512, "salida": 18816, "rondas": 1, "fases": [13, 5, 566]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.027, "consultas": 584, "entrada": 4512, "salida": 18816, "rondas": 1, "fases": [13, 5, 566]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.029, "consultas": 584, "entrada": 4512, "salida": 18816, "rondas": 1, "fases": [13, 5, 566]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.019, "consultas": 597, "entrada": 4560, "salida": 18860, "rondas": 0, "fases": [30, 0, 567]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.019, "consultas": 597, "entrada": 4560, "salida": 18860, "rondas": 0, "fases": [30, 0, 567]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.018, "consultas": 597, "entrada": 4560, "salida": 18860, "rondas": 0, "fases": [30, 0, 567]}
+{"sem": 104, "fam": "una", "i": 0, "n": 3, "m": 3, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.207, "consultas": 584, "entrada": 4512, "salida": 18816, "rondas": 1, "fases": [13, 5, 566]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.002, "consultas": 40, "entrada": 218, "salida": 359, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.002, "consultas": 40, "entrada": 218, "salida": 359, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 54, "entrada": 272, "salida": 411, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.004, "consultas": 44, "entrada": 238, "salida": 388, "rondas": 3, "fases": [17, 9, 18]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 44, "entrada": 238, "salida": 388, "rondas": 3, "fases": [17, 9, 18]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.002, "consultas": 39, "entrada": 208, "salida": 344, "rondas": 3, "fases": [18, 5, 16]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.004, "consultas": 44, "entrada": 238, "salida": 388, "rondas": 3, "fases": [17, 9, 18]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 44, "entrada": 238, "salida": 388, "rondas": 3, "fases": [17, 9, 18]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 54, "entrada": 296, "salida": 471, "rondas": 3, "fases": [17, 9, 28]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 43, "entrada": 222, "salida": 358, "rondas": 0, "fases": [26, 0, 17]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.001, "consultas": 43, "entrada": 222, "salida": 358, "rondas": 0, "fases": [26, 0, 17]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 54, "entrada": 286, "salida": 450, "rondas": 0, "fases": [26, 0, 28]}
+{"sem": 104, "fam": "una", "i": 1, "n": 2, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.007, "consultas": 42, "entrada": 223, "salida": 350, "rondas": 3, "fases": [17, 9, 16]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.002, "consultas": 40, "entrada": 202, "salida": 409, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.002, "consultas": 40, "entrada": 202, "salida": 409, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 46, "entrada": 224, "salida": 459, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.003, "consultas": 38, "entrada": 201, "salida": 443, "rondas": 3, "fases": [17, 7, 14]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 38, "entrada": 201, "salida": 443, "rondas": 3, "fases": [17, 7, 14]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.002, "consultas": 38, "entrada": 198, "salida": 405, "rondas": 3, "fases": [16, 3, 19]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.003, "consultas": 38, "entrada": 201, "salida": 443, "rondas": 3, "fases": [17, 7, 14]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 38, "entrada": 201, "salida": 443, "rondas": 3, "fases": [17, 7, 14]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 38, "entrada": 201, "salida": 443, "rondas": 3, "fases": [17, 7, 14]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 40, "entrada": 202, "salida": 409, "rondas": 0, "fases": [22, 0, 18]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.001, "consultas": 40, "entrada": 202, "salida": 409, "rondas": 0, "fases": [22, 0, 18]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 40, "entrada": 202, "salida": 409, "rondas": 0, "fases": [22, 0, 18]}
+{"sem": 104, "fam": "una", "i": 2, "n": 2, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.007, "consultas": 37, "entrada": 195, "salida": 431, "rondas": 3, "fases": [17, 7, 13]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.006, "consultas": 62, "entrada": 282, "salida": 652, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.006, "consultas": 62, "entrada": 282, "salida": 652, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 48, "entrada": 195, "salida": 396, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.013, "consultas": 67, "entrada": 322, "salida": 652, "rondas": 5, "fases": [38, 15, 14]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 67, "entrada": 322, "salida": 652, "rondas": 5, "fases": [38, 15, 14]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.012, "consultas": 72, "entrada": 391, "salida": 1355, "rondas": 5, "fases": [41, 16, 15]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.012, "consultas": 67, "entrada": 322, "salida": 652, "rondas": 5, "fases": [38, 15, 14]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.012, "consultas": 67, "entrada": 322, "salida": 652, "rondas": 5, "fases": [38, 15, 14]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.012, "consultas": 70, "entrada": 337, "salida": 685, "rondas": 5, "fases": [38, 15, 17]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 59, "entrada": 255, "salida": 572, "rondas": 0, "fases": [48, 0, 11]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 59, "entrada": 255, "salida": 572, "rondas": 0, "fases": [48, 0, 11]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.003, "consultas": 59, "entrada": 255, "salida": 572, "rondas": 0, "fases": [48, 0, 11]}
+{"sem": 104, "fam": "una", "i": 3, "n": 3, "m": 7, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.02, "consultas": 63, "entrada": 303, "salida": 613, "rondas": 5, "fases": [38, 15, 10]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.002, "consultas": 53, "entrada": 307, "salida": 875, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.002, "consultas": 53, "entrada": 307, "salida": 875, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.002, "consultas": 78, "entrada": 432, "salida": 1153, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.004, "consultas": 51, "entrada": 310, "salida": 889, "rondas": 3, "fases": [10, 5, 36]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 51, "entrada": 310, "salida": 889, "rondas": 3, "fases": [10, 5, 36]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.003, "consultas": 56, "entrada": 342, "salida": 984, "rondas": 3, "fases": [14, 6, 36]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.005, "consultas": 51, "entrada": 310, "salida": 889, "rondas": 3, "fases": [10, 5, 36]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 51, "entrada": 310, "salida": 889, "rondas": 3, "fases": [10, 5, 36]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.003, "consultas": 51, "entrada": 310, "salida": 889, "rondas": 3, "fases": [10, 5, 36]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 53, "entrada": 307, "salida": 875, "rondas": 0, "fases": [18, 0, 35]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 53, "entrada": 307, "salida": 875, "rondas": 0, "fases": [18, 0, 35]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.002, "consultas": 53, "entrada": 307, "salida": 875, "rondas": 0, "fases": [18, 0, 35]}
+{"sem": 104, "fam": "una", "i": 4, "n": 2, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.009, "consultas": 42, "entrada": 251, "salida": 784, "rondas": 3, "fases": [10, 5, 27]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.002, "consultas": 46, "entrada": 280, "salida": 359, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.002, "consultas": 46, "entrada": 280, "salida": 359, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.002, "consultas": 94, "entrada": 560, "salida": 687, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.005, "consultas": 47, "entrada": 293, "salida": 379, "rondas": 3, "fases": [13, 9, 25]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 47, "entrada": 293, "salida": 379, "rondas": 3, "fases": [13, 9, 25]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.003, "consultas": 49, "entrada": 323, "salida": 467, "rondas": 3, "fases": [12, 7, 30]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.005, "consultas": 47, "entrada": 293, "salida": 379, "rondas": 3, "fases": [13, 9, 25]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 47, "entrada": 293, "salida": 379, "rondas": 3, "fases": [13, 9, 25]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.003, "consultas": 47, "entrada": 293, "salida": 379, "rondas": 3, "fases": [13, 9, 25]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 46, "entrada": 280, "salida": 359, "rondas": 0, "fases": [22, 0, 24]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.001, "consultas": 46, "entrada": 280, "salida": 359, "rondas": 0, "fases": [22, 0, 24]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 46, "entrada": 280, "salida": 359, "rondas": 0, "fases": [22, 0, 24]}
+{"sem": 104, "fam": "una", "i": 5, "n": 2, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.014, "consultas": 46, "entrada": 284, "salida": 363, "rondas": 3, "fases": [13, 9, 24]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.022, "consultas": 426, "entrada": 3147, "salida": 12242, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.022, "consultas": 426, "entrada": 3147, "salida": 12242, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.043, "consultas": 1821, "entrada": 12939, "salida": 47687, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.039, "consultas": 421, "entrada": 3137, "salida": 12218, "rondas": 1, "fases": [8, 7, 406]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.021, "consultas": 421, "entrada": 3137, "salida": 12218, "rondas": 1, "fases": [8, 7, 406]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.02, "consultas": 414, "entrada": 3104, "salida": 12162, "rondas": 1, "fases": [7, 2, 405]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.04, "consultas": 421, "entrada": 3137, "salida": 12218, "rondas": 1, "fases": [8, 7, 406]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.021, "consultas": 421, "entrada": 3137, "salida": 12218, "rondas": 1, "fases": [8, 7, 406]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.02, "consultas": 421, "entrada": 3137, "salida": 12218, "rondas": 1, "fases": [8, 7, 406]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 426, "entrada": 3147, "salida": 12242, "rondas": 0, "fases": [21, 0, 405]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.013, "consultas": 426, "entrada": 3147, "salida": 12242, "rondas": 0, "fases": [21, 0, 405]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.014, "consultas": 426, "entrada": 3147, "salida": 12242, "rondas": 0, "fases": [21, 0, 405]}
+{"sem": 104, "fam": "una", "i": 6, "n": 3, "m": 3, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.105, "consultas": 421, "entrada": 3137, "salida": 12218, "rondas": 1, "fases": [8, 7, 406]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.004, "consultas": 78, "entrada": 644, "salida": 1173, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 644, "salida": 1173, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.004, "consultas": 254, "entrada": 1856, "salida": 3338, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.005, "consultas": 78, "entrada": 658, "salida": 1200, "rondas": 2, "fases": [8, 5, 65]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 658, "salida": 1200, "rondas": 2, "fases": [8, 5, 65]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.004, "consultas": 87, "entrada": 711, "salida": 1265, "rondas": 2, "fases": [8, 8, 71]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.005, "consultas": 78, "entrada": 658, "salida": 1200, "rondas": 2, "fases": [8, 5, 65]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 658, "salida": 1200, "rondas": 2, "fases": [8, 5, 65]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 658, "salida": 1200, "rondas": 2, "fases": [8, 5, 65]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 78, "entrada": 644, "salida": 1173, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 78, "entrada": 644, "salida": 1173, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.002, "consultas": 78, "entrada": 644, "salida": 1173, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 7, "n": 2, "m": 3, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.014, "consultas": 78, "entrada": 628, "salida": 1140, "rondas": 2, "fases": [8, 5, 65]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.004, "consultas": 48, "entrada": 258, "salida": 736, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 48, "entrada": 258, "salida": 736, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 54, "entrada": 280, "salida": 724, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.004, "consultas": 41, "entrada": 231, "salida": 682, "rondas": 3, "fases": [16, 6, 19]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 41, "entrada": 231, "salida": 682, "rondas": 3, "fases": [16, 6, 19]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.003, "consultas": 48, "entrada": 272, "salida": 756, "rondas": 3, "fases": [20, 4, 24]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.003, "consultas": 43, "entrada": 244, "salida": 721, "rondas": 3, "fases": [16, 6, 21]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 43, "entrada": 244, "salida": 721, "rondas": 3, "fases": [16, 6, 21]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 48, "entrada": 275, "salida": 804, "rondas": 3, "fases": [16, 6, 26]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 46, "entrada": 245, "salida": 697, "rondas": 0, "fases": [26, 0, 20]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 48, "entrada": 258, "salida": 736, "rondas": 0, "fases": [26, 0, 22]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.002, "consultas": 54, "entrada": 294, "salida": 824, "rondas": 0, "fases": [26, 0, 28]}
+{"sem": 104, "fam": "una", "i": 8, "n": 2, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.008, "consultas": 43, "entrada": 242, "salida": 695, "rondas": 3, "fases": [16, 6, 21]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.007, "consultas": 94, "entrada": 462, "salida": 1179, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.007, "consultas": 94, "entrada": 462, "salida": 1179, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.003, "consultas": 147, "entrada": 708, "salida": 1727, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.013, "consultas": 97, "entrada": 504, "salida": 1360, "rondas": 4, "fases": [26, 22, 49]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.013, "consultas": 108, "entrada": 565, "salida": 1515, "rondas": 4, "fases": [26, 22, 60]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.018, "consultas": 115, "entrada": 635, "salida": 1671, "rondas": 4, "fases": [17, 20, 78]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.016, "consultas": 93, "entrada": 486, "salida": 1311, "rondas": 4, "fases": [26, 22, 45]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.012, "consultas": 108, "entrada": 565, "salida": 1515, "rondas": 4, "fases": [26, 22, 60]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.012, "consultas": 117, "entrada": 614, "salida": 1649, "rondas": 4, "fases": [26, 22, 69]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 114, "entrada": 566, "salida": 1454, "rondas": 0, "fases": [48, 0, 66]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 114, "entrada": 566, "salida": 1454, "rondas": 0, "fases": [48, 0, 66]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.003, "consultas": 125, "entrada": 625, "salida": 1620, "rondas": 0, "fases": [48, 0, 77]}
+{"sem": 104, "fam": "una", "i": 9, "n": 3, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.021, "consultas": 93, "entrada": 486, "salida": 1311, "rondas": 4, "fases": [26, 22, 45]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.013, "consultas": 70, "entrada": 324, "salida": 866, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 70, "entrada": 324, "salida": 866, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 57, "entrada": 249, "salida": 611, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.015, "consultas": 67, "entrada": 333, "salida": 889, "rondas": 4, "fases": [29, 17, 21]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 67, "entrada": 333, "salida": 889, "rondas": 4, "fases": [29, 17, 21]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.013, "consultas": 56, "entrada": 266, "salida": 754, "rondas": 4, "fases": [29, 13, 14]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.015, "consultas": 67, "entrada": 333, "salida": 889, "rondas": 4, "fases": [29, 17, 21]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.012, "consultas": 67, "entrada": 333, "salida": 889, "rondas": 4, "fases": [29, 17, 21]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.012, "consultas": 67, "entrada": 333, "salida": 889, "rondas": 4, "fases": [29, 17, 21]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 70, "entrada": 324, "salida": 866, "rondas": 0, "fases": [57, 0, 13]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 70, "entrada": 324, "salida": 866, "rondas": 0, "fases": [57, 0, 13]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.003, "consultas": 70, "entrada": 324, "salida": 866, "rondas": 0, "fases": [57, 0, 13]}
+{"sem": 104, "fam": "una", "i": 10, "n": 3, "m": 7, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.031, "consultas": 60, "entrada": 287, "salida": 685, "rondas": 4, "fases": [28, 17, 15]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 560, "salida": 1292, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 560, "salida": 1292, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.004, "consultas": 254, "entrada": 1792, "salida": 3668, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.005, "consultas": 76, "entrada": 559, "salida": 1289, "rondas": 1, "fases": [8, 3, 65]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 76, "entrada": 559, "salida": 1289, "rondas": 1, "fases": [8, 3, 65]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.002, "consultas": 72, "entrada": 537, "salida": 1266, "rondas": 1, "fases": [7, 1, 64]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.004, "consultas": 76, "entrada": 559, "salida": 1289, "rondas": 1, "fases": [8, 3, 65]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 76, "entrada": 559, "salida": 1289, "rondas": 1, "fases": [8, 3, 65]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 76, "entrada": 559, "salida": 1289, "rondas": 1, "fases": [8, 3, 65]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 78, "entrada": 560, "salida": 1292, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 78, "entrada": 560, "salida": 1292, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.002, "consultas": 78, "entrada": 560, "salida": 1292, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 11, "n": 2, "m": 3, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.009, "consultas": 76, "entrada": 559, "salida": 1289, "rondas": 1, "fases": [8, 3, 65]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.044, "consultas": 786, "entrada": 6081, "salida": 28181, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.044, "consultas": 786, "entrada": 6081, "salida": 28181, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.065, "consultas": 2550, "entrada": 19500, "salida": 95081, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.107, "consultas": 779, "entrada": 6060, "salida": 28213, "rondas": 2, "fases": [13, 10, 756]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.038, "consultas": 779, "entrada": 6060, "salida": 28213, "rondas": 2, "fases": [13, 10, 756]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.036, "consultas": 786, "entrada": 6119, "salida": 29919, "rondas": 2, "fases": [13, 9, 764]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.104, "consultas": 779, "entrada": 6060, "salida": 28213, "rondas": 2, "fases": [13, 10, 756]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.035, "consultas": 779, "entrada": 6060, "salida": 28213, "rondas": 2, "fases": [13, 10, 756]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.039, "consultas": 779, "entrada": 6060, "salida": 28213, "rondas": 2, "fases": [13, 10, 756]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.023, "consultas": 786, "entrada": 6081, "salida": 28181, "rondas": 0, "fases": [30, 0, 756]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.022, "consultas": 786, "entrada": 6081, "salida": 28181, "rondas": 0, "fases": [30, 0, 756]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.024, "consultas": 786, "entrada": 6081, "salida": 28181, "rondas": 0, "fases": [30, 0, 756]}
+{"sem": 104, "fam": "una", "i": 12, "n": 3, "m": 3, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.256, "consultas": 779, "entrada": 6060, "salida": 28213, "rondas": 2, "fases": [13, 10, 756]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.013, "consultas": 390, "entrada": 2901, "salida": 4939, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.013, "consultas": 390, "entrada": 2901, "salida": 4939, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.014, "consultas": 1092, "entrada": 7350, "salida": 11706, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.025, "consultas": 353, "entrada": 2698, "salida": 4653, "rondas": 2, "fases": [18, 10, 325]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.016, "consultas": 353, "entrada": 2698, "salida": 4653, "rondas": 2, "fases": [18, 10, 325]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.018, "consultas": 356, "entrada": 2746, "salida": 4776, "rondas": 2, "fases": [16, 7, 333]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.026, "consultas": 353, "entrada": 2698, "salida": 4653, "rondas": 2, "fases": [18, 10, 325]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.018, "consultas": 353, "entrada": 2698, "salida": 4653, "rondas": 2, "fases": [18, 10, 325]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.015, "consultas": 353, "entrada": 2698, "salida": 4653, "rondas": 2, "fases": [18, 10, 325]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.009, "consultas": 363, "entrada": 2733, "salida": 4699, "rondas": 0, "fases": [39, 0, 324]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.008, "consultas": 363, "entrada": 2733, "salida": 4699, "rondas": 0, "fases": [39, 0, 324]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.008, "consultas": 363, "entrada": 2733, "salida": 4699, "rondas": 0, "fases": [39, 0, 324]}
+{"sem": 104, "fam": "una", "i": 13, "n": 3, "m": 4, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.051, "consultas": 346, "entrada": 2641, "salida": 4576, "rondas": 2, "fases": [18, 10, 318]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.004, "consultas": 70, "entrada": 313, "salida": 725, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.004, "consultas": 70, "entrada": 313, "salida": 725, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 57, "entrada": 240, "salida": 509, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.012, "consultas": 64, "entrada": 293, "salida": 706, "rondas": 4, "fases": [32, 18, 14]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 64, "entrada": 293, "salida": 706, "rondas": 4, "fases": [32, 18, 14]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.01, "consultas": 56, "entrada": 267, "salida": 687, "rondas": 4, "fases": [32, 9, 15]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.013, "consultas": 64, "entrada": 293, "salida": 706, "rondas": 4, "fases": [32, 18, 14]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.01, "consultas": 64, "entrada": 293, "salida": 706, "rondas": 4, "fases": [32, 18, 14]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.011, "consultas": 64, "entrada": 293, "salida": 706, "rondas": 4, "fases": [32, 18, 14]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 70, "entrada": 313, "salida": 725, "rondas": 0, "fases": [57, 0, 13]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 70, "entrada": 313, "salida": 725, "rondas": 0, "fases": [57, 0, 13]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.002, "consultas": 70, "entrada": 313, "salida": 725, "rondas": 0, "fases": [57, 0, 13]}
+{"sem": 104, "fam": "una", "i": 14, "n": 3, "m": 7, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.019, "consultas": 51, "entrada": 220, "salida": 490, "rondas": 4, "fases": [32, 18, 1]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.002, "consultas": 64, "entrada": 397, "salida": 584, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 64, "entrada": 397, "salida": 584, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.002, "consultas": 94, "entrada": 560, "salida": 774, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.004, "consultas": 61, "entrada": 394, "salida": 589, "rondas": 2, "fases": [14, 4, 43]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 61, "entrada": 394, "salida": 589, "rondas": 2, "fases": [14, 4, 43]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.003, "consultas": 64, "entrada": 415, "salida": 658, "rondas": 2, "fases": [15, 4, 45]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.004, "consultas": 61, "entrada": 394, "salida": 589, "rondas": 2, "fases": [14, 4, 43]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 61, "entrada": 394, "salida": 589, "rondas": 2, "fases": [14, 4, 43]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 61, "entrada": 394, "salida": 589, "rondas": 2, "fases": [14, 4, 43]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 64, "entrada": 397, "salida": 584, "rondas": 0, "fases": [22, 0, 42]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.001, "consultas": 64, "entrada": 397, "salida": 584, "rondas": 0, "fases": [22, 0, 42]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 64, "entrada": 397, "salida": 584, "rondas": 0, "fases": [22, 0, 42]}
+{"sem": 104, "fam": "una", "i": 15, "n": 2, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.008, "consultas": 54, "entrada": 349, "salida": 526, "rondas": 2, "fases": [14, 4, 36]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.005, "consultas": 92, "entrada": 468, "salida": 1353, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.004, "consultas": 92, "entrada": 468, "salida": 1353, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.002, "consultas": 147, "entrada": 735, "salida": 1839, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.014, "consultas": 76, "entrada": 410, "salida": 1295, "rondas": 3, "fases": [20, 11, 45]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 76, "entrada": 410, "salida": 1295, "rondas": 3, "fases": [20, 11, 45]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.01, "consultas": 72, "entrada": 388, "salida": 1234, "rondas": 3, "fases": [22, 5, 45]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.012, "consultas": 76, "entrada": 410, "salida": 1295, "rondas": 3, "fases": [20, 11, 45]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.012, "consultas": 76, "entrada": 410, "salida": 1295, "rondas": 3, "fases": [20, 11, 45]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.011, "consultas": 76, "entrada": 410, "salida": 1295, "rondas": 3, "fases": [20, 11, 45]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 92, "entrada": 468, "salida": 1353, "rondas": 0, "fases": [48, 0, 44]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 92, "entrada": 468, "salida": 1353, "rondas": 0, "fases": [48, 0, 44]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.003, "consultas": 92, "entrada": 468, "salida": 1353, "rondas": 0, "fases": [48, 0, 44]}
+{"sem": 104, "fam": "una", "i": 16, "n": 3, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.023, "consultas": 76, "entrada": 410, "salida": 1295, "rondas": 3, "fases": [20, 11, 45]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.006, "consultas": 129, "entrada": 663, "salida": 1062, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.006, "consultas": 129, "entrada": 663, "salida": 1062, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.002, "consultas": 174, "entrada": 870, "salida": 1392, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.014, "consultas": 122, "entrada": 670, "salida": 1024, "rondas": 4, "fases": [34, 18, 70]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.013, "consultas": 128, "entrada": 713, "salida": 1081, "rondas": 4, "fases": [34, 18, 76]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.012, "consultas": 122, "entrada": 675, "salida": 1030, "rondas": 4, "fases": [34, 9, 79]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.013, "consultas": 119, "entrada": 664, "salida": 1028, "rondas": 4, "fases": [34, 18, 67]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.011, "consultas": 126, "entrada": 703, "salida": 1071, "rondas": 4, "fases": [34, 18, 74]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.011, "consultas": 138, "entrada": 775, "salida": 1182, "rondas": 4, "fases": [34, 18, 86]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 129, "entrada": 663, "salida": 1076, "rondas": 0, "fases": [57, 0, 72]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 129, "entrada": 663, "salida": 1076, "rondas": 0, "fases": [57, 0, 72]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.004, "consultas": 148, "entrada": 767, "salida": 1244, "rondas": 0, "fases": [57, 0, 91]}
+{"sem": 104, "fam": "una", "i": 17, "n": 3, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.024, "consultas": 116, "entrada": 641, "salida": 952, "rondas": 4, "fases": [34, 18, 64]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.002, "consultas": 33, "entrada": 159, "salida": 321, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.001, "consultas": 33, "entrada": 159, "salida": 321, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 38, "entrada": 176, "salida": 345, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.003, "consultas": 34, "entrada": 176, "salida": 435, "rondas": 4, "fases": [15, 8, 11]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 34, "entrada": 176, "salida": 435, "rondas": 4, "fases": [15, 8, 11]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.002, "consultas": 28, "entrada": 140, "salida": 349, "rondas": 4, "fases": [15, 4, 9]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.003, "consultas": 34, "entrada": 176, "salida": 435, "rondas": 4, "fases": [15, 8, 11]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 34, "entrada": 176, "salida": 435, "rondas": 4, "fases": [15, 8, 11]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 34, "entrada": 176, "salida": 435, "rondas": 4, "fases": [15, 8, 11]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 28, "entrada": 132, "salida": 295, "rondas": 0, "fases": [18, 0, 10]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.001, "consultas": 28, "entrada": 132, "salida": 295, "rondas": 0, "fases": [18, 0, 10]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 28, "entrada": 132, "salida": 295, "rondas": 0, "fases": [18, 0, 10]}
+{"sem": 104, "fam": "una", "i": 18, "n": 2, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.007, "consultas": 32, "entrada": 160, "salida": 364, "rondas": 4, "fases": [15, 8, 9]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.011, "consultas": 191, "entrada": 1206, "salida": 5698, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.012, "consultas": 191, "entrada": 1206, "salida": 5698, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.01, "consultas": 444, "entrada": 2652, "salida": 10297, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.028, "consultas": 171, "entrada": 1109, "salida": 5288, "rondas": 3, "fases": [25, 17, 129]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.015, "consultas": 171, "entrada": 1109, "salida": 5288, "rondas": 3, "fases": [25, 17, 129]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.019, "consultas": 168, "entrada": 1107, "salida": 5232, "rondas": 3, "fases": [25, 8, 135]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.022, "consultas": 171, "entrada": 1109, "salida": 5288, "rondas": 3, "fases": [25, 17, 129]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.014, "consultas": 171, "entrada": 1109, "salida": 5288, "rondas": 3, "fases": [25, 17, 129]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.014, "consultas": 171, "entrada": 1109, "salida": 5288, "rondas": 3, "fases": [25, 17, 129]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.006, "consultas": 180, "entrada": 1146, "salida": 5291, "rondas": 0, "fases": [48, 0, 132]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.006, "consultas": 180, "entrada": 1146, "salida": 5291, "rondas": 0, "fases": [48, 0, 132]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.006, "consultas": 180, "entrada": 1146, "salida": 5291, "rondas": 0, "fases": [48, 0, 132]}
+{"sem": 104, "fam": "una", "i": 19, "n": 3, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.051, "consultas": 170, "entrada": 1101, "salida": 5279, "rondas": 3, "fases": [25, 17, 128]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.003, "consultas": 50, "entrada": 291, "salida": 597, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 50, "entrada": 291, "salida": 597, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 54, "entrada": 280, "salida": 561, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.004, "consultas": 48, "entrada": 268, "salida": 571, "rondas": 3, "fases": [16, 11, 21]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 49, "entrada": 273, "salida": 575, "rondas": 3, "fases": [16, 11, 22]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.005, "consultas": 100, "entrada": 779, "salida": 1029, "rondas": 3, "fases": [15, 4, 81]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.003, "consultas": 48, "entrada": 268, "salida": 571, "rondas": 3, "fases": [16, 11, 21]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 51, "entrada": 287, "salida": 610, "rondas": 3, "fases": [16, 11, 24]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.003, "consultas": 52, "entrada": 294, "salida": 623, "rondas": 3, "fases": [16, 11, 25]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 49, "entrada": 261, "salida": 516, "rondas": 0, "fases": [26, 0, 23]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 51, "entrada": 275, "salida": 551, "rondas": 0, "fases": [26, 0, 25]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.002, "consultas": 54, "entrada": 294, "salida": 598, "rondas": 0, "fases": [26, 0, 28]}
+{"sem": 104, "fam": "una", "i": 20, "n": 2, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.007, "consultas": 46, "entrada": 247, "salida": 506, "rondas": 3, "fases": [16, 11, 19]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.004, "consultas": 96, "entrada": 498, "salida": 923, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.004, "consultas": 96, "entrada": 498, "salida": 923, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.003, "consultas": 174, "entrada": 897, "salida": 1534, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.014, "consultas": 82, "entrada": 456, "salida": 910, "rondas": 4, "fases": [28, 15, 39]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 82, "entrada": 456, "salida": 910, "rondas": 4, "fases": [28, 15, 39]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.012, "consultas": 81, "entrada": 462, "salida": 934, "rondas": 4, "fases": [28, 12, 41]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.013, "consultas": 82, "entrada": 456, "salida": 910, "rondas": 4, "fases": [28, 15, 39]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.012, "consultas": 82, "entrada": 456, "salida": 910, "rondas": 4, "fases": [28, 15, 39]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.011, "consultas": 82, "entrada": 456, "salida": 910, "rondas": 4, "fases": [28, 15, 39]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 96, "entrada": 498, "salida": 923, "rondas": 0, "fases": [57, 0, 39]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 96, "entrada": 498, "salida": 923, "rondas": 0, "fases": [57, 0, 39]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.003, "consultas": 96, "entrada": 498, "salida": 923, "rondas": 0, "fases": [57, 0, 39]}
+{"sem": 104, "fam": "una", "i": 21, "n": 3, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.023, "consultas": 79, "entrada": 440, "salida": 886, "rondas": 4, "fases": [28, 15, 36]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.022, "consultas": 390, "entrada": 2901, "salida": 13347, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.023, "consultas": 390, "entrada": 2901, "salida": 13347, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.024, "consultas": 1092, "entrada": 7350, "salida": 27555, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.035, "consultas": 383, "entrada": 2880, "salida": 13380, "rondas": 2, "fases": [22, 9, 352]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.022, "consultas": 383, "entrada": 2880, "salida": 13380, "rondas": 2, "fases": [22, 9, 352]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.02, "consultas": 381, "entrada": 2877, "salida": 13282, "rondas": 2, "fases": [20, 8, 353]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.034, "consultas": 383, "entrada": 2880, "salida": 13380, "rondas": 2, "fases": [22, 9, 352]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.021, "consultas": 383, "entrada": 2880, "salida": 13380, "rondas": 2, "fases": [22, 9, 352]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.021, "consultas": 383, "entrada": 2880, "salida": 13380, "rondas": 2, "fases": [22, 9, 352]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 390, "entrada": 2901, "salida": 13347, "rondas": 0, "fases": [39, 0, 351]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.012, "consultas": 390, "entrada": 2901, "salida": 13347, "rondas": 0, "fases": [39, 0, 351]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.013, "consultas": 390, "entrada": 2901, "salida": 13347, "rondas": 0, "fases": [39, 0, 351]}
+{"sem": 104, "fam": "una", "i": 22, "n": 3, "m": 4, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.088, "consultas": 371, "entrada": 2810, "salida": 13208, "rondas": 2, "fases": [22, 9, 340]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.006, "consultas": 109, "entrada": 571, "salida": 2135, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.005, "consultas": 109, "entrada": 571, "salida": 2135, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.003, "consultas": 174, "entrada": 897, "salida": 3203, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.02, "consultas": 98, "entrada": 538, "salida": 1993, "rondas": 4, "fases": [27, 19, 52]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.013, "consultas": 98, "entrada": 538, "salida": 1993, "rondas": 4, "fases": [27, 19, 52]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.018, "consultas": 112, "entrada": 641, "salida": 3145, "rondas": 4, "fases": [29, 14, 69]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.02, "consultas": 98, "entrada": 538, "salida": 1993, "rondas": 4, "fases": [27, 19, 52]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.015, "consultas": 98, "entrada": 538, "salida": 1993, "rondas": 4, "fases": [27, 19, 52]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.013, "consultas": 98, "entrada": 538, "salida": 1993, "rondas": 4, "fases": [27, 19, 52]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.004, "consultas": 109, "entrada": 571, "salida": 2135, "rondas": 0, "fases": [57, 0, 52]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 109, "entrada": 571, "salida": 2135, "rondas": 0, "fases": [57, 0, 52]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.003, "consultas": 109, "entrada": 571, "salida": 2135, "rondas": 0, "fases": [57, 0, 52]}
+{"sem": 104, "fam": "una", "i": 23, "n": 3, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.052, "consultas": 92, "entrada": 511, "salida": 2006, "rondas": 4, "fases": [28, 18, 46]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.017, "consultas": 363, "entrada": 2733, "salida": 7152, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.017, "consultas": 363, "entrada": 2733, "salida": 7152, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.02, "consultas": 1092, "entrada": 7350, "salida": 18719, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.029, "consultas": 352, "entrada": 2700, "salida": 7129, "rondas": 2, "fases": [18, 9, 325]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.019, "consultas": 352, "entrada": 2700, "salida": 7129, "rondas": 2, "fases": [18, 9, 325]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.026, "consultas": 360, "entrada": 2788, "salida": 7191, "rondas": 2, "fases": [17, 7, 336]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.031, "consultas": 352, "entrada": 2700, "salida": 7129, "rondas": 2, "fases": [18, 9, 325]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.017, "consultas": 352, "entrada": 2700, "salida": 7129, "rondas": 2, "fases": [18, 9, 325]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.019, "consultas": 352, "entrada": 2700, "salida": 7129, "rondas": 2, "fases": [18, 9, 325]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.01, "consultas": 363, "entrada": 2733, "salida": 7152, "rondas": 0, "fases": [39, 0, 324]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.01, "consultas": 363, "entrada": 2733, "salida": 7152, "rondas": 0, "fases": [39, 0, 324]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.009, "consultas": 363, "entrada": 2733, "salida": 7152, "rondas": 0, "fases": [39, 0, 324]}
+{"sem": 104, "fam": "una", "i": 24, "n": 3, "m": 4, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.071, "consultas": 333, "entrada": 2543, "salida": 6840, "rondas": 2, "fases": [18, 9, 306]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.006, "consultas": 109, "entrada": 588, "salida": 2063, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.006, "consultas": 109, "entrada": 588, "salida": 2063, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.004, "consultas": 174, "entrada": 924, "salida": 3171, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.035, "consultas": 105, "entrada": 584, "salida": 2285, "rondas": 4, "fases": [27, 24, 54]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.016, "consultas": 105, "entrada": 584, "salida": 2285, "rondas": 4, "fases": [27, 24, 54]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.019, "consultas": 130, "entrada": 757, "salida": 2321, "rondas": 4, "fases": [28, 21, 81]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.029, "consultas": 105, "entrada": 584, "salida": 2285, "rondas": 4, "fases": [27, 24, 54]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.016, "consultas": 105, "entrada": 584, "salida": 2285, "rondas": 4, "fases": [27, 24, 54]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.017, "consultas": 105, "entrada": 584, "salida": 2285, "rondas": 4, "fases": [27, 24, 54]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.004, "consultas": 109, "entrada": 588, "salida": 2063, "rondas": 0, "fases": [57, 0, 52]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.004, "consultas": 109, "entrada": 588, "salida": 2063, "rondas": 0, "fases": [57, 0, 52]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.004, "consultas": 109, "entrada": 588, "salida": 2063, "rondas": 0, "fases": [57, 0, 52]}
+{"sem": 104, "fam": "una", "i": 25, "n": 3, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.084, "consultas": 105, "entrada": 593, "salida": 2267, "rondas": 4, "fases": [28, 22, 55]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.002, "consultas": 47, "entrada": 245, "salida": 582, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.002, "consultas": 47, "entrada": 245, "salida": 582, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 54, "entrada": 272, "salida": 590, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.003, "consultas": 41, "entrada": 220, "salida": 589, "rondas": 3, "fases": [17, 9, 15]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 41, "entrada": 220, "salida": 589, "rondas": 3, "fases": [17, 9, 15]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.002, "consultas": 34, "entrada": 181, "salida": 515, "rondas": 3, "fases": [18, 2, 14]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.003, "consultas": 41, "entrada": 220, "salida": 589, "rondas": 3, "fases": [17, 9, 15]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 41, "entrada": 220, "salida": 589, "rondas": 3, "fases": [17, 9, 15]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 41, "entrada": 220, "salida": 589, "rondas": 3, "fases": [17, 9, 15]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 40, "entrada": 204, "salida": 505, "rondas": 0, "fases": [26, 0, 14]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.001, "consultas": 40, "entrada": 204, "salida": 505, "rondas": 0, "fases": [26, 0, 14]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 40, "entrada": 204, "salida": 505, "rondas": 0, "fases": [26, 0, 14]}
+{"sem": 104, "fam": "una", "i": 26, "n": 2, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.008, "consultas": 39, "entrada": 204, "salida": 539, "rondas": 3, "fases": [17, 9, 13]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.002, "consultas": 26, "entrada": 123, "salida": 360, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.002, "consultas": 26, "entrada": 123, "salida": 360, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 30, "entrada": 136, "salida": 380, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.004, "consultas": 31, "entrada": 162, "salida": 530, "rondas": 4, "fases": [13, 11, 7]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 31, "entrada": 162, "salida": 530, "rondas": 4, "fases": [13, 11, 7]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.002, "consultas": 25, "entrada": 130, "salida": 433, "rondas": 4, "fases": [11, 6, 8]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.004, "consultas": 31, "entrada": 162, "salida": 530, "rondas": 4, "fases": [13, 11, 7]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 31, "entrada": 162, "salida": 530, "rondas": 4, "fases": [13, 11, 7]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 31, "entrada": 162, "salida": 530, "rondas": 4, "fases": [13, 11, 7]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 22, "entrada": 102, "salida": 306, "rondas": 0, "fases": [14, 0, 8]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.001, "consultas": 22, "entrada": 102, "salida": 306, "rondas": 0, "fases": [14, 0, 8]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 22, "entrada": 102, "salida": 306, "rondas": 0, "fases": [14, 0, 8]}
+{"sem": 104, "fam": "una", "i": 27, "n": 2, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.007, "consultas": 30, "entrada": 157, "salida": 521, "rondas": 4, "fases": [13, 11, 6]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.008, "consultas": 59, "entrada": 255, "salida": 879, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.007, "consultas": 59, "entrada": 255, "salida": 879, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 48, "entrada": 195, "salida": 607, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.014, "consultas": 74, "entrada": 391, "salida": 1337, "rondas": 5, "fases": [36, 23, 15]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 74, "entrada": 391, "salida": 1337, "rondas": 5, "fases": [36, 23, 15]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.011, "consultas": 55, "entrada": 247, "salida": 880, "rondas": 5, "fases": [29, 13, 13]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.013, "consultas": 74, "entrada": 391, "salida": 1349, "rondas": 5, "fases": [36, 23, 15]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.014, "consultas": 75, "entrada": 397, "salida": 1372, "rondas": 5, "fases": [36, 23, 16]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.012, "consultas": 78, "entrada": 411, "salida": 1431, "rondas": 5, "fases": [36, 23, 19]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 58, "entrada": 249, "salida": 848, "rondas": 0, "fases": [48, 0, 10]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 59, "entrada": 255, "salida": 883, "rondas": 0, "fases": [48, 0, 11]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.003, "consultas": 59, "entrada": 255, "salida": 883, "rondas": 0, "fases": [48, 0, 11]}
+{"sem": 104, "fam": "una", "i": 28, "n": 3, "m": 7, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.022, "consultas": 72, "entrada": 379, "salida": 1261, "rondas": 5, "fases": [36, 23, 13]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.003, "consultas": 70, "entrada": 432, "salida": 821, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 70, "entrada": 432, "salida": 821, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 94, "entrada": 544, "salida": 1013, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.004, "consultas": 71, "entrada": 443, "salida": 842, "rondas": 2, "fases": [18, 5, 48]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 71, "entrada": 443, "salida": 842, "rondas": 2, "fases": [18, 5, 48]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.003, "consultas": 68, "entrada": 433, "salida": 823, "rondas": 2, "fases": [15, 4, 49]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.004, "consultas": 71, "entrada": 443, "salida": 842, "rondas": 2, "fases": [18, 5, 48]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 71, "entrada": 443, "salida": 842, "rondas": 2, "fases": [18, 5, 48]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 71, "entrada": 443, "salida": 842, "rondas": 2, "fases": [18, 5, 48]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 70, "entrada": 432, "salida": 821, "rondas": 0, "fases": [22, 0, 48]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 70, "entrada": 432, "salida": 821, "rondas": 0, "fases": [22, 0, 48]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 70, "entrada": 432, "salida": 821, "rondas": 0, "fases": [22, 0, 48]}
+{"sem": 104, "fam": "una", "i": 29, "n": 2, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.009, "consultas": 70, "entrada": 412, "salida": 771, "rondas": 2, "fases": [18, 5, 47]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.006, "consultas": 94, "entrada": 577, "salida": 1241, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.006, "consultas": 94, "entrada": 577, "salida": 1241, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.002, "consultas": 147, "entrada": 816, "salida": 1520, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.013, "consultas": 71, "entrada": 418, "salida": 855, "rondas": 3, "fases": [25, 7, 39]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.012, "consultas": 71, "entrada": 418, "salida": 855, "rondas": 3, "fases": [25, 7, 39]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.011, "consultas": 68, "entrada": 394, "salida": 814, "rondas": 3, "fases": [25, 4, 39]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.013, "consultas": 71, "entrada": 422, "salida": 868, "rondas": 3, "fases": [25, 7, 39]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.012, "consultas": 71, "entrada": 422, "salida": 868, "rondas": 3, "fases": [25, 7, 39]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.014, "consultas": 95, "entrada": 566, "salida": 1126, "rondas": 3, "fases": [25, 7, 63]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 87, "entrada": 486, "salida": 965, "rondas": 0, "fases": [48, 0, 39]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 89, "entrada": 502, "salida": 1001, "rondas": 0, "fases": [48, 0, 41]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.004, "consultas": 114, "entrada": 651, "salida": 1264, "rondas": 0, "fases": [48, 0, 66]}
+{"sem": 104, "fam": "una", "i": 30, "n": 3, "m": 6, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.02, "consultas": 69, "entrada": 397, "salida": 801, "rondas": 3, "fases": [25, 7, 37]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.009, "consultas": 156, "entrada": 950, "salida": 3539, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.008, "consultas": 156, "entrada": 950, "salida": 3539, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.008, "consultas": 363, "entrada": 2085, "salida": 6649, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.018, "consultas": 119, "entrada": 742, "salida": 2774, "rondas": 3, "fases": [21, 16, 82]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.013, "consultas": 119, "entrada": 742, "salida": 2774, "rondas": 3, "fases": [21, 16, 82]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.015, "consultas": 123, "entrada": 797, "salida": 2994, "rondas": 3, "fases": [19, 13, 91]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.018, "consultas": 119, "entrada": 742, "salida": 2774, "rondas": 3, "fases": [21, 16, 82]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.013, "consultas": 119, "entrada": 742, "salida": 2774, "rondas": 3, "fases": [21, 16, 82]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.012, "consultas": 119, "entrada": 742, "salida": 2774, "rondas": 3, "fases": [21, 16, 82]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.004, "consultas": 120, "entrada": 735, "salida": 2723, "rondas": 0, "fases": [39, 0, 81]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.004, "consultas": 120, "entrada": 735, "salida": 2723, "rondas": 0, "fases": [39, 0, 81]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.004, "consultas": 120, "entrada": 735, "salida": 2723, "rondas": 0, "fases": [39, 0, 81]}
+{"sem": 104, "fam": "una", "i": 31, "n": 3, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.035, "consultas": 118, "entrada": 736, "salida": 2768, "rondas": 3, "fases": [21, 16, 81]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.006, "consultas": 78, "entrada": 560, "salida": 2482, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.005, "consultas": 78, "entrada": 560, "salida": 2482, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.006, "consultas": 254, "entrada": 1792, "salida": 7388, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.008, "consultas": 73, "entrada": 553, "salida": 2554, "rondas": 1, "fases": [4, 4, 65]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 73, "entrada": 553, "salida": 2554, "rondas": 1, "fases": [4, 4, 65]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.003, "consultas": 72, "entrada": 537, "salida": 2436, "rondas": 1, "fases": [7, 1, 64]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.01, "consultas": 73, "entrada": 553, "salida": 2554, "rondas": 1, "fases": [4, 4, 65]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 73, "entrada": 553, "salida": 2554, "rondas": 1, "fases": [4, 4, 65]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.003, "consultas": 73, "entrada": 553, "salida": 2554, "rondas": 1, "fases": [4, 4, 65]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 560, "salida": 2482, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 560, "salida": 2482, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.003, "consultas": 78, "entrada": 560, "salida": 2482, "rondas": 0, "fases": [14, 0, 64]}
+{"sem": 104, "fam": "una", "i": 32, "n": 2, "m": 3, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.023, "consultas": 73, "entrada": 553, "salida": 2554, "rondas": 1, "fases": [4, 4, 65]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.005, "consultas": 42, "entrada": 246, "salida": 814, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 42, "entrada": 246, "salida": 814, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.001, "consultas": 62, "entrada": 336, "salida": 966, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.004, "consultas": 46, "entrada": 274, "salida": 899, "rondas": 3, "fases": [10, 7, 29]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.002, "consultas": 46, "entrada": 274, "salida": 899, "rondas": 3, "fases": [10, 7, 29]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.002, "consultas": 44, "entrada": 267, "salida": 841, "rondas": 3, "fases": [10, 4, 30]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.003, "consultas": 43, "entrada": 252, "salida": 855, "rondas": 3, "fases": [10, 7, 26]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 46, "entrada": 274, "salida": 899, "rondas": 3, "fases": [10, 7, 29]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.002, "consultas": 50, "entrada": 296, "salida": 949, "rondas": 3, "fases": [10, 7, 33]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 42, "entrada": 246, "salida": 814, "rondas": 0, "fases": [14, 0, 28]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 42, "entrada": 246, "salida": 814, "rondas": 0, "fases": [14, 0, 28]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.002, "consultas": 46, "entrada": 268, "salida": 864, "rondas": 0, "fases": [14, 0, 32]}
+{"sem": 104, "fam": "una", "i": 33, "n": 2, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.009, "consultas": 43, "entrada": 252, "salida": 855, "rondas": 3, "fases": [10, 7, 26]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.003, "consultas": 53, "entrada": 329, "salida": 792, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.003, "consultas": 53, "entrada": 329, "salida": 792, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.002, "consultas": 78, "entrada": 464, "salida": 1056, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.006, "consultas": 38, "entrada": 242, "salida": 615, "rondas": 3, "fases": [12, 6, 20]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 38, "entrada": 242, "salida": 615, "rondas": 3, "fases": [12, 6, 20]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.003, "consultas": 36, "entrada": 232, "salida": 593, "rondas": 3, "fases": [11, 3, 22]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.007, "consultas": 38, "entrada": 242, "salida": 615, "rondas": 3, "fases": [12, 6, 20]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 38, "entrada": 242, "salida": 615, "rondas": 3, "fases": [12, 6, 20]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.003, "consultas": 38, "entrada": 242, "salida": 615, "rondas": 3, "fases": [12, 6, 20]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.001, "consultas": 38, "entrada": 232, "salida": 578, "rondas": 0, "fases": [18, 0, 20]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.001, "consultas": 38, "entrada": 232, "salida": 578, "rondas": 0, "fases": [18, 0, 20]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.001, "consultas": 38, "entrada": 232, "salida": 578, "rondas": 0, "fases": [18, 0, 20]}
+{"sem": 104, "fam": "una", "i": 34, "n": 2, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.017, "consultas": 37, "entrada": 232, "salida": 580, "rondas": 3, "fases": [12, 6, 19]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.007, "consultas": 191, "entrada": 1171, "salida": 2046, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.007, "consultas": 191, "entrada": 1171, "salida": 2046, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.007, "consultas": 444, "entrada": 2571, "salida": 4176, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.016, "consultas": 177, "entrada": 1121, "salida": 1974, "rondas": 2, "fases": [26, 7, 144]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.013, "consultas": 177, "entrada": 1121, "salida": 1974, "rondas": 2, "fases": [26, 7, 144]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.015, "consultas": 182, "entrada": 1161, "salida": 2082, "rondas": 2, "fases": [26, 6, 150]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.017, "consultas": 177, "entrada": 1121, "salida": 1974, "rondas": 2, "fases": [26, 7, 144]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.015, "consultas": 177, "entrada": 1121, "salida": 1974, "rondas": 2, "fases": [26, 7, 144]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.013, "consultas": 177, "entrada": 1121, "salida": 1974, "rondas": 2, "fases": [26, 7, 144]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.004, "consultas": 191, "entrada": 1171, "salida": 2046, "rondas": 0, "fases": [48, 0, 143]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.004, "consultas": 191, "entrada": 1171, "salida": 2046, "rondas": 0, "fases": [48, 0, 143]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.005, "consultas": 191, "entrada": 1171, "salida": 2046, "rondas": 0, "fases": [48, 0, 143]}
+{"sem": 104, "fam": "una", "i": 35, "n": 3, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.033, "consultas": 145, "entrada": 920, "salida": 1616, "rondas": 2, "fases": [26, 7, 112]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.011, "consultas": 191, "entrada": 1276, "salida": 4976, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.011, "consultas": 191, "entrada": 1276, "salida": 4976, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.01, "consultas": 444, "entrada": 2814, "salida": 10000, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.037, "consultas": 200, "entrada": 1386, "salida": 5537, "rondas": 4, "fases": [25, 17, 158]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.02, "consultas": 200, "entrada": 1386, "salida": 5537, "rondas": 4, "fases": [25, 17, 158]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.026, "consultas": 219, "entrada": 1520, "salida": 5609, "rondas": 4, "fases": [23, 17, 179]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.035, "consultas": 200, "entrada": 1386, "salida": 5537, "rondas": 4, "fases": [25, 17, 158]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.018, "consultas": 200, "entrada": 1386, "salida": 5537, "rondas": 4, "fases": [25, 17, 158]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.02, "consultas": 200, "entrada": 1386, "salida": 5537, "rondas": 4, "fases": [25, 17, 158]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.007, "consultas": 191, "entrada": 1276, "salida": 4976, "rondas": 0, "fases": [48, 0, 143]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.006, "consultas": 191, "entrada": 1276, "salida": 4976, "rondas": 0, "fases": [48, 0, 143]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.006, "consultas": 191, "entrada": 1276, "salida": 4976, "rondas": 0, "fases": [48, 0, 143]}
+{"sem": 104, "fam": "una", "i": 36, "n": 3, "m": 5, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.105, "consultas": 196, "entrada": 1356, "salida": 5448, "rondas": 4, "fases": [25, 17, 154]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.018, "consultas": 390, "entrada": 2814, "salida": 7806, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.016, "consultas": 390, "entrada": 2814, "salida": 7806, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.018, "consultas": 1092, "entrada": 7107, "salida": 18564, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.029, "consultas": 379, "entrada": 2781, "salida": 7842, "rondas": 2, "fases": [16, 11, 352]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.021, "consultas": 379, "entrada": 2781, "salida": 7842, "rondas": 2, "fases": [16, 11, 352]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.018, "consultas": 373, "entrada": 2754, "salida": 7705, "rondas": 2, "fases": [17, 4, 352]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.029, "consultas": 379, "entrada": 2781, "salida": 7842, "rondas": 2, "fases": [16, 11, 352]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.018, "consultas": 379, "entrada": 2781, "salida": 7842, "rondas": 2, "fases": [16, 11, 352]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.018, "consultas": 379, "entrada": 2781, "salida": 7842, "rondas": 2, "fases": [16, 11, 352]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.01, "consultas": 390, "entrada": 2814, "salida": 7806, "rondas": 0, "fases": [39, 0, 351]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.01, "consultas": 390, "entrada": 2814, "salida": 7806, "rondas": 0, "fases": [39, 0, 351]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.011, "consultas": 390, "entrada": 2814, "salida": 7806, "rondas": 0, "fases": [39, 0, 351]}
+{"sem": 104, "fam": "una", "i": 37, "n": 3, "m": 4, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.067, "consultas": 370, "entrada": 2723, "salida": 7734, "rondas": 2, "fases": [16, 11, 343]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.018, "consultas": 282, "entrada": 2103, "salida": 10753, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.018, "consultas": 282, "entrada": 2103, "salida": 10753, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.021, "consultas": 849, "entrada": 5649, "salida": 25024, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.024, "consultas": 214, "entrada": 1654, "salida": 9080, "rondas": 2, "fases": [17, 7, 190]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.017, "consultas": 214, "entrada": 1654, "salida": 9080, "rondas": 2, "fases": [17, 7, 190]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.016, "consultas": 215, "entrada": 1652, "salida": 8935, "rondas": 2, "fases": [18, 5, 192]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.024, "consultas": 214, "entrada": 1654, "salida": 9080, "rondas": 2, "fases": [17, 7, 190]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.016, "consultas": 214, "entrada": 1654, "salida": 9080, "rondas": 2, "fases": [17, 7, 190]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.017, "consultas": 214, "entrada": 1654, "salida": 9080, "rondas": 2, "fases": [17, 7, 190]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.008, "consultas": 219, "entrada": 1653, "salida": 8970, "rondas": 0, "fases": [30, 0, 189]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.009, "consultas": 219, "entrada": 1653, "salida": 8970, "rondas": 0, "fases": [30, 0, 189]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.008, "consultas": 219, "entrada": 1653, "salida": 8970, "rondas": 0, "fases": [30, 0, 189]}
+{"sem": 104, "fam": "una", "i": 38, "n": 3, "m": 4, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.052, "consultas": 214, "entrada": 1632, "salida": 8740, "rondas": 2, "fases": [17, 7, 190]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "compacto", "ok": 1, "cpu": 0.004, "consultas": 82, "entrada": 560, "salida": 1643, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "compacto-azar", "ok": 1, "cpu": 0.004, "consultas": 82, "entrada": 560, "salida": 1643, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "anterior", "ok": 1, "cpu": 0.004, "consultas": 190, "entrada": 1280, "salida": 3495, "rondas": 0}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp+:azar", "ok": 1, "cpu": 0.006, "consultas": 80, "entrada": 559, "salida": 1662, "rondas": 1, "fases": [3, 5, 72]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 80, "entrada": 559, "salida": 1662, "rondas": 1, "fases": [3, 5, 72]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "TTT:Wp:lex", "ok": 1, "cpu": 0.003, "consultas": 84, "entrada": 583, "salida": 1668, "rondas": 1, "fases": [5, 4, 75]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "TTT:HSI+:azar", "ok": 1, "cpu": 0.006, "consultas": 80, "entrada": 559, "salida": 1662, "rondas": 1, "fases": [3, 5, 72]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "TTT:HSI:azar", "ok": 1, "cpu": 0.003, "consultas": 80, "entrada": 559, "salida": 1662, "rondas": 1, "fases": [3, 5, 72]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "TTT:W:azar", "ok": 1, "cpu": 0.003, "consultas": 80, "entrada": 559, "salida": 1662, "rondas": 1, "fases": [3, 5, 72]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "L*:Wp:azar", "ok": 1, "cpu": 0.003, "consultas": 82, "entrada": 560, "salida": 1643, "rondas": 0, "fases": [10, 0, 72]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "L*:HSI:azar", "ok": 1, "cpu": 0.002, "consultas": 82, "entrada": 560, "salida": 1643, "rondas": 0, "fases": [10, 0, 72]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "L*:W:azar", "ok": 1, "cpu": 0.002, "consultas": 82, "entrada": 560, "salida": 1643, "rondas": 0, "fases": [10, 0, 72]}
+{"sem": 104, "fam": "una", "i": 39, "n": 2, "m": 3, "N": 7, "met": "TTT:H+:azar", "ok": 1, "cpu": 0.013, "consultas": 79, "entrada": 552, "salida": 1643, "rondas": 1, "fases": [3, 5, 71]}

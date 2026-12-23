@@ -1,0 +1,7 @@
+ruido 0 error mediano con base aprendida 3.2994483964600587e-14  midiendolo todo 0.0
+ruido 1e-06 error mediano con base aprendida 6.292939614051154e-05  midiendolo todo 5.658269270360923e-06
+ruido 0.0001 error mediano con base aprendida 0.0076760035202281685  midiendolo todo 0.0005770570328780347
+ruido 0.01 error mediano con base aprendida 0.340373279585081  midiendolo todo 0.05803987078926902
+        0.21 real         0.18 user         0.02 sys
+            35012608  maximum resident set size
+            22069728  peak memory footprint

@@ -1,0 +1,24 @@
+== 1. ¿Que rango de t explica las cifras? (nº de pasos = bits-1 + unos-1, o solo unos)
+  t en [1,10000]: PHI-117 suma t 1.656.608 z=+3.1; pasos 5.808 con bits+unos z=+3.6, con bits-1+unos z=+10.2, bits+unos-2 z=+16.8 | PHI-114 suma t 2.709.030 z=+4.9; consultas 3.234 con unos z=+3.4
+  t en [1000,10000]: PHI-117 suma t 1.656.608 z=+0.1; pasos 5.808 con bits+unos z=-0.1, con bits-1+unos z=+8.7, bits+unos-2 z=+17.4 | PHI-114 suma t 2.709.030 z=+1.2; consultas 3.234 con unos z=+1.4
+  t en [1,11000]: PHI-117 suma t 1.656.608 z=+0.1; pasos 5.808 con bits+unos z=+2.2, con bits-1+unos z=+8.9, bits+unos-2 z=+15.5 | PHI-114 suma t 2.709.030 z=+1.0; consultas 3.234 con unos z=+2.8
+  t en [1,8191]: PHI-117 suma t 1.656.608 z=+10.4; pasos 5.808 con bits+unos z=+5.5, con bits-1+unos z=+12.0, bits+unos-2 z=+18.4 | PHI-114 suma t 2.709.030 z=+14.3; consultas 3.234 con unos z=+2.9
+  t en [1,16383]: PHI-117 suma t 1.656.608 z=-9.8; pasos 5.808 con bits+unos z=-4.1, con bits-1+unos z=+2.3, bits+unos-2 z=+8.6 | PHI-114 suma t 2.709.030 z=-11.8; consultas 3.234 con unos z=-3.1
+  preparacion 5.304 = 24 leyes x 17 estados x 13 duplicaciones (13 duplicaciones llegan a 2^13=8192 <= 10000 < 2^14): 5304
+== 2. Exponentes de PHI-119: multiplicaciones medias por exponente (documento 93,03 binario; 86,42 PHI base 4)
+  exponentes uniformes <2^63: binario 91.52; z del documento +15.35
+  exponentes uniformes <2^64: binario 93.02; z del documento +0.14
+  binario              mult  185977 (92.99/exp)    43.28 ms (min 40.72)
+  base 4 (la de PHI)   mult  172652 (86.33/exp)    54.17 ms (min 50.36)
+  base 8               mult  170275 (85.14/exp)    49.16 ms (min 46.78)
+  base 16              mult  175471 (87.74/exp)    47.09 ms (min 43.63)
+  deslizante w=3       mult  159802 (79.90/exp)    58.92 ms (min 54.77)
+  deslizante w=4       mult  159795 (79.90/exp)    54.87 ms (min 52.48)
+  pow de Python        mult       0 (0.00/exp)    31.04 ms (min 28.87)
+== 3. Potencia afin f^t(x) mod p, 300 predicciones con t en [1000,10000]
+  pasos directos 1,608,129
+  iterar                        128.281 ms (min 109.871)
+  composicion binaria (PHI)       0.992 ms (min 0.898)
+  formula cerrada+pow             0.434 ms (min 0.421)
+  composicion en lote numpy       0.405 ms (min 0.329)
+== 4. PHI-51/52: coste fisico por operacion: 366.603828398131 ns antes; 642.9457005252151 ns despues -> cada operacion sale 1.7537888333969536 veces mas cara

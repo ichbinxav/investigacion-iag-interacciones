@@ -1,0 +1,28 @@
+{
+ "caso": "digitos 0-3 binarizados",
+ "pares_indistinguibles": 0,
+ "optimo_probado": false,
+ "n_ajuste": 480,
+ "n_examen": 240,
+ "d": 64,
+ "conflictos": 86311,
+ "optimo": 9,
+ "S": [
+  4,
+  10,
+  19,
+  20,
+  27,
+  35,
+  36,
+  44,
+  61
+ ],
+ "restricciones_usadas": 423,
+ "iteraciones": -10,
+ "voraz": 11,
+ "cota_lp_sobre_K": 5.757,
+ "examen_patron_nuevo": 34,
+ "examen_contradice": 11,
+ "segundos": 23.56
+}

@@ -1,0 +1,21 @@
+{
+ "prueba": "politicas_300",
+ "programa": "politicas_contexto/analisis.py",
+ "sha_programa": "2e871f6d8e95be7a",
+ "rutas_cambiadas": [],
+ "args": [
+  "300"
+ ],
+ "codigo": 0,
+ "segundos": 7.9,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "resultados/resumen.jsonl",
+   "publicado": "politicas_contexto/resultados/resumen_N300.jsonl",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

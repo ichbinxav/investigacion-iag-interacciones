@@ -1,0 +1,20 @@
+Cruce cobertura de evidencia x acierto (contención), agregado sobre 19 políticas x 350 preguntas
+
+[todas]  pares=6650
+  evidencia completa: 5044 pares, acierto 2076 (41.2%)
+  evidencia incompleta: 1606 pares, acierto 367 (22.9%)
+  razón de momios (odds ratio) = 2.36
+  pérdidas frente a contexto completo: 166 con evidencia completa, 128 con evidencia incompleta (de 1748 pares donde el completo acierta)
+
+[seleccion]  pares=4200
+  evidencia completa: 4114 pares, acierto 1705 (41.4%)
+  evidencia incompleta: 86 pares, acierto 8 (9.3%)
+  razón de momios (odds ratio) = 6.90
+  pérdidas frente a contexto completo: 128 con evidencia completa, 0 con evidencia incompleta (de 1104 pares donde el completo acierta)
+
+[recuperacion]  pares=2450
+  evidencia completa: 930 pares, acierto 371 (39.9%)
+  evidencia incompleta: 1520 pares, acierto 359 (23.6%)
+  razón de momios (odds ratio) = 2.15
+  pérdidas frente a contexto completo: 38 con evidencia completa, 128 con evidencia incompleta (de 644 pares donde el completo acierta)
+

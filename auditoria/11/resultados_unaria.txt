@@ -1,0 +1,15 @@
+
+n 7 d 3 mundos validos 60/60 correctos; lecturas por mundo {'publicado': 171, 'diagonal': 63, 'una vuelta': 63, 'dos vueltas': 126}
+una puerta (x_j=b) publicado  16.2 % [13.0; 20.2] | diagonal 100.0 % [99.0; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas   0.0 % [0.0; 1.0]
+una puerta, tabla al azar publicado   0.0 % [0.0; 1.0] | diagonal 100.0 % [99.0; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas   0.0 % [0.0; 1.0]
+doble puerta sobre permutacion publicado  72.2 % [67.7; 76.4] | diagonal 100.0 % [99.0; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas  65.5 % [60.7; 70.0]
+suma de dos (x_j+x_k=b) publicado   0.0 % [0.0; 1.0] | diagonal 100.0 % [99.0; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas  12.2 % [9.4; 15.8]
+un solo estado distinto publicado  96.0 % [93.6; 97.5] | diagonal 100.0 % [99.0; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas  96.5 % [94.2; 97.9]
+
+n 5 d 4 mundos validos 60/60 correctos; lecturas por mundo {'publicado': 204, 'diagonal': 60, 'una vuelta': 60, 'dos vueltas': 120}
+una puerta (x_j=b) publicado  19.5 % [15.9; 23.7] | diagonal 100.0 % [99.0; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas   0.0 % [0.0; 1.0]
+una puerta, tabla al azar publicado   0.0 % [0.0; 1.0] | diagonal  99.8 % [98.6; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas   0.0 % [0.0; 1.0]
+doble puerta sobre permutacion publicado  65.0 % [60.2; 69.5] | diagonal 100.0 % [99.0; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas  60.2 % [55.4; 64.9]
+suma de dos (x_j+x_k=b) publicado   0.0 % [0.0; 1.0] | diagonal 100.0 % [99.0; 100.0] | una vuelta  99.8 % [98.6; 100.0] | dos vueltas  18.2 % [14.8; 22.3]
+un solo estado distinto publicado  98.5 % [96.8; 99.3] | diagonal 100.0 % [99.0; 100.0] | una vuelta 100.0 % [99.0; 100.0] | dos vueltas  98.5 % [96.8; 99.3]
+$PY sondeos.py $S/h90 unaria 400  7.39s user 0.09s system 23% cpu 31.579 total

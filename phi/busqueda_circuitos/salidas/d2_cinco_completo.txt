@@ -1,0 +1,6 @@
+compilar: 0.29 s CPU
+GL(4,2): 20160 estados, 241920 transiciones, 0.509 ms CPU por tabla completa
+GL(5,2): 9999360 estados, 199987200 transiciones, CPU 0.53 s, reloj 0.53 s; tabla 33,6 MB
+por distancia [1, 20, 260, 2570, 19680, 117860, 540470, 1769710, 3571175, 3225310, 736540, 15740, 24] media 8.1448
+extraer circuito completo: 0.64 us cada uno; media de puertas 8.155
+circuitos comprobados 2000, malos 0

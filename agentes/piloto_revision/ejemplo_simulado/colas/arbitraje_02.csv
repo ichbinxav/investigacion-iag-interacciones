@@ -1,0 +1,17 @@
+﻿orden;caso;opcion_1;opcion_2;respuesta_arbitro;arbitro;nota
+4;C020127;aceptar;pedir datos;aceptar;R2;
+6;C065219;rechazar;aceptar;rechazar;R2;
+20;C123624;aceptar;pedir datos;aceptar;R2;
+25;C422202;rechazar;pedir datos;pedir datos;R2;
+46;C020350;rechazar;aceptar;rechazar;R2;
+50;C020208;aceptar;pedir datos;pedir datos;R2;
+58;C154570;rechazar;aceptar;aceptar;R2;
+63;C020119;aceptar;pedir datos;pedir datos;R2;
+64;C020032;rechazar;pedir datos;rechazar;R2;
+70;C698935;rechazar;aceptar;rechazar;R2;
+73;C982361;rechazar;pedir datos;rechazar;R2;
+76;C020204;rechazar;NS;rechazar;R2;
+81;C020277;pedir datos;rechazar;pedir datos;R2;
+85;C020155;aceptar;rechazar;rechazar;R2;
+105;C020188;rechazar;pedir datos;rechazar;R2;
+106;C020054;aceptar;pedir datos;aceptar;R2;

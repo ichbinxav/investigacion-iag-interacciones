@@ -1,0 +1,47 @@
+[turno] empieza 09:03:24
+H listas 42
+2 codec                  res 0.08157 cal 0.08046 1167360 45
+2 codec optima           res 0.07289 cal 0.07206 1167360 47
+2 comp                   res 0.04713 cal 0.03973 1167360 50
+2 comp optima            res 0.03985 cal 0.03355 1167360 53
+2 comp sin escala        res 0.03922 cal 0.03307 1157632 57
+2 RTN mse                res 0.16797 cal 0.16740 1157632 59
+2 GPTQ mse               res 0.08671 cal 0.07458 1157632 62
+2 GPTQ minmax            res 0.20788 cal 0.17954 1157632 64
+3 codec                  res 0.02156 cal 0.02118 1712128 67
+3 codec optima           res 0.01901 cal 0.01874 1712128 70
+3 comp                   res 0.01227 cal 0.01022 1712128 73
+3 comp optima            res 0.01024 cal 0.00853 1712128 77
+3 comp sin escala        res 0.01009 cal 0.00842 1702400 80
+3 RTN mse                res 0.04912 cal 0.04902 1702400 82
+3 GPTQ mse               res 0.02341 cal 0.01979 1702400 85
+3 GPTQ minmax            res 0.03701 cal 0.03130 1702400 88
+4 codec                  res 0.00559 cal 0.00550 2256896 90
+4 codec optima           res 0.00491 cal 0.00487 2256896 93
+4 comp                   res 0.00316 cal 0.00262 2256896 97
+4 comp optima            res 0.00264 cal 0.00219 2256896 100
+4 comp sin escala        res 0.00260 cal 0.00216 2247168 104
+4 RTN mse                res 0.01315 cal 0.01312 2247168 106
+4 GPTQ mse               res 0.00642 cal 0.00541 2247168 109
+4 GPTQ minmax            res 0.00797 cal 0.00673 2247168 111
+4 GPTQ oficial           res 0.01072 cal 0.01065 0 112
+memoria MB 1554.625 mps 40.6875
+      113.89 real       108.32 user         2.87 sys
+          1630142464  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              129073  page reclaims
+                 213  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  12  voluntary context switches
+              101139  involuntary context switches
+        488267916161  instructions retired
+        193077393132  cycles elapsed
+          1087326344  peak memory footprint
+[turno] acaba 09:05:18 codigo 0

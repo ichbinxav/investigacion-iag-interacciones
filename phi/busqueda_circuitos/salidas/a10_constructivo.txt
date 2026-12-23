@@ -1,0 +1,5 @@
+objetivos al azar resueltos 1162/3000; largo construido 23.94, optimo 19.22, optimos 32.7 %; 11 us cada uno
+los 40 objetivos de PHI-21: largo construido 447 optimo 416 optimos 18 /40; 0.47 ms en total
+ejecutar 200 programas x 124 entradas, primitivas   :  1365 pasos, 12.0 ms
+ejecutar 200 programas x 124 entradas, con macros   :   900 pasos, 8.9 ms
+ejecutar 200 programas x 124 entradas, plegado ax+b :   200 pasos, 3.2 ms

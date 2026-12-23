@@ -1,0 +1,7 @@
+documentos semilla 1: aprende con 1101 en 14 s; prueba 472; elegida tabla {}
+  núcleo      coste   731.78  ahorro 0.324  fallos 0.0191
+  k primeros por BM25  coste  1082.32  ahorro 0.000  fallos 0.0000  10.0  núcleo/rival 0.676 [0.650, 0.704]
+  BM25 con umbral      coste  1080.03  ahorro 0.002  fallos 0.0021  -0.01  núcleo/rival 0.678 [0.651, 0.706]
+  k primeros por enlace coste   972.85  ahorro 0.101  fallos 0.0085  9.0  núcleo/rival 0.752 [0.723, 0.783]
+  enlace con umbral    coste   747.49  ahorro 0.309  fallos 0.0085  -0.33  núcleo/rival 0.979 [0.936, 1.025]
+  selector histórico   coste   473.97  ahorro 0.562  fallos 0.0021

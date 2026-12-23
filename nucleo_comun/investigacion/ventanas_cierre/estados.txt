@@ -1,0 +1,7 @@
+n<=2 estados=12 regla no optima=0 | desigualdades=8 fallos=0 peor=0
+n<=3 estados=144 regla no optima=0 | desigualdades=160 fallos=0 peor=0
+n<=4 estados=880 regla no optima=0 | desigualdades=1296 fallos=0 peor=0
+n<=5 estados=4652 regla no optima=0 | desigualdades=9616 fallos=0 peor=0
+n<=6 estados=20808 regla no optima=0 | desigualdades=54984 fallos=0 peor=0
+n<=7 estados=88680 regla no optima=0 | desigualdades=304920 fallos=0 peor=0
+n<=8 estados=349776 regla no optima=0 | desigualdades=1480640 fallos=0 peor=0

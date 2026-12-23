@@ -1,0 +1,3 @@
+p=31, 200 objetivos al azar: longitud -34.2 ± 0.7 %; expansiones parando al extraer +100.1 ± 4.8 %, al generar +27.4 ± 4.9 %  (documento -34,11 y +104,38)
+p=43, 200 objetivos al azar: longitud -36.2 ± 0.6 %; expansiones parando al extraer +100.0 ± 4.8 %, al generar +26.1 ± 4.6 %  (documento -34,11 y +104,38)
+p=61, 200 objetivos al azar: longitud -37.9 ± 0.6 %; expansiones parando al extraer +100.1 ± 3.6 %, al generar +47.3 ± 4.1 %  (documento -34,11 y +104,38)

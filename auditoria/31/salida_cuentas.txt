@@ -1,0 +1,4 @@
+attn suben 16 bajan 1 igual 7
+{'L00.attn': -0.44, 'L01.attn': 0.5, 'L03.attn': 1.0, 'L04.attn': 1.0, 'L05.attn': 1.0, 'L06.attn': 2.0, 'L07.attn': 0.94, 'L08.attn': 1.0, 'L09.attn': 1.0, 'L10.attn': 1.0, 'L12.attn': 2.0, 'L14.attn': 1.0, 'L15.attn': 1.0, 'L17.attn': 2.0, 'L18.attn': 1.0, 'L19.attn': 1.0, 'L20.attn': 0.94}
+mlp suben 2 bajan 13 igual 9
+{'L00.mlp': -0.35, 'L01.mlp': -1.32, 'L04.mlp': -0.25, 'L06.mlp': -0.15, 'L07.mlp': 1.0, 'L08.mlp': -0.24, 'L09.mlp': -0.09, 'L10.mlp': -0.15, 'L11.mlp': -0.05, 'L12.mlp': -0.17, 'L13.mlp': -0.11, 'L14.mlp': -0.36, 'L15.mlp': -0.65, 'L17.mlp': 0.61, 'L18.mlp': -0.32}

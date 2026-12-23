@@ -1,0 +1,14 @@
+6396.0 6396.0 6396.0
+modulos con 6396 estados: (29, 47, 59)
+modulos con 6396 estados: (31, 43, 61)
+modulos con 6396 estados: (17, 19, 29, 71)
+  p 31 930 media con solo 9x 5.727
+  p 31 930 media con solo 4x 6.075
+  p 31 930 media con solo 2x+2 5.756
+  p 43 1806 media con solo 9x 6.503
+  p 43 1806 media con solo 4x 6.501
+  p 43 1806 media con solo 2x+2 6.691
+  p 61 3660 media con solo 9x 7.514
+  p 61 3660 media con solo 4x 8.551
+  p 61 3660 media con solo 2x+2 8.364
+(31, 43, 61) esperado: instrucciones 4833 +- 51 (4.838, 4.824) ; macros 3078 +- 27 (3.083, 3.072) ; expansiones desde cero 1917900 +- 51267 (1.934.913)

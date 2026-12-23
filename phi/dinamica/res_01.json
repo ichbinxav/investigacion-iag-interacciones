@@ -1,0 +1,128 @@
+{
+ "productos": {
+  "PHI-36  6000 = 120*50": true,
+  "PHI-121 300 = 3*100": true,
+  "PHI-127 120 variables = 60*2": true,
+  "PHI-127 30720 = 60*512": true,
+  "PHI-127 256 a 4 = 2^8 a 2^2": true,
+  "PHI-130 280 estados = 40*7": true,
+  "PHI-133 216 = 36*6": true,
+  "PHI-136 12000 = 60*200": true,
+  "PHI-146 1440 = 30*16*3": true,
+  "PHI-146 96000 = 30*16*200": true,
+  "PHI-150 9000 = 30*300": true
+ },
+ "intervalos95": {
+  "PHI-150 19/30 estructuras": [
+   0.6333333333333333,
+   0.43855984901195755,
+   0.8007013749879655
+  ],
+  "PHI-150 30/30 cambios (cota inferior unilateral)": 0.9049661471446958,
+  "PHI-36 120/120 (cota inferior unilateral)": 0.9753445989443437,
+  "PHI-36 40/40 controles: aceptacion falsa como mucho": 0.07215752450551455,
+  "PHI-127 30/30 controles: aceptacion falsa como mucho": 0.09503385285530411,
+  "PHI-139 0/400: alarma falsa por paso como mucho": 0.007461355528799602,
+  "PHI-139 pasos seguidos sin alarma garantizados (1/cota)": 134.02390438844054,
+  "PHI-139 si la unidad es la prueba entera (n=1)": 0.95,
+  "PHI-139 ceros de n necesarios para acreditar 1e-3 / 1e-4 por paso": [
+   2995,
+   29956
+  ],
+  "PHI-146 0 falsas aristas de 30*(240-48)=5760: tasa como mucho": 0.0005199571839904941
+ },
+ "prob_alguna_alarma_en_400_pasos_si_tasa_es_la_cota": 0.9499999999999992,
+ "PHI-133 14/36 vs 12/36 Fisher p": 0.8064854397755498,
+ "PHI-133 azar ya acierta (si dimension uniforme 1..3)": 0.48298054286637887,
+ "PHI-139 409 vs 599: ahorro %": 31.71953255425709,
+ "PHI-139 0.349247 vs 0.35: error relativo %": 0.2151428571428582,
+ "PHI-121 microsegundos por expresion": 5.443434499049967,
+ "PHI-130 consultas por automata": 124.85,
+ "PHI-124 q -> [cota peor caso, media minima]": {
+  "2": [
+   10,
+   9.654402102496714
+  ],
+  "3": [
+   7,
+   6.063074901445466
+  ],
+  "4": [
+   5,
+   4.885676741130092
+  ],
+  "5": [
+   5,
+   4.223390275952694
+  ],
+  "6": [
+   4,
+   3.859395532194481
+  ],
+  "7": [
+   4,
+   3.6412614980289093
+  ],
+  "8": [
+   4,
+   3.3745072273324572
+  ],
+  "9": [
+   4,
+   3.0473061760841
+  ],
+  "10": [
+   3,
+   2.9658344283837055
+  ],
+  "11": [
+   3,
+   2.9250985545335086
+  ]
+ },
+ "PHI-124 medias comunicadas (activo, secuencial)": [
+  4.35,
+  30.2
+ ],
+ "PHI-121 tablas en {0,1}": {
+  "a-b(2a-1)": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "a+b-2ab": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "(a-b)^2": [
+   0,
+   1,
+   1,
+   0
+  ],
+  "a^b": [
+   0,
+   1,
+   1,
+   0
+  ]
+ },
+ "PHI-121 fuera de {0,1}: valor en (2,3)": {
+  "a-b(2a-1)": -7,
+  "a+b-2ab": -7,
+  "(a-b)^2": 1,
+  "a^b": 1
+ },
+ "campo": {
+  "ganancia uniforme 0.78+2*0.15": 1.08,
+  "punto fijo uniforme no nulo (1.08-1)/0.08": 1.0000000000000009,
+  "multiplicadores en u=1: min,max": [
+   0.32,
+   0.9199999999999999
+  ],
+  "multiplicador uniforme en u=0 (inestable si >1)": 1.08
+ }
+}

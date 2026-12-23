@@ -1,0 +1,9 @@
+distancia media 5.65
+A* filas distintas                                           trans  128904  ms mediana    99.1 min    86.4  razon con filas 1.00 [1.00, 1.00]
+A* filas + 6 proyecciones, sin preparacion                   trans   40824  ms mediana   117.1 min    95.4  razon con filas 1.11 [1.07, 1.21]
+A* filas + 6 proyecciones, con preparacion                   trans   55944  ms mediana   114.1 min    98.6  razon con filas 1.15 [1.12, 1.21]
+A* proyecciones con h recordada entre problemas, con prep.   trans   55944  ms mediana    74.3 min    63.6  razon con filas 0.74 [0.71, 0.81]
+bidireccional por capas (PHI-95..98)                         trans  351744  ms mediana   121.6 min    96.2  razon con filas 1.11 [1.04, 1.16]
+bidireccional, corta al tocar                                trans  184180  ms mediana    58.9 min    51.1  razon con filas 0.59 [0.57, 0.62]
+mapa unico + 100 lecturas                                    trans  241920  ms mediana    61.2 min    50.3  razon con filas 0.60 [0.57, 0.66]
+documento: 128.904 -> 40.824 transiciones; 107,35 -> 148,29 ms (razon 1,38)

@@ -1,0 +1,17 @@
+{
+ "prueba": "ideas_codigos",
+ "programa": "tres_ideas/bf_EI.py",
+ "sha_programa": "7d90343573ddd8df",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 2.9,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

@@ -1,0 +1,644 @@
+{
+ "directa": {
+  "cambia_celda": {
+   "1": {
+    "K_fijo": {
+     "media": 28.0,
+     "p95": 28.0,
+     "fallos": 12,
+     "riesgo_pct": 0.8
+    },
+    "umbral_prevision": {
+     "media": 12.755,
+     "p95": 20.0,
+     "fallos": 18,
+     "riesgo_pct": 1.2
+    },
+    "riesgo_con_energia": {
+     "media": 5.929,
+     "p95": 15.0,
+     "fallos": 7,
+     "riesgo_pct": 0.467
+    },
+    "certificado": {
+     "media": 6.145,
+     "p95": 16.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "2": {
+    "K_fijo": {
+     "media": 28.0,
+     "p95": 28.0,
+     "fallos": 6,
+     "riesgo_pct": 0.4
+    },
+    "umbral_prevision": {
+     "media": 12.487,
+     "p95": 19.0,
+     "fallos": 20,
+     "riesgo_pct": 1.333
+    },
+    "riesgo_con_energia": {
+     "media": 5.974,
+     "p95": 15.0,
+     "fallos": 1,
+     "riesgo_pct": 0.067
+    },
+    "certificado": {
+     "media": 6.231,
+     "p95": 16.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "3": {
+    "K_fijo": {
+     "media": 28.0,
+     "p95": 28.0,
+     "fallos": 5,
+     "riesgo_pct": 0.333
+    },
+    "umbral_prevision": {
+     "media": 12.415,
+     "p95": 19.0,
+     "fallos": 3,
+     "riesgo_pct": 0.2
+    },
+    "riesgo_con_energia": {
+     "media": 5.605,
+     "p95": 14.0,
+     "fallos": 1,
+     "riesgo_pct": 0.067
+    },
+    "certificado": {
+     "media": 5.671,
+     "p95": 14.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   }
+  },
+  "difusa_pct": {
+   "0": {
+    "K_fijo": {
+     "media": 28.0,
+     "p95": 28.0,
+     "fallos": 4,
+     "riesgo_pct": 0.267
+    },
+    "umbral_prevision": {
+     "media": 12.578,
+     "p95": 20.0,
+     "fallos": 4,
+     "riesgo_pct": 0.267
+    },
+    "riesgo_con_energia": {
+     "media": 5.444,
+     "p95": 13.0,
+     "fallos": 2,
+     "riesgo_pct": 0.133
+    },
+    "certificado": {
+     "media": 5.524,
+     "p95": 13.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "50": {
+    "K_fijo": {
+     "media": 33.0,
+     "p95": 33.0,
+     "fallos": 5,
+     "riesgo_pct": 0.333
+    },
+    "umbral_prevision": {
+     "media": 12.21,
+     "p95": 30.0,
+     "fallos": 5,
+     "riesgo_pct": 0.333
+    },
+    "riesgo_con_energia": {
+     "media": 5.651,
+     "p95": 13.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    },
+    "certificado": {
+     "media": 6.143,
+     "p95": 14.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "100": {
+    "K_fijo": {
+     "media": 34.0,
+     "p95": 34.0,
+     "fallos": 5,
+     "riesgo_pct": 0.333
+    },
+    "umbral_prevision": {
+     "media": 13.781,
+     "p95": 50.0,
+     "fallos": 8,
+     "riesgo_pct": 0.533
+    },
+    "riesgo_con_energia": {
+     "media": 5.69,
+     "p95": 13.0,
+     "fallos": 1,
+     "riesgo_pct": 0.067
+    },
+    "certificado": {
+     "media": 9.149,
+     "p95": 24.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "200": {
+    "K_fijo": {
+     "media": 36.0,
+     "p95": 36.0,
+     "fallos": 8,
+     "riesgo_pct": 0.533
+    },
+    "umbral_prevision": {
+     "media": 20.425,
+     "p95": 64.0,
+     "fallos": 7,
+     "riesgo_pct": 0.467
+    },
+    "riesgo_con_energia": {
+     "media": 6.085,
+     "p95": 15.0,
+     "fallos": 2,
+     "riesgo_pct": 0.133
+    },
+    "certificado": {
+     "media": 23.453,
+     "p95": 44.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "400": {
+    "K_fijo": {
+     "media": 49.0,
+     "p95": 49.0,
+     "fallos": 5,
+     "riesgo_pct": 0.333
+    },
+    "umbral_prevision": {
+     "media": 33.704,
+     "p95": 64.0,
+     "fallos": 9,
+     "riesgo_pct": 0.6
+    },
+    "riesgo_con_energia": {
+     "media": 11.998,
+     "p95": 32.0,
+     "fallos": 7,
+     "riesgo_pct": 0.467
+    },
+    "certificado": {
+     "media": 42.211,
+     "p95": 54.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   }
+  }
+ },
+ "rebotes": {
+  "cambia_celda": {
+   "1": {
+    "K_fijo": {
+     "media": 7.0,
+     "p95": 7.0,
+     "fallos": 1281,
+     "riesgo_pct": 85.4
+    },
+    "umbral_prevision": {
+     "media": 8.151,
+     "p95": 13.0,
+     "fallos": 1227,
+     "riesgo_pct": 81.8
+    },
+    "riesgo_con_energia": {
+     "media": 29.863,
+     "p95": 49.0,
+     "fallos": 76,
+     "riesgo_pct": 5.067
+    },
+    "certificado": {
+     "media": 34.146,
+     "p95": 49.049999999999955,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "2": {
+    "K_fijo": {
+     "media": 7.0,
+     "p95": 7.0,
+     "fallos": 1500,
+     "riesgo_pct": 100.0
+    },
+    "umbral_prevision": {
+     "media": 22.925,
+     "p95": 31.0,
+     "fallos": 1351,
+     "riesgo_pct": 90.067
+    },
+    "riesgo_con_energia": {
+     "media": 44.329,
+     "p95": 58.0,
+     "fallos": 117,
+     "riesgo_pct": 7.8
+    },
+    "certificado": {
+     "media": 46.708,
+     "p95": 58.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "3": {
+    "K_fijo": {
+     "media": 7.0,
+     "p95": 7.0,
+     "fallos": 1500,
+     "riesgo_pct": 100.0
+    },
+    "umbral_prevision": {
+     "media": 27.83,
+     "p95": 33.0,
+     "fallos": 704,
+     "riesgo_pct": 46.933
+    },
+    "riesgo_con_energia": {
+     "media": 39.447,
+     "p95": 61.0,
+     "fallos": 3,
+     "riesgo_pct": 0.2
+    },
+    "certificado": {
+     "media": 42.505,
+     "p95": 61.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   }
+  },
+  "difusa_pct": {
+   "0": {
+    "K_fijo": {
+     "media": 7.0,
+     "p95": 7.0,
+     "fallos": 1,
+     "riesgo_pct": 0.067
+    },
+    "umbral_prevision": {
+     "media": 4.569,
+     "p95": 8.0,
+     "fallos": 4,
+     "riesgo_pct": 0.267
+    },
+    "riesgo_con_energia": {
+     "media": 3.308,
+     "p95": 6.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    },
+    "certificado": {
+     "media": 4.098,
+     "p95": 7.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "50": {
+    "K_fijo": {
+     "media": 7.0,
+     "p95": 7.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    },
+    "umbral_prevision": {
+     "media": 4.91,
+     "p95": 9.0,
+     "fallos": 4,
+     "riesgo_pct": 0.267
+    },
+    "riesgo_con_energia": {
+     "media": 2.962,
+     "p95": 6.0,
+     "fallos": 6,
+     "riesgo_pct": 0.4
+    },
+    "certificado": {
+     "media": 10.298,
+     "p95": 23.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "100": {
+    "K_fijo": {
+     "media": 7.0,
+     "p95": 7.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    },
+    "umbral_prevision": {
+     "media": 5.325,
+     "p95": 10.0,
+     "fallos": 4,
+     "riesgo_pct": 0.267
+    },
+    "riesgo_con_energia": {
+     "media": 2.984,
+     "p95": 6.0,
+     "fallos": 7,
+     "riesgo_pct": 0.467
+    },
+    "certificado": {
+     "media": 26.789,
+     "p95": 44.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "200": {
+    "K_fijo": {
+     "media": 7.0,
+     "p95": 7.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    },
+    "umbral_prevision": {
+     "media": 7.515,
+     "p95": 32.0,
+     "fallos": 4,
+     "riesgo_pct": 0.267
+    },
+    "riesgo_con_energia": {
+     "media": 2.948,
+     "p95": 6.0,
+     "fallos": 5,
+     "riesgo_pct": 0.333
+    },
+    "certificado": {
+     "media": 43.454,
+     "p95": 54.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "400": {
+    "K_fijo": {
+     "media": 9.0,
+     "p95": 9.0,
+     "fallos": 3,
+     "riesgo_pct": 0.2
+    },
+    "umbral_prevision": {
+     "media": 24.251,
+     "p95": 64.0,
+     "fallos": 2,
+     "riesgo_pct": 0.133
+    },
+    "riesgo_con_energia": {
+     "media": 4.213,
+     "p95": 11.0,
+     "fallos": 3,
+     "riesgo_pct": 0.2
+    },
+    "certificado": {
+     "media": 52.266,
+     "p95": 59.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   }
+  }
+ },
+ "disperso": {
+  "cambia_celda": {
+   "1": {
+    "K_fijo": {
+     "media": 10.0,
+     "p95": 10.0,
+     "fallos": 1479,
+     "riesgo_pct": 98.6
+    },
+    "umbral_prevision": {
+     "media": 17.927,
+     "p95": 24.0,
+     "fallos": 1230,
+     "riesgo_pct": 82.0
+    },
+    "riesgo_con_energia": {
+     "media": 34.861,
+     "p95": 54.0,
+     "fallos": 51,
+     "riesgo_pct": 3.4
+    },
+    "certificado": {
+     "media": 42.041,
+     "p95": 59.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "2": {
+    "K_fijo": {
+     "media": 10.0,
+     "p95": 10.0,
+     "fallos": 1432,
+     "riesgo_pct": 95.467
+    },
+    "umbral_prevision": {
+     "media": 17.383,
+     "p95": 24.0,
+     "fallos": 1148,
+     "riesgo_pct": 76.533
+    },
+    "riesgo_con_energia": {
+     "media": 31.59,
+     "p95": 45.0,
+     "fallos": 48,
+     "riesgo_pct": 3.2
+    },
+    "certificado": {
+     "media": 37.781,
+     "p95": 51.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "3": {
+    "K_fijo": {
+     "media": 10.0,
+     "p95": 10.0,
+     "fallos": 1331,
+     "riesgo_pct": 88.733
+    },
+    "umbral_prevision": {
+     "media": 16.577,
+     "p95": 21.0,
+     "fallos": 954,
+     "riesgo_pct": 63.6
+    },
+    "riesgo_con_energia": {
+     "media": 33.201,
+     "p95": 59.0,
+     "fallos": 165,
+     "riesgo_pct": 11.0
+    },
+    "certificado": {
+     "media": 42.601,
+     "p95": 62.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   }
+  },
+  "difusa_pct": {
+   "0": {
+    "K_fijo": {
+     "media": 10.0,
+     "p95": 10.0,
+     "fallos": 3,
+     "riesgo_pct": 0.2
+    },
+    "umbral_prevision": {
+     "media": 5.756,
+     "p95": 11.0,
+     "fallos": 11,
+     "riesgo_pct": 0.733
+    },
+    "riesgo_con_energia": {
+     "media": 4.287,
+     "p95": 9.0,
+     "fallos": 4,
+     "riesgo_pct": 0.267
+    },
+    "certificado": {
+     "media": 6.679,
+     "p95": 13.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "50": {
+    "K_fijo": {
+     "media": 10.0,
+     "p95": 10.0,
+     "fallos": 5,
+     "riesgo_pct": 0.333
+    },
+    "umbral_prevision": {
+     "media": 6.404,
+     "p95": 13.0,
+     "fallos": 8,
+     "riesgo_pct": 0.533
+    },
+    "riesgo_con_energia": {
+     "media": 4.274,
+     "p95": 10.0,
+     "fallos": 7,
+     "riesgo_pct": 0.467
+    },
+    "certificado": {
+     "media": 16.699,
+     "p95": 33.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "100": {
+    "K_fijo": {
+     "media": 9.0,
+     "p95": 9.0,
+     "fallos": 13,
+     "riesgo_pct": 0.867
+    },
+    "umbral_prevision": {
+     "media": 6.297,
+     "p95": 13.0,
+     "fallos": 7,
+     "riesgo_pct": 0.467
+    },
+    "riesgo_con_energia": {
+     "media": 4.281,
+     "p95": 10.0,
+     "fallos": 7,
+     "riesgo_pct": 0.467
+    },
+    "certificado": {
+     "media": 31.729,
+     "p95": 48.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "200": {
+    "K_fijo": {
+     "media": 9.0,
+     "p95": 9.0,
+     "fallos": 8,
+     "riesgo_pct": 0.533
+    },
+    "umbral_prevision": {
+     "media": 6.554,
+     "p95": 17.0,
+     "fallos": 11,
+     "riesgo_pct": 0.733
+    },
+    "riesgo_con_energia": {
+     "media": 4.634,
+     "p95": 12.0,
+     "fallos": 6,
+     "riesgo_pct": 0.4
+    },
+    "certificado": {
+     "media": 45.655,
+     "p95": 56.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   },
+   "400": {
+    "K_fijo": {
+     "media": 15.0,
+     "p95": 15.0,
+     "fallos": 15,
+     "riesgo_pct": 1.0
+    },
+    "umbral_prevision": {
+     "media": 15.825,
+     "p95": 55.049999999999955,
+     "fallos": 7,
+     "riesgo_pct": 0.467
+    },
+    "riesgo_con_energia": {
+     "media": 6.441,
+     "p95": 17.0,
+     "fallos": 10,
+     "riesgo_pct": 0.667
+    },
+    "certificado": {
+     "media": 52.879,
+     "p95": 59.0,
+     "fallos": 0,
+     "riesgo_pct": 0.0
+    }
+   }
+  }
+ }
+}

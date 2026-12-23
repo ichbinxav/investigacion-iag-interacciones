@@ -1,0 +1,28 @@
+W1222 09:57:46.648000 66733 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+W1222 09:57:48.708000 66746 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (238708 > 131072). Running this sequence through the model will result in indexing errors
+ventanas 1eceebd6b8edee5e3c08d67bd71fb1c7c032008f415f7ef8faeeaad173ba16ed
+original ventanas 512 sha 1eceebd6b8ed
+capa 5 45 s (codificar 0 )
+capa 11 90 s (codificar 0 )
+capa 17 135 s (codificar 0 )
+capa 23 185 s (codificar 0 )
+{'brazo': 'original', 'split': 'dev', 'ini': 152, 'n': 512, 'sha': '1eceebd6b8edee5e3c08d67bd71fb1c7c032008f415f7ef8faeeaad173ba16ed', 'ppl': 23.86301672398855, 'bytes_capas': 715794432, 'seg': 269, 'MB': 2596}
+      275.53 real       465.76 user         5.66 sys
+          2722529280  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              268933  page reclaims
+                 144  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   7  voluntary context switches
+              363178  involuntary context switches
+       2237684463856  instructions retired
+        808164692377  cycles elapsed
+          1437043472  peak memory footprint

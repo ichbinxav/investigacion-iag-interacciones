@@ -1,0 +1,31 @@
+{
+ "prueba": "compensacion",
+ "programa": "compensacion_05B/analiza.py",
+ "sha_programa": "83d77b999939439a",
+ "rutas_cambiadas": [
+  [
+   "/private/tmp/claude-501/s/042050857586/scratchpad/compensacion",
+   1
+  ]
+ ],
+ "args": [],
+ "codigo": 0,
+ "segundos": 9.8,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "compensacion_05B/analisis.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  },
+  {
+   "que": "analisis.json",
+   "publicado": "compensacion_05B/analisis.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

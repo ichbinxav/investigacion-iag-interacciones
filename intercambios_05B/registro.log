@@ -1,0 +1,70 @@
+[07:17:49] cargando modelo
+W1222 07:17:51.748000 51681 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 7886.43it/s]
+[07:17:52] dev: 24 ventanas x 256 tokens  sha=8e6c032881b6
+[07:17:52] 169 tensores elegibles, 494,032,768 parametros
+[07:18:04] calibracion hecha
+[07:18:06] plan listo: 176.67 MB = 2.9998 bits/peso (objetivo 3.0), holgura 11785 B
+[07:18:06] 49 grupos definidos; se sondean 49: ['embed', 'L00.attn', 'L00.mlp', 'L01.attn', 'L01.mlp', 'L02.attn'] ...
+[07:18:06] cuantizando partida
+[07:19:33] PPL partida calibracion 35.16352698382951
+[07:19:33] diferencia maxima con la partida de las sondas previas 0.0
+[07:20:04] embed baja 0.5 -16744448
+[07:20:11] L00.mlp baja 0.0677 -1634304
+[07:20:18] L01.mlp baja 0.0225 -1634304
+[07:20:25] L02.mlp baja 0.0938 -1634304
+[07:20:31] L03.mlp baja 0.0644 -1634304
+[07:20:37] L04.mlp baja 0.0067 -415744
+[07:20:43] L05.mlp baja 0.0185 -544768
+[07:20:49] L06.mlp baja 0.0049 -243712
+[07:20:55] L07.mlp baja 0.0059 -286720
+[07:21:01] L08.mlp baja 0.0041 -387072
+[07:21:11] L09.mlp baja 0.0009 -143360
+[07:21:18] L10.mlp baja 0.0039 -243712
+[07:21:24] L11.mlp baja -0.0009 -86016
+[07:21:30] L12.mlp baja 0.0035 -272384
+[07:21:35] L13.mlp baja 0.0028 -186368
+[07:21:39] L14.mlp baja 0.0074 -587776
+[07:21:45] L15.mlp baja 0.0073 -1069056
+[07:21:50] L16.mlp baja 0.029 -1290240
+[07:21:55] L17.mlp baja 0.0072 -630784
+[07:22:01] L18.mlp baja 0.0073 -530432
+[07:22:06] L19.mlp baja 0.0231 -1189888
+[07:22:09] L20.mlp baja 0.0325 -1290240
+[07:22:13] L21.mlp baja 0.0402 -1132544
+[07:22:18] L22.mlp baja 0.0252 -1146880
+[07:22:22] L23.mlp baja 0.0634 -940032
+[07:22:22] 2509 conjuntos posibles
+[07:22:48] conjunto 0 suma -0.1378 real -0.133 bytes -14336 cambios 22
+[07:23:29] conjunto 1 suma -0.1374 real -0.139 bytes -57344 cambios 23
+[07:24:13] conjunto 2 suma -0.1374 real -0.1423 bytes -71680 cambios 22
+[07:24:41] conjunto 3 suma -0.1372 real -0.1351 bytes -129024 cambios 22
+[07:25:16] conjunto 4 suma -0.1372 real -0.1396 bytes -28672 cambios 22
+[07:25:55] conjunto 5 suma -0.1369 real -0.1325 bytes -14336 cambios 23
+[07:26:19] conjunto 6 suma -0.1364 real -0.136 bytes -43008 cambios 23
+[07:26:55] conjunto 7 suma -0.1364 real -0.1319 bytes -43008 cambios 21
+[07:27:34] conjunto 8 suma -0.1362 real -0.1301 bytes -100352 cambios 23
+[07:28:04] conjunto 9 suma -0.1362 real -0.1329 bytes 0 cambios 23
+[07:28:35] conjunto 10 suma -0.1362 real -0.135 bytes 0 cambios 23
+[07:29:11] conjunto 11 suma -0.1362 real -0.1365 bytes -14336 cambios 22
+[07:29:26] examen partida 43.31712529682879
+[07:30:12] examen sencillo 38.894867552983385
+[07:30:48] examen conjunto 38.81149885628658
+{
+ "sencillo frente a partida": [
+  -10.209028677554354,
+  -11.217771370204122,
+  -9.191384429223692
+ ],
+ "conjunto frente a partida": [
+  -10.401489964229139,
+  -11.399081392066812,
+  -9.386072290062275
+ ],
+ "conjunto frente a sencillo": [
+  -0.2143436960756806,
+  -0.5322597582717137,
+  0.10868959309360271
+ ]
+} mismo conjunto: False
+[07:30:48] fin

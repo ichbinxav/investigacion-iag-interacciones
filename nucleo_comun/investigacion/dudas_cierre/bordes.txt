@@ -1,0 +1,11 @@
+n 2 w 2 G/2 1/2 inferior 1/2 superior 1/2 EXACTO | mayor que G/2: False
+n 3 w 2 G/2 1/2 inferior 3/5 superior 3/5 EXACTO | mayor que G/2: True
+n 4 w 2 G/2 1/2 inferior 2/3 superior 2/3 EXACTO | mayor que G/2: True
+n 5 w 2 G/2 1 inferior 44/43 superior 44/43 EXACTO | mayor que G/2: True
+n 4 w 3 G/2 1 inferior 8/7 superior 8/7 EXACTO | mayor que G/2: True
+n 5 w 3 G/2 1 inferior 35/29 superior 35/29 EXACTO | mayor que G/2: True
+n 5 w 4 G/2 3/2 inferior 5/3 superior 5/3 EXACTO | mayor que G/2: True
+n 6 w 5 G/2 2 inferior 24/11 superior 24/11 EXACTO | mayor que G/2: True
+n 6 w 4 G/2 3/2 inferior 64/37 superior 64/37 EXACTO | mayor que G/2: True
+n 6 w 3 G/2 1 inferior 4/3 superior 4/3 EXACTO | mayor que G/2: True
+n 6 w 2 G/2 1 inferior 10/9 superior 10/9 EXACTO | mayor que G/2: True

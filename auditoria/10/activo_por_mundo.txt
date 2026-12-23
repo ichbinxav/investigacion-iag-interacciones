@@ -1,0 +1,2 @@
+mapa16x256 activo media 501 mediana 448 | BFS media 654 mediana 118 max 15600 | el activo lee menos en 1 de 30
+rejilla25x256 activo media 809 mediana 652 | BFS media 220 mediana 146 max 928 | el activo lee menos en 0 de 30

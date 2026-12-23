@@ -1,0 +1,5 @@
+Cover checks 60 rollouts 983040 partial tasks 4800
+active {'experiments': 455, 'readings': 5564, 'controls': 7280, 'rules': 1920, 'links': 2880} Counter({4: 95, 3: 25})
+random {'experiments': 875, 'readings': 7408, 'controls': 14000, 'rules': 1920, 'links': 2880} Counter({7: 30, 8: 27, 9: 18, 6: 17, 5: 14, 10: 6, 4: 4, 12: 1, 13: 1, 3: 1, 11: 1})
+book {'experiments': 360, 'readings': 4109, 'controls': 5760, 'rules': 1920, 'links': 2880} Counter({3: 120})
+Counter({'validation_including_partial': 13.154712793169892, 'design_book': 6.645325000004959, 'book': 5.390930034904159, 'active': 2.0800994239834836, 'random': 1.6788837109343149})

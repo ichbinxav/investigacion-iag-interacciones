@@ -1,0 +1,1 @@
+{"traduccion_casos": 40242, "f0": [{"m": 1, "conjuntos": 3, "coste_m_sin_estrella": 0, "ejemplo": null}, {"m": 2, "conjuntos": 15, "coste_m_sin_estrella": 0, "ejemplo": null}, {"m": 3, "conjuntos": 255, "coste_m_sin_estrella": 28, "ejemplo": ["000", "001", "010", "101", "110"]}]}

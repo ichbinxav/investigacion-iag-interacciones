@@ -1,0 +1,914 @@
+{
+ "tabla": {
+  "normal | ruido 1e-05 | aprende con 100 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 77.2,
+   "falsas alarmas por 1000 pasos": 4.438,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 100 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 6.2,
+   "falsas alarmas por 1000 pasos": 0.169,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 100 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.0,
+   "falsas alarmas por 1000 pasos": 0.0,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 100 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 71.8,
+   "falsas alarmas por 1000 pasos": 4.125,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 100 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 13.0,
+   "falsas alarmas por 1000 pasos": 0.487,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    2
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 100 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.0,
+   "falsas alarmas por 1000 pasos": 0.075,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    2
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 69.0,
+   "falsas alarmas por 1000 pasos": 2.85,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.0,
+   "falsas alarmas por 1000 pasos": 0.05,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.2,
+   "falsas alarmas por 1000 pasos": 0.006,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 63.0,
+   "falsas alarmas por 1000 pasos": 2.45,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 4.2,
+   "falsas alarmas por 1000 pasos": 0.106,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.2,
+   "falsas alarmas por 1000 pasos": 0.006,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 100 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 77.0,
+   "falsas alarmas por 1000 pasos": 4.463,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    4
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 100 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 6.2,
+   "falsas alarmas por 1000 pasos": 0.169,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 100 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.0,
+   "falsas alarmas por 1000 pasos": 0.0,
+   "retraso mediano, p95, max": [
+    1.0,
+    3.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 100 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 71.2,
+   "falsas alarmas por 1000 pasos": 4.125,
+   "retraso mediano, p95, max": [
+    1.0,
+    3.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 100 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 13.2,
+   "falsas alarmas por 1000 pasos": 0.487,
+   "retraso mediano, p95, max": [
+    1.0,
+    4.0,
+    7
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 100 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.0,
+   "falsas alarmas por 1000 pasos": 0.075,
+   "retraso mediano, p95, max": [
+    2.0,
+    4.0,
+    7
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 69.0,
+   "falsas alarmas por 1000 pasos": 2.844,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    5
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.0,
+   "falsas alarmas por 1000 pasos": 0.05,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.2,
+   "falsas alarmas por 1000 pasos": 0.006,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 63.0,
+   "falsas alarmas por 1000 pasos": 2.45,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 4.2,
+   "falsas alarmas por 1000 pasos": 0.106,
+   "retraso mediano, p95, max": [
+    1.0,
+    3.0,
+    11
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.2,
+   "falsas alarmas por 1000 pasos": 0.006,
+   "retraso mediano, p95, max": [
+    1.0,
+    4.0,
+    11
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 100 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 76.5,
+   "falsas alarmas por 1000 pasos": 4.475,
+   "retraso mediano, p95, max": [
+    2.0,
+    7.0,
+    17
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 100 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 5.8,
+   "falsas alarmas por 1000 pasos": 0.15,
+   "retraso mediano, p95, max": [
+    3.0,
+    14.0,
+    27
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 100 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.0,
+   "falsas alarmas por 1000 pasos": 0.0,
+   "retraso mediano, p95, max": [
+    4.0,
+    21.0,
+    47
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 100 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 71.8,
+   "falsas alarmas por 1000 pasos": 4.219,
+   "retraso mediano, p95, max": [
+    3.0,
+    9.0,
+    18
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 100 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 15.0,
+   "falsas alarmas por 1000 pasos": 0.544,
+   "retraso mediano, p95, max": [
+    4.0,
+    14.0,
+    23
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 100 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.5,
+   "falsas alarmas por 1000 pasos": 0.094,
+   "retraso mediano, p95, max": [
+    6.0,
+    18.049999999999955,
+    38
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 69.0,
+   "falsas alarmas por 1000 pasos": 2.838,
+   "retraso mediano, p95, max": [
+    2.0,
+    7.0499999999999545,
+    15
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.0,
+   "falsas alarmas por 1000 pasos": 0.05,
+   "retraso mediano, p95, max": [
+    2.0,
+    12.0,
+    22
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.2,
+   "falsas alarmas por 1000 pasos": 0.006,
+   "retraso mediano, p95, max": [
+    5.0,
+    19.049999999999955,
+    40
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 63.0,
+   "falsas alarmas por 1000 pasos": 2.425,
+   "retraso mediano, p95, max": [
+    3.0,
+    9.0,
+    15
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 4.2,
+   "falsas alarmas por 1000 pasos": 0.106,
+   "retraso mediano, p95, max": [
+    4.0,
+    13.0,
+    28
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.2,
+   "falsas alarmas por 1000 pasos": 0.006,
+   "retraso mediano, p95, max": [
+    6.0,
+    17.0,
+    29
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 1e-05 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 99.5,
+   "falsas alarmas por 1000 pasos": 15.525,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 1e-05 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 93.8,
+   "falsas alarmas por 1000 pasos": 6.856,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 1e-05 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 79.0,
+   "falsas alarmas por 1000 pasos": 3.706,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 84.2,
+   "falsas alarmas por 1000 pasos": 4.938,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 40.8,
+   "falsas alarmas por 1000 pasos": 1.344,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 16.2,
+   "falsas alarmas por 1000 pasos": 0.444,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.01 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 99.5,
+   "falsas alarmas por 1000 pasos": 15.525,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    4
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.01 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 93.8,
+   "falsas alarmas por 1000 pasos": 6.862,
+   "retraso mediano, p95, max": [
+    1.0,
+    3.0,
+    5
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.01 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 79.0,
+   "falsas alarmas por 1000 pasos": 3.706,
+   "retraso mediano, p95, max": [
+    1.0,
+    3.0,
+    5
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 84.2,
+   "falsas alarmas por 1000 pasos": 4.95,
+   "retraso mediano, p95, max": [
+    1.0,
+    3.0,
+    4
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 40.8,
+   "falsas alarmas por 1000 pasos": 1.344,
+   "retraso mediano, p95, max": [
+    1.0,
+    3.0,
+    7
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 16.2,
+   "falsas alarmas por 1000 pasos": 0.444,
+   "retraso mediano, p95, max": [
+    1.0,
+    5.0,
+    9
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.05 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 99.5,
+   "falsas alarmas por 1000 pasos": 15.5,
+   "retraso mediano, p95, max": [
+    2.0,
+    7.0,
+    16
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.05 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 93.8,
+   "falsas alarmas por 1000 pasos": 6.875,
+   "retraso mediano, p95, max": [
+    3.0,
+    13.0,
+    38
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.05 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 79.0,
+   "falsas alarmas por 1000 pasos": 3.706,
+   "retraso mediano, p95, max": [
+    5.0,
+    21.049999999999955,
+    87
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 84.2,
+   "falsas alarmas por 1000 pasos": 4.95,
+   "retraso mediano, p95, max": [
+    3.0,
+    9.0,
+    17
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 41.2,
+   "falsas alarmas por 1000 pasos": 1.356,
+   "retraso mediano, p95, max": [
+    4.5,
+    13.049999999999955,
+    21
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 16.2,
+   "falsas alarmas por 1000 pasos": 0.444,
+   "retraso mediano, p95, max": [
+    6.0,
+    17.049999999999955,
+    33
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 1e-05 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 71.2,
+   "falsas alarmas por 1000 pasos": 3.125,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 1e-05 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.8,
+   "falsas alarmas por 1000 pasos": 0.075,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 1e-05 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.0,
+   "falsas alarmas por 1000 pasos": 0.0,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 99.5,
+   "falsas alarmas por 1000 pasos": 11.156,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 54.2,
+   "falsas alarmas por 1000 pasos": 1.925,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 1e-05 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 11.0,
+   "falsas alarmas por 1000 pasos": 0.281,
+   "retraso mediano, p95, max": [
+    1.0,
+    1.0,
+    1
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.01 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 71.0,
+   "falsas alarmas por 1000 pasos": 3.094,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    5
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.01 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.8,
+   "falsas alarmas por 1000 pasos": 0.075,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.01 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.0,
+   "falsas alarmas por 1000 pasos": 0.0,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 99.5,
+   "falsas alarmas por 1000 pasos": 11.15,
+   "retraso mediano, p95, max": [
+    1.0,
+    2.0,
+    6
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 54.5,
+   "falsas alarmas por 1000 pasos": 1.931,
+   "retraso mediano, p95, max": [
+    1.0,
+    3.0,
+    11
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.01 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 11.0,
+   "falsas alarmas por 1000 pasos": 0.281,
+   "retraso mediano, p95, max": [
+    1.0,
+    4.0,
+    11
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.05 | aprende con 1000 | 3 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 70.0,
+   "falsas alarmas por 1000 pasos": 3.094,
+   "retraso mediano, p95, max": [
+    2.0,
+    8.0,
+    15
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.05 | aprende con 1000 | 4 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 2.8,
+   "falsas alarmas por 1000 pasos": 0.075,
+   "retraso mediano, p95, max": [
+    2.0,
+    12.0,
+    21
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.05 | aprende con 1000 | 5 sigmas": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 0.0,
+   "falsas alarmas por 1000 pasos": 0.0,
+   "retraso mediano, p95, max": [
+    5.0,
+    18.0,
+    40
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=5": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 99.2,
+   "falsas alarmas por 1000 pasos": 11.044,
+   "retraso mediano, p95, max": [
+    3.0,
+    9.0,
+    17
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=8": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 54.2,
+   "falsas alarmas por 1000 pasos": 1.894,
+   "retraso mediano, p95, max": [
+    4.0,
+    13.0,
+    28
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "correlado 0,3 | ruido 0.05 | aprende con 1000 | CUSUM k=0,5 h=12": {
+   "pruebas de 400 pasos con alguna falsa alarma %": 10.0,
+   "falsas alarmas por 1000 pasos": 0.256,
+   "retraso mediano, p95, max": [
+    6.0,
+    16.049999999999955,
+    29
+   ],
+   "no avisa en 200 pasos %": 0.0
+  }
+ },
+ "que detectores pasan la prueba 0 de 400": {
+  "3 sigmas": {
+   "una falsa alarma cada (pasos)": 355.0,
+   "pasa la prueba 0 de 400 el % de las veces": 34.3
+  },
+  "4 sigmas": {
+   "una falsa alarma cada (pasos)": 12500.0,
+   "pasa la prueba 0 de 400 el % de las veces": 96.9
+  },
+  "5 sigmas": {
+   "una falsa alarma cada (pasos)": null,
+   "pasa la prueba 0 de 400 el % de las veces": 100.0
+  },
+  "CUSUM k=0,5 h=5": {
+   "una falsa alarma cada (pasos)": 420.0,
+   "pasa la prueba 0 de 400 el % de las veces": 39.2
+  },
+  "CUSUM k=0,5 h=8": {
+   "una falsa alarma cada (pasos)": 8571.0,
+   "pasa la prueba 0 de 400 el % de las veces": 95.4
+  },
+  "CUSUM k=0,5 h=12": {
+   "una falsa alarma cada (pasos)": 300000.0,
+   "pasa la prueba 0 de 400 el % de las veces": 99.9
+  }
+ },
+ "igualados a 5 % de falsas alarmas por 400 pasos": {
+  "normal | ruido 0.01 | umbral |z|": {
+   "umbral": 4.0,
+   "falsa alarma en 400 pasos %": 2.4,
+   "retraso mediano, p95": [
+    1.0,
+    2.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | CUSUM k=0,5": {
+   "umbral": 7.91,
+   "falsa alarma en 400 pasos %": 6.4,
+   "retraso mediano, p95": [
+    1.0,
+    3.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.01 | CUSUM k=0,25": {
+   "umbral": 14.25,
+   "falsa alarma en 400 pasos %": 5.0,
+   "retraso mediano, p95": [
+    2.0,
+    5.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | umbral |z|": {
+   "umbral": 4.0,
+   "falsa alarma en 400 pasos %": 2.8,
+   "retraso mediano, p95": [
+    3.0,
+    13.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | CUSUM k=0,5": {
+   "umbral": 8.03,
+   "falsa alarma en 400 pasos %": 6.0,
+   "retraso mediano, p95": [
+    4.0,
+    13.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.05 | CUSUM k=0,25": {
+   "umbral": 14.25,
+   "falsa alarma en 400 pasos %": 5.2,
+   "retraso mediano, p95": [
+    6.0,
+    18.049999999999955
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.1 | umbral |z|": {
+   "umbral": 4.0,
+   "falsa alarma en 400 pasos %": 2.6,
+   "retraso mediano, p95": [
+    12.0,
+    42.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.1 | CUSUM k=0,5": {
+   "umbral": 8.26,
+   "falsa alarma en 400 pasos %": 5.4,
+   "retraso mediano, p95": [
+    8.5,
+    24.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "normal | ruido 0.1 | CUSUM k=0,25": {
+   "umbral": 14.48,
+   "falsa alarma en 400 pasos %": 5.0,
+   "retraso mediano, p95": [
+    11.0,
+    32.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.01 | umbral |z|": {
+   "umbral": 18.05,
+   "falsa alarma en 400 pasos %": 3.4,
+   "retraso mediano, p95": [
+    3.0,
+    12.099999999999909
+   ],
+   "no avisa en 200 pasos %": 0.2
+  },
+  "colas (t3) | ruido 0.01 | CUSUM k=0,5": {
+   "umbral": 17.71,
+   "falsa alarma en 400 pasos %": 4.4,
+   "retraso mediano, p95": [
+    2.0,
+    6.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.01 | CUSUM k=0,25": {
+   "umbral": 21.28,
+   "falsa alarma en 400 pasos %": 4.2,
+   "retraso mediano, p95": [
+    2.0,
+    7.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.05 | umbral |z|": {
+   "umbral": 18.05,
+   "falsa alarma en 400 pasos %": 3.4,
+   "retraso mediano, p95": [
+    201.0,
+    201.0
+   ],
+   "no avisa en 200 pasos %": 96.6
+  },
+  "colas (t3) | ruido 0.05 | CUSUM k=0,5": {
+   "umbral": 17.71,
+   "falsa alarma en 400 pasos %": 4.4,
+   "retraso mediano, p95": [
+    8.0,
+    23.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.05 | CUSUM k=0,25": {
+   "umbral": 21.28,
+   "falsa alarma en 400 pasos %": 4.2,
+   "retraso mediano, p95": [
+    8.0,
+    23.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.1 | umbral |z|": {
+   "umbral": 18.05,
+   "falsa alarma en 400 pasos %": 3.4,
+   "retraso mediano, p95": [
+    201.0,
+    201.0
+   ],
+   "no avisa en 200 pasos %": 98.0
+  },
+  "colas (t3) | ruido 0.1 | CUSUM k=0,5": {
+   "umbral": 17.71,
+   "falsa alarma en 400 pasos %": 4.6,
+   "retraso mediano, p95": [
+    15.0,
+    47.0
+   ],
+   "no avisa en 200 pasos %": 0.0
+  },
+  "colas (t3) | ruido 0.1 | CUSUM k=0,25": {
+   "umbral": 21.28,
+   "falsa alarma en 400 pasos %": 4.6,
+   "retraso mediano, p95": [
+    15.0,
+    42.049999999999955
+   ],
+   "no avisa en 200 pasos %": 0.0
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{"que": "lecturas", "D": 10, "tipo": "tranquila", "cortes": [[5.25], [4.0, 5.5]], "iguales": "5/5", "tardias": "0/17", "fijo": 302400, "dos": 38717, "tres": 33832, "nuestra": 29616, "minimo": 29616}
+{"que": "lecturas", "D": 10, "tipo": "puerta", "cortes": [[5.25], [4.0, 5.5]], "iguales": "5/5", "tardias": "0/218", "fijo": 302400, "dos": 49710, "tres": 43927, "nuestra": 33168, "minimo": 33168}
+{"que": "lecturas", "D": 10, "tipo": "justa", "cortes": [[7.25], [6.5, 7.5]], "iguales": "5/5", "tardias": "0/131", "fijo": 302400, "dos": 112659, "tres": 104797, "nuestra": 68380, "minimo": 68380}
+{"que": "lecturas", "D": 10, "tipo": "averia", "cortes": [[5.25], [4.0, 5.5]], "iguales": "5/5", "tardias": "0/33", "fijo": 302400, "dos": 44066, "tres": 39141, "nuestra": 34468, "minimo": 34468}
+{"que": "lecturas", "D": 60, "tipo": "tranquila", "cortes": [[4.75], [4.0, 5.0]], "iguales": "5/5", "tardias": "0/8", "fijo": 50400, "dos": 22106, "tres": 21476, "nuestra": 19315, "minimo": 19315}
+{"que": "lecturas", "D": 60, "tipo": "puerta", "cortes": [[4.75], [4.0, 5.0]], "iguales": "5/5", "tardias": "0/78", "fijo": 50400, "dos": 23498, "tres": 22644, "nuestra": 20088, "minimo": 20088}
+{"que": "lecturas", "D": 60, "tipo": "justa", "cortes": [[7.25], [6.0, 7.0]], "iguales": "5/5", "tardias": "0/101", "fijo": 50400, "dos": 38237, "tres": 36164, "nuestra": 31159, "minimo": 31159}
+{"que": "lecturas", "D": 60, "tipo": "averia", "cortes": [[4.75], [4.0, 5.0]], "iguales": "5/5", "tardias": "0/15", "fijo": 50400, "dos": 22688, "tres": 22053, "nuestra": 19902, "minimo": 19902}
+{"que": "lecturas", "D": 300, "tipo": "tranquila", "cortes": [[5.25], [4.0, 5.0]], "iguales": "5/5", "tardias": "0/0", "fijo": 10080, "dos": 8180, "tres": 7880, "nuestra": 7698, "minimo": 7698}
+{"que": "lecturas", "D": 300, "tipo": "puerta", "cortes": [[5.25], [4.0, 5.0]], "iguales": "5/5", "tardias": "0/1", "fijo": 10080, "dos": 8264, "tres": 8038, "nuestra": 7738, "minimo": 7738}
+{"que": "lecturas", "D": 300, "tipo": "justa", "cortes": [[7.25], [6.5, 7.0]], "iguales": "5/5", "tardias": "0/0", "fijo": 10080, "dos": 9502, "tres": 9507, "nuestra": 9458, "minimo": 9458}
+{"que": "lecturas", "D": 300, "tipo": "averia", "cortes": [[5.25], [4.0, 5.0]], "iguales": "5/5", "tardias": "0/5", "fijo": 10080, "dos": 8224, "tres": 7931, "nuestra": 7738, "minimo": 7738}
+{"que": "ruido", "D": 10, "nuestra": 73206, "minimo": 73154, "tardias": "0/166"}
+{"que": "ruido", "D": 60, "nuestra": 37834, "minimo": 37824, "tardias": "0/74"}
+{"que": "ruido", "D": 300, "nuestra": 13162, "minimo": 13162, "tardias": "0/2"}
+{"que": "hipotesis_falsa", "caso": "sonda_x3", "D": 10, "tardias": "425/570", "tardias_fijo": 0}
+{"que": "hipotesis_falsa", "caso": "sonda_x3", "D": 60, "tardias": "213/438", "tardias_fijo": 0}
+{"que": "hipotesis_falsa", "caso": "sonda_x3", "D": 300, "tardias": "0/4", "tardias_fijo": 0}
+{"que": "hipotesis_falsa", "caso": "ambiente45", "D": 10, "tardias": "290/541", "tardias_fijo": 0}
+{"que": "hipotesis_falsa", "caso": "ambiente45", "D": 60, "tardias": "170/467", "tardias_fijo": 0}
+{"que": "hipotesis_falsa", "caso": "ambiente45", "D": 300, "tardias": "10/95", "tardias_fijo": 0}
+{"que": "hipotesis_falsa", "caso": "ambas", "D": 10, "tardias": "516/694", "tardias_fijo": 0}
+{"que": "hipotesis_falsa", "caso": "ambas", "D": 60, "tardias": "289/628", "tardias_fijo": 0}
+{"que": "hipotesis_falsa", "caso": "ambas", "D": 300, "tardias": "15/87", "tardias_fijo": 0}
+{"que": "curva", "tipo": "tranquila", "cada10min": 5040, "al_cambiar": 37639, "punto_medio": 35816, "minimo": 22149}
+{"que": "curva", "tipo": "puerta", "cada10min": 5040, "al_cambiar": 38287, "punto_medio": 36637, "minimo": 23837}
+{"que": "curva", "tipo": "justa", "cada10min": 5040, "al_cambiar": 38266, "punto_medio": 35152, "minimo": 19378}
+{"que": "curva", "tipo": "averia", "cada10min": 5040, "al_cambiar": 37200, "punto_medio": 35440, "minimo": 21981}
+{"que": "tiempo", "s": 59.4}

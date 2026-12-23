@@ -1,0 +1,164 @@
+{
+ "ppl": {
+  "aqlm_b2": {
+   "ppl": 172.9286206860648,
+   "bytes_capas": 91205631,
+   "frente_original_pct": 624.6720843648676
+  },
+  "codec_b2": {
+   "ppl": 112.07793676379796,
+   "bytes_capas": 95680512,
+   "frente_original_pct": 369.67212092312883
+  },
+  "codec_b3": {
+   "ppl": 31.08639797979309,
+   "bytes_capas": 140408832,
+   "frente_original_pct": 30.270193158533722
+  },
+  "mixto_b2": {
+   "ppl": 77.66448325301506,
+   "bytes_capas": 95471616,
+   "frente_original_pct": 225.45961875365913
+  },
+  "mixto_b3": {
+   "ppl": 29.736017502331773,
+   "bytes_capas": 140396544,
+   "frente_original_pct": 24.611308981899693
+  },
+  "original": {
+   "ppl": 23.86301672398855,
+   "bytes_capas": 715794432,
+   "frente_original_pct": 0.0
+  },
+  "rej256_b2": {
+   "ppl": 75.88503264034264,
+   "bytes_capas": 95680512,
+   "frente_original_pct": 218.00267970335204
+  },
+  "rej256_b3": {
+   "ppl": 29.200279660473125,
+   "bytes_capas": 140408832,
+   "frente_original_pct": 22.366254016489172
+  },
+  "rej64_b2": {
+   "ppl": 85.32164252931705,
+   "bytes_capas": 95680512,
+   "frente_original_pct": 257.54759557934085
+  },
+  "rej64_b3": {
+   "ppl": 29.754557080566407,
+   "bytes_capas": 140408832,
+   "frente_original_pct": 24.689000660404027
+  }
+ },
+ "pares": {
+  "rej64_b2 / codec_b2": {
+   "cambio_pct": [
+    -23.872936107727682,
+    -27.073117048230056,
+    -20.57151524016745
+   ],
+   "ventanas_mejor": 483,
+   "dif_bytes": 0
+  },
+  "aqlm_b2 / codec_b2": {
+   "cambio_pct": [
+    54.29318711541633,
+    47.44505776681596,
+    61.43548315437035
+   ],
+   "ventanas_mejor": 22,
+   "dif_bytes": -4474881
+  },
+  "rej256_b2 / codec_b2": {
+   "cambio_pct": [
+    -32.29262169567875,
+    -34.34111042606922,
+    -30.754899005384708
+   ],
+   "ventanas_mejor": 507,
+   "dif_bytes": 0
+  },
+  "mixto_b2 / codec_b2": {
+   "cambio_pct": [
+    -30.70493132230706,
+    -32.86433636396009,
+    -29.090437419076654
+   ],
+   "ventanas_mejor": 508,
+   "dif_bytes": -208896
+  },
+  "rej64_b3 / codec_b3": {
+   "cambio_pct": [
+    -4.284320428801092,
+    -4.882877656825613,
+    -3.694123813357564
+   ],
+   "ventanas_mejor": 370,
+   "dif_bytes": 0
+  },
+  "rej256_b3 / codec_b3": {
+   "cambio_pct": [
+    -6.067342766910421,
+    -6.624066772127469,
+    -5.509923187294086
+   ],
+   "ventanas_mejor": 433,
+   "dif_bytes": 0
+  },
+  "mixto_b3 / codec_b3": {
+   "cambio_pct": [
+    -4.343959304449163,
+    -4.899165464631416,
+    -3.7928374490909356
+   ],
+   "ventanas_mejor": 382,
+   "dif_bytes": -12288
+  },
+  "aqlm_b2 / rej64_b2": {
+   "cambio_pct": [
+    102.67849464647311,
+    92.24991984975743,
+    113.67825796550122
+   ],
+   "ventanas_mejor": 14,
+   "dif_bytes": -4474881
+  },
+  "rej256_b2 / rej64_b2": {
+   "cambio_pct": [
+    -11.060042457260389,
+    -14.225136249884162,
+    -8.143329576970004
+   ],
+   "ventanas_mejor": 344,
+   "dif_bytes": 0
+  },
+  "mixto_b2 / rej64_b2": {
+   "cambio_pct": [
+    -8.974463042798241,
+    -12.2950130727554,
+    -5.905026719243944
+   ],
+   "ventanas_mejor": 303,
+   "dif_bytes": -208896
+  },
+  "rej256_b3 / rej64_b3": {
+   "cambio_pct": [
+    -1.8628320313841762,
+    -2.417060652145664,
+    -1.302309832033266
+   ],
+   "ventanas_mejor": 318,
+   "dif_bytes": 0
+  },
+  "mixto_b3 / rej64_b3": {
+   "cambio_pct": [
+    -0.06230836568810183,
+    -0.6428712880777954,
+    0.5110033564252436
+   ],
+   "ventanas_mejor": 263,
+   "dif_bytes": -12288
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "checked_at": "2026-12-22T04:10:42.437825+01:00",
+  "processes": {
+    "Interacciones": {
+      "pid": 5114,
+      "time": 1797909037.465472,
+      "state": "running",
+      "stage": "full",
+      "method": "B",
+      "records": 186,
+      "limit": 3205
+    },
+    "WeightLab": {
+      "state": "stopped_after_pilot",
+      "pid": 5321,
+      "time": 1797903411.662335,
+      "ratio_vs_bf16": {
+        "3.5": 1.5217385267724537,
+        "2.5": 5.81862819956719
+      },
+      "engineering_limit": 1.5
+    },
+    "WeightLab_barrido": {
+      "state": "running",
+      "time": 1797908844.530043,
+      "pid": 5961,
+      "stage": "dev",
+      "trial": "b2.75-m31"
+    },
+    "Conjunto_reparado": {
+      "state": "completed",
+      "pid": 5526,
+      "passed": [
+        "b2.5-m31.answers.json",
+        "b4-m31.answers.json",
+        "b3.5-m31.answers.json"
+      ]
+    }
+  },
+  "development_trials_complete": 64,
+  "development_trials_planned": 167,
+  "reserved_test_trials_complete": 0,
+  "reserved_test_trials_planned": 8,
+  "answer_records": {
+    "K": 8,
+    "full": 3205,
+    "I": 8,
+    "B_rrf": 8,
+    "A_tfidf": 8,
+    "H": 8,
+    "B_tfidf": 8,
+    "crossfit": 8,
+    "A_bm25": 8,
+    "J": 8,
+    "L": 8,
+    "B": 186,
+    "F": 8,
+    "B_bm25": 8,
+    "D": 8,
+    "prior": 8,
+    "C": 8,
+    "A": 8,
+    "A_rrf": 8,
+    "E": 3205,
+    "G": 8,
+    "bm25_docs": 8
+  },
+  "total_answer_records": 6748,
+  "planned_answer_records": 70510
+}

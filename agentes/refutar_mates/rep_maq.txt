@@ -1,0 +1,2 @@
+copias literales {'engine.py': True, 'amend.py': True, 'inquire.py': True, 'compact.py': True, 'compact_check.py': True, 'cancel.py': True, 'reduced.py': True, 'reproduce.py': True}
+corridas 300 discrepancias de cuenta 0 no equivalentes 0 {'compacto': 46643, 'TTT:Wp+:azar': 41046, 'L*:HSI:azar': 45102}

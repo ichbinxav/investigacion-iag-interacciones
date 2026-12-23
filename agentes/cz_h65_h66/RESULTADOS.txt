@@ -1,0 +1,158 @@
+== E1 H65: operaciones, 40 mundos nuevos
+7 todo total=1575.8 tail=215.9 len=505.7 tl=122.0 entries=780.3 chars=13175.1 fallos 0
+7 todo_sr total=1369.4 tail=188.0 len=429.5 tl=103.6 entries=792.0 chars=12017.9 fallos 0
+7 fijo_sr total=1743.5 tail=206.4 len=271.4 tl=60.0 entries=650.0 chars=6978.0 fallos 0
+7 perezoso total=2237.9 tail=297.8 len=273.0 tl=60.3 entries=810.2 chars=8872.9 fallos 0
+7 factor total=1581.2 tail=127.2 len=478.3 tl=105.2 entries=151.8 chars=3339.8 fallos 0
+   7 todo frente a fijo_sr total 9.62 [4.34, 15.33] gana 26/40
+   7 todo frente a fijo_sr tail -4.60 [-19.65, 10.65] gana 9/40
+   7 todo_sr frente a fijo_sr total 21.46 [16.33, 27.83] gana 40/40
+   7 todo_sr frente a fijo_sr tail 8.89 [-2.88, 20.77] gana 19/40
+   7 todo_sr frente a perezoso total 38.81 [35.76, 42.59] gana 40/40
+   7 todo_sr frente a perezoso tail 36.87 [31.59, 42.12] gana 39/40
+   7 factor frente a todo_sr total -15.47 [-24.34, -7.85] gana 10/40
+   7 factor frente a todo_sr tail 32.34 [27.56, 36.36] gana 37/40
+   7 factor frente a fijo_sr total 9.31 [1.16, 18.63] gana 28/40
+   7 factor frente a fijo_sr tail 38.35 [28.88, 47.37] gana 35/40
+   7 todo_sr pierde ante fijo_sr desde ejecuciones por solucion = 3.37
+   7 factor pierde ante todo_sr desde ejecuciones por solucion = (-211.8, 48.825)
+   7 factor pierde ante fijo_sr desde ejecuciones por solucion = 1.78
+8 todo total=3725.9 tail=467.2 len=531.0 tl=129.9 entries=2294.3 chars=40635.5 fallos 0
+8 todo_sr total=3226.7 tail=434.6 len=567.9 tl=138.8 entries=2246.1 chars=41860.4 fallos 0
+8 fijo_sr total=4241.9 tail=559.9 len=338.9 tl=74.3 entries=1600.0 chars=19768.6 fallos 0
+8 perezoso total=5574.1 tail=721.1 len=337.4 tl=74.1 entries=2384.5 chars=30004.2 fallos 0
+8 factor total=1925.5 tail=248.5 len=983.4 tl=215.5 entries=107.5 chars=3024.4 fallos 0
+   8 todo frente a fijo_sr total 12.16 [9.47, 14.90] gana 35/40
+   8 todo frente a fijo_sr tail 16.56 [7.41, 25.38] gana 28/40
+   8 todo_sr frente a fijo_sr total 23.93 [21.74, 26.10] gana 40/40
+   8 todo_sr frente a fijo_sr tail 22.37 [13.00, 30.73] gana 27/40
+   8 todo_sr frente a perezoso total 42.11 [40.66, 43.46] gana 40/40
+   8 todo_sr frente a perezoso tail 39.73 [34.93, 44.07] gana 38/40
+   8 factor frente a todo_sr total 40.33 [32.57, 46.20] gana 36/40
+   8 factor frente a todo_sr tail 42.82 [38.21, 47.05] gana 39/40
+   8 factor frente a fijo_sr total 54.61 [48.73, 59.30] gana 39/40
+   8 factor frente a fijo_sr tail 55.61 [49.81, 60.61] gana 38/40
+   8 todo_sr pierde ante fijo_sr desde ejecuciones por solucion = 5.43
+   8 factor pierde ante todo_sr desde ejecuciones por solucion = 4.13
+   8 factor pierde ante fijo_sr desde ejecuciones por solucion = 4.59
+9 todo total=9974.8 tail=1235.2 len=879.2 tl=210.8 entries=6579.5 chars=172803.7 fallos 0
+9 todo_sr total=8411.9 tail=1026.7 len=743.4 tl=179.0 entries=6626.4 chars=152782.9 fallos 0
+9 fijo_sr total=11805.0 tail=1112.8 len=402.9 tl=88.9 entries=6500.0 chars=92190.1 fallos 0
+9 perezoso total=15464.6 tail=1999.7 len=401.6 tl=88.8 entries=7173.4 chars=102291.1 fallos 0
+9 factor total=2957.9 tail=338.4 len=1377.1 tl=305.4 entries=223.5 chars=7279.9 fallos 0
+   9 todo frente a fijo_sr total 15.50 [12.61, 18.25] gana 37/40
+   9 todo frente a fijo_sr tail -11.00 [-29.18, 5.09] gana 13/40
+   9 todo_sr frente a fijo_sr total 28.74 [26.95, 30.61] gana 40/40
+   9 todo_sr frente a fijo_sr tail 7.74 [-5.06, 19.34] gana 20/40
+   9 todo_sr frente a perezoso total 45.61 [44.05, 47.19] gana 40/40
+   9 todo_sr frente a perezoso tail 48.66 [42.13, 54.69] gana 39/40
+   9 factor frente a todo_sr total 64.84 [62.84, 66.64] gana 40/40
+   9 factor frente a todo_sr tail 67.04 [63.36, 70.22] gana 40/40
+   9 factor frente a fijo_sr total 74.94 [73.71, 76.11] gana 40/40
+   9 factor frente a fijo_sr tail 69.59 [65.99, 72.60] gana 40/40
+   9 todo_sr pierde ante fijo_sr desde ejecuciones por solucion = 10.97
+   9 factor pierde ante todo_sr desde ejecuciones por solucion = 9.61
+   9 factor pierde ante fijo_sr desde ejecuciones por solucion = 10.08
+== E2 H66-A: 11 ultimas, 40 mundos nuevos
+7 bolas iguales 40 40
+   7 learned {'bfs': (215.7, 0.0429), 'bfs_sr': (205.8, 0.0423), 'arbol': (205.8, 0.0339), 'scan': (206.4, 0.0349)}
+    scan frente a bfs ops 4.31 [1.85, 6.61] gana 28/40 | ms 18.49 [15.10, 21.49] gana 38/40
+    scan frente a bfs_sr ops -0.29 [-2.89, 2.08] gana 21/40 | ms 17.49 [14.96, 19.82] gana 40/40
+    scan frente a arbol ops -0.29 [-2.89, 2.08] gana 21/40 | ms -2.88 [-6.03, 0.03] gana 15/40
+   7 equal_bytes {'bfs': (131.4, 0.0284), 'bfs_sr': (125.0, 0.0279), 'arbol': (125.1, 0.0219), 'scan': (123.3, 0.0221)}
+    scan frente a bfs ops 6.16 [3.61, 8.49] gana 26/40 | ms 22.36 [19.49, 25.00] gana 38/40
+    scan frente a bfs_sr ops 1.32 [-1.02, 3.51] gana 21/40 | ms 20.93 [17.70, 24.22] gana 37/40
+    scan frente a arbol ops 1.42 [-0.95, 3.60] gana 22/40 | ms -0.69 [-4.15, 2.78] gana 17/40
+8 bolas iguales 40 40
+   8 learned {'bfs': (424.4, 0.1161), 'bfs_sr': (383.9, 0.1105), 'arbol': (385, 0.0831), 'scan': (372.5, 0.082)}
+    scan frente a bfs ops 12.22 [9.60, 14.71] gana 36/40 | ms 29.38 [26.40, 32.40] gana 40/40
+    scan frente a bfs_sr ops 2.96 [0.23, 5.58] gana 24/40 | ms 25.76 [22.52, 29.03] gana 40/40
+    scan frente a arbol ops 3.24 [0.47, 5.87] gana 24/40 | ms 1.35 [-3.08, 5.75] gana 22/40
+   8 equal_bytes {'bfs': (285.7, 0.0794), 'bfs_sr': (258.4, 0.0755), 'arbol': (258.6, 0.0555), 'scan': (256.2, 0.0563)}
+    scan frente a bfs ops 10.32 [7.95, 12.83] gana 37/40 | ms 29.10 [26.13, 31.79] gana 40/40
+    scan frente a bfs_sr ops 0.84 [-1.62, 3.53] gana 18/40 | ms 25.44 [21.77, 28.62] gana 39/40
+    scan frente a arbol ops 0.94 [-1.57, 3.63] gana 18/40 | ms -1.36 [-6.80, 3.15] gana 20/40
+9 bolas iguales 40 40
+   9 learned {'bfs': (1181.4, 0.4086), 'bfs_sr': (1030.5, 0.3721), 'arbol': (1037.0, 0.284), 'scan': (1010.5, 0.2776)}
+    scan frente a bfs ops 14.47 [12.05, 16.81] gana 39/40 | ms 32.06 [29.15, 35.03] gana 39/40
+    scan frente a bfs_sr ops 1.95 [-0.67, 4.53] gana 22/40 | ms 25.38 [21.96, 29.04] gana 39/40
+    scan frente a arbol ops 2.56 [-0.13, 5.20] gana 22/40 | ms 2.25 [-2.53, 7.37] gana 19/40
+   9 equal_bytes {'bfs': (691.5, 0.2282), 'bfs_sr': (601.5, 0.2103), 'arbol': (604.7, 0.1594), 'scan': (582.1, 0.1501)}
+    scan frente a bfs ops 15.82 [13.18, 18.57] gana 40/40 | ms 34.23 [31.38, 37.06] gana 40/40
+    scan frente a bfs_sr ops 3.23 [0.23, 6.35] gana 23/40 | ms 28.64 [25.77, 31.61] gana 40/40
+    scan frente a arbol ops 3.75 [0.55, 7.21] gana 23/40 | ms 5.84 [1.00, 10.76] gana 29/40
+== E3 recompensa
+repeticiones 40 fijo elegido en entreno Counter({2: 32, 0: 8})
+selector (media 20 sorteos) frente a fijo -0.03 [-0.04, -0.02] gana 8/40
+informacion completa 0.10 [0.09, 0.11] gana 40/40
+oraculo 0.18 [0.16, 0.19] gana 40/40
+busqueda atras sin deshacer 16.57 [16.56, 16.59] gana 40/40
+la misma frente al oraculo 16.43 [16.42, 16.43] gana 40/40
+sorteos en que el selector gana al fijo 309 pierde 391 de 800
+== E4 H66-B: microsegundos, 100 mundos nuevos (mediana de repeticiones)
+7 1494 total=39.774 tail=0.623 len=274.390 last=60.380 miss=0.000 entries=1478.520
+7 560 total=16.824 tail=1.214 len=272.080 last=59.980 miss=0.000 entries=560.000
+7 82 total=30.024 tail=0.364 len=475.670 last=103.380 miss=0.000 entries=152.640
+7 -5040 total=201.902 tail=0.355 len=269.310 last=59.320 miss=0.000 entries=4651.200
+7 52 total=9.886 tail=0.298 len=479.520 last=104.830 miss=0.000 entries=152.640
+7 -512 total=15.452 tail=1.884 len=273.040 last=60.160 miss=0.000 entries=512.000
+7 51 total=12.126 tail=0.438 len=636.020 last=138.890 miss=0.000 entries=123.840
+7 72 total=10.128 tail=0.296 len=479.320 last=104.770 miss=0.000 entries=152.640
+   7 total 72 frente a -512 34.46 [29.07, 39.37] gana 87/100
+   7 total 72 frente a 560 39.80 [37.46, 41.94] gana 100/100
+   7 total 72 frente a 51 16.48 [13.46, 19.06] gana 91/100
+   7 total 51 frente a -512 21.52 [16.29, 26.40] gana 72/100
+   7 total 51 frente a 560 27.92 [26.05, 29.91] gana 100/100
+   7 total 82 frente a -512 -94.31 [-108.21, -81.30] gana 2/100
+   7 total 82 frente a 560 -78.46 [-83.40, -73.41] gana 0/100
+   7 final 72 frente a -5040 16.57 [13.71, 19.33] gana 79/100
+   7 final 72 frente a 1494 52.50 [49.27, 55.29] gana 94/100
+   7 final 72 frente a 51 32.44 [30.84, 34.07] gana 99/100
+   7 final 51 frente a -5040 -23.48 [-27.36, -20.14] gana 4/100
+   7 final 51 frente a 1494 29.70 [25.29, 33.46] gana 79/100
+   7 final 82 frente a -5040 -2.57 [-5.93, 0.58] gana 34/100
+   7 final 82 frente a 1494 41.60 [37.94, 44.86] gana 89/100
+8 4706 total=147.942 tail=2.443 len=336.640 last=74.330 miss=0.000 entries=4706.000
+8 1177 total=70.128 tail=8.379 len=338.170 last=74.580 miss=0.000 entries=1177.000
+8 82 total=92.608 tail=0.675 len=970.580 last=210.310 miss=0.000 entries=108.200
+8 -40320 total=7712.474 tail=1.139 len=331.830 last=73.240 miss=0.000 entries=37296.000
+8 52 total=13.549 tail=0.788 len=987.700 last=216.900 miss=0.280 entries=113.200
+8 -2048 total=76.730 tail=8.448 len=338.190 last=74.480 miss=0.000 entries=2048.000
+8 51 total=24.401 tail=0.866 len=1199.340 last=264.150 miss=0.000 entries=132.000
+8 72 total=14.009 tail=0.575 len=990.100 last=217.020 miss=0.000 entries=108.200
+   8 total 72 frente a -2048 81.74 [79.97, 83.13] gana 100/100
+   8 total 72 frente a 1177 80.02 [77.94, 81.65] gana 100/100
+   8 total 72 frente a 51 42.59 [37.51, 46.40] gana 99/100
+   8 total 51 frente a -2048 68.20 [66.87, 69.43] gana 100/100
+   8 total 51 frente a 1177 65.21 [63.54, 66.90] gana 100/100
+   8 total 82 frente a -2048 -20.69 [-26.17, -15.72] gana 12/100
+   8 total 82 frente a 1177 -32.05 [-39.36, -25.50] gana 9/100
+   8 final 72 frente a -40320 49.55 [46.79, 52.18] gana 100/100
+   8 final 72 frente a 4706 76.47 [74.62, 78.04] gana 100/100
+   8 final 72 frente a 51 33.63 [31.32, 35.94] gana 99/100
+   8 final 51 frente a -40320 23.99 [19.69, 27.84] gana 78/100
+   8 final 51 frente a 4706 64.56 [61.85, 66.75] gana 99/100
+   8 final 82 frente a -40320 40.72 [37.40, 43.75] gana 97/100
+   8 final 82 frente a 4706 72.35 [70.22, 74.14] gana 100/100
+9 13150 total=726.840 tail=14.871 len=401.440 last=88.110 miss=0.000 entries=13150.000
+9 4931 total=347.860 tail=29.938 len=399.340 last=87.560 miss=0.000 entries=4931.000
+9 82 total=251.047 tail=1.320 len=1387.300 last=303.340 miss=0.000 entries=226.760
+9 -40320 total=1153.800 tail=5.943 len=403.140 last=88.320 miss=0.000 entries=40320.000
+9 52 total=356.420 tail=20.768 len=1403.110 last=307.960 miss=0.240 entries=231.280
+9 -8192 total=359.598 tail=30.267 len=403.900 last=88.380 miss=0.000 entries=8192.000
+9 51 total=60.979 tail=2.106 len=2285.960 last=505.720 miss=0.000 entries=143.320
+9 72 total=41.988 tail=1.164 len=1407.120 last=309.230 miss=0.000 entries=226.760
+   9 total 72 frente a -8192 88.32 [87.82, 88.85] gana 100/100
+   9 total 72 frente a 4931 87.93 [87.44, 88.39] gana 100/100
+   9 total 72 frente a 51 31.14 [25.35, 37.61] gana 95/100
+   9 total 51 frente a -8192 83.04 [81.17, 84.33] gana 100/100
+   9 total 51 frente a 4931 82.47 [80.73, 83.81] gana 100/100
+   9 total 82 frente a -8192 30.19 [26.94, 33.29] gana 92/100
+   9 total 82 frente a 4931 27.83 [24.91, 30.72] gana 95/100
+   9 final 72 frente a -40320 80.42 [79.09, 81.71] gana 100/100
+   9 final 72 frente a 13150 92.17 [91.46, 92.89] gana 100/100
+   9 final 72 frente a 51 44.75 [43.05, 46.55] gana 100/100
+   9 final 51 frente a -40320 64.56 [62.22, 66.78] gana 98/100
+   9 final 51 frente a 13150 85.84 [84.44, 87.15] gana 100/100
+   9 final 82 frente a -40320 77.78 [76.09, 79.35] gana 100/100
+   9 final 82 frente a 13150 91.12 [90.24, 91.94] gana 100/100

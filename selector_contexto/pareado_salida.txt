@@ -1,0 +1,33 @@
+3205 respuestas correctas cargadas
+brazo completo desde full.jsonl 3205
+20 metodos, 350 preguntas comunes
+
+metodo       acierto   entrada   USD/1000
+I              42.0%       403     0.9920
+C              41.4%       449     1.0805
+D              41.4%       424     1.0333
+F              41.4%       439     1.0628
+A              41.1%       505     1.1974
+prior          41.1%       576     1.3345
+crossfit       40.9%       484     1.1541
+K              40.6%       483     1.1499
+L              40.6%       482     1.1491
+G              40.0%       482     1.1480
+J              39.7%       466     1.1201
+H              39.1%       494     1.1728
+bm25_docs      34.3%       324     0.8225
+B_bm25         30.0%       482     1.1461
+B_rrf          30.0%       481     1.1474
+B_tfidf        29.1%       482     1.1464
+A_bm25         28.9%       501     1.1843
+A_rrf          28.3%       501     1.1843
+A_tfidf        28.0%       501     1.1830
+full           26.3%      1186     2.5531
+
+mejor rival de recuperacion: bm25_docs
+  I      frente a bm25_docs  +7.7 pts [+2.6 a +12.9] | +20.6% coste [+13.2 a +28.2] | gana 58 pierde 31
+  I      frente a full       +15.7 pts [+10.9 a +20.6] | -61.1% coste [-64.7 a -57.7] | gana 70 pierde 15
+  D      frente a bm25_docs  +7.1 pts [+2.3 a +12.0] | +25.6% coste [+18.6 a +32.8] | gana 53 pierde 28
+  D      frente a full       +15.1 pts [+10.9 a +19.7] | -59.5% coste [-63.0 a -56.1] | gana 62 pierde 9
+  prior  frente a bm25_docs  +6.9 pts [+2.0 a +11.7] | +62.2% coste [+53.9 a +70.6] | gana 49 pierde 25
+  prior  frente a full       +14.9 pts [+10.6 a +19.4] | -47.7% coste [-51.0 a -44.7] | gana 62 pierde 10

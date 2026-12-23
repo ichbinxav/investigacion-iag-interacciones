@@ -1,0 +1,9 @@
+repite la primera medicion: diferencia maxima 2.47955322265625e-05
+numero comun 0.244 | por idioma {'en': np.float64(0.3), 'es': np.float64(0.3), 'zh': np.float64(0.054), 'ko': np.float64(0.3), 'ar': np.float64(0.3), 'hi': np.float64(-0.3)} | mejora en su propio ajuste 0.202 %
+seis idiomas | WL27 - original +0.766 [+0.519, +1.012] | corregido - original +0.496 [+0.254, +0.737] 
+   corregido - WL27 -0.268 [-0.380, -0.159] | por idioma - WL27 -0.240 [-0.350, -0.129] 
+   corregido - mix_337 +0.542 [+0.284, +0.796] | corregido - Q4_K calibrado +0.329 [+0.038, +0.627]
+fuera | WL27 - original +0.625 [+0.261, +1.075] | corregido - original +0.467 [+0.092, +0.916] 
+   corregido - WL27 -0.157 [-0.336, +0.027] | por idioma - WL27 -0.157 [-0.336, +0.027] 
+   corregido - mix_337 +0.231 [-0.152, +0.671] | corregido - Q4_K calibrado -0.012 [-0.425, +0.425]
+{'en': np.float64(-0.362), 'es': np.float64(-0.342), 'zh': np.float64(-0.154), 'ko': np.float64(-0.466), 'ar': np.float64(-0.283), 'hi': np.float64(0.001), 'fr': np.float64(-0.751), 'de': np.float64(-0.503), 'ja': np.float64(0.048), 'ru': np.float64(0.16), 'codigo': np.float64(0.267)}

@@ -1,0 +1,14 @@
+uni 1396119 distancia media 10.4 max 12
+<= toca 21994 
+<= capa 26058 <<<<< 26.058
+< toca 21714 
+< capa 26058 <<<<< 26.058
+altA toca 21994 
+altA capa 26058 <<<<< 26.058
+altB toca 21714 
+altB capa 26058 <<<<< 26.058
+unidireccional                     evaluaciones  1396119  ms mediana   751.19 (min 700.05)  us/eval 0.538
+bidireccional del documento        evaluaciones    26058  ms mediana     9.24 (min 8.41)  us/eval 0.354
+bidireccional, corta al tocar      evaluaciones    21994  ms mediana     7.59 (min 7.28)  us/eval 0.345
+mitad compartida (bola r=6)        evaluaciones     6847  ms mediana     2.42 (min 2.32)  us/eval 0.353
+tabla completa numpy + lecturas    evaluaciones  1525608  ms mediana    75.63 (min 70.04)  us/eval 0.050

@@ -1,0 +1,26 @@
+# datos descargados, examenes cerrados y cosas grandes o regenerables
+nucleo_comun/datos_nuevos/
+**/examen.npz
+**/examen.jsonl
+*.gguf
+*.safetensors
+*.parquet
+*.pkl
+__pycache__/
+node_modules/
+.DS_Store
+*.pyc
+wl28_salida/sensibilidad2.npz
+wl28_salida/sensibilidad3.npz
+wl28_salida/mix_330.bin
+wl28_salida/mix_337.bin
+wl28_salida/examen_estados.npy
+wl28_salida/calib_estados.npy
+nucleo_comun/datos_nuevos/galaxy_zoo/gz_decals_volunteers_1_and_2.parquet
+nucleo_comun/datos_nuevos/musique/desarrollo.jsonl
+nucleo_comun/datos_nuevos/musique/examen.jsonl
+nucleo_comun/datos_nuevos/musique/musique_ans_v1.0_dev.jsonl
+nucleo_comun/datos_nuevos/galaxy_zoo/gz_decals_volunteers_1_and_2.parquet
+nucleo_comun/datos_nuevos/galaxy_zoo/examen.npz
+nucleo_comun/datos_nuevos/musique/examen.jsonl
+nucleo_comun/datos_nuevos/musique/musique_ans_v1.0_dev.jsonl

@@ -1,0 +1,7 @@
+{
+ "persistente al azar m=2 f=3 hasta 10 preguntas (semilla 30)": {
+  "casos": 30,
+  "D_mas_f_no_basta": 0,
+  "ejemplos": []
+ }
+}

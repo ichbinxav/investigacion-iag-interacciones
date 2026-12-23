@@ -1,0 +1,20 @@
+  d=X.HD@d;d=(d.reshape(128,-1,128)@X.HD).reshape(128,256);print('azar',b,'bits: dif max %.1e, escala %.2f'%(abs(d-I).max(),I.std()))
+  d=X.HD@d;d=(d.reshape(128,-1,128)@X.HD).reshape(128,256);print('azar',b,'bits: dif max %.1e, escala %.2f'%(abs(d-I).max(),I.std()))
+  d=X.HD@d;d=(d.reshape(128,-1,128)@X.HD).reshape(128,256);print('azar',b,'bits: dif max %.1e, escala %.2f'%(abs(d-I).max(),I.std()))
+azar 1 bits: dif max 9.8e-04, escala 1.24
+azar 2 bits: dif max 9.8e-04, escala 1.25
+azar 3 bits: dif max 9.8e-04, escala 1.26
+azar 4 bits: dif max 9.8e-04, escala 1.25
+azar 5 bits: dif max 9.8e-04, escala 1.24
+azar 6 bits: dif max 9.8e-04, escala 1.25
+azar 8 bits: dif max 9.8e-04, escala 1.25
+3 bpw, tensores sin comprimir: ['input_layernorm.weight', 'model.embed_tokens.weight', 'model.norm.weight', 'post_attention_layernorm.weight', 'self_attn.k_proj.bias', 'self_attn.q_proj.bias', 'self_attn.v_proj.bias']
+3 model.layers.0.self_attn.q_proj (896, 896) dif max entre los dos 4.7e-04 (peso max 1.23); error frente al original 0.02157; 0.01 s
+3 model.layers.12.mlp.down_proj (896, 4864) dif max entre los dos 6.9e-05 (peso max 0.44); error frente al original 0.02368; 0.05 s
+3 model.layers.23.self_attn.o_proj (896, 896) dif max entre los dos 8.7e-05 (peso max 0.92); error frente al original 0.02721; 0.01 s
+3 sesgos y normas: diferencia relativa maxima con el original 0.0e+00; leido 2.4 MB
+4 bpw, tensores sin comprimir: ['input_layernorm.weight', 'model.embed_tokens.weight', 'model.norm.weight', 'post_attention_layernorm.weight', 'self_attn.k_proj.bias', 'self_attn.q_proj.bias', 'self_attn.v_proj.bias']
+4 model.layers.0.self_attn.q_proj (896, 896) dif max entre los dos 6.0e-04 (peso max 1.23); error frente al original 0.00601; 0.01 s
+4 model.layers.12.mlp.down_proj (896, 4864) dif max entre los dos 5.7e-05 (peso max 0.44); error frente al original 0.00617; 0.05 s
+4 model.layers.23.self_attn.o_proj (896, 896) dif max entre los dos 1.0e-04 (peso max 0.92); error frente al original 0.00713; 0.01 s
+4 sesgos y normas: diferencia relativa maxima con el original 0.0e+00; leido 3.1 MB

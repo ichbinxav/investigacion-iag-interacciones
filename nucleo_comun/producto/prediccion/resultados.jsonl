@@ -1,0 +1,42 @@
+{"p": "exhaustivo", "secuencias": 28910, "incumplen": 0}
+{"p": "estable", "a": 0.05, "q": 0.0, "ahorro_pct": {"siempre": -5.0, "monedero": -1.0, "marcador": 0.0, "hedge": -0.41}}
+{"p": "estable", "a": 0.05, "q": 0.1, "ahorro_pct": {"siempre": 5.09, "monedero": 5.05, "marcador": 5.08, "hedge": 4.66}}
+{"p": "estable", "a": 0.05, "q": 0.3, "ahorro_pct": {"siempre": 24.57, "monedero": 24.48, "marcador": 24.55, "hedge": 24.14}}
+{"p": "estable", "a": 0.05, "q": 0.6, "ahorro_pct": {"siempre": 54.67, "monedero": 54.59, "marcador": 54.65, "hedge": 54.24}}
+{"p": "estable", "a": 0.05, "q": 0.9, "ahorro_pct": {"siempre": 84.81, "monedero": 84.74, "marcador": 84.8, "hedge": 84.39}}
+{"p": "estable", "a": 0.05, "q": 1.0, "ahorro_pct": {"siempre": 95.0, "monedero": 94.92, "marcador": 95.0, "hedge": 94.61}}
+{"p": "bueno_malo", "a": 0.05, "ahorro_pct": {"siempre": 45.0, "monedero": 44.92, "marcador": 45.0, "hedge": 44.6}}
+{"p": "malo_bueno", "a": 0.05, "ahorro_pct": {"siempre": 45.0, "monedero": 46.92, "marcador": 44.99, "hedge": 44.63}}
+{"p": "contra_marcador", "a": 0.05, "ahorro_pct": {"siempre": -0.0, "monedero": -1.0, "marcador": -4.75, "hedge": -0.1}}
+{"p": "estable", "a": 0.2, "q": 0.0, "ahorro_pct": {"siempre": -20.0, "monedero": -1.0, "marcador": 0.0, "hedge": -0.43}}
+{"p": "estable", "a": 0.2, "q": 0.1, "ahorro_pct": {"siempre": -9.91, "monedero": -1.0, "marcador": -0.02, "hedge": -0.41}}
+{"p": "estable", "a": 0.2, "q": 0.3, "ahorro_pct": {"siempre": 9.57, "monedero": 9.43, "marcador": 9.53, "hedge": 9.03}}
+{"p": "estable", "a": 0.2, "q": 0.6, "ahorro_pct": {"siempre": 39.67, "monedero": 39.46, "marcador": 39.66, "hedge": 39.27}}
+{"p": "estable", "a": 0.2, "q": 0.9, "ahorro_pct": {"siempre": 69.81, "monedero": 69.48, "marcador": 69.8, "hedge": 69.4}}
+{"p": "estable", "a": 0.2, "q": 1.0, "ahorro_pct": {"siempre": 80.0, "monedero": 79.7, "marcador": 80.0, "hedge": 79.59}}
+{"p": "bueno_malo", "a": 0.2, "ahorro_pct": {"siempre": 30.0, "monedero": 29.7, "marcador": 30.0, "hedge": 29.58}}
+{"p": "malo_bueno", "a": 0.2, "ahorro_pct": {"siempre": 30.0, "monedero": 39.2, "marcador": 30.0, "hedge": 29.6}}
+{"p": "contra_marcador", "a": 0.2, "ahorro_pct": {"siempre": 0.0, "monedero": -1.0, "marcador": -16.0, "hedge": -0.1}}
+{"p": "estable", "a": 0.5, "q": 0.0, "ahorro_pct": {"siempre": -50.0, "monedero": -1.0, "marcador": -0.01, "hedge": -0.47}}
+{"p": "estable", "a": 0.5, "q": 0.1, "ahorro_pct": {"siempre": -39.91, "monedero": -1.0, "marcador": -0.01, "hedge": -0.45}}
+{"p": "estable", "a": 0.5, "q": 0.3, "ahorro_pct": {"siempre": -20.43, "monedero": -1.0, "marcador": -0.02, "hedge": -0.38}}
+{"p": "estable", "a": 0.5, "q": 0.6, "ahorro_pct": {"siempre": 9.67, "monedero": 9.45, "marcador": 9.63, "hedge": 9.16}}
+{"p": "estable", "a": 0.5, "q": 0.9, "ahorro_pct": {"siempre": 39.81, "monedero": 39.33, "marcador": 39.8, "hedge": 39.4}}
+{"p": "estable", "a": 0.5, "q": 1.0, "ahorro_pct": {"siempre": 50.0, "monedero": 49.51, "marcador": 50.0, "hedge": 49.59}}
+{"p": "bueno_malo", "a": 0.5, "ahorro_pct": {"siempre": 0.0, "monedero": -0.49, "marcador": 0.0, "hedge": 0.03}}
+{"p": "malo_bueno", "a": 0.5, "ahorro_pct": {"siempre": 0.0, "monedero": 24.01, "marcador": -0.01, "hedge": -0.11}}
+{"p": "contra_marcador", "a": 0.5, "ahorro_pct": {"siempre": 0.0, "monedero": 0.01, "marcador": -25.0, "hedge": 0.27}}
+{"p": "ventanas", "n": 3, "w": 3, "k": 2, "G": 1, "peor_obedeciendo": 1, "pronosticos_que_empeoran": 0, "de": 8, "ejemplo": null}
+{"p": "ventanas", "n": 4, "w": 3, "k": 2, "G": 1, "peor_obedeciendo": 2, "pronosticos_que_empeoran": 4, "de": 16, "ejemplo": [0, 0, 1, 0]}
+{"p": "ventanas", "n": 5, "w": 3, "k": 2, "G": 1, "peor_obedeciendo": 2, "pronosticos_que_empeoran": 2, "de": 32, "ejemplo": [0, 0, 1, 0, 0]}
+{"p": "ventanas", "n": 6, "w": 3, "k": 2, "G": 2, "peor_obedeciendo": 2, "pronosticos_que_empeoran": 0, "de": 64, "ejemplo": null}
+{"p": "ventanas", "n": 7, "w": 3, "k": 2, "G": 2, "peor_obedeciendo": 2, "pronosticos_que_empeoran": 0, "de": 128, "ejemplo": null}
+{"p": "ventanas", "n": 5, "w": 4, "k": 2, "G": 2, "peor_obedeciendo": 3, "pronosticos_que_empeoran": 3, "de": 32, "ejemplo": [1, 0, 0, 1, 1]}
+{"p": "ventanas", "n": 6, "w": 4, "k": 2, "G": 2, "peor_obedeciendo": 3, "pronosticos_que_empeoran": 1, "de": 64, "ejemplo": [1, 1, 0, 0, 1, 1]}
+{"p": "ventanas", "n": 7, "w": 4, "k": 2, "G": 3, "peor_obedeciendo": 3, "pronosticos_que_empeoran": 0, "de": 128, "ejemplo": null}
+{"p": "ventanas", "n": 6, "w": 5, "k": 3, "G": 2, "peor_obedeciendo": 3, "pronosticos_que_empeoran": 12, "de": 64, "ejemplo": [0, 0, 0, 1, 1, 0]}
+{"p": "ventanas", "n": 7, "w": 5, "k": 3, "G": 2, "peor_obedeciendo": 3, "pronosticos_que_empeoran": 6, "de": 128, "ejemplo": [0, 0, 0, 1, 1, 0, 0]}
+{"p": "ventanas", "n": 7, "w": 5, "k": 2, "G": 3, "peor_obedeciendo": 4, "pronosticos_que_empeoran": 1, "de": 128, "ejemplo": [1, 1, 0, 0, 0, 1, 1]}
+{"p": "votos", "sem": 0, "todos": 101, "orden_fijo": 55.04210526315789, "orden_pronosticado": 54.91929824561404, "oraculo": 51}
+{"p": "votos", "sem": 1, "todos": 101, "orden_fijo": 56.02456140350877, "orden_pronosticado": 55.810526315789474, "oraculo": 51}
+{"p": "votos", "sem": 2, "todos": 101, "orden_fijo": 56.550877192982455, "orden_pronosticado": 56.14736842105263, "oraculo": 51}

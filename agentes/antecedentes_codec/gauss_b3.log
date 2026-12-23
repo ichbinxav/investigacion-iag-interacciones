@@ -1,0 +1,10 @@
+3 bits comps: 64 est., FP16 por grupo                       error 0.01939  bpw 3.1250  a igual tamano 0.02306  (1.000)  3 s
+3 bits 64 est., FP16 por grupo, estado encadenado           error 0.01940  bpw 3.1250  a igual tamano 0.02307  (1.001)  5 s
+3 bits 64 est., escala comun (FP16 por fila)                error 0.01982  bpw 3.0179  a igual tamano 0.02032  (0.881)  8 s
+3 bits 64 est., escala comun, encadenado                    error 0.01985  bpw 3.0179  a igual tamano 0.02035  (0.883)  8 s
+8 tabla 0.031519874930381775 0.018818669021129608
+3 bits 256 est., FP16 por grupo                             error 0.01864  bpw 3.1250  a igual tamano 0.02217  (0.961)  85 s
+3 bits 256 est., escala comun, encadenado                   error 0.01926  bpw 3.0179  a igual tamano 0.01974  (0.856)  87 s
+10 tabla 0.03149702027440071 0.01752086915075779
+3 bits 1024 est., FP16 por grupo                            error 0.01862  bpw 3.1250  a igual tamano 0.02215  (0.961)  268 s
+3 bits 1024 est., escala comun, encadenado                  error 0.01932  bpw 3.0179  a igual tamano 0.01980  (0.859)  287 s

@@ -1,0 +1,9 @@
+semilla 42 subconjuntos 906192 compatibles 1 es el verdadero True 90 ms
+semilla 900 subconjuntos 906192 compatibles 1 es el verdadero True 76 ms
+semilla 901 subconjuntos 906192 compatibles 1 es el verdadero True 109 ms
+semilla 902 subconjuntos 906192 compatibles 1 es el verdadero True 82 ms
+semilla 903 subconjuntos 906192 compatibles 1 es el verdadero True 80 ms
+semilla 904 subconjuntos 906192 compatibles 1 es el verdadero True 91 ms
+        3.24 real         3.00 user         0.19 sys
+           170541056  maximum resident set size
+           116064880  peak memory footprint

@@ -1,0 +1,197 @@
+
+S1_0.9: 400 repeticiones; error del sistema 5.28 %, grave 1.48 %
+  P   coste   105.2  errores   69.5  graves  10.9  revisados 500 | todos: cota falla 0.8 %, cota mediana 7.50 %, real 3.70 % | graves: cota falla 0.0 %, cota mediana 2.33 %, real 0.50 %, cumple el 2 %: 36 %
+  L+  coste   101.1  errores   69.1  graves   9.8  revisados 500 | todos: cota falla 0.8 %, cota mediana 7.56 %, real 3.68 % | graves: cota falla 0.0 %, cota mediana 2.14 %, real 0.43 %, cumple el 2 %: 41 %
+  L   coste   123.1  errores   62.0  graves  16.2  revisados 500 | todos: cota falla 0.2 %, cota mediana 6.94 %, real 3.24 % | graves: cota falla 0.0 %, cota mediana 2.94 %, real 0.84 %, cumple el 2 %: 14 %
+  A+  coste   160.3  errores   81.7  graves  21.5  revisados 500 | todos: cota falla 0.2 %, cota mediana 8.10 %, real 4.19 % | graves: cota falla 0.2 %, cota mediana 3.00 %, real 1.09 %, cumple el 2 %: 10 %
+  A   coste   198.7  errores   82.1  graves  22.9  revisados 500 | todos: cota falla 0.0 %, cota mediana 7.35 %, real 4.10 % | graves: cota falla 0.5 %, cota mediana 3.00 %, real 1.15 %, cumple el 2 %: 12 %
+  L0  coste    83.8  errores   41.0  graves  10.8  revisados 500 | dice «limpio» 1 %; limpio con graves > 2 %: 0.0 % (graves > 2 % en 0 %); graves que quedan al decir limpio 11.0
+  coste P frente a A+: -34.4 % [-35.3, -33.4]
+  coste P frente a A: -47.0 % [-48.1, -46.0]
+  coste P frente a L: -14.5 % [-15.7, -13.3]
+  coste P frente a L+: +4.1 % [+3.0, +5.1]
+  coste L+ frente a A+: -36.9 % [-37.9, -36.0]
+  coste L+ frente a L: -17.9 % [-19.0, -16.7]
+
+S1_1: 400 repeticiones; error del sistema 5.28 %, grave 1.48 %
+  P   coste    87.6  errores   65.4  graves   8.7  revisados 500 | todos: cota falla 1.0 %, cota mediana 6.06 %, real 3.64 % | graves: cota falla 0.5 %, cota mediana 1.94 %, real 0.48 %, cumple el 2 %: 73 %
+  L+  coste    83.2  errores   64.9  graves   7.6  revisados 500 | todos: cota falla 2.5 %, cota mediana 6.06 %, real 3.61 % | graves: cota falla 0.0 %, cota mediana 1.50 %, real 0.42 %, cumple el 2 %: 80 %
+  L   coste   107.7  errores   57.1  graves  14.7  revisados 500 | todos: cota falla 2.0 %, cota mediana 5.33 %, real 3.17 % | graves: cota falla 1.0 %, cota mediana 2.39 %, real 0.82 %, cumple el 2 %: 41 %
+  A+  coste   149.2  errores   79.0  graves  20.5  revisados 500 | todos: cota falla 1.5 %, cota mediana 6.43 %, real 4.07 % | graves: cota falla 0.2 %, cota mediana 2.37 %, real 1.05 %, cumple el 2 %: 28 %
+  A   coste   191.7  errores   79.2  graves  22.1  revisados 500 | todos: cota falla 2.0 %, cota mediana 5.80 %, real 3.96 % | graves: cota falla 2.8 %, cota mediana 2.45 %, real 1.11 %, cumple el 2 %: 24 %
+  L0  coste    63.8  errores   33.6  graves   8.6  revisados 500 | dice «limpio» 0 %; limpio con graves > 2 %: 0.0 % (graves > 2 % en 0 %); graves que quedan al decir limpio 11.0
+  coste P frente a A+: -41.3 % [-42.3, -40.3]
+  coste P frente a A: -54.3 % [-55.3, -53.3]
+  coste P frente a L: -18.7 % [-20.0, -17.3]
+  coste P frente a L+: +5.3 % [+4.1, +6.6]
+  coste L+ frente a A+: -44.2 % [-45.2, -43.3]
+  coste L+ frente a L: -22.8 % [-24.0, -21.5]
+
+S2_0.9: 400 repeticiones; error del sistema 5.28 %, grave 1.48 %
+  P   coste   109.8  errores   70.7  graves  12.3  revisados 500 | todos: cota falla 0.5 %, cota mediana 7.56 %, real 3.78 % | graves: cota falla 0.0 %, cota mediana 2.56 %, real 0.59 %, cumple el 2 %: 28 %
+  L+  coste   107.3  errores   63.8  graves  12.6  revisados 500 | todos: cota falla 0.2 %, cota mediana 6.89 %, real 3.34 % | graves: cota falla 0.0 %, cota mediana 2.61 %, real 0.60 %, cumple el 2 %: 27 %
+  L   coste   123.1  errores   62.0  graves  16.2  revisados 500 | todos: cota falla 0.2 %, cota mediana 6.94 %, real 3.24 % | graves: cota falla 0.0 %, cota mediana 2.94 %, real 0.84 %, cumple el 2 %: 14 %
+  A+  coste   160.3  errores   81.7  graves  21.5  revisados 500 | todos: cota falla 0.2 %, cota mediana 8.10 %, real 4.19 % | graves: cota falla 0.2 %, cota mediana 3.00 %, real 1.09 %, cumple el 2 %: 10 %
+  A   coste   198.7  errores   82.1  graves  22.9  revisados 500 | todos: cota falla 0.0 %, cota mediana 7.35 %, real 4.10 % | graves: cota falla 0.5 %, cota mediana 3.00 %, real 1.15 %, cumple el 2 %: 12 %
+  L0  coste    83.8  errores   41.0  graves  10.8  revisados 500 | dice «limpio» 1 %; limpio con graves > 2 %: 0.0 % (graves > 2 % en 0 %); graves que quedan al decir limpio 11.0
+  coste P frente a A+: -31.5 % [-32.5, -30.5]
+  coste P frente a A: -44.7 % [-45.8, -43.6]
+  coste P frente a L: -10.8 % [-12.0, -9.7]
+  coste P frente a L+: +2.4 % [+1.3, +3.5]
+  coste L+ frente a A+: -33.1 % [-34.1, -32.1]
+  coste L+ frente a L: -12.9 % [-14.0, -11.8]
+
+S2_1: 400 repeticiones; error del sistema 5.28 %, grave 1.48 %
+  P   coste    91.8  errores   66.3  graves  10.2  revisados 500 | todos: cota falla 3.2 %, cota mediana 6.06 %, real 3.68 % | graves: cota falla 0.2 %, cota mediana 1.94 %, real 0.57 %, cumple el 2 %: 61 %
+  L+  coste    89.8  errores   59.0  graves  10.7  revisados 500 | todos: cota falla 1.8 %, cota mediana 5.72 %, real 3.28 % | graves: cota falla 0.5 %, cota mediana 1.94 %, real 0.59 %, cumple el 2 %: 63 %
+  L   coste   107.7  errores   57.1  graves  14.7  revisados 500 | todos: cota falla 2.0 %, cota mediana 5.33 %, real 3.17 % | graves: cota falla 1.0 %, cota mediana 2.39 %, real 0.82 %, cumple el 2 %: 41 %
+  A+  coste   149.2  errores   79.0  graves  20.5  revisados 500 | todos: cota falla 1.5 %, cota mediana 6.43 %, real 4.07 % | graves: cota falla 0.2 %, cota mediana 2.37 %, real 1.05 %, cumple el 2 %: 28 %
+  A   coste   191.7  errores   79.2  graves  22.1  revisados 500 | todos: cota falla 2.0 %, cota mediana 5.80 %, real 3.96 % | graves: cota falla 2.8 %, cota mediana 2.45 %, real 1.11 %, cumple el 2 %: 24 %
+  L0  coste    63.8  errores   33.6  graves   8.6  revisados 500 | dice «limpio» 0 %; limpio con graves > 2 %: 0.0 % (graves > 2 % en 0 %); graves que quedan al decir limpio 11.0
+  coste P frente a A+: -38.5 % [-39.5, -37.5]
+  coste P frente a A: -52.1 % [-53.2, -51.1]
+  coste P frente a L: -14.8 % [-16.2, -13.3]
+  coste P frente a L+: +2.2 % [+0.8, +3.7]
+  coste L+ frente a A+: -39.8 % [-40.9, -38.8]
+  coste L+ frente a L: -16.7 % [-18.0, -15.4]
+
+S3_0.9: 400 repeticiones; error del sistema 7.77 %, grave 3.98 %
+  P   coste   193.9  errores  101.4  graves  36.9  revisados 500 | todos: cota falla 0.0 %, cota mediana 9.89 %, real 5.40 % | graves: cota falla 0.2 %, cota mediana 4.72 %, real 1.82 %, cumple el 2 %: 1 %
+  L+  coste   234.0  errores  111.2  graves  56.0  revisados 500 | todos: cota falla 0.2 %, cota mediana 10.83 %, real 6.02 % | graves: cota falla 0.2 %, cota mediana 6.56 %, real 3.02 %, cumple el 2 %: 0 %
+  L   coste   254.5  errores  105.8  graves  61.2  revisados 500 | todos: cota falla 1.0 %, cota mediana 10.22 %, real 5.67 % | graves: cota falla 1.2 %, cota mediana 7.06 %, real 3.35 %, cumple el 2 %: 0 %
+  A+  coste   278.7  errores  121.8  graves  61.2  revisados 500 | todos: cota falla 0.0 %, cota mediana 11.08 %, real 6.26 % | graves: cota falla 0.2 %, cota mediana 6.43 %, real 3.14 %, cumple el 2 %: 0 %
+  A   coste   312.1  errores  120.5  graves  61.5  revisados 500 | todos: cota falla 0.0 %, cota mediana 10.22 %, real 6.02 % | graves: cota falla 0.5 %, cota mediana 5.90 %, real 3.07 %, cumple el 2 %: 0 %
+  L0  coste   244.7  errores   93.9  graves  66.0  revisados 500 | dice «limpio» 5 %; limpio con graves > 2 %: 5.0 % (graves > 2 % en 100 %); graves que quedan al decir limpio 66.5
+  coste P frente a A+: -30.4 % [-31.1, -29.7]
+  coste P frente a A: -37.9 % [-38.7, -37.0]
+  coste P frente a L: -23.8 % [-24.6, -23.1]
+  coste P frente a L+: -17.1 % [-18.0, -16.3]
+  coste L+ frente a A+: -16.0 % [-16.8, -15.3]
+  coste L+ frente a L: -8.1 % [-8.8, -7.3]
+
+S3_1: 400 repeticiones; error del sistema 7.77 %, grave 3.98 %
+  P   coste   170.2  errores   95.2  graves  32.1  revisados 500 | todos: cota falla 2.8 %, cota mediana 8.06 %, real 5.29 % | graves: cota falla 2.2 %, cota mediana 3.56 %, real 1.78 %, cumple el 2 %: 6 %
+  L+  coste   214.7  errores  106.1  graves  53.3  revisados 500 | todos: cota falla 2.8 %, cota mediana 8.72 %, real 5.90 % | graves: cota falla 2.8 %, cota mediana 5.00 %, real 2.96 %, cumple el 2 %: 0 %
+  L   coste   237.5  errores  100.0  graves  59.1  revisados 500 | todos: cota falla 4.8 %, cota mediana 8.39 %, real 5.56 % | graves: cota falla 4.0 %, cota mediana 5.72 %, real 3.28 %, cumple el 2 %: 0 %
+  A+  coste   264.8  errores  117.9  graves  59.1  revisados 500 | todos: cota falla 2.5 %, cota mediana 8.84 %, real 6.08 % | graves: cota falla 2.2 %, cota mediana 5.10 %, real 3.04 %, cumple el 2 %: 0 %
+  A   coste   301.3  errores  116.6  graves  59.4  revisados 500 | todos: cota falla 1.2 %, cota mediana 8.10 %, real 5.83 % | graves: cota falla 1.2 %, cota mediana 4.75 %, real 2.97 %, cumple el 2 %: 0 %
+  L0  coste   226.5  errores   86.7  graves  64.4  revisados 500 | dice «limpio» 3 %; limpio con graves > 2 %: 3.2 % (graves > 2 % en 100 %); graves que quedan al decir limpio 63.30769230769231
+  coste P frente a A+: -35.7 % [-36.5, -35.0]
+  coste P frente a A: -43.5 % [-44.3, -42.6]
+  coste P frente a L: -28.3 % [-29.1, -27.5]
+  coste P frente a L+: -20.7 % [-21.7, -19.8]
+  coste L+ frente a A+: -18.9 % [-19.7, -18.1]
+  coste L+ frente a L: -9.6 % [-10.3, -8.8]
+
+S4_0.9: 400 repeticiones; error del sistema 4.77 %, grave 1.35 %
+  P   coste   114.3  errores   71.0  graves  14.5  revisados 500 | todos: cota falla 0.8 %, cota mediana 7.94 %, real 3.87 % | graves: cota falla 0.2 %, cota mediana 2.67 %, real 0.73 %, cumple el 2 %: 22 %
+  L+  coste   128.7  errores   74.0  graves  16.6  revisados 500 | todos: cota falla 0.5 %, cota mediana 8.22 %, real 4.06 % | graves: cota falla 0.0 %, cota mediana 2.97 %, real 0.87 %, cumple el 2 %: 18 %
+  L   coste   144.2  errores   73.8  graves  19.6  revisados 500 | todos: cota falla 0.2 %, cota mediana 8.22 %, real 4.05 % | graves: cota falla 0.0 %, cota mediana 3.33 %, real 1.06 %, cumple el 2 %: 12 %
+  A+  coste   144.7  errores   74.2  graves  19.5  revisados 500 | todos: cota falla 0.5 %, cota mediana 7.39 %, real 3.81 % | graves: cota falla 0.2 %, cota mediana 2.90 %, real 0.99 %, cumple el 2 %: 16 %
+  A   coste   178.3  errores   73.9  graves  20.9  revisados 500 | todos: cota falla 0.0 %, cota mediana 6.80 %, real 3.70 % | graves: cota falla 1.0 %, cota mediana 2.75 %, real 1.05 %, cumple el 2 %: 20 %
+  L0  coste   145.4  errores   74.1  graves  19.7  revisados 500 | dice «limpio» 25 %; limpio con graves > 2 %: 2.2 % (graves > 2 % en 10 %); graves que quedan al decir limpio 18.171717171717173
+  coste P frente a A+: -21.0 % [-22.7, -19.4]
+  coste P frente a A: -35.9 % [-37.7, -34.0]
+  coste P frente a L: -20.7 % [-22.4, -19.1]
+  coste P frente a L+: -11.2 % [-12.7, -9.7]
+  coste L+ frente a A+: -11.0 % [-12.3, -9.8]
+  coste L+ frente a L: -10.7 % [-11.9, -9.6]
+
+S4_1: 400 repeticiones; error del sistema 4.77 %, grave 1.35 %
+  P   coste    99.6  errores   68.2  graves  12.9  revisados 500 | todos: cota falla 2.0 %, cota mediana 6.39 %, real 3.79 % | graves: cota falla 0.8 %, cota mediana 1.94 %, real 0.72 %, cumple el 2 %: 52 %
+  L+  coste   116.5  errores   71.6  graves  15.3  revisados 500 | todos: cota falla 2.5 %, cota mediana 6.39 %, real 3.98 % | graves: cota falla 0.5 %, cota mediana 2.39 %, real 0.85 %, cumple el 2 %: 43 %
+  L   coste   134.3  errores   71.4  graves  18.8  revisados 500 | todos: cota falla 2.8 %, cota mediana 6.39 %, real 3.97 % | graves: cota falla 1.5 %, cota mediana 2.58 %, real 1.04 %, cumple el 2 %: 32 %
+  A+  coste   134.4  errores   71.8  graves  18.6  revisados 500 | todos: cota falla 1.2 %, cota mediana 5.87 %, real 3.70 % | graves: cota falla 0.5 %, cota mediana 2.23 %, real 0.96 %, cumple el 2 %: 40 %
+  A   coste   171.8  errores   71.4  graves  20.2  revisados 500 | todos: cota falla 2.2 %, cota mediana 5.45 %, real 3.57 % | graves: cota falla 1.2 %, cota mediana 2.25 %, real 1.01 %, cumple el 2 %: 37 %
+  L0  coste   135.7  errores   71.8  graves  18.8  revisados 500 | dice «limpio» 21 %; limpio con graves > 2 %: 1.8 % (graves > 2 % en 10 %); graves que quedan al decir limpio 17.214285714285715
+  coste P frente a A+: -25.9 % [-27.8, -24.0]
+  coste P frente a A: -42.0 % [-44.1, -39.9]
+  coste P frente a L: -25.8 % [-27.7, -24.0]
+  coste P frente a L+: -14.5 % [-16.2, -12.8]
+  coste L+ frente a A+: -13.3 % [-14.7, -12.0]
+  coste L+ frente a L: -13.3 % [-14.6, -12.0]
+
+S5_0.9: 400 repeticiones; error del sistema 7.77 %, grave 3.98 %
+  P   coste   227.4  errores  109.8  graves  52.6  revisados 500 | todos: cota falla 0.8 %, cota mediana 10.72 %, real 5.93 % | graves: cota falla 0.2 %, cota mediana 6.22 %, real 2.80 %, cumple el 2 %: 0 %
+  L+  coste   234.0  errores  111.2  graves  56.0  revisados 500 | todos: cota falla 0.2 %, cota mediana 10.83 %, real 6.02 % | graves: cota falla 0.2 %, cota mediana 6.56 %, real 3.02 %, cumple el 2 %: 0 %
+  L   coste   254.5  errores  105.8  graves  61.2  revisados 500 | todos: cota falla 1.0 %, cota mediana 10.22 %, real 5.67 % | graves: cota falla 1.2 %, cota mediana 7.06 %, real 3.35 %, cumple el 2 %: 0 %
+  A+  coste   278.7  errores  121.8  graves  61.2  revisados 500 | todos: cota falla 0.0 %, cota mediana 11.08 %, real 6.26 % | graves: cota falla 0.2 %, cota mediana 6.43 %, real 3.14 %, cumple el 2 %: 0 %
+  A   coste   312.1  errores  120.5  graves  61.5  revisados 500 | todos: cota falla 0.0 %, cota mediana 10.22 %, real 6.02 % | graves: cota falla 0.5 %, cota mediana 5.90 %, real 3.07 %, cumple el 2 %: 0 %
+  L0  coste   244.7  errores   93.9  graves  66.0  revisados 500 | dice «limpio» 5 %; limpio con graves > 2 %: 5.0 % (graves > 2 % en 100 %); graves que quedan al decir limpio 66.5
+  coste P frente a A+: -18.4 % [-19.2, -17.6]
+  coste P frente a A: -27.1 % [-28.1, -26.2]
+  coste P frente a L: -10.7 % [-11.4, -9.9]
+  coste P frente a L+: -2.8 % [-3.6, -2.1]
+  coste L+ frente a A+: -16.0 % [-16.8, -15.3]
+  coste L+ frente a L: -8.1 % [-8.8, -7.3]
+
+S5_1: 400 repeticiones; error del sistema 7.77 %, grave 3.98 %
+  P   coste   206.4  errores  104.4  graves  49.2  revisados 500 | todos: cota falla 2.2 %, cota mediana 8.72 %, real 5.80 % | graves: cota falla 2.0 %, cota mediana 5.00 %, real 2.73 %, cumple el 2 %: 0 %
+  L+  coste   214.7  errores  106.1  graves  53.3  revisados 500 | todos: cota falla 2.8 %, cota mediana 8.72 %, real 5.90 % | graves: cota falla 2.8 %, cota mediana 5.00 %, real 2.96 %, cumple el 2 %: 0 %
+  L   coste   237.5  errores  100.0  graves  59.1  revisados 500 | todos: cota falla 4.8 %, cota mediana 8.39 %, real 5.56 % | graves: cota falla 4.0 %, cota mediana 5.72 %, real 3.28 %, cumple el 2 %: 0 %
+  A+  coste   264.8  errores  117.9  graves  59.1  revisados 500 | todos: cota falla 2.5 %, cota mediana 8.84 %, real 6.08 % | graves: cota falla 2.2 %, cota mediana 5.10 %, real 3.04 %, cumple el 2 %: 0 %
+  A   coste   301.3  errores  116.6  graves  59.4  revisados 500 | todos: cota falla 1.2 %, cota mediana 8.10 %, real 5.83 % | graves: cota falla 1.2 %, cota mediana 4.75 %, real 2.97 %, cumple el 2 %: 0 %
+  L0  coste   226.5  errores   86.7  graves  64.4  revisados 500 | dice «limpio» 3 %; limpio con graves > 2 %: 3.2 % (graves > 2 % en 100 %); graves que quedan al decir limpio 63.30769230769231
+  coste P frente a A+: -22.1 % [-22.9, -21.2]
+  coste P frente a A: -31.5 % [-32.5, -30.6]
+  coste P frente a L: -13.1 % [-14.0, -12.2]
+  coste P frente a L+: -3.9 % [-4.8, -3.0]
+  coste L+ frente a A+: -18.9 % [-19.7, -18.2]
+  coste L+ frente a L: -9.6 % [-10.4, -8.8]
+
+S6_0.9: 400 repeticiones; error del sistema 0.32 %, grave 0.09 %
+  P   coste     7.1  errores    4.4  graves   0.8  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.89 %, real 0.24 % | graves: cota falla 0.0 %, cota mediana 1.33 %, real 0.04 %, cumple el 2 %: 93 %
+  L+  coste     6.2  errores    4.3  graves   0.6  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.83 %, real 0.23 % | graves: cota falla 0.0 %, cota mediana 1.33 %, real 0.03 %, cumple el 2 %: 96 %
+  L   coste     7.3  errores    3.7  graves   0.9  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.50 %, real 0.19 % | graves: cota falla 0.0 %, cota mediana 1.33 %, real 0.05 %, cumple el 2 %: 91 %
+  A+  coste     9.6  errores    5.0  graves   1.3  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.45 %, real 0.26 % | graves: cota falla 0.0 %, cota mediana 0.98 %, real 0.06 %, cumple el 2 %: 99 %
+  A   coste    11.8  errores    5.0  graves   1.3  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.30 %, real 0.25 % | graves: cota falla 0.0 %, cota mediana 0.85 %, real 0.07 %, cumple el 2 %: 100 %
+  L0  coste     5.1  errores    2.5  graves   0.7  revisados 500 | dice «limpio» 82 %; limpio con graves > 2 %: 0.0 % (graves > 2 % en 0 %); graves que quedan al decir limpio 0.6697247706422018
+  coste P frente a A+: -26.1 % [-29.8, -22.2]
+  coste P frente a A: -39.9 % [-44.4, -35.1]
+  coste P frente a L: -2.6 % [-7.8, +3.0]
+  coste P frente a L+: +15.5 % [+10.0, +21.4]
+  coste L+ frente a A+: -36.0 % [-39.7, -32.3]
+  coste L+ frente a L: -15.7 % [-20.7, -9.9]
+
+S6_1: 400 repeticiones; error del sistema 0.32 %, grave 0.09 %
+  P   coste     6.3  errores    4.2  graves   0.7  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.50 %, real 0.23 % | graves: cota falla 0.0 %, cota mediana 0.94 %, real 0.04 %, cumple el 2 %: 100 %
+  L+  coste     5.1  errores    4.0  graves   0.5  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.50 %, real 0.22 % | graves: cota falla 0.0 %, cota mediana 0.94 %, real 0.03 %, cumple el 2 %: 100 %
+  L   coste     6.4  errores    3.4  graves   0.8  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.50 %, real 0.19 % | graves: cota falla 0.0 %, cota mediana 0.94 %, real 0.05 %, cumple el 2 %: 100 %
+  A+  coste     9.0  errores    4.9  graves   1.2  revisados 500 | todos: cota falla 0.5 %, cota mediana 1.08 %, real 0.25 % | graves: cota falla 0.0 %, cota mediana 0.67 %, real 0.06 %, cumple el 2 %: 100 %
+  A   coste    11.5  errores    4.8  graves   1.3  revisados 500 | todos: cota falla 0.0 %, cota mediana 1.00 %, real 0.24 % | graves: cota falla 0.0 %, cota mediana 0.55 %, real 0.06 %, cumple el 2 %: 100 %
+  L0  coste     3.9  errores    2.0  graves   0.5  revisados 500 | dice «limpio» 80 %; limpio con graves > 2 %: 0.0 % (graves > 2 % en 0 %); graves que quedan al decir limpio 0.5514018691588785
+  coste P frente a A+: -30.7 % [-34.6, -26.3]
+  coste P frente a A: -45.4 % [-49.9, -40.7]
+  coste P frente a L: -2.2 % [-8.3, +4.5]
+  coste P frente a L+: +21.7 % [+14.6, +29.4]
+  coste L+ frente a A+: -43.1 % [-46.7, -39.1]
+  coste L+ frente a L: -19.6 % [-25.6, -13.3]
+
+cifar_1: 400 repeticiones; error del sistema 2.21 %, grave 1.11 %
+  P   coste   172.3  errores   41.2  graves  19.9  revisados 512 | todos: cota falla 0.0/2.0/0.0/5.8 %, cota mediana 8.57/4.02/6.38/3.56 %, real 1.84 % | graves: cota falla 0.0/0.2/0.0/0.8 %, cota mediana 5.20/2.29/3.91/1.96 %, real 0.75 %, cumple el 2 %: 0/36/8/58 %
+  L+  coste   172.9  errores   41.6  graves  20.0  revisados 512 | todos: cota falla 0.0/0.5/0.0/2.5 %, cota mediana 8.91/4.02/6.64/3.56 %, real 1.87 % | graves: cota falla 0.0/1.0/0.0/1.2 %, cota mediana 5.44/2.29/4.03/1.97 %, real 0.76 %, cumple el 2 %: 0/31/5/54 %
+  L   coste   173.1  errores   40.5  graves  20.0  revisados 512 | todos: cota falla 0.0/2.0/0.0/5.0 %, cota mediana 8.59/3.81/6.32/3.20 %, real 1.76 % | graves: cota falla 0.0/0.5/0.0/2.0 %, cota mediana 5.24/2.30/4.04/1.96 %, real 0.77 %, cumple el 2 %: 0/34/7/55 %
+  A+  coste   178.2  errores   42.5  graves  20.9  revisados 500 | todos: cota falla 0.0/1.2/0.0/3.2 %, cota mediana 9.94/4.41/7.43/3.85 %, real 2.00 % | graves: cota falla 0.0/0.0/0.0/1.0 %, cota mediana 6.17/2.82/4.65/2.42 %, real 0.88 %, cumple el 2 %: 0/21/3/30 %
+  A   coste   189.4  errores   42.7  graves  21.3  revisados 500 | todos: cota falla 0.0/1.8/0.0/6.2 %, cota mediana 7.60/3.20/5.65/2.85 %, real 1.89 % | graves: cota falla 0.0/0.8/0.2/3.8 %, cota mediana 4.80/2.05/3.50/1.80 %, real 0.95 %, cumple el 2 %: 2/42/4/64 %
+  L0  coste   153.8  errores   33.2  graves  16.7  revisados 500 | dice «limpio» 4 %; limpio con graves > 2 %: 0.0 % (graves > 2 % en 0 %); graves que quedan al decir limpio 13.176470588235293
+  coste P frente a A+: -3.3 % [-4.1, -2.5]
+  coste P frente a A: -9.0 % [-11.0, -6.9]
+  coste P frente a L: -0.4 % [-1.1, +0.3]
+  coste P frente a L+: -0.3 % [-1.0, +0.3]
+  coste L+ frente a A+: -2.9 % [-3.7, -2.2]
+  coste L+ frente a L: -0.1 % [-0.8, +0.6]
+  detección media en controles reales / inventados / ya hallados por una persona: 58.4 % 98.9 % 71.7 % | orden de las cotas: reales, inventados, ya hallados, sin corregir
+
+digitos_1: 200 repeticiones; error del sistema 9.08 %, grave 4.38 %
+  P   coste   123.5  errores   52.0  graves  20.7  revisados 208 | todos: cota falla 4.0 %, cota mediana 12.32 %, real 7.30 % | graves: cota falla 1.0 %, cota mediana 6.85 %, real 2.91 %, cumple el 2 %: 0 %
+  L+  coste   124.9  errores   52.9  graves  21.6  revisados 208 | todos: cota falla 3.0 %, cota mediana 12.44 %, real 7.43 % | graves: cota falla 1.0 %, cota mediana 6.87 %, real 3.03 %, cumple el 2 %: 0 %
+  L   coste   131.3  errores   50.7  graves  21.7  revisados 208 | todos: cota falla 2.5 %, cota mediana 12.41 %, real 7.12 % | graves: cota falla 2.0 %, cota mediana 6.95 %, real 3.05 %, cumple el 2 %: 0 %
+  A+  coste   142.0  errores   54.4  graves  23.4  revisados 200 | todos: cota falla 0.0 %, cota mediana 16.42 %, real 7.56 % | graves: cota falla 0.0 %, cota mediana 8.85 %, real 3.26 %, cumple el 2 %: 0 %
+  A   coste   229.9  errores   54.6  graves  26.4  revisados 200 | todos: cota falla 2.0 %, cota mediana 10.75 %, real 6.82 % | graves: cota falla 4.0 %, cota mediana 6.50 %, real 3.30 %, cumple el 2 %: 0 %
+  L0  coste    46.7  errores   18.8  graves   7.6  revisados 200 | dice «limpio» 0 %; limpio con graves > 2 %: 0.0 % (graves > 2 % en 18 %); graves que quedan al decir limpio 0.0
+  coste P frente a A+: -13.0 % [-14.7, -11.2]
+  coste P frente a A: -46.3 % [-49.4, -43.1]
+  coste P frente a L: -5.9 % [-7.7, -4.1]
+  coste P frente a L+: -1.1 % [-2.7, +0.5]
+  coste L+ frente a A+: -12.0 % [-13.9, -10.2]
+  coste L+ frente a L: -4.9 % [-6.8, -2.8]

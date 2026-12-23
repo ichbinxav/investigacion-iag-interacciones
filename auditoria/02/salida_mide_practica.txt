@@ -1,0 +1,33 @@
+Wed Dec 23 10:52:49 CET 2026
+['agente', 'inventora', 'inventora_otra', 'memoria', 'nueva', 'referencia']
+cadena inventora vs inventora_otra n 21 ahorro cap480/960/1920 [58, 75, 85] por vida [79, 68] sd mundo 0.86 ahorro coste total(log) 61 no llega 4 20
+cadena inventora vs memoria n 22 ahorro cap480/960/1920 [58, 75, 85] por vida [79, 69] sd mundo 0.88 ahorro coste total(log) 55 no llega 4 20
+cadena inventora vs nueva n 23 ahorro cap480/960/1920 [59, 76, 86] por vida [78, 73] sd mundo 0.90 ahorro coste total(log) 46 no llega 4 22
+cadena inventora_otra vs nueva n 21 ahorro cap480/960/1920 [-3, -3, -3] por vida [-5, 0] sd mundo 0.11 ahorro coste total(log) -48 no llega 20 20
+cadena memoria vs nueva n 22 ahorro cap480/960/1920 [0, 3, 6] por vida [-3, 9] sd mundo 0.22 ahorro coste total(log) -21 no llega 20 21
+cadena referencia vs nueva n 24 ahorro cap480/960/1920 [73, 86, 93] por vida [87, 86] sd mundo 0.35 ahorro coste total(log) 82 no llega 0 23
+cerca inventora vs inventora_otra n 24 ahorro cap480/960/1920 [53, 60, 67] por vida [60, 61] sd mundo 0.81 ahorro coste total(log) 59 no llega 2 8
+cerca inventora vs memoria n 24 ahorro cap480/960/1920 [52, 60, 66] por vida [54, 65] sd mundo 0.62 ahorro coste total(log) 50 no llega 2 8
+cerca inventora vs nueva n 24 ahorro cap480/960/1920 [50, 59, 67] por vida [58, 60] sd mundo 0.77 ahorro coste total(log) 26 no llega 2 9
+cerca inventora_otra vs nueva n 24 ahorro cap480/960/1920 [-6, -3, 0] por vida [-4, -3] sd mundo 0.63 ahorro coste total(log) -83 no llega 8 9
+cerca memoria vs nueva n 24 ahorro cap480/960/1920 [-5, -2, 1] por vida [10, -15] sd mundo 0.45 ahorro coste total(log) -48 no llega 8 9
+cerca referencia vs nueva n 24 ahorro cap480/960/1920 [66, 74, 80] por vida [70, 77] sd mundo 0.78 ahorro coste total(log) 69 no llega 0 9
+decide referencia vs nueva n 24 ahorro cap480/960/1920 [59, 74, 84] por vida [77, 71] sd mundo 0.74 ahorro coste total(log) 63 no llega 0 16
+indice referencia vs nueva n 24 ahorro cap480/960/1920 [73, 79, 83] por vida [71, 84] sd mundo 0.69 ahorro coste total(log) 74 no llega 0 8
+v3 vida_1_inventora_con.jsonl 60 no llega 15 obs 278.0 seg 4.2 entre 0.20 neg 16 errores 0 t/mundo 7.5
+v3 vida_1_memoria_con.jsonl 60 no llega 17 obs 309.0 seg 4.0 entre 0.21 neg 13 errores 0 t/mundo 7.2
+v3 vida_2_inventora_con.jsonl 60 no llega 14 obs 286.0 seg 4.4 entre 0.19 neg 20 errores 0 t/mundo 7.9
+v3 vida_2_memoria_con.jsonl 60 no llega 23 obs 330.0 seg 4.0 entre 0.28 neg 17 errores 0 t/mundo 7.4
+v4 vida_1_compresor_con.jsonl 100 no llega 23 obs 280.0 seg 2.7 entre 0.01 neg 0 errores 0 t/mundo 7.6
+v4 vida_1_inventora_con.jsonl 64 no llega 15 obs 270.0 seg 4.6 entre 0.06 neg 0 errores 0 t/mundo 15.7
+v4 vida_1_memoria_con.jsonl 94 no llega 23 obs 316.0 seg 2.8 entre 0.69 neg 0 errores 0 t/mundo 11.4
+v4 vida_2_compresor_con.jsonl 75 no llega 20 obs 305.0 seg 3.0 entre 0.01 neg 0 errores 0 t/mundo 14.4
+v4 vida_2_inventora_con.jsonl 47 no llega 13 obs 300.0 seg 4.5 entre 0.03 neg 0 errores 0 t/mundo 22.5
+v4 vida_2_memoria_con.jsonl 65 no llega 18 obs 317.0 seg 3.0 entre 0.65 neg 0 errores 0 t/mundo 16.8
+v4 vida_3_compresor_con.jsonl 8 no llega 1 obs 300.0 seg 2.5 entre 0.00 neg 0 errores 0 t/mundo 19.8
+v4 vida_3_inventora_con.jsonl 49 no llega 9 obs 272.0 seg 4.5 entre 0.03 neg 0 errores 0 t/mundo 21.8
+v4 vida_3_memoria_con.jsonl 64 no llega 19 obs 324.0 seg 3.0 entre 0.68 neg 0 errores 0 t/mundo 17.0
+sitio_cadena.jsonl 4 vidas 1 ahorro Ref 85 sd 0.37 {1: 85} nueva no llega 4
+sitio_cerca.jsonl 32 vidas 3 ahorro Ref 74 sd 0.79 {1: 70, 2: 76, 3: 74} nueva no llega 13
+sitio_decide.jsonl 4 vidas 1 ahorro Ref 85 sd 0.45 {1: 85} nueva no llega 3
+sitio_indice.jsonl 5 vidas 1 ahorro Ref 59 sd 0.61 {1: 59} nueva no llega 0

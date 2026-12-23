@@ -1,0 +1,37 @@
+CRITERIO de cz_refutar. Escrito el 23-12-2026 tras leer los informes y el codigo, ANTES de medir nada mio.
+Veredictos: SE MANTIENE / CON MATICES (vale, pero solo bajo una condicion que la afirmacion no decia) / CAE.
+Semillas nuevas: 8800000 en adelante. Intervalos: bootstrap 95 % por mundo.
+
+ 1. H140, "dos estimulos fijos bastan, uno no, y con f lecturas falsas 3f+2" (demostrado).
+    Evaluador propio (sin importar discover.py). Cae si hay un choque entre las 2.632 reglas o si el minimax
+    adaptativo de {copia,min,max} con f=0..4 no da 3f+2.
+ 2. H140, "elegir preguntas casi no aporta; lo mas barato es el perezoso o el plan de 2" (medido).
+    Rival: el perezoso que ELIGE por cual de las 8 trayectorias del panel seguir (estados ya conocidos, coste 0
+    por imponer). 200 redes nuevas. Cae si gasta >=5 % menos que ambos con IC sin tocar 0.
+ 3. H105, "ninguna cadena de las 13 operaciones es biyectiva y no afin para n>=3" (demostrado).
+    Releer la prueba y enumerar todas las funciones alcanzables con n=3 y n=4. Cae con un solo contraejemplo.
+ 4. "Los 51 casos sin conclusion son afines en toda longitud" (demostrado). Forma algebraica normal propia,
+    n hasta 14, y decision exacta por otro metodo. Cae si alguno no es afin.
+ 5. H99, "acumular el producto de grafos ahorra 27,8 % frente al arbol en frio" (medido, util).
+    Se cobra la equivalencia a L pertenencias (L=0,1,5) y se añade un frio que abusa de la equivalencia gratis
+    (RPNI con contraejemplos, 0 pertenencias) y otro arbol perezoso. Cae si un frio sin memoria gasta menos con L=1.
+    Con matices si solo pierde con L=0.
+ 6. H98, "16 lecturas al azar son una defensa barata, regla general" (medido, util).
+    Calcular el riesgo exacto segun cuantas de las N entradas difieren. Con matices si con menos de un 10 % de
+    entradas distintas deja pasar mas del 5 %.
+ 7. H90, "hacen falta n^2 consultas por accion" (demostrado). Certificado minimo exacto por fuerza bruta con
+    n=2,3 y d=2,3. Cae si existe una regla con certificado menor que n^2 con n>=3; con matices si solo con n=2.
+ 8. H116, "el plan de tipo H certifica con cota N" (demostrado). Enumeracion de TODAS las maquinas de hasta N
+    estados de una familia pequena. Cae si una maquina no equivalente cumple el historial certificado.
+ 9. H110, "27 preguntas fijas recuperan cualquier matriz de 64 columnas" (medido con 48.000 filas al azar).
+    Prueba o contraejemplo para las 2^64 filas. Cae con un par de filas indistinguibles.
+10. H80, "la identificacion completa bajo demanda no deja margen a otras politicas" (medido, util).
+    Politica que mira cuantas veces se volvera a usar la accion (con oraculo y con estimacion honrada).
+    Cae si ahorra >=3 % de consultas con IC sin tocar 0 en 200 mundos dispersos nuevos.
+11. H74, "reutilizar el plan antiguo y comprobarlo al ejecutarlo: 80,2 %, todos optimos; via mas prometedora"
+    (medido, util). Mundos con planes largos (rejilla 15x15 y mapas de 64 y 256 con una sola meta), 1, 4 y 16 cambios.
+    Cae si con planes de >=6 pasos la reutilizacion baja del 50 % o los no optimos pasan del 5 %. Se cuenta ademas
+    cuantas veces el plan fallido deja al agente donde la meta ya no se alcanza.
+12. H81, "un frio conjunto sin practica gana a transferencia + aprendizaje (22,06 frente a 24,94)" (refutado por
+    cz_h75_h82). Se le quita el dato exacto de que el grupo tiene 4 reglas (supone 5) . Cae si deja de ganar;
+    con matices si gana pero con menos de la mitad de la ventaja.

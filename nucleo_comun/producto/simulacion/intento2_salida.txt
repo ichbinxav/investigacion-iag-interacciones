@@ -1,0 +1,16 @@
+bateria {"a": 0.10041238596632651, "b": 0.002623648189823052, "vida_ajustada": [9.705342487119749, 7.5817216196562, 6.120702361398226, 2.8386300243014415], "vida_fabricante": [10.0, 8.0, 5.0, 3.0]}
+g {"g": 0.01868097332483774, "duplica_en_horas": 37.10444678160076, "historias_examen_mas_rapidas": 1}
+P1 D=1 tope=24 {"nivel_rival": 0.66, "lecturas_dia": {"fijo": 24.00233309159912, "dos": 1.6647565125597596, "prop": 1.1591082520104796}, "prop_vs_dos": 0.6962655679195747, "ic": [0.6768053488176597, 0.7158998727114316], "carga_vs_dos": 0.9873387897814699, "carga_vs_fijo": 0.6331842255664092, "dos_vs_fijo_carga": 0.6413039091744317, "vida": {"fijo": 6.120473051057204, "dos": 9.543795014342356, "prop": 9.666180558402557}, "tarde": {"fijo": 0, "dos": 0, "prop": 0}, "peor_retraso_h": {"dos": 0.98942522548532, "prop": 0.9962057524880947}}
+P1 repentina D=1 {"fijo": {"tarde": 0, "de": 100, "peor_h": 0.9907986433854603}, "dos": {"tarde": 93, "de": 100, "peor_h": 22.781489216191403}, "prop": {"tarde": 97, "de": 100, "peor_h": 23.889481230078673}}
+Traceback (most recent call last):
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/simulacion/prueba.py", line 57, in <module>
+    for z, f in (('fijo', lambda y: D), ('dos', dos(c)), ('prop', prop)): Z = prueba(M, f, 8, D if z == 'fijo' else None); r[z] = dict(tarde=tarde(Z), de=100, peor_h=float(Z[:, 2].max()))
+                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/simulacion/prueba.py", line 30, in prueba
+    h = tabla(H); c = cruce(h); n = len(c)
+                      ^^^^^^^^
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/producto/simulacion/prueba.py", line 22, in cruce
+    t = np.arange(0, 24 * 60 + 1.)[:, None] * np.ones(len(h['r'])); m = nivel(h, t) >= 0; assert m.any(0).all(); return m.argmax(0) * 1.0
+                                                                                                 ^^^^^^^^^^^^^^
+AssertionError
+/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/bin/python prueba.p  12.34s user 0.15s system 30% cpu 41.240 total

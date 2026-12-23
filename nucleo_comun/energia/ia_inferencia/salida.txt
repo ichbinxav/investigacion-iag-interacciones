@@ -1,0 +1,18 @@
+tokens borrador 453555 185 8.2
+ajuste listo 16.5
+elegido {0.25: {'fija': 0, 'umbral': (0.9, 2), 'propia': 0.8, 'teorica': np.float64(0.8010769814626089)}, 1: {'fija': 0, 'umbral': (0.7, 2), 'propia': 0.5, 'teorica': np.float64(0.5414845165589895)}, 4: {'fija': 1, 'umbral': (0.5, 2), 'propia': 0.3, 'teorica': np.float64(0.25527712381788437)}, 16: {'fija': 3, 'umbral': (0.4, 4), 'propia': 0.1, 'teorica': np.float64(0.08773705677862181)}, 64: {'fija': 3, 'umbral': (0.2, 4), 'propia': 0.04, 'teorica': np.float64(0.0249979557426987)}} 21.6
+{"rho": 0.25, "sin": 1.25, "techo_ahorro": 0.2, "fija": 1.25, "umbral": 1.3512, "propia": 1.2444, "teorica": 1.2444, "oraculo": 1.1499, "elegido": {"fija": "0", "umbral": "(0.9, 2)", "propia": "0.8", "teorica": "0.8010769814626089"}, "teorica/fija": [0.9955, 0.9932, 0.9979], "archivos_pierde_fija": 12, "peor_fija": 1.013, "teorica/umbral": [0.921, 0.9168, 0.9254], "archivos_pierde_umbral": 0, "peor_umbral": 0.953}
+{"rho": 1, "sin": 2, "techo_ahorro": 0.5, "fija": 2.0, "umbral": 1.8948, "propia": 1.837, "teorica": 1.8315, "oraculo": 1.5734, "elegido": {"fija": "0", "umbral": "(0.7, 2)", "propia": "0.5", "teorica": "0.5414845165589895"}, "teorica/fija": [0.9158, 0.9089, 0.922], "archivos_pierde_fija": 0, "peor_fija": 0.952, "teorica/umbral": [0.9666, 0.9629, 0.9706], "archivos_pierde_umbral": 0, "peor_umbral": 0.996}
+{"rho": 4, "sin": 5, "techo_ahorro": 0.8, "fija": 4.0506, "umbral": 3.9703, "propia": 3.8409, "teorica": 3.864, "oraculo": 3.2675, "elegido": {"fija": "1", "umbral": "(0.5, 2)", "propia": "0.3", "teorica": "0.25527712381788437"}, "teorica/fija": [0.9539, 0.9435, 0.9634], "archivos_pierde_fija": 4, "peor_fija": 1.008, "teorica/umbral": [0.9732, 0.9672, 0.9789], "archivos_pierde_umbral": 3, "peor_umbral": 1.019}
+{"rho": 16, "sin": 17, "techo_ahorro": 0.9411764705882353, "fija": 11.7444, "umbral": 11.5564, "propia": 11.2224, "teorica": 11.1929, "oraculo": 10.0439, "elegido": {"fija": "3", "umbral": "(0.4, 4)", "propia": "0.1", "teorica": "0.08773705677862181"}, "teorica/fija": [0.953, 0.9467, 0.9588], "archivos_pierde_fija": 0, "peor_fija": 0.998, "teorica/umbral": [0.9685, 0.9633, 0.9738], "archivos_pierde_umbral": 1, "peor_umbral": 1.001}
+{"rho": 64, "sin": 65, "techo_ahorro": 0.9846153846153847, "fija": 39.8466, "umbral": 40.198, "propia": 38.9691, "teorica": 38.9986, "oraculo": 37.1494, "elegido": {"fija": "3", "umbral": "(0.2, 4)", "propia": "0.04", "teorica": "0.0249979557426987"}, "teorica/fija": [0.9787, 0.9717, 0.9851], "archivos_pierde_fija": 6, "peor_fija": 1.005, "teorica/umbral": [0.9702, 0.9642, 0.9757], "archivos_pierde_umbral": 0, "peor_umbral": 0.995}
+gemma-4-31B            b=0.3285 techo=0.37 observado=0.51 INCUMPLE
+Qwen3-Coder-30B-A3B    b=0.1697 techo=0.12 observado=0.46 INCUMPLE
+gemma-4-26B-A4B        b=0.1214 techo=0.19 observado=0.35 INCUMPLE
+JoyAI-Flash            b=0.1631 techo=0.10 observado=0.34 INCUMPLE
+gemma-4-12B            b=0.0580 techo=0.57 observado=0.27 ok
+Qwen3-8B               b=0.0331 techo=0.59 observado=0.22 ok
+Qwen3-14B              b=0.0486 techo=0.64 observado=0.19 ok
+Qwen3-4B               b=0.0247 techo=0.52 observado=0.19 ok
+GLM-4.7-Flash          b=0.1492 techo=0.17 observado=0.15 ok
+segundos 35.0

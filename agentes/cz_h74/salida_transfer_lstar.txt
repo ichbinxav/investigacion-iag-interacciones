@@ -1,0 +1,7 @@
+E TRANSFERENCIA 100 pares nuevos por caso, 50 tareas; ms medios
+equivalente BFS directa 1.174 | firma+comprobar 0.940 | refinamiento conjunto (autor) 10.17 | desde cero (autor) 7.18 | resolubles 5000 reutilizados % 100.0 [100.0, 100.0] optimos % 100.0 [100.0, 100.0] | aceptadas por el autor 5000 de 5000
+alterado BFS directa 0.784 | firma+comprobar 0.775 | refinamiento conjunto (autor) 17.87 | desde cero (autor) 9.36 | resolubles 5000 reutilizados % 80.2 [77.7, 82.8] optimos % 80.2 [77.7, 82.8] | aceptadas por el autor 134 de 5000
+G ACTIVO tipo L*: medias de transiciones distintas leidas en 50 tareas, 30 mundos
+mapa16 x256 cociente completo lee 16384 | activo 501 | BFS directa 654 | resolubles 1492, planes correctos 100.0 %, optimos 99.9 % | clases halladas 15.4, contraejemplos 0.2
+rejilla25 x256 cociente completo lee 25600 | activo 809 | BFS directa 220 | resolubles 1500, planes correctos 100.0 %, optimos 99.9 % | clases halladas 23.6, contraejemplos 0.6
+rejilla225 x16 cociente completo lee 14400 | activo 316 | BFS directa 14118 | resolubles 1500, planes correctos 2.5 %, optimos 2.5 % | clases halladas 5.9, contraejemplos 0.2

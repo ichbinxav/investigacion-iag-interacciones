@@ -1,0 +1,19 @@
+42 d=1e-3 original (131008, 0) con frecuencia (110528, 1, 65) sin frecuencia (121996, 0, 65) | 1e-6 original (175328, 0) con frecuencia (154687, 0, 65)
+500 d=1e-3 original (130230, 0) con frecuencia (109867, 0, 65) sin frecuencia (120997, 2, 65) | 1e-6 original (174622, 0) con frecuencia (154113, 0, 65)
+501 d=1e-3 original (128189, 0) con frecuencia (108625, 1, 65) sin frecuencia (119644, 1, 65) | 1e-6 original (173292, 0) con frecuencia (153118, 0, 65)
+502 d=1e-3 original (129461, 1) con frecuencia (109254, 0, 65) sin frecuencia (120458, 2, 65) | 1e-6 original (174062, 0) con frecuencia (153599, 0, 65)
+503 d=1e-3 original (130549, 1) con frecuencia (110316, 0, 65) sin frecuencia (121614, 2, 65) | 1e-6 original (175270, 0) con frecuencia (154412, 0, 65)
+504 d=1e-3 original (131102, 0) con frecuencia (110480, 0, 65) sin frecuencia (122143, 0, 65) | 1e-6 original (175650, 0) con frecuencia (154638, 0, 65)
+505 d=1e-3 original (129432, 0) con frecuencia (109269, 0, 65) sin frecuencia (120513, 1, 65) | 1e-6 original (174248, 0) con frecuencia (153623, 0, 65)
+sin memoria 325000; ahorro original 1e-3 0.6000127472527472  1e-6 0.4626496703296704 | rival frente al original: con frecuencia 0.1556445205396655 sin frecuencia 0.06879999472510667  1e-6 0.11802478911582415
+suelo aproximado (1 + log2 32 + log2 1/delta en las repetidas, 65 en las nuevas): 104346.02928097938
+  repeticion 0 original/sin memoria: 1e-3 1.166  1e-6 1.167 | rival 1e-3 0.999
+  repeticion 0.1 original/sin memoria: 1e-3 1.091  1e-6 1.106 | rival 1e-3 0.937
+  repeticion 0.2 original/sin memoria: 1e-3 1.001  1e-6 1.031 | rival 1e-3 0.862
+  repeticion 0.25 original/sin memoria: 1e-3 0.952  1e-6 0.991 | rival 1e-3 0.818
+  repeticion 0.3 original/sin memoria: 1e-3 0.911  1e-6 0.957 | rival 1e-3 0.783
+  repeticion 0.5 original/sin memoria: 1e-3 0.727  1e-6 0.807 | rival 1e-3 0.625
+garantia con delta=.05: errores 48 60 de 2064 leyes nuevas (tope 103.2 )
+       40.08 real        38.04 user         0.35 sys
+            77742080  maximum resident set size
+            47874648  peak memory footprint

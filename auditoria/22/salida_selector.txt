@@ -1,0 +1,21 @@
+semilla 22 objetivo 0.6: ahorro 0.6011 evidencia 3175 | vs L (3172) +11/-8 p=0.6476 | vs G (3165) +15/-5 p=0.0414
+semilla 22 objetivo 0.62: ahorro 0.6211 evidencia 3172 | vs L (3172) +9/-9 p=1.0000 | vs G (3165) +13/-6 p=0.1671
+semilla 22 objetivo 0.65: ahorro 0.6503 evidencia 3143 | vs L (3172) +4/-33 p=0.0000 | vs G (3165) +5/-27 p=0.0001
+semilla 22 objetivo 0.68: ahorro 0.6795 evidencia 3122 | vs L (3172) +2/-52 p=0.0000 | vs G (3165) +1/-44 p=0.0000
+semilla 22 0,62: mio 3172 al 0.6211; L 3154 al 0.6226; +22/-4 p=0.00053
+semilla 22 0,62: mio 3172 al 0.6211; G 3144 al 0.6224; +31/-3 p=0.00000
+  frente a L 0,60: evidencia 3172 y 3172; tokens -0.0497 IC95 [-0.0551 -0.0443]
+semilla 23 objetivo 0.6: ahorro 0.5993 evidencia 3178 | vs L (3172) +16/-10 p=0.3269 | vs G (3165) +18/-5 p=0.0106
+semilla 23 objetivo 0.62: ahorro 0.6189 evidencia 3166 | vs L (3172) +10/-16 p=0.3269 | vs G (3165) +9/-8 p=1.0000
+semilla 23 objetivo 0.65: ahorro 0.6496 evidencia 3149 | vs L (3172) +7/-30 p=0.0002 | vs G (3165) +7/-23 p=0.0052
+semilla 23 objetivo 0.68: ahorro 0.6800 evidencia 3112 | vs L (3172) +2/-62 p=0.0000 | vs G (3165) +2/-55 p=0.0000
+semilla 23 0,62: mio 3166 al 0.6189; L 3154 al 0.6226; +23/-11 p=0.05761
+semilla 23 0,62: mio 3166 al 0.6189; G 3144 al 0.6224; +28/-6 p=0.00020
+  frente a L 0,60: evidencia 3166 y 3172; tokens -0.0442 IC95 [-0.0489 -0.0396]
+semilla 24 objetivo 0.6: ahorro 0.6003 evidencia 3178 | vs L (3172) +13/-7 p=0.2632 | vs G (3165) +20/-7 p=0.0192
+semilla 24 objetivo 0.62: ahorro 0.6197 evidencia 3169 | vs L (3172) +11/-14 p=0.6900 | vs G (3165) +16/-12 p=0.5716
+semilla 24 objetivo 0.65: ahorro 0.6503 evidencia 3144 | vs L (3172) +5/-33 p=0.0000 | vs G (3165) +6/-27 p=0.0003
+semilla 24 objetivo 0.68: ahorro 0.6803 evidencia 3121 | vs L (3172) +3/-54 p=0.0000 | vs G (3165) +1/-45 p=0.0000
+semilla 24 0,62: mio 3169 al 0.6197; L 3154 al 0.6226; +23/-8 p=0.01067
+semilla 24 0,62: mio 3169 al 0.6197; G 3144 al 0.6224; +33/-8 p=0.00011
+  frente a L 0,60: evidencia 3169 y 3172; tokens -0.0462 IC95 [-0.0512 -0.0411]

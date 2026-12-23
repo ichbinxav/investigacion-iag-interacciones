@@ -1,0 +1,1 @@
+{"acierto": 1.0, "liston": 0.023333333333333334, "seg": 2.3, "estado": "fiable", "ley": "x0+ = +0.5005*u0 +7.146*tanh(x0) -1.521*x0 -4.33*sen(x0) (ruido 0.0048) | con 2 leyes mas en duda", "lenguaje": "continuo", "avisos": [], "errores": [], "tipo": "fisica", "k": 11, "arreglo": "", "extra": "prima", "n": 300, "reloj": 20.2}

@@ -1,0 +1,9 @@
+sha 8e6c032881b6 (el registro dice 8e6c032881b6)
+articulos: eleccion 3 ; examen 10 ; comunes ['M @-@ 82 ( Michigan highway )']
+ventanas de examen por articulo [2, 9, 54, 16, 8, 13, 6, 7, 11, 2]
+ventanas de examen sin articulos de la eleccion 125
+sencillo-partida: por ventana [-10.21, -11.22, -9.19] | por articulo [-10.21, -11.21, -8.34] | por articulo y sin compartidos [-10.21, -11.24, -8.29] | articulos que mejoran 10 de 10 | ventanas 122
+conjunto-partida: por ventana [-10.4, -11.4, -9.39] | por articulo [-10.4, -11.42, -8.52] | por articulo y sin compartidos [-10.41, -11.45, -8.46] | articulos que mejoran 10 de 10 | ventanas 123
+conjunto-sencillo: por ventana [-0.21, -0.53, 0.11] | por articulo [-0.21, -0.38, 0.03] | por articulo y sin compartidos [-0.22, -0.37, -0.0] | articulos que mejoran 7 de 10 | ventanas 71
+sencillo-partida: t con un voto por articulo [-9.65, -11.45, -7.82]
+conjunto-sencillo: t con un voto por articulo [-0.21, -0.57, 0.15]

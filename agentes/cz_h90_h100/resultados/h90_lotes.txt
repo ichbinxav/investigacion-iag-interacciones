@@ -1,0 +1,5 @@
+semillas 30 recuentos de consultas identicos a los publicados 30 medias activas/pasivas 3.033333333333333 9.133333333333333
+lote 1 us global/compacta/programa [0.023, 0.021, 0.04] ahorro del programa frente a la mejor tabla -91.1 %
+lote 16 us global/compacta/programa [0.113, 0.184, 0.084] ahorro del programa frente a la mejor tabla 25.6 %
+lote 256 us global/compacta/programa [4.141, 2.776, 0.687] ahorro del programa frente a la mejor tabla 75.2 %
+lote 4096 us global/compacta/programa [72.327, 44.617, 10.915] ahorro del programa frente a la mejor tabla 75.5 %

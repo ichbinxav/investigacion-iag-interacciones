@@ -1,0 +1,1 @@
+{"acierto": 0.9977777777777778, "liston": 0.27666666666666667, "seg": 6.36, "estado": "fiable", "ley": "maquina fija de 1 estados, empieza en 0; en 0 sale 0,3,0: 0->0 1->0 2->0  [mezcla de 4; esta pesa 0.01]", "lenguaje": "automatas", "avisos": [], "errores": [], "tipo": "tabla", "k": 5, "arreglo": "", "reloj": 39.1}

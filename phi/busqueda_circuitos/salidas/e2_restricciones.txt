@@ -1,0 +1,1 @@
+n=12: compatibles 259, incompatibles 41 (0 soluciones, no 2^(n-r)), fallos 0; fuerza bruta 2839 us por sistema, eliminacion 26 us

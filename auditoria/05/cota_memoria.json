@@ -1,0 +1,164 @@
+[
+{
+"semilla": 42,
+"delta": 0.001,
+"leyes_nuevas": 552,
+"original": {
+"preguntas": 131008,
+"errores": 0,
+"aprendidas": 552,
+"memoria": 552,
+"peor_tarea": 85,
+"seg": 2.794613125000069
+},
+"antes": {
+"preguntas": 110471,
+"errores": 2,
+"aprendidas": 550,
+"memoria": 550,
+"peor_tarea": 65,
+"seg": 7.224503666999681
+},
+"ahora": {
+"preguntas": 108760,
+"errores": 0,
+"peor_tarea": 65
+},
+"suelo": 106753
+},
+{
+"semilla": 1,
+"delta": 0.001,
+"leyes_nuevas": 528,
+"original": {
+"preguntas": 129599,
+"errores": 0,
+"aprendidas": 528,
+"memoria": 528,
+"peor_tarea": 82,
+"seg": 1.571701832999679
+},
+"antes": {
+"preguntas": 109165,
+"errores": 0,
+"aprendidas": 528,
+"memoria": 528,
+"peor_tarea": 65,
+"seg": 5.791671334000057
+},
+"ahora": {
+"preguntas": 107612,
+"errores": 0,
+"peor_tarea": 65
+},
+"suelo": 105599
+},
+{
+"semilla": 42,
+"delta": 1e-06,
+"leyes_nuevas": 552,
+"original": {
+"preguntas": 175328,
+"errores": 0,
+"aprendidas": 552,
+"memoria": 552,
+"peor_tarea": 84,
+"seg": 1.4696392920000108
+},
+"antes": {
+"preguntas": 154685,
+"errores": 0,
+"aprendidas": 552,
+"memoria": 552,
+"peor_tarea": 65,
+"seg": 7.052189166000062
+},
+"ahora": {
+"preguntas": 152886,
+"errores": 0,
+"peor_tarea": 65
+},
+"suelo": 151187
+},
+{
+"semilla": 1,
+"delta": 1e-06,
+"leyes_nuevas": 528,
+"original": {
+"preguntas": 174063,
+"errores": 0,
+"aprendidas": 528,
+"memoria": 528,
+"peor_tarea": 84,
+"seg": 1.393632499999967
+},
+"antes": {
+"preguntas": 153471,
+"errores": 0,
+"aprendidas": 528,
+"memoria": 528,
+"peor_tarea": 65,
+"seg": 7.503324041999804
+},
+"ahora": {
+"preguntas": 152038,
+"errores": 0,
+"peor_tarea": 65
+},
+"suelo": 150267
+},
+{
+"semilla": 101,
+"delta": 0.001,
+"leyes_nuevas": 513,
+"original": {
+"preguntas": 128647,
+"errores": 2,
+"aprendidas": 511,
+"memoria": 511,
+"peor_tarea": 83,
+"seg": 1.398482167000111
+},
+"antes": {
+"preguntas": 108684,
+"errores": 1,
+"aprendidas": 512,
+"memoria": 512,
+"peor_tarea": 65,
+"seg": 5.777045625000028
+},
+"ahora": {
+"preguntas": 106661,
+"errores": 0,
+"peor_tarea": 65
+},
+"suelo": 104864
+},
+{
+"semilla": 102,
+"delta": 0.001,
+"leyes_nuevas": 500,
+"original": {
+"preguntas": 127834,
+"errores": 0,
+"aprendidas": 500,
+"memoria": 500,
+"peor_tarea": 83,
+"seg": 1.4530344589998094
+},
+"antes": {
+"preguntas": 107960,
+"errores": 0,
+"aprendidas": 500,
+"memoria": 500,
+"peor_tarea": 65,
+"seg": 5.436411791999944
+},
+"ahora": {
+"preguntas": 106383,
+"errores": 0,
+"peor_tarea": 65
+},
+"suelo": 104212
+}
+]

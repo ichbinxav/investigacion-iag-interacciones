@@ -1,0 +1,1 @@
+{"acierto": 0.8433333333333334, "liston": 0.22, "seg": 4.97, "estado": "fiable", "ley": "s0' = segun u0: 0> (TABLA[s0,v0]-a0)%5 / 1> (TABLA[s0,v0]-a0)%5 / 2> (TABLA[s0,a0]-v0)%5 / 3> (TABLA[s0,v0]-a0)%5 / 4> (TABLA[s0,a0]-v0)%5", "lenguaje": "enteros", "avisos": [], "errores": [], "tipo": "episodio", "k": 5, "arreglo": "fia,vigila,constante", "reloj": 15.5}

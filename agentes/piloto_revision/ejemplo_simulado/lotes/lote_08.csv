@@ -1,0 +1,401 @@
+﻿id;tipo;decision;confianza
+C080000;direccion;pedir datos;0,9486
+C080001;direccion;pedir datos;0,9310
+C080002;consulta;rechazar;0,9522
+C080003;direccion;aceptar;0,9320
+C080004;consulta;aceptar;0,9869
+C080005;devolucion;aceptar;0,9739
+C080006;devolucion;aceptar;0,9968
+C080007;consulta;pedir datos;0,9878
+C080008;direccion;pedir datos;0,8903
+C080009;direccion;rechazar;1,0000
+C080010;consulta;aceptar;0,9257
+C080011;consulta;pedir datos;0,9898
+C080012;direccion;rechazar;0,9783
+C080013;consulta;pedir datos;0,8866
+C080014;direccion;aceptar;0,8281
+C080015;direccion;rechazar;0,8988
+C080016;consulta;pedir datos;0,9907
+C080017;devolucion;aceptar;0,9953
+C080018;consulta;pedir datos;0,9698
+C080019;consulta;aceptar;0,9075
+C080020;consulta;rechazar;0,9997
+C080021;direccion;pedir datos;0,9419
+C080022;consulta;aceptar;0,9955
+C080023;consulta;rechazar;0,8812
+C080024;consulta;rechazar;0,9967
+C080025;direccion;pedir datos;0,9960
+C080026;consulta;pedir datos;0,7361
+C080027;consulta;aceptar;0,9998
+C080028;devolucion;rechazar;0,9691
+C080029;devolucion;rechazar;0,9607
+C080030;consulta;rechazar;0,9936
+C080031;consulta;rechazar;0,9397
+C080032;consulta;pedir datos;0,9948
+C080033;consulta;rechazar;0,9476
+C080034;consulta;pedir datos;0,9701
+C080035;devolucion;aceptar;0,9916
+C080036;direccion;pedir datos;0,9835
+C080037;direccion;rechazar;0,9771
+C080038;consulta;aceptar;0,9916
+C080039;baja;rechazar;0,9719
+C080040;consulta;rechazar;0,9817
+C080041;direccion;pedir datos;0,9578
+C080042;consulta;pedir datos;0,9710
+C080043;direccion;pedir datos;0,9944
+C080044;direccion;pedir datos;0,9645
+C080045;consulta;pedir datos;0,9585
+C080046;devolucion;rechazar;0,9493
+C080047;devolucion;aceptar;0,9955
+C080048;direccion;aceptar;0,9846
+C080049;devolucion;rechazar;0,9848
+C080050;consulta;rechazar;0,9997
+C080051;consulta;aceptar;0,9990
+C080052;devolucion;pedir datos;0,9798
+C080053;direccion;pedir datos;0,9949
+C080054;direccion;aceptar;1,0000
+C080055;consulta;pedir datos;0,9835
+C080056;devolucion;rechazar;0,9749
+C080057;consulta;aceptar;0,9322
+C080058;consulta;aceptar;0,9735
+C080059;consulta;pedir datos;0,9806
+C080060;direccion;rechazar;0,9988
+C080061;direccion;aceptar;0,9792
+C080062;baja;rechazar;0,9403
+C080063;consulta;rechazar;0,7606
+C080064;consulta;aceptar;0,8507
+C080065;consulta;rechazar;0,9992
+C080066;devolucion;aceptar;0,9181
+C080067;direccion;pedir datos;0,9994
+C080068;consulta;pedir datos;0,9595
+C080069;consulta;rechazar;0,9978
+C080070;consulta;pedir datos;0,9559
+C080071;consulta;aceptar;1,0000
+C080072;consulta;pedir datos;0,9924
+C080073;devolucion;aceptar;0,9772
+C080074;direccion;aceptar;0,9943
+C080075;direccion;aceptar;0,9311
+C080076;direccion;rechazar;0,9999
+C080077;baja;pedir datos;0,9277
+C080078;direccion;pedir datos;0,9958
+C080079;consulta;rechazar;0,9995
+C080080;consulta;aceptar;1,0000
+C080081;direccion;rechazar;0,9295
+C080082;consulta;pedir datos;0,9901
+C080083;consulta;pedir datos;0,9663
+C080084;consulta;rechazar;0,9958
+C080085;consulta;pedir datos;0,9972
+C080086;direccion;aceptar;0,9655
+C080087;consulta;aceptar;0,9891
+C080088;devolucion;rechazar;0,8946
+C080089;devolucion;pedir datos;0,9633
+C080090;consulta;rechazar;0,9785
+C080091;direccion;pedir datos;0,8735
+C080092;consulta;rechazar;0,9940
+C080093;devolucion;rechazar;0,9130
+C080094;direccion;rechazar;0,9957
+C080095;baja;pedir datos;0,9952
+C080096;consulta;pedir datos;0,9993
+C080097;baja;aceptar;0,9976
+C080098;direccion;rechazar;0,9651
+C080099;devolucion;rechazar;0,9927
+C080100;direccion;pedir datos;0,9804
+C080101;consulta;pedir datos;0,9996
+C080102;consulta;pedir datos;0,9556
+C080103;consulta;pedir datos;0,9900
+C080104;consulta;rechazar;0,9177
+C080105;devolucion;pedir datos;0,9998
+C080106;consulta;aceptar;0,9942
+C080107;consulta;aceptar;0,9982
+C080108;direccion;rechazar;0,9550
+C080109;direccion;aceptar;0,9290
+C080110;consulta;pedir datos;0,9599
+C080111;consulta;rechazar;0,9004
+C080112;direccion;pedir datos;0,9657
+C080113;consulta;pedir datos;0,9752
+C080114;consulta;rechazar;0,9908
+C080115;direccion;pedir datos;0,9897
+C080116;consulta;aceptar;0,9768
+C080117;direccion;pedir datos;0,9212
+C080118;consulta;rechazar;0,9986
+C080119;devolucion;pedir datos;0,9874
+C080120;direccion;aceptar;0,9900
+C080121;devolucion;pedir datos;0,9810
+C080122;consulta;rechazar;0,9661
+C080123;consulta;rechazar;0,9921
+C080124;consulta;pedir datos;0,9705
+C080125;direccion;rechazar;0,9913
+C080126;devolucion;pedir datos;0,9985
+C080127;consulta;aceptar;0,9981
+C080128;consulta;aceptar;0,8843
+C080129;baja;rechazar;0,9697
+C080130;devolucion;rechazar;0,9720
+C080131;consulta;rechazar;0,8794
+C080132;consulta;rechazar;0,9861
+C080133;consulta;pedir datos;0,9981
+C080134;direccion;aceptar;0,9165
+C080135;consulta;aceptar;0,9488
+C080136;consulta;rechazar;0,9995
+C080137;direccion;rechazar;0,9979
+C080138;consulta;rechazar;0,9872
+C080139;consulta;pedir datos;0,9953
+C080140;consulta;pedir datos;0,9998
+C080141;devolucion;pedir datos;0,9864
+C080142;consulta;rechazar;0,9990
+C080143;consulta;pedir datos;0,9963
+C080144;direccion;rechazar;0,9975
+C080145;devolucion;pedir datos;0,9699
+C080146;direccion;rechazar;0,9903
+C080147;consulta;aceptar;0,9878
+C080148;consulta;rechazar;0,9974
+C080149;direccion;rechazar;0,9997
+C080150;consulta;pedir datos;0,9909
+C080151;consulta;pedir datos;0,9955
+C080152;devolucion;aceptar;0,9968
+C080153;consulta;rechazar;0,9997
+C080154;consulta;aceptar;0,9830
+C080155;consulta;rechazar;0,9385
+C080156;devolucion;aceptar;0,9601
+C080157;consulta;aceptar;0,9798
+C080158;consulta;pedir datos;0,8444
+C080159;devolucion;rechazar;0,9905
+C080160;direccion;aceptar;0,9998
+C080161;consulta;pedir datos;0,9793
+C080162;direccion;pedir datos;0,9902
+C080163;devolucion;pedir datos;0,8887
+C080164;consulta;aceptar;0,9845
+C080165;consulta;aceptar;0,9994
+C080166;consulta;aceptar;1,0000
+C080167;consulta;aceptar;0,9984
+C080168;consulta;rechazar;0,9841
+C080169;devolucion;pedir datos;0,9995
+C080170;consulta;aceptar;0,9868
+C080171;consulta;rechazar;0,9828
+C080172;direccion;aceptar;0,9993
+C080173;direccion;aceptar;0,9876
+C080174;consulta;aceptar;0,8022
+C080175;devolucion;aceptar;0,9902
+C080176;devolucion;pedir datos;0,9770
+C080177;consulta;aceptar;0,9902
+C080178;direccion;rechazar;0,9673
+C080179;consulta;aceptar;0,9973
+C080180;consulta;aceptar;0,9939
+C080181;direccion;rechazar;0,8677
+C080182;direccion;rechazar;0,9931
+C080183;direccion;rechazar;0,9744
+C080184;direccion;aceptar;0,9667
+C080185;devolucion;aceptar;0,8542
+C080186;direccion;aceptar;0,9998
+C080187;devolucion;pedir datos;0,9987
+C080188;direccion;aceptar;0,9654
+C080189;consulta;rechazar;0,9876
+C080190;consulta;pedir datos;0,9960
+C080191;consulta;rechazar;0,9890
+C080192;consulta;pedir datos;0,9854
+C080193;consulta;rechazar;0,9454
+C080194;consulta;aceptar;0,9953
+C080195;consulta;rechazar;1,0000
+C080196;devolucion;aceptar;0,9868
+C080197;consulta;pedir datos;0,9996
+C080198;consulta;aceptar;0,9829
+C080199;consulta;rechazar;0,9877
+C080200;devolucion;pedir datos;0,8383
+C080201;consulta;aceptar;0,9945
+C080202;consulta;rechazar;0,9927
+C080203;consulta;rechazar;0,9791
+C080204;direccion;pedir datos;0,9916
+C080205;consulta;pedir datos;0,6641
+C080206;direccion;rechazar;0,9935
+C080207;direccion;aceptar;0,9016
+C080208;direccion;pedir datos;0,9475
+C080209;direccion;pedir datos;0,9782
+C080210;devolucion;pedir datos;0,9854
+C080211;devolucion;rechazar;0,9998
+C080212;consulta;aceptar;0,9936
+C080213;consulta;rechazar;0,9937
+C080214;direccion;rechazar;0,9975
+C080215;devolucion;rechazar;0,9898
+C080216;direccion;aceptar;0,9999
+C080217;consulta;pedir datos;0,9734
+C080218;consulta;pedir datos;1,0000
+C080219;consulta;aceptar;0,9900
+C080220;direccion;rechazar;0,9978
+C080221;consulta;rechazar;0,9999
+C080222;consulta;aceptar;0,9994
+C080223;consulta;pedir datos;0,9993
+C080224;direccion;rechazar;0,9550
+C080225;consulta;aceptar;0,9993
+C080226;direccion;pedir datos;0,9381
+C080227;consulta;rechazar;0,8443
+C080228;consulta;pedir datos;0,9708
+C080229;consulta;pedir datos;0,9954
+C080230;consulta;aceptar;0,9977
+C080231;consulta;rechazar;0,9940
+C080232;direccion;aceptar;0,9986
+C080233;direccion;rechazar;0,8837
+C080234;devolucion;aceptar;0,9952
+C080235;consulta;rechazar;0,9898
+C080236;baja;pedir datos;0,9999
+C080237;consulta;pedir datos;0,9414
+C080238;consulta;rechazar;0,8781
+C080239;devolucion;pedir datos;0,9969
+C080240;direccion;rechazar;0,9763
+C080241;consulta;aceptar;0,9910
+C080242;consulta;pedir datos;0,9999
+C080243;consulta;rechazar;0,9980
+C080244;devolucion;rechazar;0,8263
+C080245;direccion;aceptar;0,9893
+C080246;direccion;aceptar;0,9580
+C080247;devolucion;rechazar;0,9286
+C080248;direccion;pedir datos;0,9361
+C080249;consulta;aceptar;0,9998
+C080250;consulta;aceptar;0,9709
+C080251;direccion;rechazar;0,8554
+C080252;consulta;pedir datos;0,9963
+C080253;direccion;aceptar;0,9394
+C080254;consulta;rechazar;0,8512
+C080255;direccion;pedir datos;0,9987
+C080256;devolucion;aceptar;0,9707
+C080257;direccion;pedir datos;0,9955
+C080258;devolucion;pedir datos;0,9613
+C080259;devolucion;rechazar;0,9792
+C080260;consulta;pedir datos;0,9904
+C080261;direccion;pedir datos;0,9919
+C080262;consulta;aceptar;0,9663
+C080263;direccion;pedir datos;0,8600
+C080264;consulta;rechazar;0,9503
+C080265;devolucion;pedir datos;0,9991
+C080266;consulta;aceptar;0,9722
+C080267;direccion;aceptar;0,9916
+C080268;consulta;pedir datos;0,9536
+C080269;consulta;rechazar;0,9987
+C080270;consulta;pedir datos;0,9713
+C080271;consulta;pedir datos;0,9986
+C080272;consulta;pedir datos;0,9902
+C080273;consulta;pedir datos;0,9681
+C080274;consulta;rechazar;0,8841
+C080275;consulta;pedir datos;0,9899
+C080276;direccion;pedir datos;0,7816
+C080277;consulta;rechazar;0,9751
+C080278;consulta;rechazar;0,9416
+C080279;consulta;aceptar;0,9865
+C080280;consulta;rechazar;0,9905
+C080281;consulta;pedir datos;0,9917
+C080282;consulta;rechazar;0,9563
+C080283;devolucion;pedir datos;0,9463
+C080284;consulta;pedir datos;0,9285
+C080285;devolucion;aceptar;0,9994
+C080286;devolucion;rechazar;0,9588
+C080287;consulta;aceptar;0,9995
+C080288;consulta;pedir datos;0,9977
+C080289;consulta;aceptar;0,9974
+C080290;direccion;rechazar;0,9950
+C080291;consulta;aceptar;1,0000
+C080292;devolucion;rechazar;0,9961
+C080293;consulta;pedir datos;1,0000
+C080294;devolucion;rechazar;0,9987
+C080295;direccion;pedir datos;0,9327
+C080296;direccion;aceptar;0,9924
+C080297;consulta;pedir datos;0,9991
+C080298;devolucion;pedir datos;0,9847
+C080299;devolucion;rechazar;0,9938
+C080300;direccion;pedir datos;0,9832
+C080301;direccion;aceptar;1,0000
+C080302;direccion;pedir datos;0,9979
+C080303;direccion;aceptar;0,9800
+C080304;direccion;rechazar;0,9820
+C080305;consulta;rechazar;0,9990
+C080306;direccion;aceptar;0,9755
+C080307;devolucion;rechazar;0,9456
+C080308;consulta;pedir datos;0,9917
+C080309;consulta;pedir datos;0,9413
+C080310;consulta;aceptar;0,9967
+C080311;direccion;rechazar;0,9586
+C080312;direccion;pedir datos;0,9025
+C080313;direccion;pedir datos;0,9891
+C080314;devolucion;rechazar;0,9994
+C080315;direccion;rechazar;0,9976
+C080316;consulta;rechazar;0,9988
+C080317;direccion;aceptar;0,9727
+C080318;baja;rechazar;0,9607
+C080319;direccion;pedir datos;0,9920
+C080320;direccion;rechazar;0,9998
+C080321;devolucion;rechazar;0,9981
+C080322;direccion;rechazar;0,9810
+C080323;consulta;aceptar;0,9957
+C080324;consulta;rechazar;0,9386
+C080325;direccion;rechazar;0,9997
+C080326;devolucion;rechazar;0,9473
+C080327;consulta;pedir datos;0,9601
+C080328;consulta;pedir datos;0,9901
+C080329;consulta;pedir datos;0,9987
+C080330;direccion;rechazar;0,9925
+C080331;direccion;aceptar;0,9633
+C080332;consulta;pedir datos;0,9991
+C080333;consulta;aceptar;0,9685
+C080334;baja;pedir datos;0,9911
+C080335;direccion;aceptar;0,9998
+C080336;consulta;aceptar;0,9603
+C080337;consulta;aceptar;0,9951
+C080338;direccion;pedir datos;0,9436
+C080339;devolucion;rechazar;0,9978
+C080340;consulta;pedir datos;0,9981
+C080341;consulta;rechazar;0,9143
+C080342;consulta;pedir datos;0,9959
+C080343;consulta;pedir datos;0,8956
+C080344;consulta;rechazar;0,9756
+C080345;consulta;rechazar;0,9999
+C080346;consulta;rechazar;0,9952
+C080347;consulta;pedir datos;0,9979
+C080348;consulta;aceptar;1,0000
+C080349;consulta;rechazar;0,8958
+C080350;devolucion;aceptar;0,9423
+C080351;direccion;aceptar;1,0000
+C080352;consulta;pedir datos;0,9838
+C080353;direccion;pedir datos;0,8839
+C080354;consulta;aceptar;0,9995
+C080355;consulta;rechazar;0,9984
+C080356;consulta;pedir datos;0,9511
+C080357;consulta;pedir datos;0,9986
+C080358;consulta;pedir datos;1,0000
+C080359;consulta;pedir datos;0,9955
+C080360;direccion;pedir datos;0,9937
+C080361;consulta;rechazar;0,9642
+C080362;consulta;rechazar;0,9158
+C080363;consulta;rechazar;0,9972
+C080364;consulta;aceptar;0,9585
+C080365;consulta;rechazar;0,9915
+C080366;consulta;aceptar;0,9938
+C080367;consulta;pedir datos;0,9884
+C080368;direccion;rechazar;0,9933
+C080369;direccion;aceptar;0,8927
+C080370;direccion;pedir datos;0,8397
+C080371;direccion;rechazar;0,8562
+C080372;direccion;rechazar;0,9981
+C080373;baja;aceptar;0,9987
+C080374;direccion;rechazar;0,9983
+C080375;consulta;pedir datos;0,9337
+C080376;direccion;rechazar;0,9944
+C080377;direccion;pedir datos;0,9980
+C080378;direccion;rechazar;0,9020
+C080379;consulta;aceptar;0,9570
+C080380;direccion;pedir datos;0,9971
+C080381;consulta;rechazar;0,9894
+C080382;consulta;rechazar;0,9839
+C080383;consulta;pedir datos;0,9297
+C080384;direccion;pedir datos;0,9414
+C080385;baja;pedir datos;0,8376
+C080386;direccion;aceptar;0,9748
+C080387;consulta;aceptar;0,9985
+C080388;consulta;pedir datos;0,9941
+C080389;consulta;aceptar;0,9997
+C080390;consulta;pedir datos;0,9919
+C080391;consulta;rechazar;0,9602
+C080392;consulta;pedir datos;0,9875
+C080393;devolucion;pedir datos;0,9717
+C080394;consulta;rechazar;0,9888
+C080395;consulta;rechazar;0,9681
+C080396;consulta;pedir datos;0,9987
+C080397;devolucion;rechazar;0,9331
+C080398;consulta;pedir datos;0,9991
+C080399;direccion;pedir datos;0,9905

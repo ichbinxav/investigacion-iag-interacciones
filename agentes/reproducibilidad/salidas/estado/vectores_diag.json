@@ -1,0 +1,17 @@
+{
+ "prueba": "vectores_diag",
+ "programa": "vectores_05B/ver_diag.py",
+ "sha_programa": "6cdbb73c05ba56ea",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 0.1,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

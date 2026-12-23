@@ -1,0 +1,23 @@
+[10:42:45] cargando modelo
+W1222 10:42:46.064000 72754 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 27984.54it/s]
+[10:42:46] dev: 48 ventanas x 256 tokens  sha=8e6c032881b6
+[10:42:46] 169 tensores elegibles, 494,032,768 parametros
+[10:42:48] calibracion hecha
+[10:42:48] plan listo: 176.67 MB = 2.9998 bits/peso (objetivo 3.0), holgura 11785 B
+[10:42:48] 49 grupos definidos; se sondean 49: ['embed', 'L00.attn', 'L00.mlp', 'L01.attn', 'L01.mlp', 'L02.attn'] ...
+[10:44:13] original bytes 988065536 bits 16.0 PPL examen 13.14
+[10:44:13] uniforme: sobran 2048 bytes; parte a 3 bits por tipo {'embed': 0.676, 'q_proj': 0.679, 'k_proj': 0.667, 'v_proj': 0.667, 'o_proj': 0.673, 'gate_proj': 0.678, 'up_proj': 0.675, 'down_proj': 0.673}
+[10:46:07] uniforme bytes 173758950 bits 2.8137 PPL examen 36.634
+[10:48:03] actual bytes 173760998 bits 2.8138 PPL examen 31.111
+[10:49:42] vocab bytes 173760907 bits 2.8138 PPL examen 27.113
+[10:51:20] vocab_en bytes 173760907 bits 2.8138 PPL examen 31.366
+[10:53:03] ambos bytes 173746571 bits 2.8135 PPL examen 24.583
+[10:54:39] capas bytes 173746662 bits 2.8135 PPL examen 27.933
+[10:54:42] oficial 168 matrices; sin usar: []
+[10:54:42] GPTQ: error relativo 0.132 0.174
+[10:56:12] gptq bytes 459383592 bits 7.4389 PPL examen 15.835
+[10:57:53] gptq_tabla5 bytes 274325544 bits 4.4422 PPL examen 15.973
+[10:57:56] oficial 168 matrices; sin usar: ['lm_head.weight']
+[10:59:23] awq bytes 458382936 bits 7.4227 PPL examen 15.649
+[10:59:23] fin

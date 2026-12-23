@@ -1,0 +1,24 @@
+traza moneda: distintas 8002; minimo posible de calculos con 40 huecos (Belady) 8002
+   sin memoria                  52.23 ms (min  50.43)  entradas     0  calculos 16000
+   completa                     27.83 ms (min  26.35)  entradas  8002  calculos  8002
+   selectiva aprendida (40)     28.73 ms (min  26.91)  entradas    40  calculos  8002
+   LRU 40                       44.40 ms (min  43.35)  entradas    40  calculos 12486
+   LFU 40                       38.71 ms (min  37.23)  entradas    40  calculos  8294
+   2.a vez + LRU 40             29.74 ms (min  28.10)  entradas   440  calculos  8042
+   LRU 440                      30.17 ms (min  29.00)  entradas   440  calculos  8002
+traza zipf: distintas 5845; minimo posible de calculos con 40 huecos (Belady) 10604
+   sin memoria                  54.31 ms (min  53.06)  entradas     0  calculos 16000
+   completa                     21.45 ms (min  19.16)  entradas  5845  calculos  5845
+   selectiva aprendida (40)     39.38 ms (min  37.42)  entradas    40  calculos 11433
+   LRU 40                       50.41 ms (min  46.34)  entradas    40  calculos 13644
+   LFU 40                       54.86 ms (min  52.92)  entradas    40  calculos 11899
+   2.a vez + LRU 40             47.04 ms (min  44.41)  entradas   440  calculos 12286
+   LRU 440                      37.98 ms (min  35.65)  entradas   440  calculos 10026
+traza deriva: distintas 8282; minimo posible de calculos con 40 huecos (Belady) 8282
+   sin memoria                  49.04 ms (min  48.11)  entradas     0  calculos 16000
+   completa                     26.82 ms (min  26.30)  entradas  8282  calculos  8282
+   selectiva aprendida (40)     48.09 ms (min  46.67)  entradas    40  calculos 15025
+   LRU 40                       42.20 ms (min  41.45)  entradas    40  calculos 12514
+   LFU 40                       64.99 ms (min  63.69)  entradas    40  calculos 15081
+   2.a vez + LRU 40             30.52 ms (min  30.10)  entradas   440  calculos  8602
+   LRU 440                      29.10 ms (min  28.62)  entradas   440  calculos  8282

@@ -1,0 +1,22 @@
+codec -> comp 0.self_attn.o_proj 2 bits | error de pesos x 1.72 | error ponderado reservado x 0.25
+codec -> comp 0.self_attn.o_proj 3 bits | error de pesos x 1.65 | error ponderado reservado x 0.28
+codec -> comp 0.self_attn.o_proj 4 bits | error de pesos x 1.67 | error ponderado reservado x 0.28
+codec -> comp 12.self_attn.q_proj 2 bits | error de pesos x 1.16 | error ponderado reservado x 0.58
+codec -> comp 12.self_attn.q_proj 3 bits | error de pesos x 1.14 | error ponderado reservado x 0.6
+codec -> comp 12.self_attn.q_proj 4 bits | error de pesos x 1.15 | error ponderado reservado x 0.61
+codec -> comp 6.mlp.up_proj 2 bits | error de pesos x 1.71 | error ponderado reservado x 0.74
+codec -> comp 6.mlp.up_proj 3 bits | error de pesos x 1.95 | error ponderado reservado x 0.73
+codec -> comp 6.mlp.up_proj 4 bits | error de pesos x 2.09 | error ponderado reservado x 0.73
+suben los pesos y baja el ponderado: 9 de 9
+RTN mse -> GPTQ mse 0.self_attn.o_proj 2 bits | error de pesos x 2.11 | error ponderado reservado x 0.09
+RTN mse -> GPTQ mse 0.self_attn.o_proj 3 bits | error de pesos x 2.09 | error ponderado reservado x 0.11
+RTN mse -> GPTQ mse 0.self_attn.o_proj 4 bits | error de pesos x 2.04 | error ponderado reservado x 0.12
+RTN mse -> GPTQ mse 12.self_attn.q_proj 2 bits | error de pesos x 1.7 | error ponderado reservado x 0.35
+RTN mse -> GPTQ mse 12.self_attn.q_proj 3 bits | error de pesos x 1.73 | error ponderado reservado x 0.3
+RTN mse -> GPTQ mse 12.self_attn.q_proj 4 bits | error de pesos x 1.74 | error ponderado reservado x 0.31
+RTN mse -> GPTQ mse 6.mlp.up_proj 2 bits | error de pesos x 1.31 | error ponderado reservado x 0.6
+RTN mse -> GPTQ mse 6.mlp.up_proj 3 bits | error de pesos x 1.35 | error ponderado reservado x 0.51
+RTN mse -> GPTQ mse 6.mlp.up_proj 4 bits | error de pesos x 1.36 | error ponderado reservado x 0.51
+suben los pesos y baja el ponderado: 9 de 9
+votos nucleo 20 de 4855, limite 95 %: 0.598 %
+votos V1 33 de 4855, limite 95 %: 0.908 %

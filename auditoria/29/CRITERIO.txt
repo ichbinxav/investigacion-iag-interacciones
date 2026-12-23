@@ -1,0 +1,13 @@
+Escrito antes de mirar ningun resultado de WL27 en el examen de WL28.
+Pregunta: con textos nuevos para los dos, WL27 (366 MB) pierde frente a mix_337 (337 MB) y a Q5_K calibrado (375 MB)?
+Muestra fija: 340 textos, posiciones 2,6,10,... de 256 (64 por texto, 21.760 predicciones). No se amplia.
+Medida: diferencia de perdida emparejada por texto, mismo peso por idioma, 20.000 remuestreos de los grupos de textos parecidos ya guardados, semilla 7.
+Principal: seis idiomas, WL27 menos mix_337, 95 %. Pierde si el intervalo queda entero por encima de 0. Lo demas es descriptivo.
+Ya se conoce: mix_337 y Q5_K calibrado frente al original en este examen, y WL27 en el suyo.
+
+Segunda prueba, escrita tras ver la primera y antes de medir esta. Idea: en WL27 las palabras con fila de 8 bits ganan probabilidad y las de 4 bits la pierden. Un solo numero sumado a los logits de las filas de 4 bits (0 bytes) deberia corregir parte.
+El numero se ajusta SOLO con wl28_salida/calib_estados.npy (textos del examen de WL27) y se mide en la misma muestra del examen de WL28. Uno comun y, aparte, uno por idioma (descriptivo).
+Sirve si la perplejidad media de los seis idiomas baja con el intervalo entero por debajo de 0. Si no, se dice.
+
+Control escrito tras ver que el numero (0,244) baja la perplejidad de WL27 un 0,27 % y antes de medirlo: sumar lo mismo, en las mismas filas, a mix_337, que casi no cambia la salida original. Si mix_337 mejora parecido, el numero adapta el modelo al texto y NO repara la compresion.
+Muestra del control: 16 posiciones por texto del examen (6,22,38,...) para ahorrar maquina; los 2.400 de calibracion completos.

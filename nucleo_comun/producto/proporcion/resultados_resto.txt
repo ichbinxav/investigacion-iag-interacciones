@@ -1,0 +1,19 @@
+3. dígitos (150 de examen, acierto del modelo completo 0.964): leído medio 33.5 de 64, orden fijo 37.2, suelo medio 25.6; L/Q mediana 0.767; adaptativo pierde en 4; mínimo exacto en 0; 512 B; comprobar 0.51 ms
+4. certificado sellado 17741 B frente a 532 B; imagen entera 64 B
+   quitar una lectura: rechazado (NO BASTA: la obligación 6 sigue abierta)
+   subir el suelo en 1: rechazado (SUELO FALSO: los pesos no prueban ese L)
+   otra clase: rechazado (NO BASTA: la obligación 1 sigue abierta)
+   peso negativo: rechazado (entero no válido)
+   lectura repetida: rechazado (lectura repetida)
+   valor fuera de rango: rechazado (entero no válido)
+   otro problema: rechazado (el certificado es de otro problema)
+   lectura inventada coherente, sin sello: ACEPTADO (sin aviso)
+   lectura inventada coherente, con sello: rechazado (la lectura no está en los datos sellados)
+5. riesgo real 0.2 %, muestra 1000: (True, {'basta': True, 'muestra': 1000, 'fallos': 2, 'suelo_muestra': 298}), 10.3 ms
+   esconder casos malos eligiendo otros: rechazado (ese caso no es el sorteado)
+5. riesgo real 0.2 %, muestra 298: (False, 'NO BASTA: la muestra no prueba ese riesgo'), 0.6 ms
+5. riesgo real 0.0 %, muestra 298: (True, {'basta': True, 'muestra': 298, 'fallos': 0, 'suelo_muestra': 298}), 0.7 ms
+5. riesgo real 0.0 %, muestra 299: (True, {'basta': True, 'muestra': 299, 'fallos': 0, 'suelo_muestra': 298}), 0.7 ms
+5. riesgo real 1.5 %, muestra 1000: (False, 'NO BASTA: la muestra no prueba ese riesgo'), 2.1 ms
+6. acuerdo Python/JavaScript: 166/166; mediana en JavaScript 0.18 ms
+total 6.9 s

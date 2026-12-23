@@ -1,0 +1,746 @@
+{
+"margenes": {
+"8": {
+"0.05": 4,
+"0.01": 5,
+"0.001": 5
+},
+"16": {
+"0.05": 5,
+"0.01": 6,
+"0.001": 8
+},
+"40": {
+"0.05": 8,
+"0.01": 10,
+"0.001": 12
+},
+"64": {
+"0.05": 10,
+"0.01": 13,
+"0.001": 15
+},
+"128": {
+"0.05": 14,
+"0.01": 18,
+"0.001": 21
+},
+"512": {
+"0.05": 28,
+"0.01": 35,
+"0.001": 42
+}
+},
+"exhaustiva": {
+"casos": 15721,
+"discrepancias": 0
+},
+"S_ajuste": {
+"k": 39,
+"margen": 6
+},
+"facil|todo|w=1|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 40.0,
+"espera": 47905,
+"espera_todo": 47905
+},
+"facil|exacta|w=1|orden": {
+"tokens": 0.5852,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 23.29,
+"espera": 28032,
+"espera_todo": 47905
+},
+"facil|exacta|w=40|llegada": {
+"tokens": 0.7778,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 22.26,
+"espera": 1121,
+"espera_todo": 3331
+},
+"facil|teorema m=10|w=1|orden": {
+"tokens": 0.334,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 13.18,
+"espera": 15998,
+"espera_todo": 47905
+},
+"facil|k fijo ajustado=39|w=1|orden": {
+"tokens": 0.9749,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 39.0,
+"espera": 46701,
+"espera_todo": 47905
+},
+"facil|margen ajustado=6|w=1|orden": {
+"tokens": 0.2043,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 8.03,
+"espera": 9785,
+"espera_todo": 47905
+},
+"facil|AC 0.95|w=1|orden": {
+"tokens": 0.1597,
+"fallo": 0.00133,
+"nf": 4,
+"n": 3000,
+"votos": 6.24,
+"espera": 7652,
+"espera_todo": 47905
+},
+"facil|AC 0.99|w=1|orden": {
+"tokens": 0.2543,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 9.95,
+"espera": 12181,
+"espera_todo": 47905
+},
+"facil|PPR 0.01|w=1|orden": {
+"tokens": 0.426,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 16.79,
+"espera": 20407,
+"espera_todo": 47905
+},
+"media|todo|w=1|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 40.0,
+"espera": 54440,
+"espera_todo": 54440
+},
+"media|exacta|w=1|orden": {
+"tokens": 0.7655,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 30.41,
+"espera": 41672,
+"espera_todo": 54440
+},
+"media|exacta|w=40|llegada": {
+"tokens": 0.8496,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 28.24,
+"espera": 1735,
+"espera_todo": 3855
+},
+"media|teorema m=10|w=1|orden": {
+"tokens": 0.6368,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 25.07,
+"espera": 34665,
+"espera_todo": 54440
+},
+"media|k fijo ajustado=39|w=1|orden": {
+"tokens": 0.9751,
+"fallo": 0.006,
+"nf": 18,
+"n": 3000,
+"votos": 39.0,
+"espera": 53085,
+"espera_todo": 54440
+},
+"media|margen ajustado=6|w=1|orden": {
+"tokens": 0.4499,
+"fallo": 0.00733,
+"nf": 22,
+"n": 3000,
+"votos": 17.57,
+"espera": 24493,
+"espera_todo": 54440
+},
+"media|AC 0.95|w=1|orden": {
+"tokens": 0.4392,
+"fallo": 0.01233,
+"nf": 37,
+"n": 3000,
+"votos": 17.11,
+"espera": 23912,
+"espera_todo": 54440
+},
+"media|AC 0.99|w=1|orden": {
+"tokens": 0.6123,
+"fallo": 0.00033,
+"nf": 1,
+"n": 3000,
+"votos": 24.04,
+"espera": 33332,
+"espera_todo": 54440
+},
+"media|PPR 0.01|w=1|orden": {
+"tokens": 0.7379,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 29.23,
+"espera": 40174,
+"espera_todo": 54440
+},
+"dificil|todo|w=1|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 40.0,
+"espera": 59353,
+"espera_todo": 59353
+},
+"dificil|exacta|w=1|orden": {
+"tokens": 0.9244,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 36.97,
+"espera": 54868,
+"espera_todo": 59353
+},
+"dificil|exacta|w=40|llegada": {
+"tokens": 0.9522,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 36.33,
+"espera": 2879,
+"espera_todo": 4158
+},
+"dificil|teorema m=10|w=1|orden": {
+"tokens": 0.9131,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 36.5,
+"espera": 54193,
+"espera_todo": 59353
+},
+"dificil|k fijo ajustado=39|w=1|orden": {
+"tokens": 0.9751,
+"fallo": 0.02633,
+"nf": 79,
+"n": 3000,
+"votos": 39.0,
+"espera": 57877,
+"espera_todo": 59353
+},
+"dificil|margen ajustado=6|w=1|orden": {
+"tokens": 0.7721,
+"fallo": 0.015,
+"nf": 45,
+"n": 3000,
+"votos": 30.82,
+"espera": 45824,
+"espera_todo": 59353
+},
+"dificil|AC 0.95|w=1|orden": {
+"tokens": 0.7862,
+"fallo": 0.02267,
+"nf": 68,
+"n": 3000,
+"votos": 31.41,
+"espera": 46662,
+"espera_todo": 59353
+},
+"dificil|AC 0.99|w=1|orden": {
+"tokens": 0.9077,
+"fallo": 0.00067,
+"nf": 2,
+"n": 3000,
+"votos": 36.28,
+"espera": 53874,
+"espera_todo": 59353
+},
+"dificil|PPR 0.01|w=1|orden": {
+"tokens": 0.9244,
+"fallo": 0.0,
+"nf": 0,
+"n": 3000,
+"votos": 36.97,
+"espera": 54865,
+"espera_todo": 59353
+},
+"empate|todo|w=1|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 40.0,
+"espera": 56705,
+"espera_todo": 56705
+},
+"empate|exacta|w=1|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 40.0,
+"espera": 56705,
+"espera_todo": 56705
+},
+"empate|exacta|w=40|llegada": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 40.0,
+"espera": 4051,
+"espera_todo": 4051
+},
+"empate|teorema m=10|w=1|orden": {
+"tokens": 0.9933,
+"fallo": 0.00775,
+"nf": 31,
+"n": 4000,
+"votos": 39.73,
+"espera": 56327,
+"espera_todo": 56705
+},
+"empate|k fijo ajustado=39|w=1|orden": {
+"tokens": 0.9749,
+"fallo": 0.51425,
+"nf": 2057,
+"n": 4000,
+"votos": 39.0,
+"espera": 55281,
+"espera_todo": 56705
+},
+"empate|margen ajustado=6|w=1|orden": {
+"tokens": 0.7971,
+"fallo": 0.18275,
+"nf": 731,
+"n": 4000,
+"votos": 31.88,
+"espera": 45198,
+"espera_todo": 56705
+},
+"empate|AC 0.95|w=1|orden": {
+"tokens": 0.8028,
+"fallo": 0.12575,
+"nf": 503,
+"n": 4000,
+"votos": 32.11,
+"espera": 45520,
+"espera_todo": 56705
+},
+"empate|AC 0.99|w=1|orden": {
+"tokens": 0.9762,
+"fallo": 0.0155,
+"nf": 62,
+"n": 4000,
+"votos": 39.06,
+"espera": 55354,
+"espera_todo": 56705
+},
+"empate|PPR 0.01|w=1|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 40.0,
+"espera": 56705,
+"espera_todo": 56705
+},
+"MEZCLA|todo|w=1|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 40.0,
+"espera": 50917,
+"espera_todo": 50917
+},
+"MEZCLA|todo|w=5|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 40.0,
+"espera": 17421,
+"espera_todo": 17421
+},
+"MEZCLA|todo|w=10|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 40.0,
+"espera": 10454,
+"espera_todo": 10454
+},
+"MEZCLA|todo|w=40|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 40.0,
+"espera": 3569,
+"espera_todo": 3569
+},
+"MEZCLA|exacta|w=1|orden": {
+"tokens": 0.6813,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 26.73,
+"espera": 34688,
+"espera_todo": 50917
+},
+"MEZCLA|exacta|w=5|orden": {
+"tokens": 0.7249,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 26.73,
+"espera": 12428,
+"espera_todo": 17421
+},
+"MEZCLA|exacta|w=10|orden": {
+"tokens": 0.7967,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 26.73,
+"espera": 7952,
+"espera_todo": 10454
+},
+"MEZCLA|exacta|w=40|orden": {
+"tokens": 0.9933,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 26.73,
+"espera": 3289,
+"espera_todo": 3569
+},
+"MEZCLA|exacta|w=40|llegada": {
+"tokens": 0.8205,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 25.42,
+"espera": 1473,
+"espera_todo": 3569
+},
+"MEZCLA|teorema m=10|w=1|orden": {
+"tokens": 0.4956,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 18.96,
+"espera": 25233,
+"espera_todo": 50917
+},
+"MEZCLA|teorema m=10|w=5|orden": {
+"tokens": 0.5255,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 18.96,
+"espera": 9031,
+"espera_todo": 17421
+},
+"MEZCLA|teorema m=10|w=10|orden": {
+"tokens": 0.5746,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 18.96,
+"espera": 5765,
+"espera_todo": 10454
+},
+"MEZCLA|teorema m=10|w=40|orden": {
+"tokens": 0.9801,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 18.96,
+"espera": 2990,
+"espera_todo": 3569
+},
+"MEZCLA|k fijo ajustado=39|w=1|orden": {
+"tokens": 0.9752,
+"fallo": 0.00225,
+"nf": 9,
+"n": 4000,
+"votos": 39.0,
+"espera": 49652,
+"espera_todo": 50917
+},
+"MEZCLA|k fijo ajustado=39|w=5|orden": {
+"tokens": 0.9974,
+"fallo": 0.00225,
+"nf": 9,
+"n": 4000,
+"votos": 39.0,
+"espera": 17287,
+"espera_todo": 17421
+},
+"MEZCLA|k fijo ajustado=39|w=10|orden": {
+"tokens": 0.9987,
+"fallo": 0.00225,
+"nf": 9,
+"n": 4000,
+"votos": 39.0,
+"espera": 10389,
+"espera_todo": 10454
+},
+"MEZCLA|k fijo ajustado=39|w=40|orden": {
+"tokens": 0.9996,
+"fallo": 0.00225,
+"nf": 9,
+"n": 4000,
+"votos": 39.0,
+"espera": 3549,
+"espera_todo": 3569
+},
+"MEZCLA|margen ajustado=6|w=1|orden": {
+"tokens": 0.346,
+"fallo": 0.002,
+"nf": 8,
+"n": 4000,
+"votos": 13.07,
+"espera": 17618,
+"espera_todo": 50917
+},
+"MEZCLA|margen ajustado=6|w=5|orden": {
+"tokens": 0.394,
+"fallo": 0.002,
+"nf": 8,
+"n": 4000,
+"votos": 13.07,
+"espera": 6620,
+"espera_todo": 17421
+},
+"MEZCLA|margen ajustado=6|w=10|orden": {
+"tokens": 0.4235,
+"fallo": 0.002,
+"nf": 8,
+"n": 4000,
+"votos": 13.07,
+"espera": 4195,
+"espera_todo": 10454
+},
+"MEZCLA|margen ajustado=6|w=40|orden": {
+"tokens": 0.96,
+"fallo": 0.002,
+"nf": 8,
+"n": 4000,
+"votos": 13.07,
+"espera": 2671,
+"espera_todo": 3569
+},
+"MEZCLA|AC 0.95|w=1|orden": {
+"tokens": 0.321,
+"fallo": 0.003,
+"nf": 12,
+"n": 4000,
+"votos": 11.99,
+"espera": 16345,
+"espera_todo": 50917
+},
+"MEZCLA|AC 0.95|w=5|orden": {
+"tokens": 0.3538,
+"fallo": 0.003,
+"nf": 12,
+"n": 4000,
+"votos": 11.99,
+"espera": 6029,
+"espera_todo": 17421
+},
+"MEZCLA|AC 0.95|w=10|orden": {
+"tokens": 0.4211,
+"fallo": 0.003,
+"nf": 12,
+"n": 4000,
+"votos": 11.99,
+"espera": 4094,
+"espera_todo": 10454
+},
+"MEZCLA|AC 0.95|w=40|orden": {
+"tokens": 0.9416,
+"fallo": 0.003,
+"nf": 12,
+"n": 4000,
+"votos": 11.99,
+"espera": 2525,
+"espera_todo": 3569
+},
+"MEZCLA|AC 0.99|w=1|orden": {
+"tokens": 0.4407,
+"fallo": 0.00025,
+"nf": 1,
+"n": 4000,
+"votos": 16.64,
+"espera": 22440,
+"espera_todo": 50917
+},
+"MEZCLA|AC 0.99|w=5|orden": {
+"tokens": 0.4865,
+"fallo": 0.00025,
+"nf": 1,
+"n": 4000,
+"votos": 16.64,
+"espera": 8253,
+"espera_todo": 17421
+},
+"MEZCLA|AC 0.99|w=10|orden": {
+"tokens": 0.5251,
+"fallo": 0.00025,
+"nf": 1,
+"n": 4000,
+"votos": 16.64,
+"espera": 5237,
+"espera_todo": 10454
+},
+"MEZCLA|AC 0.99|w=40|orden": {
+"tokens": 0.9665,
+"fallo": 0.00025,
+"nf": 1,
+"n": 4000,
+"votos": 16.64,
+"espera": 2814,
+"espera_todo": 3569
+},
+"MEZCLA|PPR 0.01|w=1|orden": {
+"tokens": 0.5805,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 22.38,
+"espera": 29559,
+"espera_todo": 50917
+},
+"MEZCLA|PPR 0.01|w=5|orden": {
+"tokens": 0.6233,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 22.38,
+"espera": 10658,
+"espera_todo": 17421
+},
+"MEZCLA|PPR 0.01|w=10|orden": {
+"tokens": 0.6828,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 22.38,
+"espera": 6802,
+"espera_todo": 10454
+},
+"MEZCLA|PPR 0.01|w=40|orden": {
+"tokens": 0.9857,
+"fallo": 0.0,
+"nf": 0,
+"n": 4000,
+"votos": 22.38,
+"espera": 3117,
+"espera_todo": 3569
+},
+"H_ajuste": {
+"k": 7,
+"margen": 3
+},
+"H|todo|w=1|orden": {
+"tokens": 1.0,
+"fallo": 0.0,
+"nf": 0,
+"n": 5000,
+"votos": 40.0,
+"espera": 40,
+"espera_todo": 40
+},
+"H|exacta|w=1|orden": {
+"tokens": 0.5505,
+"fallo": 0.0,
+"nf": 0,
+"n": 5000,
+"votos": 22.02,
+"espera": 22,
+"espera_todo": 40
+},
+"H|teorema m=10|w=1|orden": {
+"tokens": 0.2839,
+"fallo": 0.0,
+"nf": 0,
+"n": 5000,
+"votos": 11.36,
+"espera": 11,
+"espera_todo": 40
+},
+"H|k fijo ajustado=7|w=1|orden": {
+"tokens": 0.175,
+"fallo": 0.007,
+"nf": 35,
+"n": 5000,
+"votos": 7.0,
+"espera": 7,
+"espera_todo": 40
+},
+"H|margen ajustado=3|w=1|orden": {
+"tokens": 0.0849,
+"fallo": 0.0042,
+"nf": 21,
+"n": 5000,
+"votos": 3.4,
+"espera": 3,
+"espera_todo": 40
+},
+"H|AC 0.95|w=1|orden": {
+"tokens": 0.1254,
+"fallo": 0.001,
+"nf": 5,
+"n": 5000,
+"votos": 5.02,
+"espera": 5,
+"espera_todo": 40
+},
+"H|AC 0.99|w=1|orden": {
+"tokens": 0.1912,
+"fallo": 0.0002,
+"nf": 1,
+"n": 5000,
+"votos": 7.65,
+"espera": 8,
+"espera_todo": 40
+},
+"H|PPR 0.01|w=1|orden": {
+"tokens": 0.331,
+"fallo": 0.0,
+"nf": 0,
+"n": 5000,
+"votos": 13.24,
+"espera": 13,
+"espera_todo": 40
+},
+"contraejemplo|llegada=False": 0.0077,
+"contraejemplo|llegada=True": 1.0,
+"nucleo": {
+"iguales": true,
+"n": 200
+},
+"segundos": 102.1
+}

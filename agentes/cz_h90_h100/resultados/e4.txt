@@ -1,0 +1,20 @@
+11 entradas repetidas, ns/llamada {'programa': 2.87, 'global2MiB': 2.18, 'tabla4K': 4.54, 'tabla256': 6.08, 'general32B': 11.42}
+   ahorro % del programa frente a global2MiB -31.4 [-33.8; -29.1]
+   ahorro % del programa frente a tabla4K 36.9 [35.5; 38.5]
+   ahorro % del programa frente a tabla256 52.9 [52.2; 53.6]
+   ahorro % del programa frente a general32B 74.9 [74.5; 75.4]
+entradas distintas, ns/llamada {'programa': 2.86, 'global2MiB': 9.1, 'tabla4K': 4.47, 'tabla256': 6.09, 'general32B': 11.25}
+   ahorro % del programa frente a global2MiB 68.6 [67.1; 70.6]
+   ahorro % del programa frente a tabla4K 36.1 [35.1; 37.2]
+   ahorro % del programa frente a tabla256 53.1 [52.3; 53.8]
+   ahorro % del programa frente a general32B 74.6 [74.1; 75.1]
+episodio 50 con construccion, ns {'programa': 180.59, 'global2MiB': 80526.01, 'tabla4K': 14198.71, 'tabla256': 831.25, 'general32B': 600.1}
+   ahorro % del programa frente a global2MiB 99.8 [99.8; 99.8]
+   ahorro % del programa frente a tabla4K 98.7 [98.7; 98.8]
+   ahorro % del programa frente a tabla256 78.3 [78.0; 78.6]
+   ahorro % del programa frente a general32B 69.9 [69.4; 70.4]
+episodio 50 con banco, ns {'programa': 180.86, 'global2MiB': 147.84, 'tabla4K': 266.25, 'tabla256': 354.19, 'general32B': 626.32}
+   ahorro % del programa frente a global2MiB -22.3 [-24.3; -20.4]
+   ahorro % del programa frente a tabla4K 32.1 [30.8; 33.4]
+   ahorro % del programa frente a tabla256 48.9 [47.9; 50.0]
+   ahorro % del programa frente a general32B 71.1 [70.4; 71.9]

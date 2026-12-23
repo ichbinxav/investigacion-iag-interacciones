@@ -1,0 +1,44 @@
+BIEN  ronda 1 cambios 12.0 12
+BIEN  ronda 1 calibracion -3.79 −3,8
+BIEN  ronda 1 validacion -2.92 −2,9
+BIEN  ronda 1 validacion -3.43 −3,4
+BIEN  ronda 1 validacion -2.42 −2,4
+BIEN  ronda 2 cambios 8.0 8
+BIEN  ronda 2 calibracion -0.29 −0,3
+BIEN  ronda 2 validacion -0.11 −0,1
+BIEN  ronda 2 validacion -0.59 −0,6
+BIEN  ronda 2 validacion 0.38 +0,4
+BIEN  ronda 3 cambios 2.0 2
+BIEN  ronda 3 calibracion -0.42 −0,4
+BIEN  ronda 3 validacion -0.45 −0,5
+BIEN  ronda 3 validacion -0.63 −0,6
+BIEN  ronda 3 validacion -0.27 −0,3
+BIEN  ronda 5 cambios 3.0 3
+BIEN  ronda 5 calibracion -0.21 −0,2
+BIEN  ronda 5 validacion -0.16 −0,2
+BIEN  ronda 5 validacion -0.3 −0,3
+BIEN  ronda 5 validacion -0.01 −0,0
+BIEN  deriva cambiado 0.631 0,63
+BIEN  deriva contiguo 0.996 0,996
+BIEN  deriva lejano 0.999 0,999
+BIEN  fase1 b2 rejilla 4 est. r=1 tabla aprendida + diag 0.964 0,96
+BIEN  fase1 b3 rejilla 4 est. r=1 tabla aprendida + diag 0.964 0,96
+BIEN  fase1 b2 TCQ 64 est. tabla actual + diag 0.948 0,95
+BIEN  fase1 b3 TCQ 64 est. tabla actual + diag 0.916 0,92
+BIEN  fase1 b2 rejilla 16 est. r=1 tabla aprendida + diag 0.873 0,87
+BIEN  fase1 b3 rejilla 16 est. r=1 tabla aprendida + diag 0.852 0,85
+BIEN  fase1 b2 rejilla 64 est. r=1 tabla aprendida + diag 0.832 0,83
+BIEN  fase1 b3 rejilla 64 est. r=1 tabla aprendida + diag 0.828 0,83
+BIEN  fase1 b2 rejilla 256 est. r=1 tabla aprendida + diag 0.818 0,82
+BIEN  fase1 b3 rejilla 256 est. r=1 tabla aprendida + diag 0.808 0,81
+BIEN  fase1 b2 E8P en contenedor del codec + diag 1.058 1,06
+BIEN  fase1 b3 E8P en contenedor del codec + diag 1.257 1,26
+BIEN  fase1 b2 QuIP# E8P doble + diag 1.365 1,37
+BIEN  fase1 b3 QuIP# E8P doble + diag 1.774 1,77
+BIEN  sintetico individual 30 30
+BIEN  sintetico convexa 77 77
+BIEN  4 bits 2.5-m15 / 4-m31   276.69 276,69
+BIEN  4 bits 4-m31 vs BF16   17.51 17,5
+BIEN  4 bits 4.25-m31 vs BF16 11.96 12,0
+BIEN  4 bits 2.5-m15 vs BF16 342.66 342,7
+CASAN 43 de 43

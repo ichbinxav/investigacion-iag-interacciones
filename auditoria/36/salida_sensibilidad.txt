@@ -1,0 +1,6 @@
+trellis=1 bits=2.5: pares 8, mejoran 5, |t|>1,96 a favor 5 en contra 2, media geometrica +1.99 %
+trellis=1 bits=2.75: pares 8, mejoran 5, |t|>1,96 a favor 4 en contra 2, media geometrica -8.92 %
+trellis=1 bits=3: pares 8, mejoran 7, |t|>1,96 a favor 7 en contra 0, media geometrica -6.63 %
+trellis=0 bits=2.5: pares 8, mejoran 3, |t|>1,96 a favor 2 en contra 4, media geometrica -5.60 %
+trellis=0 bits=2.75: pares 8, mejoran 5, |t|>1,96 a favor 3 en contra 1, media geometrica -26.69 %
+trellis=0 bits=3: pares 4, mejoran 2, |t|>1,96 a favor 1 en contra 1, media geometrica -1.28 %

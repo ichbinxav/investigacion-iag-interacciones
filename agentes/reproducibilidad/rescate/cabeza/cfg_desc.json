@@ -1,0 +1,85 @@
+[
+ {
+  "name": "ref_bf16",
+  "reference": true,
+  "target_bits": 16.0
+ },
+ {
+  "name": "entrada_2b",
+  "trellis": true,
+  "target_bits": 2,
+  "spec": [
+   [
+    0,
+    151936,
+    2
+   ]
+  ],
+  "target": "entrada"
+ },
+ {
+  "name": "salida_2b",
+  "trellis": true,
+  "target_bits": 2,
+  "spec": [
+   [
+    0,
+    151936,
+    2
+   ]
+  ],
+  "target": "salida"
+ },
+ {
+  "name": "ambos_2b",
+  "trellis": true,
+  "target_bits": 2,
+  "spec": [
+   [
+    0,
+    151936,
+    2
+   ]
+  ],
+  "target": "ambos"
+ },
+ {
+  "name": "entrada_3b",
+  "trellis": true,
+  "target_bits": 3,
+  "spec": [
+   [
+    0,
+    151936,
+    3
+   ]
+  ],
+  "target": "entrada"
+ },
+ {
+  "name": "salida_3b",
+  "trellis": true,
+  "target_bits": 3,
+  "spec": [
+   [
+    0,
+    151936,
+    3
+   ]
+  ],
+  "target": "salida"
+ },
+ {
+  "name": "ambos_3b",
+  "trellis": true,
+  "target_bits": 3,
+  "spec": [
+   [
+    0,
+    151936,
+    3
+   ]
+  ],
+  "target": "ambos"
+ }
+]

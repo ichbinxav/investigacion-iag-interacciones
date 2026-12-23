@@ -1,0 +1,193 @@
+{
+ "correlacion_orden_epocas_1_3_9_con_27": {
+  "todas": [
+   0.298,
+   0.575,
+   0.843
+  ],
+  "paso fijo": [
+   0.189,
+   0.482,
+   0.762
+  ],
+  "paso decreciente": [
+   0.37,
+   0.644,
+   0.871
+  ]
+ },
+ "referencia_a_mas_de_2pts_de_la_mejor": 15,
+ "segunda_en_validacion_falla": 29,
+ "segunda_perdida_media_pts": 1.4,
+ "N": 73,
+ "frontera_A": [
+  [
+   0.1,
+   15.92,
+   51,
+   "margen 0.02 decreciente"
+  ],
+  [
+   0.101,
+   15.84,
+   51,
+   "margen 0.04 decreciente"
+  ],
+  [
+   0.103,
+   15.83,
+   51,
+   "margen 0.04 igual"
+  ],
+  [
+   0.104,
+   14.62,
+   50,
+   "margen 0.07 decreciente"
+  ],
+  [
+   0.106,
+   14.3,
+   50,
+   "margen 0.07 igual"
+  ],
+  [
+   0.107,
+   12.63,
+   49,
+   "margen 0.1 decreciente"
+  ],
+  [
+   0.111,
+   12.3,
+   48,
+   "margen 0.1 igual"
+  ],
+  [
+   0.114,
+   10.41,
+   49,
+   "margen 0.15 decreciente"
+  ],
+  [
+   0.127,
+   7.16,
+   43,
+   "margen 0.2 decreciente"
+  ],
+  [
+   0.15,
+   6.85,
+   40,
+   "margen 0.2 igual"
+  ],
+  [
+   0.173,
+   4.87,
+   46,
+   "margen 0.02 desde época 3"
+  ],
+  [
+   0.18,
+   4.43,
+   45,
+   "margen 0.04 desde época 3"
+  ],
+  [
+   0.19,
+   4.3,
+   43,
+   "margen 0.07 desde época 3"
+  ],
+  [
+   0.205,
+   3.6,
+   41,
+   "margen 0.1 desde época 3"
+  ],
+  [
+   0.227,
+   3.12,
+   37,
+   "margen 0.15 desde época 3"
+  ],
+  [
+   0.256,
+   2.32,
+   32,
+   "margen 0.2 desde época 3"
+  ]
+ ],
+ "frontera_B": [
+  [
+   0.098,
+   17.31,
+   52,
+   "1 época, quedan 1"
+  ],
+  [
+   0.13,
+   3.42,
+   45,
+   "sucesiva factor 4"
+  ],
+  [
+   0.217,
+   2.96,
+   40,
+   "3 épocas, quedan 2"
+  ],
+  [
+   0.256,
+   1.69,
+   28,
+   "sucesiva factor 4 desde época 3"
+  ],
+  [
+   0.261,
+   1.52,
+   22,
+   "sucesiva factor 2"
+  ],
+  [
+   0.366,
+   1.12,
+   16,
+   "1 época, quedan 6"
+  ],
+  [
+   0.415,
+   1.08,
+   17,
+   "3 épocas, quedan 6"
+  ],
+  [
+   0.527,
+   0.51,
+   9,
+   "1 época, quedan 9"
+  ]
+ ],
+ "azar_todas": {
+  "3": [
+   0.167,
+   8.66
+  ],
+  "5": [
+   0.278,
+   3.05
+  ],
+  "6": [
+   0.333,
+   2.12
+  ],
+  "9": [
+   0.5,
+   1.04
+  ],
+  "12": [
+   0.667,
+   0.63
+  ]
+ }
+}

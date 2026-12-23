@@ -1,0 +1,20 @@
+{
+ "casos": 3300,
+ "ok": {
+  "bits": 3300,
+  "marcas": 3300
+ },
+ "rondas": {
+  "bits": 2.8354545454545454,
+  "marcas": 2.5518181818181818
+ },
+ "max": {
+  "bits": 4,
+  "marcas": 3
+ },
+ "ejecuciones": {
+  "bits": 38658,
+  "marcas": 34134,
+  "historial": 47424
+ }
+}

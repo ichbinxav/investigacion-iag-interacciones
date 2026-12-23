@@ -1,0 +1,310 @@
+{
+ "exacta_enumerada": {
+  "secuencias": 654,
+  "ganador_distinto": 0,
+  "no_minimas": 0,
+  "menos_de_mitad": 0
+ },
+ "n_calidad": {
+  "0.005|0": [
+   598,
+   0,
+   1.0
+  ],
+  "0.005|0.1": [
+   947,
+   1,
+   0.918
+  ],
+  "0.005|0.25": [
+   1829,
+   4,
+   0.918
+  ],
+  "0.005|0.5": [
+   5096,
+   17,
+   0.904
+  ],
+  "0.01|0": [
+   299,
+   0,
+   1.0
+  ],
+  "0.01|0.1": [
+   473,
+   1,
+   0.918
+  ],
+  "0.01|0.25": [
+   913,
+   4,
+   0.919
+  ],
+  "0.01|0.5": [
+   2546,
+   17,
+   0.905
+  ],
+  "0.02|0": [
+   149,
+   0,
+   1.0
+  ],
+  "0.02|0.1": [
+   236,
+   1,
+   0.918
+  ],
+  "0.02|0.25": [
+   456,
+   4,
+   0.919
+  ],
+  "0.02|0.5": [
+   1271,
+   17,
+   0.907
+  ],
+  "0.03|0": [
+   99,
+   0,
+   1.0
+  ],
+  "0.03|0.1": [
+   157,
+   1,
+   0.919
+  ],
+  "0.03|0.25": [
+   303,
+   4,
+   0.92
+  ],
+  "0.03|0.5": [
+   846,
+   17,
+   0.908
+  ]
+ },
+ "n_por_brazo_sin_emparejar": {
+  "error 0.02, margen 0.01": 3358,
+  "error 0.02, margen 0.02": 840,
+  "error 0.05, margen 0.01": 8136,
+  "error 0.05, margen 0.02": 2034,
+  "error 0.1, margen 0.01": 15415,
+  "error 0.1, margen 0.02": 3854
+ },
+ "pares_lotes": {
+  "holgura 0.05, desv 0.05": 11,
+  "holgura 0.05, desv 0.1": 36,
+  "holgura 0.05, desv 0.15": 79,
+  "holgura 0.05, desv 0.2": 139,
+  "holgura 0.05, desv 0.3": 310,
+  "holgura 0.1, desv 0.05": 4,
+  "holgura 0.1, desv 0.1": 11,
+  "holgura 0.1, desv 0.15": 21,
+  "holgura 0.1, desv 0.2": 36,
+  "holgura 0.1, desv 0.3": 79,
+  "holgura 0.15, desv 0.05": 4,
+  "holgura 0.15, desv 0.1": 6,
+  "holgura 0.15, desv 0.15": 11,
+  "holgura 0.15, desv 0.2": 17,
+  "holgura 0.15, desv 0.3": 36,
+  "holgura 0.2, desv 0.05": 4,
+  "holgura 0.2, desv 0.1": 4,
+  "holgura 0.2, desv 0.15": 7,
+  "holgura 0.2, desv 0.2": 11,
+  "holgura 0.2, desv 0.3": 21
+ },
+ "casos_desarrollo": {
+  "n": 5145,
+  "dificiles": 311
+ },
+ "banco": {
+  "K=3 exacta": {
+   "votos": 2.079,
+   "desv": 0.27,
+   "ahorro": 0.307,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.174,
+   "discrepa_dif": 0.0
+  },
+  "K=3 ventaja 2": {
+   "votos": 2.079,
+   "desv": 0.27,
+   "ahorro": 0.307,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.174,
+   "discrepa_dif": 0.0
+  },
+  "K=3 ventaja 3": {
+   "votos": 3.0,
+   "desv": 0.0,
+   "ahorro": 0.0,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.0,
+   "discrepa_dif": 0.0
+  },
+  "K=3 fijo 1": {
+   "votos": 1.0,
+   "desv": 0.0,
+   "ahorro": 0.6667,
+   "discrepa": 0.03887,
+   "ahorro_dif": 0.667,
+   "discrepa_dif": 0.1994
+  },
+  "K=5 exacta": {
+   "votos": 3.139,
+   "desv": 0.41,
+   "ahorro": 0.3721,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.211,
+   "discrepa_dif": 0.0
+  },
+  "K=5 ventaja 2": {
+   "votos": 2.183,
+   "desv": 0.636,
+   "ahorro": 0.5635,
+   "discrepa": 0.00155,
+   "ahorro_dif": 0.351,
+   "discrepa_dif": 0.0193
+  },
+  "K=5 ventaja 3": {
+   "votos": 3.231,
+   "desv": 0.639,
+   "ahorro": 0.3539,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.135,
+   "discrepa_dif": 0.0
+  },
+  "K=5 fijo 1": {
+   "votos": 1.0,
+   "desv": 0.0,
+   "ahorro": 0.8,
+   "discrepa": 0.04412,
+   "ahorro_dif": 0.8,
+   "discrepa_dif": 0.2476
+  },
+  "K=5 fijo 3": {
+   "votos": 3.0,
+   "desv": 0.0,
+   "ahorro": 0.4,
+   "discrepa": 0.01186,
+   "ahorro_dif": 0.4,
+   "discrepa_dif": 0.1383
+  },
+  "K=7 exacta": {
+   "votos": 4.19,
+   "desv": 0.519,
+   "ahorro": 0.4014,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.239,
+   "discrepa_dif": 0.0
+  },
+  "K=7 ventaja 2": {
+   "votos": 2.208,
+   "desv": 0.77,
+   "ahorro": 0.6845,
+   "discrepa": 0.0033,
+   "ahorro_dif": 0.483,
+   "discrepa_dif": 0.0418
+  },
+  "K=7 ventaja 3": {
+   "votos": 3.304,
+   "desv": 0.894,
+   "ahorro": 0.528,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.261,
+   "discrepa_dif": 0.0
+  },
+  "K=7 fijo 1": {
+   "votos": 1.0,
+   "desv": 0.0,
+   "ahorro": 0.8571,
+   "discrepa": 0.04568,
+   "ahorro_dif": 0.857,
+   "discrepa_dif": 0.2797
+  },
+  "K=7 fijo 3": {
+   "votos": 3.0,
+   "desv": 0.0,
+   "ahorro": 0.5714,
+   "discrepa": 0.01497,
+   "ahorro_dif": 0.571,
+   "discrepa_dif": 0.1768
+  },
+  "K=7 fijo 5": {
+   "votos": 5.0,
+   "desv": 0.0,
+   "ahorro": 0.2857,
+   "discrepa": 0.00564,
+   "ahorro_dif": 0.286,
+   "discrepa_dif": 0.0804
+  },
+  "K=11 exacta": {
+   "votos": 6.285,
+   "desv": 0.74,
+   "ahorro": 0.4286,
+   "discrepa": 0.0,
+   "ahorro_dif": 0.257,
+   "discrepa_dif": 0.0
+  },
+  "K=11 ventaja 2": {
+   "votos": 2.226,
+   "desv": 0.906,
+   "ahorro": 0.7976,
+   "discrepa": 0.00544,
+   "ahorro_dif": 0.646,
+   "discrepa_dif": 0.074
+  },
+  "K=11 ventaja 3": {
+   "votos": 3.367,
+   "desv": 1.214,
+   "ahorro": 0.6939,
+   "discrepa": 0.00078,
+   "ahorro_dif": 0.443,
+   "discrepa_dif": 0.0096
+  },
+  "K=11 fijo 1": {
+   "votos": 1.0,
+   "desv": 0.0,
+   "ahorro": 0.9091,
+   "discrepa": 0.04723,
+   "ahorro_dif": 0.909,
+   "discrepa_dif": 0.299
+  },
+  "K=11 fijo 3": {
+   "votos": 3.0,
+   "desv": 0.0,
+   "ahorro": 0.7273,
+   "discrepa": 0.01691,
+   "ahorro_dif": 0.727,
+   "discrepa_dif": 0.2026
+  },
+  "K=11 fijo 5": {
+   "votos": 5.0,
+   "desv": 0.0,
+   "ahorro": 0.5455,
+   "discrepa": 0.00894,
+   "ahorro_dif": 0.545,
+   "discrepa_dif": 0.1286
+  },
+  "K=11 fijo 7": {
+   "votos": 7.0,
+   "desv": 0.0,
+   "ahorro": 0.3636,
+   "discrepa": 0.00564,
+   "ahorro_dif": 0.364,
+   "discrepa_dif": 0.0868
+  },
+  "K=11 fijo 9": {
+   "votos": 9.0,
+   "desv": 0.0,
+   "ahorro": 0.1818,
+   "discrepa": 0.00272,
+   "ahorro_dif": 0.182,
+   "discrepa_dif": 0.0418
+  }
+ }
+}

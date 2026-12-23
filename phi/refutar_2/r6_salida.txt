@@ -1,0 +1,19 @@
+== cuentas
+0/400: cota unilateral 95 % 0.0074613555287995625  bilateral 0.009179804583665296  -> alarma cada 134.02390438844125 pasos
+30/30 unilateral 0.9049661471446958 bilateral 0.8842966917779722  19/30: 0.43855984901195755 0.8007013749879655
+14/36 y 12/36 Fisher p 0.8064854397755498
+Henon 50 transiciones sin ruido: RMSE mediano 6.329512327852807e-16 (documento 6,31e-16)
+campo, inicial en [0, 1,5] (como el revisor): acaba en 1 el 100 %, se dispara el 0 %
+campo, inicial normal de media cero: acaba en 1 el 1 %, se dispara el 99 %
+campo, inicial en [-0,5 1,5]: acaba en 1 el 96 %, se dispara el 4 %
+PHI-79/81 amortizacion: 32.10510062602412 bloques; coste por criterio y tarea 23.879171875 frente a LRU 23.1059375
+PHI-74/76: 97.977/78.408 0.24957912457912457 86.289/97.977 -0.11929330353042045 ms 133,97/122,18 0.09649697168112614
+== politicas
+{'ex': np.float64(38.729), 'su': np.float64(0.24), 'ne': np.float64(2.281), 'ns': np.float64(0.034)} veces: Python 161 numpy 66 | documento 265/0,661 = 401
+== pow
+productos por exponente: binario 93.01 base 4 86.33 deslizante 3/4 79.93 79.91 | documento 93,03 y 86,42
+== preguntas5
+  preguntas buenas 100 %: voraz 4.36 (max 5), azar util 4.83 (max 7)
+  preguntas buenas 30 %: voraz 4.36 (max 5), azar util 7.20 (max 14)
+  preguntas buenas 10 %: voraz 4.40 (max 5), azar util 20.29 (max 64)
+  preguntas buenas 3 %: voraz 4.55 (max 6), azar util 34.17 (max 80)

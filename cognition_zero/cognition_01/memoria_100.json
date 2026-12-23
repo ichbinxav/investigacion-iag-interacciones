@@ -1,0 +1,118 @@
+{
+ "B": 100,
+ "tabla": {
+  "bidi": {
+   "acquisition": [
+    94.0,
+    0,
+    31.8
+   ],
+   "transfer": [
+    15.8,
+    3,
+    92.5
+   ],
+   "novel": [
+    35.8,
+    2,
+    82.1
+   ],
+   "retention": [
+    94.0,
+    0,
+    31.8
+   ]
+  },
+  "biblio": {
+   "acquisition": [
+    74.4,
+    0,
+    50.9
+   ],
+   "transfer": [
+    25.1,
+    1,
+    89.3
+   ],
+   "novel": [
+    12.8,
+    1,
+    94.5
+   ],
+   "retention": [
+    79.6,
+    0,
+    35.8
+   ]
+  },
+  "azar": {
+   "acquisition": [
+    73.5,
+    0,
+    55.6
+   ],
+   "transfer": [
+    9.9,
+    2,
+    95.0
+   ],
+   "novel": [
+    19.2,
+    1,
+    90.2
+   ],
+   "retention": [
+    73.5,
+    0,
+    35.7
+   ]
+  },
+  "mixto": {
+   "acquisition": [
+    78.5,
+    0,
+    41.6
+   ],
+   "transfer": [
+    24.8,
+    1,
+    95.2
+   ],
+   "novel": [
+    17.4,
+    2,
+    90.3
+   ],
+   "retention": [
+    81.5,
+    0,
+    35.4
+   ]
+  }
+ },
+ "principal_mixto_menos_bidi": [
+  -0.1,
+  -1.88,
+  1.7
+ ],
+ "biblio_menos_bidi": [
+  -1.46,
+  -3.4,
+  0.56
+ ],
+ "biblio_menos_azar": [
+  8.02,
+  6.56,
+  9.55
+ ],
+ "transfer_biblio_bidi": [
+  9.32,
+  6.61,
+  12.03
+ ],
+ "novel_biblio_bidi": [
+  -23.02,
+  -26.04,
+  -20.0
+ ]
+}

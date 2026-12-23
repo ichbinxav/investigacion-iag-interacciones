@@ -1,0 +1,33 @@
+{'matriz': 'L12.v_proj', 'pesos': 'real', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0231), 'ecm': 0.1252, 'margen': np.float64(0.4085), 'margen_ciego': np.float64(0.3884)} 5
+{'matriz': 'L12.v_proj', 'pesos': 'real', 'b': 2, 'H': 'fit', 'amort': 0.001, 'D': np.float64(0.0234), 'ecm': 0.1356, 'margen': np.float64(0.4189), 'margen_ciego': np.float64(0.3986)} 5
+{'matriz': 'L12.v_proj', 'pesos': 'real', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0206), 'ecm': 0.1242, 'margen': np.float64(0.3298), 'margen_ciego': np.float64(0.3113)} 5
+{'matriz': 'L12.v_proj', 'pesos': 'real', 'b': 2, 'H': 'exacta', 'amort': 0.0003, 'D': np.float64(0.0208), 'ecm': 0.1381, 'margen': np.float64(0.3351), 'margen_ciego': np.float64(0.3165)} 6
+{'matriz': 'L12.v_proj', 'pesos': 'real', 'b': 3, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0055), 'ecm': 0.033, 'margen': np.float64(0.3767), 'margen_ciego': np.float64(0.3736)} 6
+{'matriz': 'L12.v_proj', 'pesos': 'real', 'b': 3, 'H': 'fit', 'amort': 0.001, 'D': np.float64(0.0055), 'ecm': 0.036, 'margen': np.float64(0.3771), 'margen_ciego': np.float64(0.374)} 6
+{'matriz': 'L12.v_proj', 'pesos': 'real', 'b': 3, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0048), 'ecm': 0.0327, 'margen': np.float64(0.2894), 'margen_ciego': np.float64(0.2868)} 7
+{'matriz': 'L12.v_proj', 'pesos': 'real', 'b': 3, 'H': 'exacta', 'amort': 0.0003, 'D': np.float64(0.0048), 'ecm': 0.0367, 'margen': np.float64(0.2869), 'margen_ciego': np.float64(0.2844)} 7
+{'matriz': 'L12.v_proj', 'pesos': 'gauss', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0221), 'ecm': 0.1231, 'margen': np.float64(0.3788), 'margen_ciego': np.float64(0.3592)} 7
+{'matriz': 'L12.v_proj', 'pesos': 'gauss', 'b': 2, 'H': 'fit', 'amort': 0.001, 'D': np.float64(0.0222), 'ecm': 0.1357, 'margen': np.float64(0.3807), 'margen_ciego': np.float64(0.3611)} 8
+{'matriz': 'L12.v_proj', 'pesos': 'gauss', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0198), 'ecm': 0.1242, 'margen': np.float64(0.3018), 'margen_ciego': np.float64(0.2839)} 8
+{'matriz': 'L12.v_proj', 'pesos': 'gauss', 'b': 2, 'H': 'exacta', 'amort': 0.0003, 'D': np.float64(0.02), 'ecm': 0.1369, 'margen': np.float64(0.3079), 'margen_ciego': np.float64(0.2899)} 8
+{'matriz': 'L12.v_proj', 'pesos': 'gauss', 'b': 3, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0054), 'ecm': 0.0328, 'margen': np.float64(0.3668), 'margen_ciego': np.float64(0.3637)} 8
+{'matriz': 'L12.v_proj', 'pesos': 'gauss', 'b': 3, 'H': 'fit', 'amort': 0.001, 'D': np.float64(0.0054), 'ecm': 0.036, 'margen': np.float64(0.3687), 'margen_ciego': np.float64(0.3656)} 9
+{'matriz': 'L12.v_proj', 'pesos': 'gauss', 'b': 3, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0048), 'ecm': 0.0328, 'margen': np.float64(0.2759), 'margen_ciego': np.float64(0.2735)} 9
+{'matriz': 'L12.v_proj', 'pesos': 'gauss', 'b': 3, 'H': 'exacta', 'amort': 0.0003, 'D': np.float64(0.0048), 'ecm': 0.0364, 'margen': np.float64(0.2797), 'margen_ciego': np.float64(0.2773)} 9
+{'matriz': 'L23.o_proj', 'pesos': 'real', 'b': 2, 'H': 'fit', 'amort': 0.01, 'D': np.float64(0.0181), 'ecm': 0.1347, 'margen': np.float64(0.845), 'margen_ciego': np.float64(0.7978)} 10
+{'matriz': 'L23.o_proj', 'pesos': 'real', 'b': 2, 'H': 'fit', 'amort': 0.001, 'D': np.float64(0.0192), 'ecm': 0.1592, 'margen': np.float64(0.8805), 'margen_ciego': np.float64(0.832)} 11
+{'matriz': 'L23.o_proj', 'pesos': 'real', 'b': 2, 'H': 'exacta', 'amort': 0.01, 'D': np.float64(0.0118), 'ecm': 0.1354, 'margen': np.float64(0.5645), 'margen_ciego': np.float64(0.5283)} 11
+Traceback (most recent call last):
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/nucleo_comun/investigacion/compresion_suelo/descomp.py", line 13, in <module>
+    Y=mt.ldlq(Wt,Ht,q,8,amort=0.);E_=(W-U.T@Y@Q).astype('f8');D=float(np.einsum('ij,jk,ik->',E_,Hr,E_,optimize=True))/(R*s2*np.trace(Hr))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/vectores_05B/lib/metodos.py", line 103, in ldlq
+    C=H.shape[0];Hd=H.astype('f8')+amort*np.trace(H)/C*np.eye(C);K=np.linalg.cholesky(Hd);L=np.empty((C,C),'f4')
+                                                                   ^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/numpy/linalg/_linalg.py", line 839, in cholesky
+    r = gufunc(a, signature=signature)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/xavimartinezcontero/entornos/wave2_unimol_20261125/lib/python3.11/site-packages/numpy/linalg/_linalg.py", line 107, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+../../turno.sh ./corre.sh descomp.py  5.40s user 0.59s system 35% cpu 16.723 total

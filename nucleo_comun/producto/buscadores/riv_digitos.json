@@ -1,0 +1,58 @@
+{
+ "pca4": {
+  "R": 500,
+  "F": 12,
+  "bytes": 42648,
+  "recall": 0.9936666666666667,
+  "consultas_con_fallo": 0.04,
+  "recall_cambio": 0.9896666666666666
+ },
+ "pca8": {
+  "R": 150,
+  "F": 0,
+  "bytes": 22764,
+  "recall": 0.9906666666666666,
+  "consultas_con_fallo": 0.07666666666666666,
+  "recall_cambio": 0.9826666666666667
+ },
+ "pca12": {
+  "R": 55,
+  "F": 0,
+  "bytes": 22012,
+  "recall": 0.9909999999999999,
+  "consultas_con_fallo": 0.07333333333333333,
+  "recall_cambio": 0.9796666666666666
+ },
+ "pca16": {
+  "R": 37,
+  "F": 0,
+  "bytes": 25716,
+  "recall": 0.9916666666666667,
+  "consultas_con_fallo": 0.07666666666666666,
+  "recall_cambio": 0.9790000000000002
+ },
+ "pca24": {
+  "R": 25,
+  "F": 0,
+  "bytes": 34516,
+  "recall": 0.995,
+  "consultas_con_fallo": 0.05,
+  "recall_cambio": 0.986
+ },
+ "pca32": {
+  "R": 16,
+  "F": 0,
+  "bytes": 43604,
+  "recall": 0.9953333333333334,
+  "consultas_con_fallo": 0.04666666666666667,
+  "recall_cambio": 0.9809999999999999
+ },
+ "1bit": {
+  "R": 55,
+  "F": 0,
+  "bytes": 22672.0,
+  "recall": 0.9929999999999999,
+  "consultas_con_fallo": 0.07,
+  "recall_cambio": 0.9666666666666667
+ }
+}

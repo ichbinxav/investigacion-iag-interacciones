@@ -1,0 +1,30 @@
+{
+ "prueba": "wl28_examen",
+ "programa": "wl28_salida/analisis3.py",
+ "sha_programa": "c7da49f8a1b3be82",
+ "rutas_cambiadas": [],
+ "args": [
+  "resultados3.npz",
+  "mix_337",
+  "/Users/xavimartinezcontero/Documents/Codex/2026-12-22/quiero-que-ejecutes-la-campa-a/work/mac_campaign/model/tokenizer.json"
+ ],
+ "codigo": 0,
+ "segundos": 2.1,
+ "error": "n ls]); bo=lambda v,ls:np.stack([X[l][1]@v[X[l][0]] for l in ls]); q=lambda v:[float(z) for z in np.percentile(v,[2.5,97.5])]\n/Users/xavimartinezcontero/Library/Application Support/Claude/scratch-workspaces/ad246413-3b45-4d2e-a0b7-d16754450972/affbb7eb-a80a-41d0-b800-56ee458664fb/scratch-2026-12-22-bc9e4d/agentes/reproducibilidad/trabajo/wl28_examen/analisis3.py:11: RuntimeWarning: invalid value encountered in matmul\n  med=lambda v,ls:np.array([v[X[l][0]].mean() for l in ls]); bo=lambda v,ls:np.stack([X[l][1]@v[X[l][0]] for l in ls]); q=lambda v:[float(z) for z in np.percentile(v,[2.5,97.5])]\n",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": "wl28_salida/veredicto3.txt",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  },
+  {
+   "que": "resultados3.json",
+   "publicado": "wl28_salida/resultados3.json",
+   "nivel": "IDENTICO",
+   "diferencias": [],
+   "n_dif": 0
+  }
+ ]
+}

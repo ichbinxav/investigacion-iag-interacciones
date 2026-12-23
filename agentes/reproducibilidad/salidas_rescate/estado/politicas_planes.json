@@ -1,0 +1,17 @@
+{
+ "prueba": "politicas_planes",
+ "programa": "politicas_contexto/dedupe.py",
+ "sha_programa": "71ec4891dae2e807",
+ "rutas_cambiadas": [],
+ "args": [],
+ "codigo": 0,
+ "segundos": 5.1,
+ "error": "",
+ "comparaciones": [
+  {
+   "que": "salida impresa",
+   "publicado": null,
+   "nivel": "SIN PUBLICADO"
+  }
+ ]
+}

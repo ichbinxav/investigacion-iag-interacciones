@@ -1,0 +1,12 @@
+p=0.05 error<=0.01: f+1=2 iguales 2.10 lecturas (error 7.3e-03) | ventaja 2: 2.21 (error 2.8e-03) | +5 %
+p=0.05 error<=0.001: f+1=4 iguales 4.21 lecturas (error 1.9e-04) | ventaja 3: 3.33 (error 1.5e-04) | -21 %
+p=0.05 error<=0.0001: f+1=5 iguales 5.26 lecturas (error 3.3e-05) | ventaja 4: 4.44 (error 7.7e-06) | -16 %
+p=0.1 error<=0.01: f+1=3 iguales 3.32 lecturas (error 8.6e-03) | ventaja 3: 3.74 (error 1.4e-03) | +13 %
+p=0.1 error<=0.001: f+1=5 iguales 5.55 lecturas (error 8.9e-04) | ventaja 4: 5.00 (error 1.5e-04) | -10 %
+p=0.1 error<=0.0001: f+1=7 iguales 7.78 lecturas (error 9.9e-05) | ventaja 5: 6.25 (error 1.7e-05) | -20 %
+p=0.2 error<=0.01: f+1=7 iguales 8.73 lecturas (error 7.0e-03) | ventaja 4: 6.61 (error 3.9e-03) | -24 %
+p=0.2 error<=0.001: f+1=11 iguales 13.75 lecturas (error 9.7e-04) | ventaja 5: 8.32 (error 9.8e-04) | -40 %
+p=0.2 error<=0.0001: f+1=16 iguales 20.00 lecturas (error 8.8e-05) | ventaja 7: 11.67 (error 6.1e-05) | -42 %
+p=0.3 error<=0.01: f+1=16 iguales 22.82 lecturas (error 9.5e-03) | ventaja 6: 14.82 (error 6.2e-03) | -35 %
+p=0.3 error<=0.001: f+1=28 iguales 40.00 lecturas (error 9.3e-04) | ventaja 9: 22.48 (error 4.9e-04) | -44 %
+p=0.3 error<=0.0001: f+1=40 iguales 57.14 lecturas (error 9.8e-05) | ventaja 11: 27.50 (error 9.0e-05) | -52 %

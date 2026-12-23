@@ -1,0 +1,7 @@
+{"prueba": "fraccionario", "casos": 816, "fallos": 0, "peor_precios": 0.8518518518518517, "max_C_entre_Cfrac": 1.5600000000000003}
+{"prueba": "leer_todo", "ok": [true, true, true, true, true]}
+{"prueba": "transferencia", "costes": "iguales", "reparto": "igual", "fallo": 0.02275, "coste": 106.40825, "cota": 146.64417076304247}
+{"prueba": "transferencia", "costes": "iguales", "reparto": "coste", "fallo": 0.026, "coste": 106.3615, "cota": 146.51218770977928}
+{"prueba": "transferencia", "costes": "dispares", "reparto": "igual", "fallo": 0.02875, "coste": 786.98375, "cota": 1097.5197441927771}
+{"prueba": "transferencia", "costes": "dispares", "reparto": "coste", "fallo": 0.00625, "coste": 816.6545, "cota": 934.3303273836348}
+{"prueba": "constante_g", "max": 0.8681366272935398}

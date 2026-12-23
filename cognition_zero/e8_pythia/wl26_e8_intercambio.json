@@ -1,0 +1,92 @@
+{
+  "metrics": {
+    "cal": {
+      "base": {
+        "ppl": 211.86806541396726,
+        "acc": 27,
+        "n": 128,
+        "ganados": 0,
+        "perdidos": 0
+      },
+      "individual": {
+        "ppl": 211.4858177782734,
+        "acc": 26,
+        "n": 128,
+        "ganados": 0,
+        "perdidos": 1
+      },
+      "conjunto": {
+        "ppl": 211.4858177782734,
+        "acc": 26,
+        "n": 128,
+        "ganados": 0,
+        "perdidos": 1
+      }
+    },
+    "hold": {
+      "base": {
+        "ppl": 140.07540504239554,
+        "acc": 89,
+        "n": 384,
+        "ganados": 0,
+        "perdidos": 0
+      },
+      "individual": {
+        "ppl": 140.45376122696385,
+        "acc": 88,
+        "n": 384,
+        "ganados": 0,
+        "perdidos": 1
+      },
+      "conjunto": {
+        "ppl": 140.45376122696385,
+        "acc": 88,
+        "n": 384,
+        "ganados": 0,
+        "perdidos": 1
+      }
+    },
+    "long": {
+      "base": {
+        "ppl": 31.75201136166878,
+        "acc": 124,
+        "n": 384,
+        "ganados": 0,
+        "perdidos": 0
+      },
+      "individual": {
+        "ppl": 31.79291934968486,
+        "acc": 122,
+        "n": 384,
+        "ganados": 0,
+        "perdidos": 2
+      },
+      "conjunto": {
+        "ppl": 31.79291934968486,
+        "acc": 122,
+        "n": 384,
+        "ganados": 0,
+        "perdidos": 2
+      }
+    }
+  },
+  "sizes": {
+    "ind": [
+      26186400,
+      -67
+    ],
+    "joint": [
+      26186400,
+      -67
+    ]
+  },
+  "pairs": 5,
+  "individual": [
+    "gpt_neox.layers.1.attention.dense.weight",
+    "gpt_neox.layers.5.attention.dense.weight"
+  ],
+  "joint": [
+    "gpt_neox.layers.1.attention.dense.weight",
+    "gpt_neox.layers.5.attention.dense.weight"
+  ]
+}

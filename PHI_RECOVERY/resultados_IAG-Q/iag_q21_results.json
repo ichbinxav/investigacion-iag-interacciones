@@ -1,0 +1,42 @@
+[
+  {
+    "q": 4,
+    "queries": 341864,
+    "errors": 22,
+    "relearned": 4951,
+    "memory": 504,
+    "seconds": 1.1787275490000866
+  },
+  {
+    "q": 8,
+    "queries": 216776,
+    "errors": 152,
+    "relearned": 2684,
+    "memory": 369,
+    "seconds": 0.7208619149998867
+  },
+  {
+    "q": 12,
+    "queries": 115688,
+    "errors": 26,
+    "relearned": 792,
+    "memory": 515,
+    "seconds": 0.9848561489998247
+  },
+  {
+    "q": 16,
+    "queries": 118920,
+    "errors": 3,
+    "relearned": 530,
+    "memory": 511,
+    "seconds": 1.113518489999933
+  },
+  {
+    "q": 24,
+    "queries": 159688,
+    "errors": 0,
+    "relearned": 542,
+    "memory": 542,
+    "seconds": 1.10007812799995
+  }
+]

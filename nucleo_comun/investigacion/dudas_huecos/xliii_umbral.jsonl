@@ -1,0 +1,13 @@
+{"n": 1, "B": 1, "M": 1, "kappa": 1, "D1": 1, "umbral_exacto_punto_a_punto": 1, "historiales": 4, "subidas": 0, "peor": [0, []]}
+{"n": 2, "B": 1, "M": 2, "kappa": 1, "D1": 2, "umbral_exacto_punto_a_punto": 1, "historiales": 16, "subidas": 0, "peor": [0, []]}
+{"n": 2, "B": 2, "M": 3, "kappa": 2, "D1": 2, "umbral_exacto_punto_a_punto": 2, "historiales": 31, "subidas": 0, "peor": [1, [[0, 1], [0, 2]]]}
+{"n": 3, "B": 1, "M": 3, "kappa": 1, "D1": 3, "umbral_exacto_punto_a_punto": 1, "historiales": 64, "subidas": 0, "peor": [0, []]}
+{"n": 3, "B": 2, "M": 5, "kappa": 3, "D1": 3, "umbral_exacto_punto_a_punto": 3, "historiales": 240, "subidas": 0, "peor": [2, [[0, 2], [1, 2], [1, 3]]]}
+{"n": 3, "B": 3, "M": 6, "kappa": 4, "D1": 4, "umbral_exacto_punto_a_punto": 4, "historiales": 469, "subidas": 0, "peor": [2, [[0, 2], [0, 3], [1, 2], [1, 3]]]}
+{"n": 4, "B": 1, "M": 4, "kappa": 1, "D1": 4, "umbral_exacto_punto_a_punto": 1, "historiales": 256, "subidas": 0, "peor": [0, []]}
+{"n": 4, "B": 2, "M": 7, "kappa": 3, "D1": 4, "umbral_exacto_punto_a_punto": 3, "historiales": 1858, "subidas": 0, "peor": [2, [[0, 2], [1, 2], [1, 3], [3, 4]]]}
+{"n": 4, "B": 3, "M": 9, "kappa": 5, "D1": 5, "umbral_exacto_punto_a_punto": 5, "historiales": 7115, "subidas": 0, "peor": [2, [[0, 2], [0, 3], [1, 2], [1, 3], [1, 4], [3, 4]]]}
+{"n": 4, "B": 4, "M": 10, "kappa": 6, "D1": 6, "umbral_exacto_punto_a_punto": 6, "historiales": 14119, "subidas": 0, "peor": [2, [[0, 2], [0, 3], [0, 4], [1, 2], [1, 3], [1, 4], [3, 4]]]}
+{"n": 5, "B": 1, "M": 5, "kappa": 1, "D1": 5, "umbral_exacto_punto_a_punto": 1, "historiales": 1024, "subidas": 0, "peor": [0, []]}
+{"n": 5, "B": 2, "M": 9, "kappa": 3, "D1": 5, "umbral_exacto_punto_a_punto": 3, "historiales": 14384, "subidas": 0, "peor": [0, [[1, 3], [2, 3], [3, 5], [4, 5]]]}
+{"n": 5, "B": 3, "M": 12, "kappa": 6, "D1": 6, "umbral_exacto_punto_a_punto": 6, "historiales": 107989, "subidas": 0, "peor": [4, [[0, 3], [1, 3], [1, 4], [2, 3], [2, 4], [2, 5], [4, 5]]]}

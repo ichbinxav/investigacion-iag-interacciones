@@ -1,0 +1,155 @@
+{
+ "casos_teorema": 120,
+ "optimo_dp": [
+  [
+   6,
+   24,
+   2,
+   4,
+   15.595947048120959,
+   16.0
+  ],
+  [
+   6,
+   24,
+   1,
+   2,
+   14.166062801932364,
+   14.333333333333334
+  ],
+  [
+   10,
+   40,
+   4,
+   6,
+   32.846311328266204,
+   33.42857142857143
+  ],
+  [
+   10,
+   40,
+   2,
+   10,
+   17.23231196882575,
+   17.454545454545453
+  ],
+  [
+   15,
+   15,
+   5,
+   8,
+   23.136993025104907,
+   23.88888888888889
+  ]
+ ],
+ "desarrollo_sintetico/candidatos/todo": {
+  "coste": 1.0,
+  "p10": 1.0,
+  "p90": 1.0,
+  "decisiones_malas": 0,
+  "decisiones": 2900,
+  "coste_por_rechazo": 1.0,
+  "rechazos": 26.49,
+  "cota": 0.2772781481481481,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/candidatos/azar": {
+  "coste": 0.6530637037037037,
+  "p10": 0.617025925925926,
+  "p90": 0.6971703703703704,
+  "decisiones_malas": 0,
+  "decisiones": 2900,
+  "coste_por_rechazo": 0.6073767672133703,
+  "rechazos": 26.49,
+  "cota": 0.2772781481481481,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/candidatos/fallos": {
+  "coste": 0.5334796296296296,
+  "p10": 0.47907407407407404,
+  "p90": 0.5982740740740741,
+  "decisiones_malas": 0,
+  "decisiones": 2900,
+  "coste_por_rechazo": 0.47226448291733625,
+  "rechazos": 26.49,
+  "cota": 0.2772781481481481,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/candidatos/historia": {
+  "coste": 0.40697259259259255,
+  "p10": 0.36015555555555556,
+  "p90": 0.46959259259259256,
+  "decisiones_malas": 0,
+  "decisiones": 2900,
+  "coste_por_rechazo": 0.3283940321656058,
+  "rechazos": 26.49,
+  "cota": 0.2772781481481481,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/candidatos/signos": {
+  "coste": 0.40887037037037033,
+  "p10": 0.3396296296296296,
+  "p90": 0.49425925925925934,
+  "decisiones_malas": 1,
+  "decisiones": 2900,
+  "coste_por_rechazo": 0.3307708588166235,
+  "rechazos": 26.49,
+  "cota": 0.27728703703703705,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/puntos_control/todo": {
+  "coste": 1.0,
+  "p10": 1.0,
+  "p90": 1.0,
+  "decisiones_malas": 0,
+  "decisiones": 780,
+  "coste_por_rechazo": 0.0,
+  "rechazos": 0.0,
+  "cota": 1.0,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/puntos_control/azar": {
+  "coste": 1.0,
+  "p10": 1.0,
+  "p90": 1.0,
+  "decisiones_malas": 0,
+  "decisiones": 780,
+  "coste_por_rechazo": 0.0,
+  "rechazos": 0.0,
+  "cota": 1.0,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/puntos_control/fallos": {
+  "coste": 1.0,
+  "p10": 1.0,
+  "p90": 1.0,
+  "decisiones_malas": 0,
+  "decisiones": 780,
+  "coste_por_rechazo": 0.0,
+  "rechazos": 0.0,
+  "cota": 1.0,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/puntos_control/historia": {
+  "coste": 1.0,
+  "p10": 1.0,
+  "p90": 1.0,
+  "decisiones_malas": 0,
+  "decisiones": 780,
+  "coste_por_rechazo": 0.0,
+  "rechazos": 0.0,
+  "cota": 1.0,
+  "perdida_final_max": 0
+ },
+ "desarrollo_sintetico/puntos_control/signos": {
+  "coste": 1.0,
+  "p10": 1.0,
+  "p90": 1.0,
+  "decisiones_malas": 0,
+  "decisiones": 780,
+  "coste_por_rechazo": 0.0,
+  "rechazos": 0.0,
+  "cota": 1.0,
+  "perdida_final_max": 0
+ }
+}

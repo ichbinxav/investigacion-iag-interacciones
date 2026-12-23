@@ -1,0 +1,115 @@
+en 40 textos 39 grupos | es 40 textos 39 grupos | zh 40 textos 38 grupos | ko 40 textos 40 grupos | ar 40 textos 40 grupos | hi 40 textos 40 grupos | fr 20 textos 20 grupos | de 20 textos 20 grupos | ja 20 textos 17 grupos | ru 20 textos 11 grupos | codigo 20 textos 20 grupos | 
+
+## SEIS IDIOMAS CALIBRADOS
+q5       374.7 MB | PPL frente al original +0.30% [+0.22, +0.38] {'en': np.float64(0.21), 'es': np.float64(0.5), 'zh': np.float64(0.49), 'ko': np.float64(-0.1), 'ar': np.float64(0.65), 'hi': np.float64(0.05)} | KL x1000 4.29 {'en': np.float64(4.2), 'es': np.float64(4.8), 'zh': np.float64(5.61), 'ko': np.float64(5.16), 'ar': np.float64(4.83), 'hi': np.float64(1.13)} | misma primera palabra 96.06% | aciertos -16 de 61440
+q6       447.1 MB | PPL frente al original +0.06% [+0.02, +0.10] {'en': np.float64(0.06), 'es': np.float64(0.01), 'zh': np.float64(0.14), 'ko': np.float64(0.08), 'ar': np.float64(0.0), 'hi': np.float64(0.07)} | KL x1000 0.86 {'en': np.float64(0.89), 'es': np.float64(1.02), 'zh': np.float64(1.08), 'ko': np.float64(0.93), 'ar': np.float64(1.01), 'hi': np.float64(0.25)} | misma primera palabra 98.17% | aciertos -2 de 61440
+q4im     306.6 MB | PPL frente al original +0.24% [+0.16, +0.32] {'en': np.float64(0.23), 'es': np.float64(0.04), 'zh': np.float64(0.21), 'ko': np.float64(0.39), 'ar': np.float64(0.33), 'hi': np.float64(0.23)} | KL x1000 4.08 {'en': np.float64(5.13), 'es': np.float64(4.66), 'zh': np.float64(4.66), 'ko': np.float64(3.62), 'ar': np.float64(3.45), 'hi': np.float64(2.99)} | misma primera palabra 96.32% | aciertos -49 de 61440
+q5im     374.7 MB | PPL frente al original +0.11% [+0.07, +0.15] {'en': np.float64(0.01), 'es': np.float64(0.19), 'zh': np.float64(0.12), 'ko': np.float64(0.2), 'ar': np.float64(-0.04), 'hi': np.float64(0.15)} | KL x1000 1.24 {'en': np.float64(1.43), 'es': np.float64(1.41), 'zh': np.float64(1.49), 'ko': np.float64(1.21), 'ar': np.float64(1.1), 'hi': np.float64(0.79)} | misma primera palabra 97.82% | aciertos -15 de 61440
+q6im     447.1 MB | PPL frente al original -0.01% [-0.03, +0.02] {'en': np.float64(0.08), 'es': np.float64(0.04), 'zh': np.float64(0.05), 'ko': np.float64(-0.07), 'ar': np.float64(-0.12), 'hi': np.float64(-0.01)} | KL x1000 0.39 {'en': np.float64(0.49), 'es': np.float64(0.39), 'zh': np.float64(0.51), 'ko': np.float64(0.4), 'ar': np.float64(0.37), 'hi': np.float64(0.2)} | misma primera palabra 98.74% | aciertos -11 de 61440
+mix_337  337.3 MB | PPL frente al original +0.01% [-0.02, +0.04] {'en': np.float64(0.1), 'es': np.float64(0.06), 'zh': np.float64(0.08), 'ko': np.float64(-0.08), 'ar': np.float64(-0.12), 'hi': np.float64(0.0)} | KL x1000 0.64 {'en': np.float64(1.0), 'es': np.float64(0.61), 'zh': np.float64(0.91), 'ko': np.float64(0.53), 'ar': np.float64(0.52), 'hi': np.float64(0.24)} | misma primera palabra 98.65% | aciertos -11 de 61440
+mix_330  330.0 MB | PPL frente al original +0.01% [-0.03, +0.04] {'en': np.float64(0.1), 'es': np.float64(0.05), 'zh': np.float64(0.1), 'ko': np.float64(-0.08), 'ar': np.float64(-0.13), 'hi': np.float64(0.0)} | KL x1000 0.71 {'en': np.float64(1.15), 'es': np.float64(0.7), 'zh': np.float64(1.05), 'ko': np.float64(0.57), 'ar': np.float64(0.56), 'hi': np.float64(0.25)} | misma primera palabra 98.62% | aciertos -11 de 61440
+
+
+## FUERA DE LA CALIBRACION
+q5       374.7 MB | PPL frente al original +0.28% [+0.16, +0.41] {'fr': np.float64(0.15), 'de': np.float64(0.32), 'ja': np.float64(0.5), 'ru': np.float64(0.09), 'codigo': np.float64(0.35)} | KL x1000 3.92 {'fr': np.float64(4.37), 'de': np.float64(3.92), 'ja': np.float64(5.48), 'ru': np.float64(2.97), 'codigo': np.float64(2.87)} | misma primera palabra 96.66% | aciertos -13 de 25600
+q6       447.1 MB | PPL frente al original +0.10% [+0.04, +0.15] {'fr': np.float64(0.03), 'de': np.float64(0.16), 'ja': np.float64(0.17), 'ru': np.float64(0.11), 'codigo': np.float64(0.04)} | KL x1000 0.90 {'fr': np.float64(1.01), 'de': np.float64(0.9), 'ja': np.float64(1.25), 'ru': np.float64(0.73), 'codigo': np.float64(0.61)} | misma primera palabra 98.38% | aciertos +14 de 25600
+q4im     306.6 MB | PPL frente al original +0.29% [+0.18, +0.40] {'fr': np.float64(0.26), 'de': np.float64(0.35), 'ja': np.float64(0.21), 'ru': np.float64(0.3), 'codigo': np.float64(0.33)} | KL x1000 3.89 {'fr': np.float64(4.65), 'de': np.float64(4.53), 'ja': np.float64(3.85), 'ru': np.float64(2.98), 'codigo': np.float64(3.46)} | misma primera palabra 96.56% | aciertos -15 de 25600
+q5im     374.7 MB | PPL frente al original +0.08% [+0.02, +0.17] {'fr': np.float64(0.07), 'de': np.float64(0.11), 'ja': np.float64(0.12), 'ru': np.float64(-0.01), 'codigo': np.float64(0.13)} | KL x1000 1.22 {'fr': np.float64(1.36), 'de': np.float64(1.38), 'ja': np.float64(1.37), 'ru': np.float64(0.97), 'codigo': np.float64(1.04)} | misma primera palabra 98.00% | aciertos +6 de 25600
+q6im     447.1 MB | PPL frente al original +0.01% [-0.03, +0.05] {'fr': np.float64(0.06), 'de': np.float64(0.01), 'ja': np.float64(-0.01), 'ru': np.float64(-0.06), 'codigo': np.float64(0.03)} | KL x1000 0.38 {'fr': np.float64(0.47), 'de': np.float64(0.4), 'ja': np.float64(0.44), 'ru': np.float64(0.31), 'codigo': np.float64(0.29)} | misma primera palabra 98.90% | aciertos +22 de 25600
+mix_337  337.3 MB | PPL frente al original +0.13% [+0.05, +0.19] {'fr': np.float64(0.11), 'de': np.float64(0.12), 'ja': np.float64(-0.09), 'ru': np.float64(0.35), 'codigo': np.float64(0.16)} | KL x1000 1.50 {'fr': np.float64(1.28), 'de': np.float64(1.42), 'ja': np.float64(1.41), 'ru': np.float64(2.17), 'codigo': np.float64(1.23)} | misma primera palabra 98.24% | aciertos +5 de 25600
+mix_330  330.0 MB | PPL frente al original +0.15% [+0.07, +0.22] {'fr': np.float64(0.15), 'de': np.float64(0.12), 'ja': np.float64(-0.02), 'ru': np.float64(0.35), 'codigo': np.float64(0.16)} | KL x1000 1.66 {'fr': np.float64(1.49), 'de': np.float64(1.7), 'ja': np.float64(1.56), 'ru': np.float64(2.22), 'codigo': np.float64(1.31)} | misma primera palabra 98.17% | aciertos +1 de 25600
+
+dentro: mix_337 / q5im | PPL % -0.10 [-0.15, -0.04] | razon KL 0.51 [0.50, 0.53]
+   PPL {'en': '+0.08 [-0.09, +0.25]', 'es': '-0.13 [-0.27, -0.00]', 'zh': '-0.04 [-0.20, +0.12]', 'ko': '-0.28 [-0.39, -0.17]', 'ar': '-0.07 [-0.20, +0.05]', 'hi': '-0.14 [-0.22, -0.06]'}
+   KL  {'en': '0.70 [0.65, 0.74]', 'es': '0.43 [0.40, 0.47]', 'zh': '0.61 [0.57, 0.66]', 'ko': '0.44 [0.42, 0.46]', 'ar': '0.48 [0.46, 0.49]', 'hi': '0.31 [0.29, 0.33]'}
+
+dentro: mix_337 / q6 | PPL % -0.05 [-0.09, -0.01] | razon KL 0.74 [0.71, 0.76]
+   PPL {'en': '+0.03 [-0.08, +0.15]', 'es': '+0.04 [-0.03, +0.12]', 'zh': '-0.06 [-0.18, +0.07]', 'ko': '-0.15 [-0.27, -0.04]', 'ar': '-0.12 [-0.20, -0.04]', 'hi': '-0.06 [-0.11, -0.01]'}
+   KL  {'en': '1.13 [1.05, 1.20]', 'es': '0.60 [0.56, 0.65]', 'zh': '0.84 [0.76, 0.94]', 'ko': '0.57 [0.55, 0.59]', 'ar': '0.52 [0.50, 0.54]', 'hi': '0.95 [0.90, 1.01]'}
+
+dentro: mix_337 / q5 | PPL % -0.29 [-0.37, -0.21] | razon KL 0.15 [0.14, 0.15]
+   PPL {'en': '-0.11 [-0.34, +0.11]', 'es': '-0.44 [-0.63, -0.24]', 'zh': '-0.40 [-0.60, -0.21]', 'ko': '+0.02 [-0.19, +0.23]', 'ar': '-0.76 [-0.99, -0.54]', 'hi': '-0.04 [-0.16, +0.08]'}
+   KL  {'en': '0.24 [0.22, 0.25]', 'es': '0.13 [0.12, 0.14]', 'zh': '0.16 [0.15, 0.18]', 'ko': '0.10 [0.10, 0.11]', 'ar': '0.11 [0.10, 0.11]', 'hi': '0.21 [0.20, 0.23]'}
+
+dentro: mix_337 / q4im | PPL % -0.23 [-0.31, -0.15] | razon KL 0.16 [0.15, 0.16]
+   PPL {'en': '-0.13 [-0.31, +0.04]', 'es': '+0.02 [-0.17, +0.21]', 'zh': '-0.13 [-0.37, +0.12]', 'ko': '-0.47 [-0.68, -0.26]', 'ar': '-0.45 [-0.59, -0.29]', 'hi': '-0.23 [-0.43, -0.02]'}
+   KL  {'en': '0.19 [0.19, 0.20]', 'es': '0.13 [0.12, 0.14]', 'zh': '0.20 [0.18, 0.21]', 'ko': '0.15 [0.14, 0.15]', 'ar': '0.15 [0.15, 0.16]', 'hi': '0.08 [0.08, 0.09]'}
+
+dentro: mix_330 / q5im | PPL % -0.10 [-0.16, -0.04] | razon KL 0.58 [0.56, 0.59]
+   PPL {'en': '+0.09 [-0.09, +0.27]', 'es': '-0.15 [-0.28, -0.01]', 'zh': '-0.03 [-0.19, +0.13]', 'ko': '-0.28 [-0.40, -0.17]', 'ar': '-0.09 [-0.21, +0.03]', 'hi': '-0.14 [-0.23, -0.06]'}
+   KL  {'en': '0.80 [0.75, 0.85]', 'es': '0.50 [0.46, 0.54]', 'zh': '0.70 [0.65, 0.76]', 'ko': '0.47 [0.45, 0.49]', 'ar': '0.51 [0.49, 0.53]', 'hi': '0.32 [0.30, 0.35]'}
+
+dentro: mix_330 / q6 | PPL % -0.05 [-0.09, -0.01] | razon KL 0.83 [0.80, 0.85]
+   PPL {'en': '+0.04 [-0.08, +0.16]', 'es': '+0.03 [-0.04, +0.11]', 'zh': '-0.04 [-0.18, +0.09]', 'ko': '-0.16 [-0.27, -0.05]', 'ar': '-0.13 [-0.22, -0.05]', 'hi': '-0.06 [-0.12, -0.01]'}
+   KL  {'en': '1.30 [1.21, 1.39]', 'es': '0.69 [0.64, 0.75]', 'zh': '0.97 [0.87, 1.09]', 'ko': '0.61 [0.59, 0.64]', 'ar': '0.55 [0.53, 0.58]', 'hi': '0.99 [0.92, 1.08]'}
+
+dentro: mix_330 / q5 | PPL % -0.29 [-0.37, -0.21] | razon KL 0.17 [0.16, 0.17]
+   PPL {'en': '-0.11 [-0.33, +0.12]', 'es': '-0.45 [-0.65, -0.25]', 'zh': '-0.39 [-0.61, -0.17]', 'ko': '+0.02 [-0.19, +0.22]', 'ar': '-0.77 [-1.01, -0.55]', 'hi': '-0.04 [-0.17, +0.08]'}
+   KL  {'en': '0.27 [0.26, 0.29]', 'es': '0.15 [0.14, 0.16]', 'zh': '0.19 [0.17, 0.21]', 'ko': '0.11 [0.11, 0.12]', 'ar': '0.12 [0.11, 0.12]', 'hi': '0.22 [0.21, 0.24]'}
+
+dentro: mix_330 / q4im | PPL % -0.23 [-0.31, -0.15] | razon KL 0.17 [0.17, 0.18]
+   PPL {'en': '-0.13 [-0.30, +0.05]', 'es': '+0.01 [-0.17, +0.19]', 'zh': '-0.12 [-0.35, +0.12]', 'ko': '-0.47 [-0.68, -0.26]', 'ar': '-0.46 [-0.61, -0.30]', 'hi': '-0.22 [-0.43, -0.02]'}
+   KL  {'en': '0.22 [0.21, 0.23]', 'es': '0.15 [0.14, 0.16]', 'zh': '0.22 [0.21, 0.24]', 'ko': '0.16 [0.15, 0.16]', 'ar': '0.16 [0.16, 0.17]', 'hi': '0.08 [0.08, 0.09]'}
+
+fuera: mix_337 / q5 | PPL % -0.15 [-0.31, -0.01] | razon KL 0.38 [0.37, 0.40]
+   PPL {'fr': '-0.04 [-0.41, +0.35]', 'de': '-0.19 [-0.41, +0.02]', 'ja': '-0.58 [-0.94, -0.15]', 'ru': '+0.26 [-0.32, +0.52]', 'codigo': '-0.20 [-0.39, -0.01]'}
+   KL  {'fr': '0.29 [0.28, 0.31]', 'de': '0.36 [0.34, 0.39]', 'ja': '0.26 [0.24, 0.27]', 'ru': '0.73 [0.70, 0.80]', 'codigo': '0.43 [0.38, 0.49]'}
+
+fuera: mix_337 / q5im | PPL % +0.05 [-0.09, +0.16] | razon KL 1.23 [1.18, 1.29]
+   PPL {'fr': '+0.04 [-0.28, +0.38]', 'de': '+0.01 [-0.27, +0.30]', 'ja': '-0.21 [-0.40, -0.05]', 'ru': '+0.36 [-0.10, +0.56]', 'codigo': '+0.03 [-0.18, +0.23]'}
+   KL  {'fr': '0.94 [0.89, 0.99]', 'de': '1.03 [0.96, 1.10]', 'ja': '1.03 [0.95, 1.09]', 'ru': '2.24 [2.11, 2.46]', 'codigo': '1.18 [1.07, 1.31]'}
+
+fuera: mix_337 / q6 | PPL % +0.03 [-0.06, +0.11] | razon KL 1.67 [1.61, 1.76]
+   PPL {'fr': '+0.08 [-0.06, +0.23]', 'de': '-0.03 [-0.21, +0.17]', 'ja': '-0.26 [-0.46, -0.02]', 'ru': '+0.24 [-0.04, +0.36]', 'codigo': '+0.12 [-0.05, +0.27]'}
+   KL  {'fr': '1.27 [1.20, 1.34]', 'de': '1.58 [1.46, 1.69]', 'ja': '1.13 [1.05, 1.18]', 'ru': '2.97 [2.78, 3.32]', 'codigo': '2.01 [1.81, 2.25]'}
+
+fuera: mix_337 / q4im | PPL % -0.16 [-0.29, -0.05] | razon KL 0.39 [0.37, 0.40]
+   PPL {'fr': '-0.15 [-0.46, +0.16]', 'de': '-0.23 [-0.53, +0.06]', 'ja': '-0.30 [-0.48, -0.08]', 'ru': '+0.05 [-0.26, +0.19]', 'codigo': '-0.17 [-0.44, +0.09]'}
+   KL  {'fr': '0.28 [0.26, 0.29]', 'de': '0.31 [0.29, 0.33]', 'ja': '0.37 [0.34, 0.40]', 'ru': '0.73 [0.71, 0.76]', 'codigo': '0.36 [0.32, 0.39]'}
+
+fuera: mix_330 / q5 | PPL % -0.13 [-0.30, +0.02] | razon KL 0.42 [0.41, 0.44]
+   PPL {'fr': '+0.00 [-0.32, +0.35]', 'de': '-0.20 [-0.39, -0.00]', 'ja': '-0.52 [-0.96, -0.01]', 'ru': '+0.26 [-0.34, +0.54]', 'codigo': '-0.19 [-0.39, -0.00]'}
+   KL  {'fr': '0.34 [0.32, 0.36]', 'de': '0.43 [0.41, 0.46]', 'ja': '0.29 [0.27, 0.30]', 'ru': '0.75 [0.71, 0.82]', 'codigo': '0.46 [0.41, 0.52]'}
+
+fuera: mix_330 / q5im | PPL % +0.07 [-0.07, +0.18] | razon KL 1.35 [1.31, 1.42]
+   PPL {'fr': '+0.08 [-0.24, +0.42]', 'de': '+0.01 [-0.24, +0.27]', 'ja': '-0.14 [-0.31, +0.03]', 'ru': '+0.37 [-0.13, +0.58]', 'codigo': '+0.03 [-0.16, +0.23]'}
+   KL  {'fr': '1.09 [1.03, 1.15]', 'de': '1.23 [1.16, 1.30]', 'ja': '1.15 [1.06, 1.21]', 'ru': '2.29 [2.15, 2.53]', 'codigo': '1.26 [1.15, 1.39]'}
+
+fuera: mix_330 / q6 | PPL % +0.05 [-0.05, +0.15] | razon KL 1.84 [1.78, 1.93]
+   PPL {'fr': '+0.12 [-0.03, +0.28]', 'de': '-0.03 [-0.21, +0.15]', 'ja': '-0.20 [-0.48, +0.13]', 'ru': '+0.25 [-0.06, +0.38]', 'codigo': '+0.12 [-0.04, +0.29]'}
+   KL  {'fr': '1.47 [1.39, 1.56]', 'de': '1.89 [1.77, 2.01]', 'ja': '1.25 [1.16, 1.31]', 'ru': '3.04 [2.84, 3.42]', 'codigo': '2.14 [1.93, 2.39]'}
+
+fuera: mix_330 / q4im | PPL % -0.14 [-0.26, -0.03] | razon KL 0.43 [0.41, 0.45]
+   PPL {'fr': '-0.11 [-0.39, +0.18]', 'de': '-0.23 [-0.50, +0.03]', 'ja': '-0.23 [-0.44, +0.02]', 'ru': '+0.06 [-0.26, +0.20]', 'codigo': '-0.17 [-0.42, +0.08]'}
+   KL  {'fr': '0.32 [0.30, 0.34]', 'de': '0.37 [0.35, 0.40]', 'ja': '0.41 [0.37, 0.45]', 'ru': '0.75 [0.72, 0.78]', 'codigo': '0.38 [0.35, 0.42]'}
+
+VEREDICTO mix_337 {
+ "1 PRINCIPAL. Frente a Q5_K calibrado: perplejidad media dentro del margen y menos KL en la media y en cada idioma": "cumple",
+ "2 secundario. Las filas elegidas aportan sobre Q4_K calibrado": "cumple",
+ "3 secundario. Frente a Q6_K sin calibrar: perplejidad media dentro del margen y menos KL media": "cumple",
+ "4 secundario. Fuera de la calibracion, frente a Q5_K sin calibrar: perplejidad media dentro del margen y menos KL media": "cumple"
+}
+Se lee junto al 4: fuera, frente a Q5_K CALIBRADO: PPL % +0.05 [-0.09, +0.16] razon KL 1.23 [1.18, 1.29]
+peor demostrado | dentro: mix_337 / q5im | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | dentro: mix_337 / q6 | perplejidad: ninguno | KL: ['en'] | KL sin diferencia demostrada: ['hi']
+peor demostrado | dentro: mix_337 / q5 | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | dentro: mix_337 / q4im | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | dentro: mix_330 / q5im | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | dentro: mix_330 / q6 | perplejidad: ninguno | KL: ['en'] | KL sin diferencia demostrada: ['zh', 'hi']
+peor demostrado | dentro: mix_330 / q5 | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | dentro: mix_330 / q4im | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | fuera: mix_337 / q5 | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | fuera: mix_337 / q5im | perplejidad: ninguno | KL: ['ru', 'codigo'] | KL sin diferencia demostrada: ['de', 'ja']
+peor demostrado | fuera: mix_337 / q6 | perplejidad: ninguno | KL: ['fr', 'de', 'ja', 'ru', 'codigo'] | KL sin diferencia demostrada: ninguno
+peor demostrado | fuera: mix_337 / q4im | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | fuera: mix_330 / q5 | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+peor demostrado | fuera: mix_330 / q5im | perplejidad: ninguno | KL: ['fr', 'de', 'ja', 'ru', 'codigo'] | KL sin diferencia demostrada: ninguno
+peor demostrado | fuera: mix_330 / q6 | perplejidad: ninguno | KL: ['fr', 'de', 'ja', 'ru', 'codigo'] | KL sin diferencia demostrada: ninguno
+peor demostrado | fuera: mix_330 / q4im | perplejidad: ninguno | KL: ninguno | KL sin diferencia demostrada: ninguno
+Sensibilidad, fuera sin ruso, frente a q5 | PPL % -0.25 [-0.40, -0.09] | razon KL 0.32 [0.31, 0.33]
+Sensibilidad, fuera sin ruso, frente a q5im | PPL % -0.03 [-0.16, +0.10] | razon KL 1.04 [1.00, 1.07]
+
+Descriptivo: cambio de perdida (ln) frente al original
+  numeros                              5816 {'q5': 0.0026, 'q6': -0.0021, 'q4im': 0.0054, 'q5im': -0.0006, 'q6im': -0.0003, 'mix_337': -0.0007, 'mix_330': -0.0007}
+  mayuscula tras espacio, en es fr     2903 {'q5': -0.0051, 'q6': 0.0012, 'q4im': 0.0051, 'q5im': -0.0001, 'q6im': 0.0019, 'mix_337': 0.0025, 'mix_330': 0.0018}
+  no vistas al calibrar               25157 {'q5': 0.001, 'q6': 0.0004, 'q4im': 0.0026, 'q5im': 0.0019, 'q6im': 0.0005, 'mix_337': 0.003, 'mix_330': 0.0035}

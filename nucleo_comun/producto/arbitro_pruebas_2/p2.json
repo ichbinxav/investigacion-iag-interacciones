@@ -1,0 +1,16 @@
+{
+ "digitos": {
+  "original_en_orden": 0.791,
+  "original_por_lista": 0.761,
+  "todos_los_pares": 0.749,
+  "mas_radio": 0.735,
+  "mas_anillo_por_vector": 0.53
+ },
+ "decreciente": {
+  "original_en_orden": 0.75,
+  "original_por_lista": 0.68,
+  "todos_los_pares": 0.564,
+  "mas_radio": 0.564,
+  "mas_anillo_por_vector": 0.528
+ }
+}

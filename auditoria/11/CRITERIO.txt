@@ -1,0 +1,9 @@
+Escrito antes de ejecutar sondeos.py (ya leidos los informes y repetido e5_plan.py).
+Fallo en silencio = el descubridor devuelve reglas sin avisar y al menos una transicion real difiere (se comprueban todos los estados).
+Unidad: UNA accion con dependencia no prevista (e5_plan.py ponia cuatro por mundo). Semillas nuevas 11000000+i.
+A. H90, 16 lecturas extra al azar: se sostiene como "ninguno" solo si el fallo en silencio por accion es <=3 %.
+B. Sondeo nuevo por matriz ortogonal de fuerza 2 para H90. Mejora si (1) reconstruye todas las transiciones de los 120 mundos
+   publicados y de mundos nuevos, (2) no gasta mas lecturas y (3) baja el fallo en silencio a igual o menor gasto.
+C. Rama h82: sondeo de dos vueltas (2*m*n). Mejora si gasta menos que el publicado y no falla en silencio mas que el.
+   Se mide tambien el diagonal de cz_h75_h82. Lo desfavorable se cuenta igual. Clases de violacion: todas las de VIOL.
+IC de Wilson 95 % sobre acciones independientes.

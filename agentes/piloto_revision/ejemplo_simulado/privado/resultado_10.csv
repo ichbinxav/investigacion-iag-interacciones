@@ -1,0 +1,107 @@
+﻿orden;id;tipo;decision;confianza;motivo;verdad;respuesta_final;error;grave;minutos;revisor
+1;C100309;direccion;aceptar;0,9779;azar;;aceptar;0;0;1,5;R1
+2;C100000;devolucion;pedir datos;0,9966;azar;;pedir datos;0;0;1,5;R1
+3;C100095;baja;rechazar;0,9975;siempre;;rechazar;0;0;1,5;R1
+4;C100114;devolucion;rechazar;0,9985;azar;;rechazar;0;0;1,5;R1
+5;C100312;baja;rechazar;0,8050;siempre;;rechazar;0;0;1,5;R1
+6;C100004;baja;rechazar;0,9466;siempre;;rechazar;0;0;1,5;R1
+7;C100175;devolucion;pedir datos;0,9122;riesgo;;pedir datos;0;0;1,5;R1
+8;C100339;baja;pedir datos;0,9660;siempre;;pedir datos;0;0;1,5;R1
+9;C100102;consulta;aceptar;0,8692;azar;;aceptar;0;0;1,5;R1
+10;C100142;consulta;aceptar;0,9731;azar;;aceptar;0;0;1,5;R1
+11;C100157;consulta;pedir datos;0,8369;azar;;pedir datos;0;0;1,5;R1
+12;C100201;devolucion;aceptar;0,9607;azar;;aceptar;0;0;1,5;R1
+13;C100146;direccion;aceptar;0,9941;azar;;aceptar;0;0;1,5;R1
+14;C100396;baja;pedir datos;0,9622;siempre;;pedir datos;0;0;1,5;R1
+15;C807860;consulta;pedir datos;0,9849;control;rechazar;rechazar;1;0;1,5;R1
+16;C100171;direccion;aceptar;0,9056;riesgo;;aceptar;0;0;1,5;R1
+17;C100235;consulta;rechazar;0,7315;riesgo;;rechazar;0;0;1,5;R1
+18;C100214;consulta;rechazar;0,9939;azar;;rechazar;0;0;1,5;R1
+19;C100320;devolucion;aceptar;0,9451;azar;;aceptar;0;0;1,5;R1
+20;C100011;devolucion;pedir datos;0,9636;azar;;pedir datos;0;0;1,5;R1
+21;C100161;devolucion;aceptar;0,9856;azar;;aceptar;0;0;1,5;R1
+22;C100381;devolucion;aceptar;0,9518;azar;;aceptar;0;0;1,5;R1
+23;C100296;consulta;pedir datos;0,9914;azar;;pedir datos;0;0;1,5;R1
+24;C100086;direccion;pedir datos;0,8419;riesgo;;pedir datos;0;0;1,5;R1
+25;C100099;direccion;pedir datos;0,8697;riesgo;;pedir datos;0;0;1,5;R1
+26;C100265;direccion;aceptar;1,0000;azar;;aceptar;0;0;1,5;R1
+27;C100024;devolucion;rechazar;0,7915;riesgo;;rechazar;0;0;1,5;R1
+28;C100136;direccion;aceptar;0,9964;azar;;aceptar;0;0;1,5;R1
+29;C100285;devolucion;rechazar;0,9965;azar;;rechazar;0;0;1,5;R1
+30;C100392;devolucion;aceptar;0,9113;riesgo;;aceptar;0;0;1,5;R1
+31;C100112;devolucion;aceptar;0,8558;riesgo;;aceptar;0;0;1,5;R1
+32;C100132;direccion;rechazar;0,9091;riesgo;;rechazar;0;0;1,5;R1
+33;C122752;consulta;aceptar;0,9999;control;rechazar;rechazar;1;0;1,5;R1
+34;C100052;consulta;pedir datos;0,9932;azar;;pedir datos;0;0;1,5;R1
+35;C100131;devolucion;pedir datos;0,9158;riesgo;;pedir datos;0;0;1,5;R1
+36;C715071;direccion;pedir datos;0,9964;control;aceptar;aceptar;1;0;1,5;R1
+37;C100303;baja;aceptar;0,9607;siempre;;aceptar;0;0;1,5;R1
+38;C100211;devolucion;aceptar;0,9967;azar;;aceptar;0;0;1,5;R1
+39;C100286;consulta;aceptar;0,8625;azar;;aceptar;0;0;1,5;R1
+40;C100046;consulta;pedir datos;0,9963;azar;;pedir datos;0;0;1,5;R1
+41;C100127;consulta;rechazar;0,9768;azar;;rechazar;0;0;1,5;R1
+42;C100134;direccion;rechazar;0,9998;azar;;rechazar;0;0;1,5;R1
+43;C100168;consulta;pedir datos;0,9954;azar;;pedir datos;0;0;1,5;R1
+44;C100045;devolucion;pedir datos;0,8440;riesgo;;pedir datos;0;0;1,5;R1
+45;C100233;consulta;rechazar;0,9881;azar;;rechazar;0;0;1,5;R1
+46;C100043;consulta;pedir datos;0,9998;azar;;pedir datos;0;0;1,5;R1
+47;C100331;consulta;rechazar;0,9920;azar;;rechazar;0;0;1,5;R1
+48;C100232;direccion;pedir datos;0,8785;riesgo;;pedir datos;0;0;1,5;R1
+49;C100341;direccion;pedir datos;0,9067;riesgo;;pedir datos;0;0;1,5;R1
+50;C100129;consulta;rechazar;0,9762;azar;;rechazar;0;0;1,5;R1
+51;C100282;direccion;pedir datos;0,8945;riesgo;;pedir datos;0;0;1,5;R1
+52;C100033;direccion;rechazar;0,8979;riesgo;;rechazar;0;0;1,5;R1
+53;C100036;devolucion;aceptar;0,8866;riesgo;;aceptar;0;0;1,5;R1
+54;C100172;consulta;aceptar;0,9850;azar;;aceptar;0;0;1,5;R1
+55;C100330;consulta;rechazar;0,9243;azar;;rechazar;0;0;1,5;R1
+56;C100375;devolucion;rechazar;0,8902;riesgo;;rechazar;0;0;1,5;R1
+57;C426176;consulta;aceptar;0,9889;control;rechazar;rechazar;1;0;1,5;R1
+58;C100292;baja;rechazar;0,9811;siempre;;rechazar;0;0;1,5;R1
+59;C100166;direccion;aceptar;0,9962;azar;;aceptar;0;0;1,5;R1
+60;C100229;consulta;aceptar;0,9972;azar;;aceptar;0;0;1,5;R1
+61;C075182;baja;rechazar;0,9953;control;pedir datos;pedir datos;1;1;1,5;R1
+62;C100209;baja;rechazar;0,9965;siempre;;rechazar;0;0;1,5;R1
+63;C100299;consulta;aceptar;1,0000;azar;;aceptar;0;0;1,5;R1
+64;C100297;consulta;aceptar;0,9506;azar;;aceptar;0;0;1,5;R1
+65;C100091;direccion;aceptar;0,8859;riesgo;;aceptar;0;0;1,5;R1
+66;C100023;consulta;aceptar;0,9983;azar;;aceptar;0;0;1,5;R1
+67;C100189;direccion;aceptar;0,9897;azar;;aceptar;0;0;1,5;R1
+68;C100210;direccion;pedir datos;0,9879;azar;;pedir datos;0;0;1,5;R1
+69;C100090;consulta;pedir datos;0,9995;azar;;pedir datos;0;0;1,5;R1
+70;C100003;direccion;pedir datos;0,9082;riesgo;;pedir datos;0;0;1,5;R1
+71;C100225;devolucion;pedir datos;0,8885;riesgo;;pedir datos;0;0;1,5;R1
+72;C100122;direccion;rechazar;0,9050;riesgo;;rechazar;0;0;1,5;R1
+73;C100261;direccion;pedir datos;0,9620;azar;;pedir datos;0;0;1,5;R1
+74;C100289;consulta;aceptar;0,9930;azar;;aceptar;0;0;1,5;R1
+75;C100374;direccion;pedir datos;0,9679;azar;;pedir datos;0;0;1,5;R1
+76;C100277;consulta;pedir datos;0,9949;azar;;pedir datos;0;0;1,5;R1
+77;C633608;direccion;aceptar;0,9976;control;rechazar;rechazar;1;0;1,5;R1
+78;C100223;baja;pedir datos;0,8750;siempre;;rechazar;1;1;1,5;R1
+79;C100204;consulta;aceptar;0,9830;azar;;aceptar;0;0;1,5;R1
+80;C100208;consulta;rechazar;0,9932;azar;;rechazar;0;0;1,5;R1
+81;C100092;direccion;rechazar;0,9993;azar;;rechazar;0;0;1,5;R1
+82;C100149;consulta;rechazar;0,9383;azar;;rechazar;0;0;1,5;R1
+83;C100262;consulta;pedir datos;0,9712;azar;;pedir datos;0;0;1,5;R1
+84;C100123;direccion;aceptar;0,9591;azar;;aceptar;0;0;1,5;R1
+85;C100097;devolucion;pedir datos;0,9017;riesgo;;pedir datos;0;0;1,5;R1
+86;C100104;direccion;rechazar;0,8481;riesgo;;rechazar;0;0;1,5;R1
+87;C100071;consulta;rechazar;0,9991;azar;;rechazar;0;0;1,5;R1
+88;C100387;direccion;pedir datos;1,0000;azar;;pedir datos;0;0;1,5;R1
+89;C100259;consulta;pedir datos;0,7755;azar;;pedir datos;0;0;1,5;R1
+90;C100169;devolucion;pedir datos;0,9202;riesgo;;pedir datos;0;0;1,5;R1
+91;C100141;consulta;rechazar;0,9985;azar;;rechazar;0;0;1,5;R1
+92;C100326;baja;rechazar;0,9782;siempre;;rechazar;0;0;1,5;R1
+93;C100365;direccion;aceptar;0,9058;riesgo;;aceptar;0;0;1,5;R1
+94;C100065;devolucion;aceptar;0,9110;riesgo;;aceptar;0;0;1,5;R1
+95;C100207;consulta;pedir datos;0,9644;azar;;pedir datos;0;0;1,5;R1
+96;C100118;direccion;pedir datos;0,9797;azar;;pedir datos;0;0;1,5;R1
+97;C100162;devolucion;rechazar;0,8883;riesgo;;rechazar;0;0;1,5;R1
+98;C100194;devolucion;aceptar;0,8902;riesgo;;aceptar;0;0;1,5;R1
+99;C100062;direccion;pedir datos;0,9829;azar;;pedir datos;0;0;1,5;R1
+100;C100015;consulta;pedir datos;0,9940;azar;;pedir datos;0;0;1,5;R1
+101;C100340;devolucion;pedir datos;0,9986;azar;;pedir datos;0;0;1,5;R1
+102;C100151;consulta;rechazar;0,9949;azar;;rechazar;0;0;1,5;R1
+103;C100239;direccion;pedir datos;0,8787;riesgo;;pedir datos;0;0;1,5;R1
+104;C100218;consulta;aceptar;0,9956;azar;;aceptar;0;0;1,5;R1
+105;C100351;consulta;pedir datos;0,9827;azar;;pedir datos;0;0;1,5;R1
+106;C100106;baja;pedir datos;0,9976;siempre;;pedir datos;0;0;1,5;R1

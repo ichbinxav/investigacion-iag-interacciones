@@ -1,0 +1,121 @@
+{
+ "digitos": {
+  "n": 1197,
+  "d": 64,
+  "plano": 306432,
+  "cascada_int8_examen": {
+   "niveles": [
+    8,
+    16,
+    32,
+    64
+   ],
+   "siembra": true,
+   "fallos": 0,
+   "bytes": 23277.773333333334,
+   "p95": 31206.000000000007,
+   "minimo": 17394.72
+  },
+  "cascada_int8_cambio": {
+   "niveles": [
+    8,
+    16,
+    32,
+    64
+   ],
+   "siembra": true,
+   "fallos": 0,
+   "bytes": 33578.386666666665,
+   "p95": 47329.4,
+   "minimo": 23548.81333333333
+  },
+  "cascada_f32_examen": {
+   "niveles": [
+    8,
+    16,
+    32,
+    64
+   ],
+   "siembra": true,
+   "fallos": 0,
+   "bytes": 59507.58666666667,
+   "p95": 79499.8,
+   "minimo": 50824.09333333333
+  },
+  "cascada_f32_cambio": {
+   "niveles": [
+    8,
+    16,
+    32,
+    64
+   ],
+   "siembra": true,
+   "fallos": 0,
+   "bytes": 90332.74666666667,
+   "p95": 131021.00000000001,
+   "minimo": 69276.2
+  },
+  "int8_reord": {
+   "R": 10,
+   "bytes": 79168,
+   "recall": 0.9979999999999999
+  },
+  "1bit_reord": {
+   "R": 60,
+   "bytes": 34512.0,
+   "recall": 0.9963333333333333
+  },
+  "pca_int8_reord": {
+   "l": 16,
+   "R": 30,
+   "bytes": 31620,
+   "recall": 0.9879999999999999
+  },
+  "1bit_determinista_supervivientes": 1133.59,
+  "listas": {
+   "fijo": {
+    "lam": 6.0,
+    "examen": {
+     "recall": 0.9956666666666666,
+     "frac": 0.19966861598440547
+    },
+    "cambio": {
+     "recall": 0.9876666666666667,
+     "frac": 0.19797827903091061
+    }
+   },
+   "centro": {
+    "lam": 1.6,
+    "examen": {
+     "recall": 0.9893333333333334,
+     "frac": 0.2017989417989418
+    },
+    "cambio": {
+     "recall": 1.0,
+     "frac": 0.8229908103592314
+    }
+   },
+   "cota": {
+    "lam": 0.44,
+    "examen": {
+     "recall": 0.9906666666666666,
+     "frac": 0.16021164021164022
+    },
+    "cambio": {
+     "recall": 0.9996666666666666,
+     "frac": 0.4708994708994709
+    }
+   },
+   "exacto": {
+    "examen": {
+     "recall": 1.0,
+     "frac": 0.7907463102199944
+    },
+    "cambio": {
+     "recall": 1.0,
+     "frac": 0.9990448343079921
+    }
+   }
+  }
+ }
+}

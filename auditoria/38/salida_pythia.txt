@@ -1,0 +1,7 @@
+list ['device', 'precision', 'head_centering_reference_row', 'logits_absmax', 'uncentered_logits_absmax', 'nll_per_token', 'predictions', 'loss', 'ppl', 'accuracy', 'count', 'seconds']
+safe cpu_windows ppl 114.85471463643651 3.9207224813161567
+safe mps_windows ppl 114.85584563242233 3.9207224813161567
+negative cpu_windows ppl 121.9797945220128 2.493972052387461
+negative mps_windows ppl 121.97943957940635 2.493972052387461
+cpu_windows +6.2036 % [4.844, 7.600]
+mps_windows +6.2022 % [4.858, 7.595]

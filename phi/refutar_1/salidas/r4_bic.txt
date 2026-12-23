@@ -1,0 +1,6 @@
+ruido 0.0 aciertos de 300: {'crudo': 68, 'suelo_relativo': 300, 'suelo_fijo_1e28': 300}
+ruido 1e-06 aciertos de 300: {'crudo': 252, 'suelo_relativo': 252, 'suelo_fijo_1e28': 252}
+ruido 0.01 aciertos de 300: {'crudo': 252, 'suelo_relativo': 252, 'suelo_fijo_1e28': 252}
+        2.53 real         2.40 user         0.08 sys
+            77217792  maximum resident set size
+            47252008  peak memory footprint

@@ -1,0 +1,172 @@
+[
+ {
+  "parte": "cuentas",
+  "fallos": [
+   {
+    "titulo": "Una pieza ya guardada no aprende dentro del mundo: sus casillas desconocidas se quedan en «no se sabe» y las equivocadas se castigan en cada dato",
+    "donde": "motor.py: ajusta(), familias pieza/gp/gg/ip/app (líneas 158-160, 171-173, 180-182, 201-203, 214; usan p.tab con umbral 0,75) y pg/pt (línea 187; usan p.P fija). También dist(), líneas 273-276.",
+    "prueba": "Las tablas nuevas se integran casilla a casilla, pero las piezas no. Cada dato en una casilla desconocida cuesta log(1/5) siempre, y dist() da 0,2 a cada valor aunque el mundo ya haya enseñado esa casilla.\n\nDatos fabricados: operación de 2 variables, ruido 0,05, pieza con el 80 % de las casillas sabidas y todas correctas, n=80 para esa ley, 10 semillas. Acierto: Nueva 0,95; Inventora con la pieza 0,87; pieza más datos del mundo 0,98. Es decir, tener la pieza empeora el resultado. Con el 60 % sabido y n=40: 0,81 / 0,79 / 0,92.\n\nMundos completos con el examinador (10 mundos «solo», pieza al 80 %), media geométrica del coste: Nueva 214, Inventora 109, Inventora con un prototipo del arreglo 63. La nota llega a bajar al ver más datos: mundo 7, de 0,96 a las 60 observaciones a 0,91 a las 120; mundo 9, de 0,90 a 0,84.\n\nAfecta de lleno a la pregunta científica, porque recorta el ahorro por reutilizar. También frena a la Memoria, que usa la misma familia pieza.",
+    "gravedad": "alta",
+    "arreglo": "Puntuar cada pieza como una tabla nueva cuyo previo es lo recordado: suma por casillas de log Σ_v P(v)·Π p(y|v), y predecir con ese P ya corregido por los datos del mundo. Mi prototipo solo lo hace en la familia pieza, con previo 0,98·P+0,004; falta llevarlo a gp, pg, ip, app, gg y pt.",
+    "comprobado": true
+   },
+   {
+    "titulo": "La Memoria guarda media ley cuando la condición depende del paso o de la acción previa",
+    "donde": "motor.py: _entera(), línea 340. Evalúa la ley solo con previo=5, acción previa=6 y paso=0, y nunca comprueba el «si no depende del pasado» de su descripción. La llama _aprende(), línea 323.",
+    "prueba": "Ley y = T(a,b) en una rama y c+d en la otra, 110 datos, ruido 0,05, 12 semillas por caso. La búsqueda la halla bien (familia ni, 12 de 12), pero lo guardado es una sola rama en 48 de 48 casos:\n- T si el paso es par: guarda T limpia, 12/12.\n- T salvo tras la acción 2: guarda T limpia, 12/12.\n- T si el paso es impar (el papel «reloj» de práctica): guarda la ley del catálogo, 12/12.\n- T solo tras la acción 0: guarda la ley del catálogo, 12/12.\n\nIncumple REGLAS («No parte las leyes»). En la mitad de los casos regala a la Memoria la operación ya extraída, que es la ventaja que se quiere medir en la Inventora. En la otra mitad le mete una pieza inútil. Por lectura, una condición '>=' sobre el estado previo tiene el mismo problema; eso no lo he probado.",
+    "gravedad": "alta",
+    "arreglo": "En _entera, repetir la evaluación con varios pasos (0 a 5), las 6 acciones previas y varios estados previos, y devolver None si la predicción cambia. Si se quiere que la Memoria recuerde esas leyes, guardarlas enteras con su condición y no como tabla.",
+    "comprobado": true
+   },
+   {
+    "titulo": "Una ley aproximada se guarda como tabla completa y casi segura, incluidas las casillas nunca vistas",
+    "donde": "motor.py: _entera(), línea 344: np.log(P + 1e-4) * min(1, len(y)/20). La usan la Inventora y el Compresor con la familia gb, y la Memoria con casi todas.",
+    "prueba": "Cada casilla recibe hasta 9,2 nats, como si se hubiera observado 2 o 3 veces, aunque sea extrapolada.\n\nInventora, leyes de 3 variables, 40 semillas por tamaño. Con n=80 guardó 4 piezas gb: 500 casillas dadas por sabidas, como mucho 238 vistas y 78 mal (16 %); coincidencias 0,68, 0,86, 0,89 y 0,94. Memoria con n=80: 36 piezas y 6 % de casillas mal.\n\nEn una vida de 9 mundos con la misma operación (semilla 2), la primera pieza quedó con el 100 % «sabido» y el 87 % correcto, y seguía en 0,87 tras 8 mundos y 8,2 usos. Aun con peso 1 y 80 datos por mundo, corregirla de 0,87 a 0,95 cuesta 3 mundos con ruido 0,004, 4 con 0,05 y 6 con 0,15.\n\nEs poco frecuente en la Inventora (8 piezas en 120 ajustes), pero dura mucho.",
+    "gravedad": "media",
+    "arreglo": "Guardar la verosimilitud real de los datos en las casillas vistas y, en las no vistas, dejar solo un previo flojo de 1 o 2 nats sacado de la ley.",
+    "comprobado": true
+   },
+   {
+    "titulo": "n2u está mal puntuada cuando su primer hueco es el pasado: las filas sin previo se meten en una casilla inventada",
+    "donde": "motor.py: _nuevas(), línea 241: cel = np.where(b[k] == 5, 25, ...) con 26 casillas. No concuerda con _llena (línea 261, descarta esas filas) ni con dist (línea 283, les da 0,2).",
+    "prueba": "Es la única de las 19 familias que no coincide con la verosimilitud calculada aparte. Con n=170, ruido 0,004 y un 7 % de filas sin previo, la puntuación sale hasta 43,3 nats por debajo de la correcta.\n\nEl efecto práctico es pequeño o dudoso. Con datos fabricados y n de 40 a 80, la hipótesis buena queda primera casi igual con y sin arreglo (28-30 de 30 frente a 27-30 de 30). En 12 mundos «pasado» con la Nueva, el coste medio geométrico pasa de 344 a 319. Casi todo viene de un mundo que baja de 960 a 361, donde antes ganaba una ni falsa; otros dos empeoran (316 a 346 y 310 a 359).",
+    "gravedad": "media",
+    "arreglo": "Quitar esas filas de la casilla 25 y sumar log(1/5) por cada una, como hacen las demás familias.",
+    "comprobado": true
+   },
+   {
+    "titulo": "En gb, gp y gg, dist() no predice lo que se puntuó si el primer operando es desconocido",
+    "donde": "motor.py: dist(), línea 275: empuja(uno(U[d[1]]), G) reparte 0,2 por valor a través de G, y solo corrige P[b==5]=.2 para el segundo operando. ajusta() puntúa log(1/5) en los dos casos.",
+    "prueba": "Comparé dist() con la predicción que implica la puntuación. Difieren más de 0,02 en 27 de 529 consultas de gb, 60 de 483 de gp y 43 de 552 de gg, con diferencia máxima 0,76. Ejemplo: gp (89,168,73) predice 0 con 0,96 y la puntuación supone 0,2 para cada valor. Las otras 16 familias dan 0 discrepancias.\n\nAquí la correcta es dist(): max(desconocido, 4) vale 4 y desconocido·0 vale 0. La puntuación desaprovecha esos datos. No he medido su efecto en el coste.",
+    "gravedad": "baja",
+    "arreglo": "Al puntuar, sustituir log(1/5) por el log de la media sobre los 5 valores del operando desconocido, en los dos huecos, y hacer lo mismo en dist().",
+    "comprobado": true
+   }
+  ],
+  "bien": "PUNTUACIÓN: comparé las 19 familias que hay en FAM con una verosimilitud escrita aparte, fila a fila, más su previo (n=40, 75 y 170; piezas a medio saber). 18 coinciden con error menor de 0,001 nats, que es redondeo de float32: cat, pieza, gb, gp, pg, pt, gg, ib, ip, ci, n2, n2g, n3, n3g, ni, ap, app y nap. Solo falla n2u. El previo de n2g/n3g suma 1,109 en vez de 1; son 0,1 nats, sin importancia.\n\nPREDICCIÓN: dist() coincide con lo puntuado en 16 familias, n2u incluida cuando su hueco se conoce. Fallan gb, gp y gg si el primer operando es desconocido.\n\nTABLAS: con leyes construidas desde una pieza verdadera, _aprende rellenó bien todas las casillas tocadas en pieza, gp, app, gg, ip, pg y pt (0 mal de unas 15.000), y _llena también en n2, n3, n2g, n3g, nap, ni y n2u (0 mal de unas 10.800). _alinea y _viste recuperaron el disfraz en 240 de 240 pruebas (signo, orden, desplazamiento y forma en la Inventora). Solo en 1 de 240 habría juntado dos operaciones sorteadas por separado; no miré si eran equivalentes. _suma cambia bien la forma de referencia. En una vida de 9 mundos con una tabla de 2 variables, la pieza quedó completa y correcta desde el primer mundo, y el coste bajó de 158-429 (Nueva) a 49-98.\n\nCRIBADO Y ATAJOS: con la biblioteca verdadera puesta, la hipótesis verdadera nunca superó en más de 1 nat a la hallada en 10 familias: 120 casos con n=80, 120 con n=40 y 60 con n=200, que es donde actúa el cribado de 96. No probé así las familias de tabla nueva ni n mayor de 200.\n\nRUIDO: la estimación no se va. En 20 mundos, a las 480 observaciones, la media por grupo fue 0,004 con ruido 0; 0,050-0,051 con 0,05; 0,099-0,110 con 0,10; y 0,116-0,145 con 0,15. Con 15 observaciones sale casi siempre entre 0,035 y 0,08 sea cual sea el ruido, normal con tan pocos datos.\n\nLÍMITES: las muestras son pequeñas (10-12 mundos completos por comparación) y los costes medios son orientativos. Lancé siempre un solo proceso a la vez y cada programa duró menos de 60 segundos, pero al menos dos órdenes que encadenaban dos programas pasaron de ese tope (unos 98 y 71 segundos), y paré otra que también iba a pasarse. No escribí en la foto: los ficheros de numba de su __pycache__ son de las 09:56:20, antes de mi primer programa (09:57:30). Mis programas están en /private/tmp/claude-501/s/366774785156/scratchpad/auto/rev_cuentas."
+ },
+ {
+  "parte": "justicia",
+  "fallos": [
+   {
+    "titulo": "El Compresor casi nunca guarda nada: exige la tabla entera conocida, y en un mundo eso casi no ocurre",
+    "donde": "motor.py, _guarda, lineas 369-371 (P.sabe() < .999 -> return), 376 y 381 (igualdad casilla a casilla); suma, linea 319 (el compresor no completa tablas)",
+    "prueba": "Vida de practica 1: tras 99 mundos y 128 tablas presentadas tenia 1 pieza. Vida 2: tras 55 mundos y 86 tablas, 0 piezas; solo 14 de las 86 llegaban completas (7 de las 35 de 3 variables). Repeti solo el guardado con esas mismas 86 tablas (repite.py). Con la regla actual recupera 0 de las 6 operaciones verdaderas. Aceptando tablas a medias, encajadas con _alinea sin disfraces y ascendidas a la segunda vez, recupera 5 de 6 con solo 6 piezas. La regla de la Inventora recupera las mismas 5 de 6. Hoy el Compresor es casi una Nueva con recuentos, y ganarle no diria nada sobre Stitch o DreamCoder. No he medido cuanto bajaria su coste en el examen.",
+    "gravedad": "alta",
+    "arreglo": "Quitar el filtro .999 y la igualdad exacta: guardar candidatas a medias, encajarlas con _alinea (sin disfraces, umbral 3), sumar la evidencia y ascender a pieza a la segunda aparicion. Dejar tambien que complete la tabla al reutilizarla (linea 319).",
+    "comprobado": true
+   },
+   {
+    "titulo": "El tope de 40 congela la biblioteca: una vez llena, lo nuevo se borra en el mismo mundo aunque se repita",
+    "donde": "motor.py, _ordena, linea 399 (orden estable por usos y corte a s.tope) y Maquina.__init__, tope=40",
+    "prueba": "Las piezas nuevas entran con usos=1, quedan las ultimas en el orden y se cortan, asi que nunca llegan a acumular usos. En la vida 1 la Memoria se lleno en el mundo 43; entre ese y el 73 se le presentaron 34 tablas y no entro ninguna pieza nueva (alguna se fundio con las que ya habia). Prueba directa (tope.py): con esa biblioteca, presentar 8 veces seguidas la misma operacion nueva la deja fuera las 8 veces, con 2 y con 3 variables. Incumple REGLAS ('guarda cada ley aprendida, entera'). Tambien afecta a la Inventora: repitiendo el guardado de la vida 2 se llena en el mundo 38 y rechaza una operacion nueva 4 de 4 veces (inv.py). Eso estropearia el paso 3, que trae una biblioteca nueva.",
+    "gravedad": "alta",
+    "arreglo": "Que la Memoria guarde todo en un almacen sin tope y solo pruebe en cada mundo las N mejores. Para todas, proteger a las recien llegadas (por ejemplo 20 mundos) y echar por antiguedad sin uso, no por orden de llegada.",
+    "comprobado": true
+   },
+   {
+    "titulo": "La Memoria no guarda entera casi la mitad de las leyes de biblioteca, y de las de reloj guarda la rama equivocada",
+    "donde": "motor.py, _entera, linea 340 (Xr fija previo=5, accion previa=6 y paso=0) y linea 343 (maximo 4 variables)",
+    "prueba": "Reloj: la operacion actua en pasos impares, pero la tabla se construye con paso 0. En 8 mundos de reloj (reloj.py) entrego 14 tablas de 16 leyes: 13 coinciden al 100 % con la rama del catalogo, que ya esta en el lenguaje, y ninguna con la operacion (acuerdo 0,19-0,36). Por eso, en la vida 1, sus dos piezas mas usadas son leyes del catalogo (5 y 4 usos). Pasado: con el previo desconocido la tabla sale plana; en a.py aprende el mundo (coste 277) y no guarda nada, mientras el Compresor saca dos tablas de ese mismo mundo. Recuento en 4 vidas (dep2.py): de 480 usos de biblioteca, 96 dependen del paso, 96 del pasado y 44 de 5 variables: 236 (49 %) que _entera no puede guardar enteros. La Inventora si aprovecha los de reloj y pasado, porque toma la tabla interior (d[-1]).",
+    "gravedad": "alta",
+    "arreglo": "Guardar la ley como plantilla completa (familia, condicion, tablas y leyes de cada rama) y probarla con las 120 permutaciones de variables y los 5 desplazamientos, incluidos previo y paso. Si se mantiene la tabla, hacerla sobre las entradas de las que la ley depende de verdad, sin limite de 4.",
+    "comprobado": true
+   },
+   {
+    "titulo": "La Memoria paga el doble de calculo por productos con piezas que luego se tiran",
+    "donde": "motor.py, ajusta, linea 171 (R sobre todas las leyes de U, pero sin s.dentro solo se usa R[:NB]), linea 180 (familia ap) y lineas 206-208 (mt y S en condiciones)",
+    "prueba": "Copia del motor (motor2.py) que recorta esas tres cuentas al catalogo cuando s.dentro es falso. En 8 mundos seguidos con la misma foto de la Memoria (40 piezas), coste y observaciones son identicos en todos, y el calculo baja de 6,56 a 3,11 s por mundo. A 0,02 s por observacion son 328 frente a 155 observaciones de recargo; la Nueva paga 127. El ordenador iba cargado: vale la proporcion, no los segundos. Cuenta en '¿sale a cuenta?' y en la condicion de coste total de los pasos 1 y 2, siempre a favor de la Inventora.",
+    "gravedad": "alta",
+    "arreglo": "Si no s.dentro, usar solo U[:NB] y up[:NB] en gb, ap, ib y ni, y dejar las piezas solo para la familia 'pieza'. No cambia ningun resultado.",
+    "comprobado": true
+   },
+   {
+    "titulo": "Solo quien tiene piezas puede decir 'una tabla decide que ley actua'; la Nueva, la Memoria y el Compresor sin piezas no tienen la version con tabla nueva",
+    "donde": "motor.py, ajusta, lineas 213-217 (familia ci, solo con s.dentro y piezas) y _nuevas, lineas 220-241 (hay n2, n2g, n2u, ni y nap, pero no una tabla nueva que decida)",
+    "prueba": "Tipo de practica 'decide' con operaciones de 2 y 3 variables, ruido 0,05 (fam.py): la Nueva se queda en 960 en 4 de 5 mundos (notas 0,89-0,95) y la Referencia aprende los 5 (coste 89-196) con ci. Anadi fuera del motor la familia y = u+c si B(x,z)=1, si no u'+c', con B tabla nueva de dos valores, por busqueda exacta (nci.py, 0,1-0,3 s). Con 80 observaciones de la accion acierta 0,90-1,00, frente a 0,56-0,91 de la Nueva con los mismos datos. Ese ahorro sale del lenguaje, no de reutilizar. REGLAS excluye este tipo del sexto universo, pero dice que todas parten del mismo lenguaje, y otro papel secreto podria tener el mismo hueco.",
+    "gravedad": "media",
+    "arreglo": "Anadir a todas la familia 'nci' (tabla nueva que decide entre dos leyes del catalogo). Regla general antes de congelar: cada forma que admite una pieza debe tener su gemela con tabla nueva, o quitarse. Tambien falta la gemela de pg para 3 variables (n2u solo cubre 2).",
+    "comprobado": true
+   },
+   {
+    "titulo": "Los recuentos prometidos no estan: solo se cuenta la familia, asi que la Memoria es menos fuerte de lo que dice REGLAS",
+    "donde": "motor.py, _recuenta, lineas 309-314; penalizacion fija de condiciones lc = -log(84) en ajusta, linea 206; ruido sin previo aprendido en cierra, lineas 136-144",
+    "prueba": "Los atributos que conserva la Memoria tras 73 mundos son la biblioteca con sus usos y rec, con una sola cifra por familia (cat 125,3; ni 8,3; n3g 5,5...). No hay recuento de tipo de condicion, numero de variables, papel ni ruido, que REGLAS nombra. La condicion t%2 sale en todos los mundos de reloj (12 de 100), pero sigue pagando 4,43 nats, igual que las otras 83. Afecta igual a la Inventora, pero deja mas floja la parte 'solo recuerda' y puede atribuir a inventar lo que dan unos buenos recuentos. No he medido cuanto ahorrarian.",
+    "gravedad": "media",
+    "arreglo": "Contar tambien tipo de condicion, numero de variables, uso del pasado o del reloj y nivel de ruido, y usar esos recuentos como previo en todas las maquinas menos la Nueva; o corregir REGLAS para que diga lo que hay.",
+    "comprobado": true
+   }
+  ],
+  "bien": "Alcance: mundos de practica, una o dos vidas por prueba y ordenador cargado. No he medido cuanto cambiaria el resultado final del examen al corregir cada fallo.\n\nLo que esta bien:\n- Una Inventora recien nacida y la Nueva usan exactamente los mismos pesos: sin biblioteca, las familias de piezas valen 0. No vi un previo que castigue a los rivales por tener piezas; el reparto por usos y permutaciones es el mismo para todas.\n- La exploracion, la estimacion del ruido y el umbral de fusion son comunes. La Memoria y la Inventora comparten la misma cuenta de familias.\n- Cuando la ley depende solo del estado y usa hasta 4 variables, la Memoria la guarda bien: en 'solo' acerto siempre el numero de variables, con acuerdo del 100 % en lo conocido. Mezclar hipotesis no la perjudica en general.\n- La Memoria prueba todas las permutaciones de variables y los 5 desplazamientos, como dice REGLAS.\n- Los disfraces que solo tiene la Inventora (_alinea, ALT y signo) no los cuento como fallo: son parte de inventar segun REGLAS y, con las mismas 86 tablas, una regla sin disfraces recupero las mismas 5 operaciones.\n\nEl rival mas fuerte sin inventar, por orden:\n1. Compresor con tablas a medias que ascienden a la segunda aparicion.\n2. Memoria sin tope de almacen, que pruebe solo las mejores en cada mundo.\n3. Memoria que guarde la ley como plantilla completa, con previo y reloj.\n4. Quitar el calculo inutil de la Memoria.\n5. Recuentos de condiciones, variables y ruido.\n6. Familia 'tabla nueva que decide' para todas.\nConviene comprobar antes de congelar que la Memoria gana a la Nueva y que el Compresor acaba su vida con varias operaciones verdaderas; si no, no son rivales.\n\nAviso: en mi primera ejecucion no desvie la cache de numba, y en /private/tmp/claude-501/s/366774785156/scratchpad/auto/foto/__pycache__ hay cuatro archivos .nbc/.nbi de las 09:56 que probablemente son mios (la carpeta era de solo lectura). No tocan el codigo; no los he borrado por si los usa otro revisor. Despues la cache fue a mi carpeta. Los programas estan en /private/tmp/claude-501/s/366774785156/scratchpad/auto/rev_justicia (3,6 MB)."
+ },
+ {
+  "parte": "examen",
+  "fallos": [
+   {
+    "titulo": "No hay tope de 30 s ni recogida de errores: un fallo de una máquina tumba la vida entera en vez de contar 960 o empate",
+    "donde": "examinador.py, mundo() líneas 26-35; vida.py líneas 8-11; examina.py líneas 11-13",
+    "prueba": "Una Inventora cuyo cierra() lanza ValueError: X.mundo no lo recoge y la excepción sale hasta el programa. En examinador.py no hay ningún try ni ningún límite de segundos. REGLAS (Normas y anexo, punto 5) pide 960 para la Inventora vivida y empate para las demás. Por lectura, no ejecutado: vida.py abre el .jsonl con 'w' y no sabe reanudar desde el .pkl, así que relanzar borra lo ya hecho.",
+    "gravedad": "alta",
+    "arreglo": "Envolver nuevo_mundo, explora, cierra, predice y fin_mundo en un try con contador de CPU por mundo. Devolver error=True o tope=True en el registro y dejar que el análisis aplique 960 o empate según la máquina. Hacer que vida.py reanude desde el último .pkl.",
+    "comprobado": true
+   },
+   {
+    "titulo": "El paso 1 exige una pieza con la que la operación no salió en la vida, y nadie lo comprueba: el 20 % de los usos del examen repite pareja",
+    "donde": "mundos_practica.py, cerca() línea 105, mete() líneas 36-38 y vida() líneas 95-104",
+    "prueba": "60 vidas de 100 mundos con sus 12 mundos 'cerca', con las leyes etiquetadas (en las vidas 1 y 2 comprobé que salen mundos idénticos a los originales). El 20 % de los usos del examen lleva una pareja (operación, ley del catálogo con sus variables) ya vista en la vida; en la vida 1 es el 38 %. Si se mira (operación, G, tipo de ley), es el 38 % de media. En 2 de 60 vidas alguna de las 6 operaciones no sale en el examen, y REGLAS dice 'cada operación'. Además hay 8 leyes repetidas exactas dentro de las 60 vidas, y REGLAS dice 'nunca'.",
+    "gravedad": "media",
+    "arreglo": "Que vida() devuelva el conjunto de parejas y de leyes usadas (la salida de cada ley en unas 400 entradas fijas sirve de huella). cerca() rechaza las ya vistas y reparte las 6 operaciones por turnos, no al azar.",
+    "comprobado": true
+   },
+   {
+    "titulo": "La comprobación de 'fuera del lenguaje' usa un lenguaje viejo: el motor actual ya expresa enteras algunas operaciones",
+    "donde": "mundos_practica.py, _base3() y en_lenguaje() líneas 10-18, frente a motor.py, _gg() y las familias 'gb' y 'n2u'",
+    "prueba": "_base3 no incluye los G con desplazamiento dentro, (v+a)*(w+b), max(v+a,w+b) y min, que el motor sí tiene en GG. De 180 fórmulas (vidas 0-59), 17 son exactamente un 'gb' con algún desplazamiento, aunque en_lenguaje diga False. Con el motor real, la Nueva aprende la fórmula 2 de la vida 0 (y la de la 2 y la 9) como 'gb', con acierto 1,00 tras 20 observaciones; solo ocurre con c=0, uno de los 5 desplazamientos. La vida 32 incumple 'al menos 4 fuera': sus 3 fórmulas son gb (z*(x*y+1), etc.) y dos son la misma, así que quedan 3 fuera y 5 operaciones distintas. Además 113 de 180 caben en 'n2u' como tabla nueva de 25 casillas T(f(x,y),z). La Nueva necesita unas 84 observaciones de esa acción para esas (14 fórmulas) y unas 275 para las que no tienen forma corta (15 fórmulas, con 400 como tope).",
+    "gravedad": "media",
+    "arreglo": "Que en_lenguaje pregunte al motor congelado: construir los valores con BAS, GG y CON de motor.py, probar los 5 desplazamientos y rechazar si alguna forma fija acierta el 95 % o más. Rechazar también operaciones iguales entre sí. Decidir y publicar si 'n2u' cuenta como lenguaje de partida, y sortear por separado fórmulas con y sin forma corta.",
+    "comprobado": true
+   },
+   {
+    "titulo": "Un mundo cuenta como aprendido sin saber la operación: las leyes ajenas pesan solo una cuarta parte de la nota",
+    "donde": "examinador.py, nota() líneas 22-25 y mundo() línea 32; mundos_practica.py, mundo_con() línea 89 (n=2 acciones de 6)",
+    "prueba": "En la vida 1, las leyes ajenas son de media el 24 % de las casillas puntuadas (entre 16 % y 33 %). En 8 mundos 'cerca' en que la Nueva llegó al 95 %, su acierto en las leyes ajenas era de 0,86 de media y 0,80 de mínimo; en ninguno de los 8 llegaba al 95 %. El examinador cumple la letra de REGLAS, pero no guarda ese dato y el coste mezcla aprender el catálogo con aprender la operación.",
+    "gravedad": "media",
+    "arreglo": "Sin tocar la regla congelada: guardar en cada corte el acierto en leyes ajenas (lee_piloto.py ya lo publicaba) y el coste hasta el 95 % solo en ellas, como dato aparte. En los mundos definitivos, subir las acciones ajenas a 3 o 4 de 6.",
+    "comprobado": true
+   },
+   {
+    "titulo": "El objeto Env entrega la verdad y deja darse observaciones gratis",
+    "donde": "examinador.py, clase Env líneas 7-13 y mundo() líneas 30 y 35; vida.py línea 6 y examina.py línea 8 (semilla = número de vida)",
+    "prueba": "Dos máquinas tramposas con el mismo contrato. Una lee env.m.dinamica: coste 15 y nota 1,00 en los dos mundos probados, donde la normal saca 960 y 375. Otra hace env.q += 465: en el segundo mundo se le cobran 15 observaciones y usa 480 (Env.n lo cuenta, pero nadie lo mira; se cobra 'ant'). También quedan a la vista env.r (el ruido futuro) y env.h. Además Maquina(modo, v) recibe el número de vida, que basta para regenerar los mundos de práctica. El motor.py de la foto NO usa nada de esto: solo reset, step y quedan.",
+    "gravedad": "media",
+    "arreglo": "Pasar a la máquina una fachada con solo reset, step y quedan (funciones cerradas, sin atributos), comprobar tras cada corte que las observaciones reales no pasan del corte y cobrar las reales. Dar a la máquina una semilla que no sea el número de vida.",
+    "comprobado": true
+   },
+   {
+    "titulo": "Bibliotecas de vidas distintas comparten operaciones y nadie lo comprueba",
+    "donde": "mundos_practica.py, biblioteca() líneas 20-29; examina.py línea 5 (la otra vida 'o' se pone a mano)",
+    "prueba": "En 60 vidas, 88 de 1.770 pares comparten alguna operación salvo orden de variables y desplazamiento (por ejemplo 0-28, 1-11, 2-5, 3-21, 5-13). Contando los disfraces que la Inventora sabe quitar (signo y suma de una ley ALT) son 182, y entre las 24 primeras vidas 32 de 276. Solo hay 121 fórmulas distintas en 180 sorteos. El paso 2 exige una Inventora de otra vida 'sin ninguna operación en común', y la segunda biblioteca del paso 3 tiene la misma exigencia.",
+    "gravedad": "media",
+    "arreglo": "Una función de forma canónica (orden, desplazamiento, signo y ALT) que elija la otra vida entre las que no comparten nada y aborte si no hay. Usar la misma función para rechazar operaciones al sortear la segunda biblioteca.",
+    "comprobado": true
+   },
+   {
+    "titulo": "El cálculo 'entre mundos' sale de una resta de dos cierres y da valores negativos o inventados",
+    "donde": "examinador.py, mundo() línea 35: entre = (cierra + fin_mundo) - tc; nuevo_mundo() en la línea 28 queda fuera del reloj",
+    "prueba": "9 mundos de la vida 2. Inventora: fin_mundo real 0,145 s en total, y 'entre' suma -0,075 s con 3 mundos negativos. Nueva: fin_mundo real 0,0001 s, y 'entre' suma 0,159 s, con valores entre -0,054 y 0,092 por mundo. A 0,02 s por observación son unas ±3-5 observaciones por mundo; con el cambio de 0,002, unas ±30-45. nuevo_mundo sin medir es despreciable (0,0013 s con 40 piezas).",
+    "gravedad": "baja",
+    "arreglo": "Cronometrar por separado: mq.cierra() sin cobrar y después solo mq.fin_mundo() más el nuevo_mundo() siguiente como 'entre mundos'.",
+    "comprobado": true
+   },
+   {
+    "titulo": "Las semillas son iguales, pero los sorteos se separan en cuanto dos máquinas exploran distinto",
+    "donde": "examinador.py, Env.reset y Env.step comparten un solo generador R(1); mundo.py, paso() líneas 26-31, gasta un número de sorteos que depende de la acción y del ruido",
+    "prueba": "Mismo mundo y misma clave, dos máquinas que eligen acciones distintas. El primer paseo empieza igual en (3,3,3,3,1); el segundo empieza en (2,1,4,2,0) para una y en (4,2,0,3,4) para la otra, y ya no vuelven a coincidir. No favorece a nadie, pero se pierde parte del emparejamiento y sube el ruido de la comparación. Las 600 preguntas sí son idénticas.",
+    "gravedad": "baja",
+    "arreglo": "Un generador por paseo y paso: inicio del paseo j con semilla (clave, 1, j) y ruido del paso t con (clave, 3, j, t), sorteando siempre 5 valores de ruido aunque la acción toque menos variables.",
+    "comprobado": true
+   }
+  ],
+  "bien": "LO QUE ESTÁ BIEN (comprobado salvo donde digo 'por lectura')\n- Cortes 15/30/60/120/240/480. El coste interpolado en log2 coincide con la cuenta hecha a mano y usa la misma fórmula que lee_piloto.py (0,90 a 60 y 1,00 a 120 da 84,9). Llegar en el primer corte da 15, no llegar da 960 y se cobran 480 observaciones.\n- La nota se toma siempre sobre una copia profunda, nunca sobre la máquina original, y lo que ocurre en el examen se tira.\n- Son 600 preguntas exactas, idénticas entre máquinas y semillas distintas, contra la verdad sin ruido y solo en las variables tocadas.\n- Se cobra un solo cierre, el del corte en que acaba el mundo; los ajustes internos van dentro de explorar (por lectura).\n- En los pasos 1 y 2 cada mundo parte de una copia nueva, y todas las fotos ven los mismos mundos (por lectura).\n- motor.py no toca env.m, env.r ni env.h.\n- Una vida de 100 mundos tiene 12 mundos por papel, 25 de catálogo y 15 de usar y tirar. Las leyes del catálogo se sortean uniformes entre las 355, sin bolsa que se repita. Las vidas con y sin biblioteca llevan el mismo orden de papeles.\n- Las 3 tablas de 2 variables son aleatorias, así que es prácticamente imposible que caigan en el lenguaje fijo (no lo medí).\n- Hay sitio en práctica: en 32 mundos 'cerca' de las vidas 1, 2 y 3, la Referencia cuesta entre 69 y 172 y la Nueva entre 105 y 960. En 'índice', 'decide' y 'cadena' la Referencia también gana claro, con solo 3 a 5 mundos de una vida por tipo.\n- La foto y el original solo difieren en una ruta de importación y en un filtro nuevo de motor.py (fin_mundo y una línea de cierra); el lenguaje no cambia, así que estos fallos siguen valiendo para el original de las 09:55.\n\nQUÉ FALTA POR CONSTRUIR PARA LA PRUEBA LARGA\n1. Aviso de 'ley de fuera'. Ni el contrato ni motor.py tienen esa salida, y sin ella no se pueden medir las falsas alarmas (6 en 600 mundos de catálogo) ni 'avisa en al menos la mitad'. Faltan también esos 600 mundos.\n2. Máquinas recién nacidas. examina.py solo crea de cero la Nueva y la Referencia; para la Inventora y la Memoria siempre carga un .pkl vivido, y los pasos 1 y 3 necesitan las recién nacidas.\n3. Control sin biblioteca. cerca() admite con=False, pero examina.py no lo usa y solo carga ficheros '_con.pkl'.\n4. Paso 3. vida(n=20) da 12 mundos de biblioteca, 5 de catálogo y 3 de usar y tirar; las reglas piden 20 de biblioteca, 4 por papel. Falta el generador, el programa que compruebe que la biblioteca es nueva y las cuatro máquinas en fila.\n5. Repetición de 10 mundos antiguos con 120 observaciones: mundo() ya admite cortes=(120,) y corta=False, pero falta el programa.\n6. Fotos con 25 y 50 mundos: vida.py machaca siempre el mismo .pkl.\n7. Máquinas alternadas en el mismo proceso y mundo de calentamiento. Hoy va una máquina por proceso y sin calentar. En una de mis pruebas el primer mundo cargó unos 0,65 s de más con la caché vacía; en otra no se notó.\n8. Análisis final: t por vidas, Welch, coste total con 0,02, 0,2 y 0,002, reglas de 960 o empate, 5 puntos de mundos no aprendidos y parada por pasos.\n9. Estado oculto de verdad. En los mundos de práctica todo lo que manda está a la vista (estado previo, acción previa y paso), y predice() recibe filas sueltas con un solo paso de historia. Si una operación real tiene estado oculto (anexo, punto 6), este contrato no permite seguir el paseo.\n10. Sexto universo. Los tres papeles de práctica ya son familias del motor: la Referencia resuelve 'índice' con app, 'decide' con ci y 'cadena' con pt, y la Nueva tiene ap y nap. Por eso la práctica no ensaya transferir a un papel desconocido. A quien escriba los mundos reales hay que darle esos tres papeles como prohibidos, sin enseñarle el código.\n11. Congelado con huella de máquina, mundos y semillas, y la comprobación del 40 % de la Referencia en 8 vidas de ensayo por tipo."
+ }
+]

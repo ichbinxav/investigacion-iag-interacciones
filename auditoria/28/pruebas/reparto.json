@@ -1,0 +1,182 @@
+[
+ {
+  "semilla": 0,
+  "bits": "2.5",
+  "mascara": 7,
+  "kl_sin": 0.05292,
+  "kl_antes": 0.0534,
+  "kl_despues": 0.03273,
+  "cambio_kl": -38.7,
+  "ic_kl": [
+   -41.4,
+   -35.9
+  ],
+  "dnll": -0.0165,
+  "ic_nll": [
+   -0.0214,
+   -0.0118
+  ]
+ },
+ {
+  "semilla": 0,
+  "bits": "2.75",
+  "mascara": 7,
+  "kl_sin": 0.04476,
+  "kl_antes": 0.04339,
+  "kl_despues": 0.02517,
+  "cambio_kl": -42.0,
+  "ic_kl": [
+   -44.4,
+   -39.5
+  ],
+  "dnll": -0.0036,
+  "ic_nll": [
+   -0.0094,
+   0.0024
+  ]
+ },
+ {
+  "semilla": 0,
+  "bits": "3",
+  "mascara": 7,
+  "kl_sin": 0.02395,
+  "kl_antes": 0.02136,
+  "kl_despues": 0.01604,
+  "cambio_kl": -24.9,
+  "ic_kl": [
+   -27.8,
+   -21.9
+  ],
+  "dnll": 0.0103,
+  "ic_nll": [
+   0.006,
+   0.0146
+  ]
+ },
+ {
+  "semilla": 0,
+  "bits": "3.5",
+  "mascara": 7,
+  "kl_sin": 0.01378,
+  "kl_antes": 0.01499,
+  "kl_despues": 0.00923,
+  "cambio_kl": -38.4,
+  "ic_kl": [
+   -42.2,
+   -34.4
+  ],
+  "dnll": -0.0032,
+  "ic_nll": [
+   -0.0065,
+   0.0001
+  ]
+ },
+ {
+  "semilla": 0,
+  "bits": "3",
+  "mascara": 15,
+  "kl_sin": NaN,
+  "kl_antes": 0.03315,
+  "kl_despues": 0.01615,
+  "cambio_kl": -51.3,
+  "ic_kl": [
+   -53.6,
+   -48.5
+  ],
+  "dnll": -0.0052,
+  "ic_nll": [
+   -0.01,
+   -0.0004
+  ]
+ },
+ {
+  "semilla": 1,
+  "bits": "2.5",
+  "mascara": 7,
+  "kl_sin": 0.06196,
+  "kl_antes": 0.06228,
+  "kl_despues": 0.03596,
+  "cambio_kl": -42.3,
+  "ic_kl": [
+   -44.1,
+   -40.4
+  ],
+  "dnll": -0.0179,
+  "ic_nll": [
+   -0.0229,
+   -0.013
+  ]
+ },
+ {
+  "semilla": 1,
+  "bits": "2.75",
+  "mascara": 7,
+  "kl_sin": 0.04963,
+  "kl_antes": 0.04512,
+  "kl_despues": 0.02958,
+  "cambio_kl": -34.4,
+  "ic_kl": [
+   -37.2,
+   -31.7
+  ],
+  "dnll": -0.0149,
+  "ic_nll": [
+   -0.0199,
+   -0.01
+  ]
+ },
+ {
+  "semilla": 1,
+  "bits": "3",
+  "mascara": 7,
+  "kl_sin": 0.0217,
+  "kl_antes": 0.02329,
+  "kl_despues": 0.01767,
+  "cambio_kl": -24.1,
+  "ic_kl": [
+   -28.2,
+   -19.8
+  ],
+  "dnll": -0.0103,
+  "ic_nll": [
+   -0.0143,
+   -0.0063
+  ]
+ },
+ {
+  "semilla": 1,
+  "bits": "3.5",
+  "mascara": 7,
+  "kl_sin": 0.01332,
+  "kl_antes": 0.01306,
+  "kl_despues": 0.00851,
+  "cambio_kl": -34.8,
+  "ic_kl": [
+   -37.7,
+   -31.9
+  ],
+  "dnll": -0.0067,
+  "ic_nll": [
+   -0.0095,
+   -0.0038
+  ]
+ },
+ {
+  "semilla": 1,
+  "bits": "3",
+  "mascara": 15,
+  "kl_sin": NaN,
+  "kl_antes": 0.03524,
+  "kl_despues": 0.02067,
+  "cambio_kl": -41.3,
+  "ic_kl": [
+   -43.3,
+   -39.4
+  ],
+  "dnll": -0.0011,
+  "ic_nll": [
+   -0.0049,
+   0.0027
+  ]
+ }
+]

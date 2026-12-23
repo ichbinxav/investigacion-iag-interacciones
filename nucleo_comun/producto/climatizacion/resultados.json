@@ -1,0 +1,197 @@
+{
+ "0_fuerza_bruta": {
+  "casos": 1500,
+  "iguales": 1500,
+  "con_ahorro": 1465
+ },
+ "0_ruido": {
+  "voraz": 11,
+  "alternativa": 2,
+  "alternativa_valida": true
+ },
+ "lento_delta0.5": {
+  "periodo": 10,
+  "factor": 1.0,
+  "cada_minuto": {
+   "lect_dia": 1440.0,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 3.54,
+   "cambios_dia": 5.6,
+   "zonas_con_aviso": 0,
+   "T_media": 23.036
+  },
+  "fijo_ajustado": {
+   "lect_dia": 144.0,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 3.61,
+   "cambios_dia": 4.7,
+   "zonas_con_aviso": 0,
+   "T_media": 23.115
+  },
+  "velocidad_aprendida": {
+   "lect_dia": 14.8,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 3.59,
+   "cambios_dia": 4.6,
+   "zonas_con_aviso": 0,
+   "T_media": 23.1
+  },
+  "certificado": {
+   "lect_dia": 14.2,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 3.6,
+   "cambios_dia": 4.4,
+   "zonas_con_aviso": 0,
+   "T_media": 23.108
+  },
+  "cociente_cert_fijo": [
+   0.098,
+   0.089,
+   0.108,
+   0.167
+  ]
+ },
+ "lento_delta0.0": {
+  "periodo": 1,
+  "factor": 1.0,
+  "cada_minuto": {
+   "lect_dia": 1440.0,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 3.54,
+   "cambios_dia": 5.6,
+   "zonas_con_aviso": 0,
+   "T_media": 23.036
+  },
+  "fijo_ajustado": {
+   "lect_dia": 1440.0,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 3.54,
+   "cambios_dia": 5.6,
+   "zonas_con_aviso": 0,
+   "T_media": 23.036
+  },
+  "velocidad_aprendida": {
+   "lect_dia": 53.4,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 3.54,
+   "cambios_dia": 5.6,
+   "zonas_con_aviso": 0,
+   "T_media": 23.036
+  },
+  "certificado": {
+   "lect_dia": 41.7,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 3.54,
+   "cambios_dia": 5.6,
+   "zonas_con_aviso": 0,
+   "T_media": 23.036
+  },
+  "cociente_cert_fijo": [
+   0.029,
+   0.025,
+   0.033,
+   0.067
+  ]
+ },
+ "lento_ventana": {
+  "lect_dia": 15.3,
+  "fallo_zona_dia": 0.2444,
+  "calor_grados_dia": 5.1,
+  "cambios_dia": 5.3,
+  "zonas_con_aviso": 45,
+  "T_media": 22.712
+ },
+ "rapido_delta0.5": {
+  "periodo": 3,
+  "factor": 0.9,
+  "cada_minuto": {
+   "lect_dia": 1440.0,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 33.7,
+   "cambios_dia": 45.5,
+   "zonas_con_aviso": 0,
+   "T_media": 23.357
+  },
+  "fijo_ajustado": {
+   "lect_dia": 480.0,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 34.13,
+   "cambios_dia": 38.4,
+   "zonas_con_aviso": 0,
+   "T_media": 23.391
+  },
+  "velocidad_aprendida": {
+   "lect_dia": 95.5,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 33.3,
+   "cambios_dia": 39.2,
+   "zonas_con_aviso": 0,
+   "T_media": 23.325
+  },
+  "certificado": {
+   "lect_dia": 84.5,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 33.54,
+   "cambios_dia": 37.1,
+   "zonas_con_aviso": 0,
+   "T_media": 23.342
+  },
+  "cociente_cert_fijo": [
+   0.176,
+   0.171,
+   0.181,
+   0.226
+  ]
+ },
+ "rapido_delta0.0": {
+  "periodo": 1,
+  "factor": 0.9,
+  "cada_minuto": {
+   "lect_dia": 1440.0,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 33.7,
+   "cambios_dia": 45.5,
+   "zonas_con_aviso": 0,
+   "T_media": 23.357
+  },
+  "fijo_ajustado": {
+   "lect_dia": 1440.0,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 33.7,
+   "cambios_dia": 45.5,
+   "zonas_con_aviso": 0,
+   "T_media": 23.357
+  },
+  "velocidad_aprendida": {
+   "lect_dia": 259.6,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 33.7,
+   "cambios_dia": 45.5,
+   "zonas_con_aviso": 0,
+   "T_media": 23.357
+  },
+  "certificado": {
+   "lect_dia": 195.6,
+   "fallo_zona_dia": 0.0,
+   "calor_grados_dia": 33.7,
+   "cambios_dia": 45.5,
+   "zonas_con_aviso": 0,
+   "T_media": 23.357
+  },
+  "cociente_cert_fijo": [
+   0.136,
+   0.132,
+   0.14,
+   0.176
+  ]
+ },
+ "rapido_ventana": {
+  "lect_dia": 84.8,
+  "fallo_zona_dia": 0.2667,
+  "calor_grados_dia": 39.52,
+  "cambios_dia": 37.4,
+  "zonas_con_aviso": 60,
+  "T_media": 23.07
+ },
+ "segundos": 12.2
+}

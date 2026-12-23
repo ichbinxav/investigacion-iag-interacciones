@@ -1,0 +1,11 @@
+{
+ "cliente": "EJEMPLO SIMULADO, no es un cliente",
+ "sistema": "sistema inventado",
+ "modo": "ciego",
+ "tandas_semana": 5,
+ "cupo_tanda": 100,
+ "azar_tanda": 60,
+ "controles_tanda": 6,
+ "tolerancia_grave": 0.02,
+ "aprender_prioridad": false
+}

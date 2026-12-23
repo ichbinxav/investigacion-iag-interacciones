@@ -1,0 +1,169 @@
+{
+ "B": {
+  "libres": 447,
+  "k": {
+   "adelantada d-r": 0.7,
+   "adelantada franja": 0.7
+  },
+  "avance d-r": {
+   "consultas_todos": 22220,
+   "consultas_libres": 5943,
+   "dice_libre_y_choca": 0,
+   "dice_choca_y_libre": 9,
+   "sin_resolver": 1258
+  },
+  "mitades d-r": {
+   "consultas_todos": 11187,
+   "consultas_libres": 4102,
+   "dice_libre_y_choca": 0,
+   "dice_choca_y_libre": 22,
+   "sin_resolver": 0
+  },
+  "avance franja": {
+   "consultas_todos": 10008,
+   "consultas_libres": 3595,
+   "dice_libre_y_choca": 0,
+   "dice_choca_y_libre": 13,
+   "sin_resolver": 0
+  },
+  "mitades franja": {
+   "consultas_todos": 7943,
+   "consultas_libres": 2485,
+   "dice_libre_y_choca": 0,
+   "dice_choca_y_libre": 9,
+   "sin_resolver": 0
+  },
+  "adelantada d-r": {
+   "consultas_todos": 13083,
+   "consultas_libres": 4348,
+   "dice_libre_y_choca": 0,
+   "dice_choca_y_libre": 22,
+   "sin_resolver": 46
+  },
+  "adelantada franja": {
+   "consultas_todos": 8090,
+   "consultas_libres": 2705,
+   "dice_libre_y_choca": 0,
+   "dice_choca_y_libre": 11,
+   "sin_resolver": 0
+  },
+  "minimo_demostrable_libres": 1743
+ },
+ "seg_B": 2.1559810638427734,
+ "A": {
+  "columnas": [
+   "barridos",
+   "metros",
+   "sies_falsos",
+   "calculos_de_holgura"
+  ],
+  "filas": "densidad baja, media, alta",
+  "ajuste_siempre": [
+   [
+    1600.0,
+    114.15,
+    0.0,
+    1623.0
+   ],
+   [
+    1600.0,
+    118.62,
+    0.0,
+    1604.0
+   ],
+   [
+    1600.0,
+    113.41,
+    0.0,
+    1629.0
+   ]
+  ],
+  "ajuste_fijo": {
+   "2": [
+    [
+     800.0,
+     113.94,
+     0.0,
+     1623.0
+    ],
+    [
+     800.0,
+     118.56,
+     0.0,
+     1608.0
+    ],
+    [
+     800.0,
+     113.13,
+     0.0,
+     1628.0
+    ]
+   ],
+   "4": [
+    [
+     400.0,
+     113.52,
+     0.0,
+     1623.0
+    ],
+    [
+     400.0,
+     118.36,
+     0.0,
+     1612.0
+    ],
+    [
+     400.0,
+     112.48,
+     0.0,
+     1627.0
+    ]
+   ],
+   "6": [
+    [
+     268.0,
+     113.01,
+     0.0,
+     1622.0
+    ],
+    [
+     268.0,
+     118.13,
+     0.0,
+     1614.0
+    ],
+    [
+     268.0,
+     111.85,
+     0.0,
+     1632.0
+    ]
+   ],
+   "10": [
+    [
+     160.0,
+     112.27,
+     0.0,
+     1624.0
+    ],
+    [
+     160.0,
+     117.04,
+     0.0,
+     1635.0
+    ],
+    [
+     160.0,
+     110.99,
+     0.0,
+     1636.0
+    ]
+   ]
+  },
+  "periodo_fijo_elegido": [
+   6,
+   6,
+   4
+  ]
+ }
+}

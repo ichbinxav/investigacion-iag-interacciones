@@ -1,0 +1,31 @@
+﻿Fila (antes de releer);Versión;Cifras;Comparador;Signo;Otro defecto;Nota;Fuente releída
+8;CZ H10;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 101 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 2614-2644
+9;CZ H11;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 102 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 2751-2814
+11;CZ H13;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 104 | cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 109 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 2885-2923
+12;CZ H14;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 105 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 2924-2935
+18;CZ H24;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 115 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 3516-3593
+20;CZ H30;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 121 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 3833-3864
+26;CZ H37–H47 (50 problemas);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 138 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 4211-4254 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 4522-4527
+27;CZ H38 (catálogo);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 129 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 4255-4308
+31;CZ H44;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 135 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 4437-4495
+43;CZ h01 COGNITION-01 (biblioteca sola);bien;bien;bien;redacción;El hallazgo callaba que la biblioteca mejora las recombinaciones (312 frente a 197). Corregido.;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 193-202
+71;CZ H81;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 458-462 | cognition_zero/chats/novelas_decadentes_y_COGNITION.txt::líneas 2829-2846
+75;CZ H91 (teorema);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 481
+77;CZ H91–H94 (no relacionados);bien;bien;bien;límite mal colocado;El 87,32 % es de los problemas relacionados, no de los ajenos. Pasado a su fila.;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 487-499
+88;CZ H102 (máquinas expansivas);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 576
+126;CZ h110·H101–H108 (partición);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 844
+130;CZ h110·H104;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 861
+131;CZ h110·H109/H110;bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 863
+132;CZ h120 (certificado);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 869
+133;CZ h120 (orden aprendido);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 871-893
+137;CZ h118_lab (preguntas);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 901-905 | cognition_zero/chats/existencia_de_la_IAG.txt::líneas 5668-5673
+141;CZ H118 (lista fija);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 1145-1147
+142;CZ H118 (reposición aplazada);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 1149-1151 | cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 1143
+143;CZ H118 (redondeo hasta 5 canales);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 1153-1199
+163;CZ h130·H127/H128 (rondas);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 986-997
+166;CZ h130·H130 (vecinos);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 1011
+167;CZ h130·H130 (375 lecturas);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 1013 | cognition_zero/chats/teoria_de_probabilidades_H121_H140.txt::líneas 308-333
+171;CZ H131–H140 (concatenación);bien;bien;bien;ninguno;Sustituida después por las filas del informe original de H140.;cognition_zero/chats/teoria_de_probabilidades_H121_H140.txt::líneas 441-484
+175;CZ H117/H118 (editores);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 1385-1401
+177;CZ H122 (corregirse solo);bien;bien;bien;ninguno;;cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 1405-1409 | cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::línea 1444 | cognition_zero/chats/novelas_decadentes_y_COGNITION.txt::líneas 3011-3012
+190;CZ H124 (memoria no local);bien;bien;bien;redacción;"Decía «casi todo»; resolvió las 16 tareas válidas y descartó los 3 controles. Corregido.";cognition_zero/COGNITION_ZERO_Traspaso_Maestro.md::líneas 1489-1499

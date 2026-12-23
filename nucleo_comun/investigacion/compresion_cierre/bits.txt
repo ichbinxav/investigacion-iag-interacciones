@@ -1,0 +1,20 @@
+partida->sencillo n 52 pendiente 0.836 corte -0.00068 (ee 0.00057) residuo sd 0.00410 -> sd propia <= 0.00290; rms suelta 0.0206
+partida->r1 n 38 pendiente 0.786 corte +0.00013 (ee 0.00071) residuo sd 0.00422 -> sd propia <= 0.00298; rms suelta 0.0226
+partida->r3 n 38 pendiente 0.788 corte +0.00006 (ee 0.00073) residuo sd 0.00436 -> sd propia <= 0.00308; rms suelta 0.0226
+partida->r5 n 32 pendiente 0.806 corte +0.00029 (ee 0.00074) residuo sd 0.00399 -> sd propia <= 0.00282; rms suelta 0.0241
+sencillo->r1 n 68 pendiente 0.981 corte +0.00006 (ee 0.00023) residuo sd 0.00182 -> sd propia <= 0.00128; rms suelta 0.0149
+sencillo->r3 n 64 pendiente 0.983 corte -0.00002 (ee 0.00024) residuo sd 0.00186 -> sd propia <= 0.00131; rms suelta 0.0154
+sencillo->r5 n 58 pendiente 0.994 corte +0.00009 (ee 0.00024) residuo sd 0.00177 -> sd propia <= 0.00125; rms suelta 0.0159
+r1->r3 n 82 pendiente 0.998 corte -0.00009 (ee 0.00008) residuo sd 0.00072 -> sd propia <= 0.00051; rms suelta 0.0190
+r1->r5 n 76 pendiente 0.999 corte -0.00004 (ee 0.00013) residuo sd 0.00113 -> sd propia <= 0.00080; rms suelta 0.0195
+r3->r5 n 80 pendiente 1.001 corte +0.00005 (ee 0.00011) residuo sd 0.00098 -> sd propia <= 0.00069; rms suelta 0.0193
++-1 sd propia 0.0003 resto falso medio 0.0016, percentil 97,5 0.0210 (observado 0,044 y 0,056)
++-1 sd propia 0.0006 resto falso medio 0.0010, percentil 97,5 0.0289 (observado 0,044 y 0,056)
++-1 sd propia 0.001 resto falso medio 0.0047, percentil 97,5 0.0589 (observado 0,044 y 0,056)
++-1 sd propia 0.0015 resto falso medio 0.0179, percentil 97,5 0.1162 (observado 0,044 y 0,056)
++-1 sd propia 0.002 resto falso medio 0.0098, percentil 97,5 0.1107 (observado 0,044 y 0,056)
+varios sd propia 0.0003 resto falso medio 0.0022, percentil 97,5 0.0226 (observado 0,044 y 0,056)
+varios sd propia 0.0006 resto falso medio 0.0097, percentil 97,5 0.0566 (observado 0,044 y 0,056)
+varios sd propia 0.001 resto falso medio 0.0165, percentil 97,5 0.0709 (observado 0,044 y 0,056)
+varios sd propia 0.0015 resto falso medio 0.0416, percentil 97,5 0.1770 (observado 0,044 y 0,056)
+varios sd propia 0.002 resto falso medio 0.0422, percentil 97,5 0.1597 (observado 0,044 y 0,056)
