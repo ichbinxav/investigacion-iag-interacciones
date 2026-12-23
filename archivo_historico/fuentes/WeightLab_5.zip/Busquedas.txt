@@ -1,0 +1,52 @@
+site:patents.google.com neural network quantization residual low rank projection important subspace outliers compressed
+Clustering-based quantization for neural network compression (https://patents.google.com/patent/WO2021003210A1)
+Clustering-based quantization for neural network compression (https://patents.google.com/patent/EP3994622A1)
+Low displacement rank based deep neural network compression (https://patents.google.com/patent/US20220188633A1/en)
+
+site:patents.google.com neural network compressed weights lookup tables multiplication inference bit serial
+Lookup Tables for Ultra Low-Bit Operations (https://patents.google.com/patent/US20240249121A1/en)
+Look-up table based neural networks (https://patents.google.com/patent/US11488016B2/en)
+A convolutional neural network accelerator based on lookup table and in-memory computing (https://patents.google.com/patent/CN120218147A/en)
+
+site:patents.google.com language model token frequency embedding quantization variable bits
+Method and device for compressing generative pre-trained language models via quantization (https://patents.google.com/patent/US20240104346A1/en)
+Memory Efficient Attention Window Expansion For Trained LLMs (https://patents.google.com/patent/US20250348732A1/en)
+Analog llm asic for quantum wave function tokenizers in medical devices (https://patents.google.com/patent/US20260359623A1/en)
+
+site:patentscope.wipo.int neural network weight compression quantization low rank projections
+PATENTSCOPE: Advanced Search Instant Help (https://patentscope.wipo.int/search/help/en/PatentScope_Advanced_Search_Assistant_Brochure.pdf#page=1)
+
+site:worldwide.espacenet.com neural network weights quantization codebook matrix compression
+Espacenet - Accueil (https://worldwide.espacenet.com/?locale=fr_EP&view=disclaimer)
+Espacenet – help (https://worldwide.espacenet.com/patent/help/find-relevant-cpc-ipc)
+Espacenet – help (https://worldwide.espacenet.com/patent/help/main-navigation-bar-terminology)
+
+site:uspto.gov neural network quantization compressed lookup matrix patent inference
+ (https://patentsgazette.uspto.gov/week02/OG/html/1542-2/US12525320-20260113.html)
+ (https://patentsgazette.uspto.gov/week34/OG/html/1549-4/US12720056-20260825.html)
+ (https://patentsgazette.uspto.gov/week16/OG/html/1545-3/US12610051-20260421.html)
+
+site:patents.google.com WO patent neural network parameter coding rate distortion entropy quantization
+Quantification pour réseaux neuronaux (https://patents.google.com/patent/WO2021246913A1/fr)
+Neural network model compression (https://patents.google.com/patent/WO2021211522A1)
+Neural-network media compression using quantized entropy coding distribution parameters (https://patents.google.com/patent/WO2023154594A1)
+
+site:arxiv.org weight matrix direct quantized GEMV bit planes lookup LUT-GEMM T-MAC
+T-MAC: CPU Renaissance via Table Lookup for Low-Bit LLM Deployment on Edge (https://arxiv.org/abs/2407.00088)
+LUT-GEMM: Quantized Matrix Multiplication based on LUTs for Efficient Inference in Large-Scale Generative Language Models (https://arxiv.org/abs/2206.09557)
+Platinum: Path-Adaptable LUT-Based Accelerator Tailored for Low-Bit Weight Matrix Multiplication (https://arxiv.org/abs/2511.21910)
+
+site:arxiv.org functional rate distortion compress neural networks predictive distribution Fisher geometry neural network quantization logits
+Compression with Bayesian Implicit Neural Representations (https://arxiv.org/abs/2305.19185)
+Rate Distortion For Model Compression: From Theory To Practice (https://arxiv.org/abs/1810.06401)
+DeepCABAC: A Universal Compression Algorithm for Deep Neural Networks (https://arxiv.org/abs/1907.11900)
+
+site:arxiv.org transformer weights quantum entanglement compression MPS spectral Marchenko Pastur neural weight matrices
+Tensor Programs III: Neural Matrix Laws (https://arxiv.org/abs/2009.10685)
+Image compression and entanglement (https://arxiv.org/abs/quant-ph/0510031)
+Matrix Product State for Higher-Order Tensor Compression and Classification (https://arxiv.org/abs/1609.04541)
+
+site:arxiv.org frequency based mixed precision embedding token compression importance NLP word embeddings
+Mixed-Precision Embeddings for Large-Scale Recommendation Models (https://arxiv.org/abs/2409.20305)
+FRAGE: Frequency-Agnostic Word Representation (https://arxiv.org/abs/1809.06858)
+Frequency-aware Dimension Selection for Static Word Embedding by Mixed Product Distance (https://arxiv.org/abs/2305.07826)

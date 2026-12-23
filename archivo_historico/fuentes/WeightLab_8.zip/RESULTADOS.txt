@@ -1,0 +1,19 @@
+Pythia 1000 params 1011781632
+ref 3.982776 bpw PPL 40.13590 gap 0.000% CI [0. 0.] accuracy 0.33398 n 1024
+base 2.482056 bpw PPL 53.19423 gap 32.535% CI [25.766 39.989] accuracy 0.31348 n 1024
+layer 2.607029 bpw PPL 51.08679 gap 27.285% CI [20.42  34.791] accuracy 0.31152 n 1024
+head 2.691215 bpw PPL 50.57795 gap 26.017% CI [19.591 32.886] accuracy 0.30957 n 1024
+fp 16.000000 bpw PPL 38.42697 gap -4.258% CI [-6.404 -2.285] accuracy 0.33691 n 1024
+control 2.685747 bpw PPL 50.74578 gap 26.435% CI [19.073 34.665] accuracy 0.31738 n 1024
+marginal 2.692016 bpw PPL 50.69042 gap 26.297% CI [19.72  33.209] accuracy 0.30566 n 1024
+Pythia 410 params 405334016
+ref 3.787198 bpw PPL 61.42771 gap 2.403% CI [-3.649  8.299] accuracy 0.29004 n 1024
+base 2.499852 bpw PPL 186.19096 gap 210.388% CI [170.166 255.322] accuracy 0.18945 n 1024
+layer 2.607064 bpw PPL 179.64506 gap 199.476% CI [157.007 249.465] accuracy 0.19531 n 1024
+head 2.710252 bpw PPL 172.81253 gap 188.086% CI [148.333 234.213] accuracy 0.19434 n 1024
+nf 3.919120 bpw PPL 59.98644 gap 0.000% CI [0. 0.] accuracy 0.29297 n 1024
+fp 16.000000 bpw PPL 47.64579 gap -20.572% CI [-25.325 -16.026] accuracy 0.33691 n 1024
+Qwen 494032768
+ref 3.984288 bpw PPL 34.60281 gap 0.000% CI [0. 0.] accuracy 0.37891 n 512
+base 2.496571 bpw PPL 57.90186 gap 67.333% CI [ 35.937 105.245] accuracy 0.32422 n 512
+layer 2.582977 bpw PPL 76.79421 gap 121.931% CI [ 82.858 165.672] accuracy 0.26758 n 512

@@ -1,0 +1,53 @@
+m3 windows 63 ppl 119.80657 ref 114.85602 gap 4.3102 CI95 [3.17  5.544] accuracy None
+Fisher windows 63 ppl 119.27903 ref 114.85602 gap 3.8509 CI95 [2.706 5.092] accuracy None
+groups windows 63 ppl 118.38374 ref 114.85602 gap 3.0714 CI95 [1.981 4.247] accuracy None
+root windows 63 ppl 117.88199 ref 114.85602 gap 2.6346 CI95 [1.541 3.785] accuracy None
+fresh windows 32 ppl 119.40859 ref 116.01669 gap 2.9236 CI95 [1.615 4.385] accuracy 0.25048828125
+fresh GPTQ windows 32 ppl 119.40859 ref 130.88047 gap -8.7652 CI95 [-11.377  -6.15 ] accuracy None
+hold windows 63 ppl 117.00701 ref 114.85602 gap 1.8728 CI95 [0.794 3.009] accuracy 0.23970734126984128
+hold GPTQ windows 63 ppl 117.00701 ref 128.27454 gap -8.7839 CI95 [-10.235  -7.354] accuracy None
+combined windows 95 ppl 117.81052 ref 115.24568 gap 2.2255 CI95 [1.369 3.116] accuracy None
+1B base windows 8 ppl 32.60111 ref 25.25237 gap 29.1012 CI95 [22.135 35.711] accuracy None
+1B sign windows 8 ppl 34.48934 ref 25.25237 gap 36.5786 CI95 [25.2   48.599] accuracy None
+1B dist windows 8 ppl 34.48934 ref 25.25237 gap 36.5786 CI95 [25.2   48.599] accuracy None
+1B fisher windows 8 ppl 34.0328 ref 25.25237 gap 34.7707 CI95 [24.134 45.635] accuracy None
+1B pair windows 8 ppl 34.48934 ref 25.25237 gap 36.5786 CI95 [25.2   48.599] accuracy None
+1B kl windows 8 ppl 34.16102 ref 25.25237 gap 35.2785 CI95 [24.214 46.843] accuracy None
+1B output windows 8 ppl 31.97854 ref 25.25237 gap 26.6358 CI95 [19.677 33.524] accuracy None
+1B layers windows 8 ppl 30.64651 ref 25.25237 gap 21.3609 CI95 [16.323 26.13 ] accuracy None
+Smol base windows 16 ppl 73.67908 ref 23.29695 gap 216.2607 CI95 [172.72  261.978] accuracy None
+Smol fisher windows 16 ppl 70.59022 ref 23.29695 gap 203.002 CI95 [162.743 244.925] accuracy None
+bytes 24206887 bpw 2.749742710938409
+Final scalar [0.9905284]
+hold unscaled windows 63 ppl 117.00701 ref 114.85602 gap 1.8728 CI95 [0.794 3.009] accuracy 0.23970734126984128
+hold locked windows 63 ppl 116.75122 ref 114.85602 gap 1.6501 CI95 [0.585 2.778] accuracy 0.23970734126984128
+hold GPTQ windows 63 ppl 116.75122 ref 128.27454 gap -8.9833 CI95 [-10.411  -7.573] accuracy 0.23970734126984128
+fresh unscaled windows 32 ppl 119.40859 ref 116.01669 gap 2.9236 CI95 [1.615 4.385] accuracy 0.25048828125
+fresh locked windows 32 ppl 119.12163 ref 116.01669 gap 2.6763 CI95 [1.381 4.127] accuracy 0.25048828125
+fresh GPTQ windows 32 ppl 119.12163 ref 130.88047 gap -8.9844 CI95 [-11.581  -6.385] accuracy 0.25048828125
+blind unscaled windows 63 ppl 119.31626 ref 116.14268 gap 2.7325 CI95 [1.413 4.158] accuracy 0.23586309523809523
+blind locked windows 63 ppl 119.10287 ref 116.14268 gap 2.5488 CI95 [1.237 3.972] accuracy 0.23586309523809523
+blind GPTQ windows 63 ppl 119.10287 ref 129.35299 gap -7.9242 CI95 [-9.613 -6.179] accuracy 0.23586309523809523
+hold fresh unscaled windows 95 ppl 117.81052 ref 115.24568 gap 2.2255 CI95 [1.369 3.116] accuracy 0.2433388157894737
+hold fresh locked windows 95 ppl 117.54436 ref 115.24568 gap 1.9946 CI95 [1.15  2.876] accuracy 0.2433388157894737
+hold fresh GPTQ windows 95 ppl 117.54436 ref 129.14648 gap -8.9837 CI95 [-10.274  -7.71 ] accuracy 0.2433388157894737
+hold fresh blind unscaled windows 158 ppl 118.40862 ref 115.60251 gap 2.4274 CI95 [1.688 3.19 ] accuracy 0.2403579905063291
+hold fresh blind locked windows 158 ppl 118.16333 ref 115.60251 gap 2.2152 CI95 [1.479 2.973] accuracy 0.2403579905063291
+hold fresh blind GPTQ windows 158 ppl 118.16333 ref 129.22878 gap -8.5627 CI95 [-9.577 -7.525] accuracy 0.2403579905063291
+fresh blind unscaled windows 95 ppl 119.34735 ref 116.10023 gap 2.7968 CI95 [1.824 3.865] accuracy 0.24078947368421053
+fresh blind locked windows 95 ppl 119.10919 ref 116.10023 gap 2.5917 CI95 [1.617 3.656] accuracy 0.24078947368421053
+fresh blind GPTQ windows 95 ppl 119.10919 ref 129.86551 gap -8.2827 CI95 [-9.701 -6.855] accuracy 0.24078947368421053
+final 24206891 2.7497431653120277
+audit scalar windows 31 ppl 112.38666 ref 110.42878 gap 1.773 CI95 [0.411 3.213] accuracy None
+audit adaptive windows 31 ppl 112.26557 ref 110.42878 gap 1.6633 CI95 [0.31  3.087] accuracy None
+adaptive vs scalar windows 31 ppl 112.26557 ref 112.38666 gap -0.1077 CI95 [-0.158 -0.058] accuracy None
+threshold 112.85821119727389
+fresh+blind+audit scalar windows 126 ppl 117.41883 ref 114.67841 gap 2.3897 CI95 [1.577 3.264] accuracy None
+fresh+blind+audit adaptive windows 126 ppl 117.29472 ref 114.67841 gap 2.2814 CI95 [1.468 3.157] accuracy None
+adaptive vs scalar windows 126 ppl 117.29472 ref 117.41883 gap -0.1057 CI95 [-0.131 -0.08 ] accuracy None
+threshold 117.20133958500384
+hold+fresh+blind+audit scalar windows 189 ppl 117.19587 ref 114.73759 gap 2.1425 CI95 [1.489 2.829] accuracy None
+hold+fresh+blind+audit adaptive windows 189 ppl 117.0662 ref 114.73759 gap 2.0295 CI95 [1.375 2.714] accuracy None
+adaptive vs scalar windows 189 ppl 117.0662 ref 117.19587 gap -0.1106 CI95 [-0.132 -0.089] accuracy None
+threshold 117.26181394442764
+extra bytes 20

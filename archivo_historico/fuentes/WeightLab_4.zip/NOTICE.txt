@@ -1,0 +1,8 @@
+WeightLab 4. Private exploratory experiment, December 20, 2026.
+prev/70_v4c.bin is derived from EleutherAI/pythia-70m, https://huggingface.co/EleutherAI/pythia-70m .
+Modified with lattice quantization, entropy coding, rank-one correction and frequency-based precision selection. Original model under Apache 2.0, see prev/LICENSE-Pythia.
+q/wl4.e8 is derived from Qwen/Qwen2.5-0.5B revision 060db6499f32faf8b98477b0a26969ef7d8b9987, https://huggingface.co/Qwen/Qwen2.5-0.5B .
+Copyright 2024 Alibaba Cloud. Original model under Apache 2.0, see LICENSE-QWEN.
+Modified by quantizing matrices to E8 and compressing symbols with rANS. Includes configuration and tokenizer.json from that snapshot.
+Both models are lossy. Neither developer endorses this work.
+Small token ID windows and training counts follow WikiText-2 raw v1, Merity et al., Pointer Sentinel Mixture Models, 2016, CC BY-SA 3.0, https://huggingface.co/datasets/Salesforce/wikitext , https://creativecommons.org/licenses/by-sa/3.0/ . See prev/data.py and prior.py for transformations. The excerpts and their derived data retain CC BY-SA 3.0.

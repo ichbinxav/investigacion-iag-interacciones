@@ -1,0 +1,8 @@
+WeightLab 9 · Órbitas. Pesos experimentales privados. Usar los programas de WeightLab_9_Orbitas.zip. Descomprimir las tres partes Qwen05, Qwen15 y Variantes en la misma carpeta para reconstruir las alternativas.
+Los dos archivos .qo son autónomos para el lector. Qwen05-utf.qo y Qwen15-utf.qo mantienen el interior comprimido de la referencia y protegen filas del vocabulario compartido. Se pueden transformar en las otras variantes con los archivos .bin y variant.py. Las alternativas y los programas de investigación no se suman al despliegue de un único modelo.
+Desde el directorio descomprimido de investigación, suponiendo estos archivos en ../pesos y tras instalar dependencias, ejecutar por ejemplo
+python deploy.py verify ../pesos/Qwen05-utf.qo test.npy
+python variant.py ../pesos s limited ../Qwen05-seleccion.qo
+python variant.py ../pesos b pickutf ../Qwen15-seleccion.qo
+python variant.py ../pesos b poolutf ../Qwen15-todas.qo
+El formato propio no es compatible directamente con llama.cpp. Licencia de origen y modificaciones en NOTICE y LICENSE-QWEN.
