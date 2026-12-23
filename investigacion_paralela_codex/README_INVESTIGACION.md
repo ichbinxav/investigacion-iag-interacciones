@@ -37,10 +37,13 @@ La intuición que falla: contar pares separados no mide si la observación es ne
 ```bash
 python3 experimento_decisiones.py
 python3 experimento_intervenciones.py
+python3 busca_or_homogeneo.py
+python3 experimento_pivotal.py
+python3 banco_lenguaje_insuficiente.py
 python3 -m unittest -v test_experimentos.py
 ```
 
-Python estándar, sin descargas ni dependencias. Se probaron cuatro comprobaciones pequeñas independientes; todas pasan.
+Python estándar, sin descargas ni dependencias. Se probaron cinco comprobaciones pequeñas independientes; todas pasan.
 
 ## Siguientes experimentos de esta rama
 
@@ -74,3 +77,16 @@ La regla pivotal **tampoco es óptima**: en el escenario de costes, su peor ejem
 **Lema condicionado para comprobar:** si la etiqueta de decisión no depende del bit i, los bits son independientes y leer i no cambia el coste de leer otros, existe una política óptima que no lee i. Prueba por simulación: su resultado no cambia ni la decisión ni la ley condicional de los otros bits; se elimina esa lectura y se siguen las mismas decisiones sorteando internamente un bit con su prior. Con bits correlacionados el argumento falla: el bit irrelevante para la fórmula puede informar sobre otro bit. Esto no es una novedad, es una condición necesaria al podar estados de Bellman.
 
 Antes de usar la conjetura OR en otro programa, contrastar las clases de funciones y garantías publicadas de SBFE y sus brechas de adaptatividad: https://arxiv.org/abs/2208.03810 y https://arxiv.org/abs/2507.05877.
+
+## Tercera tanda: insuficiencia del catálogo en un banco mínimo
+
+`banco_lenguaje_insuficiente.py` ejecuta un conjunto de hipótesis cerrado sobre dos entradas binarias x y a. Biblioteca: x, no x, a, no a. Dos leyes reservadas para esta prueba: x XOR a y x AND a. Sin ruido, cada consulta revela exactamente una salida.
+
+| Régimen | Leyes de biblioteca que quedan compatibles | Leyes ajenas detectadas |
+|---|---:|---:|
+| Pasivo: solo a=0, dos consultas | Las cuatro (su verdad sigue siendo compatible) | **0 de 2**; XOR parece x y AND parece a |
+| Con intervención: a=0 o a=1, hasta cuatro consultas | Las cuatro (no hay falsa alarma) | **2 de 2**; XOR en 3 consultas y AND en 4 |
+
+El éxito con intervención no demuestra que la máquina invente XOR o AND: solo descarta todas las cuatro leyes de su biblioteca. El resultado depende del catálogo, el orden de las consultas y ausencia de ruido. Con ruido, «ninguna ley consistente» necesita sustituirse por una prueba estadística con calibración independiente; tampoco puede prometerse detección si las intervenciones disponibles no distinguen los mecanismos.
+
+Para el objetivo IAG, distinguir formalmente tres etapas: **(1)** detectar lenguaje insuficiente, **(2)** proponer una representación nueva, **(3)** comprobar que predice intervenciones nuevas y transfiere. Este banco prueba solo la primera, en un caso de juguete.

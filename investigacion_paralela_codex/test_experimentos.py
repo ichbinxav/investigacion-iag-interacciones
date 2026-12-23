@@ -4,6 +4,7 @@ from fractions import Fraction
 from itertools import product
 from experimento_decisiones import solve, product_weight
 from experimento_intervenciones import outcome
+from banco_lenguaje_insuficiente import episode, QUERIES, TRUTHS
 
 
 class Experimentos(unittest.TestCase):
@@ -32,6 +33,12 @@ class Experimentos(unittest.TestCase):
         exact, pair_rule = solve(worlds, labels, weights=weights)
         self.assertEqual(exact[0], Fraction(183, 64))
         self.assertEqual(pair_rule[0], Fraction(31, 8))
+
+    def test_outside_catalogue_needs_intervention(self):
+        passive = tuple(q for q in QUERIES if q[1] == 0)
+        for name in ('xor', 'and_'):
+            self.assertEqual(episode(TRUTHS[name], passive)['status'], 'compatible')
+            self.assertEqual(episode(TRUTHS[name], QUERIES)['status'], 'outside')
 
 
 if __name__ == '__main__':
