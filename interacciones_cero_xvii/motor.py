@@ -6,7 +6,7 @@ lib=ct.CDLL(str(Path(__file__).with_name('libmotor.so')))
 p=ct.c_void_p
 lib.rank.argtypes=[ct.c_int]+[p]*2+[p]*4+[p]*2+[p]*3;lib.rank.restype=ct.c_int
 # Ruido numérico cubierto: para suma de 512 productos dobles de FP32,
-# gamma_(2*512) < 2^-43. Se usan cotas más grandes y redondeo hacia fuera.
+# gamma_(2*512) < 2^-42; para productos exactos gamma_512 < 2^-43. Se usan cotas más grandes y redondeo hacia fuera.
 def up(a):return np.nextafter(a,np.inf)
 def norm(a):
     # error relativo de suma de cuadrados y raíz de 512 términos, muy por debajo de 2^-40
@@ -65,7 +65,7 @@ class Index:
         v=x.astype('d');h=float(np.float32(v@self.ud))
         # h is arbitrary chosen pivot, not required exact.
         v=v-h*self.ud
-        # Bound component error of v <= 2^-30 in domain |h|<=2^19
+        # Bound component error of v <= 2^-30 in domain |h|<=1024
         if not (abs(h)<=1024):raise ValueError("fuera del dominio acelerado")
         y=self.B@v
         # bound of every y error including v rounding, <= 2^-18 by L1
