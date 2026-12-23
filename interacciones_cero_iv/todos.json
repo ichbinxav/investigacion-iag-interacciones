@@ -1,0 +1,46 @@
+{
+  "fresh": {
+    "lote": {
+      "total": 4096,
+      "vs_directa": [],
+      "vs_lote_fp32": []
+    },
+    "incremental": {
+      "total": 4096,
+      "vs_directa": [],
+      "vs_lote_fp32": []
+    }
+  },
+  "audit": {
+    "lote": {
+      "total": 3968,
+      "vs_directa": [],
+      "vs_lote_fp32": [
+        [
+          8,
+          102,
+          5249,
+          2264
+        ],
+        [
+          19,
+          85,
+          806,
+          1495
+        ]
+      ]
+    },
+    "incremental": {
+      "total": 3968,
+      "vs_directa": [],
+      "vs_lote_fp32": [
+        [
+          8,
+          102,
+          2264,
+          5249
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "fresh": {
+    "directa": {
+      "carga": 0.7843348909955239,
+      "generar": 12.119347587002267,
+      "total": 12.90368247799779,
+      "huella": "b9494c2273e658fdfbd3e532d2b5f0daa85a1a74b0b216a67c5f35ac0ed59be1"
+    },
+    "cascada": {
+      "carga": 0.9255706090043532,
+      "generar": 9.10368830999505,
+      "total": 10.029258918999403,
+      "huella": "b9494c2273e658fdfbd3e532d2b5f0daa85a1a74b0b216a67c5f35ac0ed59be1"
+    },
+    "prioridad": {
+      "carga": 0.84533841299708,
+      "generar": 9.043663613003446,
+      "total": 9.889002026000526,
+      "huella": "b9494c2273e658fdfbd3e532d2b5f0daa85a1a74b0b216a67c5f35ac0ed59be1"
+    }
+  },
+  "audit": {
+    "prioridad": {
+      "carga": 0.7625677260002703,
+      "generar": 8.776350227999501,
+      "total": 9.538917953999771,
+      "huella": "e5caf126c18c532b0ffb98f1df0f059c9062cf620900b92a57f2075d4d8b8e3c"
+    },
+    "cascada": {
+      "carga": 0.7822851320015616,
+      "generar": 9.11044859199319,
+      "total": 9.892733723994752,
+      "huella": "e5caf126c18c532b0ffb98f1df0f059c9062cf620900b92a57f2075d4d8b8e3c"
+    },
+    "directa": {
+      "carga": 0.6624290769977961,
+      "generar": 12.707646271999693,
+      "total": 13.370075348997489,
+      "huella": "e5caf126c18c532b0ffb98f1df0f059c9062cf620900b92a57f2075d4d8b8e3c"
+    }
+  }
+}

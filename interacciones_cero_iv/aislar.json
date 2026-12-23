@@ -1,0 +1,62 @@
+[
+  {
+    "datos": "fresh",
+    "ventana": 0,
+    "posicion": 81,
+    "lote": [
+      752,
+      752,
+      752
+    ],
+    "incremental": [
+      7259,
+      7259,
+      7259
+    ]
+  },
+  {
+    "datos": "audit",
+    "ventana": 2,
+    "posicion": 45,
+    "lote": [
+      275,
+      275,
+      275
+    ],
+    "incremental": [
+      13,
+      13,
+      13
+    ]
+  },
+  {
+    "datos": "audit",
+    "ventana": 8,
+    "posicion": 102,
+    "lote": [
+      5249,
+      2264,
+      2264
+    ],
+    "incremental": [
+      2264,
+      5249,
+      5249
+    ]
+  },
+  {
+    "datos": "audit",
+    "ventana": 19,
+    "posicion": 85,
+    "lote": [
+      806,
+      1495,
+      1495
+    ],
+    "incremental": [
+      1495,
+      1495,
+      1495
+    ]
+  }
+]

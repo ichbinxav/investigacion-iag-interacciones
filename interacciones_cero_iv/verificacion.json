@@ -1,0 +1,12 @@
+{
+  "fresh": {
+    "posiciones": 4096,
+    "discrepancias": 1,
+    "max_abs": 0.016674041748046875
+  },
+  "audit": {
+    "posiciones": 3968,
+    "discrepancias": 3,
+    "max_abs": 0.017017364501953125
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "partes": [
+    {
+      "validos": 1033641,
+      "ambiguos": 2360,
+      "separadas": 20319,
+      "union": 12424,
+      "juntas": 12159,
+      "minimo": 6818,
+      "optimos_ambiguos": 803,
+      "errores": 0
+    },
+    {
+      "validos": 1015639,
+      "ambiguos": 1549,
+      "separadas": 11700,
+      "union": 7398,
+      "juntas": 7264,
+      "minimo": 4275,
+      "optimos_ambiguos": 599,
+      "errores": 0
+    }
+  ],
+  "total": {
+    "validos": 2049280,
+    "ambiguos": 3909,
+    "separadas": 32019,
+    "union": 19822,
+    "juntas": 19423,
+    "minimo": 11093,
+    "optimos_ambiguos": 1402,
+    "errores": 0
+  }
+}

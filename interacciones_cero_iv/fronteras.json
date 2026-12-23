@@ -1,0 +1,6 @@
+{
+  "pruebas": 384,
+  "cambios_fp32": 221,
+  "errores_cascada": 0,
+  "errores_prioridad": 0
+}

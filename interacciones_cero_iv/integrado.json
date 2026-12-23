@@ -1,0 +1,29 @@
+{
+  "overhead_s": 1.3069983169989428,
+  "arrays": {
+    "entrada": 19721548,
+    "capas": 75661312,
+    "salida": 21363596
+  },
+  "bytes": 116746456,
+  "base": 281706496,
+  "kv": 6291456,
+  "fresh": {
+    "segundos": 10.436673802003497,
+    "huella": "b9494c2273e658fdfbd3e532d2b5f0daa85a1a74b0b216a67c5f35ac0ed59be1",
+    "tokens": 1024,
+    "refinamientos": [
+      17877,
+      260
+    ]
+  },
+  "audit": {
+    "segundos": 10.022289454995189,
+    "huella": "e5caf126c18c532b0ffb98f1df0f059c9062cf620900b92a57f2075d4d8b8e3c",
+    "tokens": 992,
+    "refinamientos": [
+      18268,
+      235
+    ]
+  }
+}

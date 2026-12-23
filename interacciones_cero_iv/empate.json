@@ -1,0 +1,26 @@
+{
+  "cascada": {
+    "estados": 101,
+    "errores": 0,
+    "nulo": [
+      0,
+      0
+    ],
+    "total": [
+      360,
+      1
+    ]
+  },
+  "prioridad": {
+    "estados": 101,
+    "errores": 0,
+    "nulo": [
+      0,
+      0
+    ],
+    "total": [
+      243,
+      2
+    ]
+  }
+}

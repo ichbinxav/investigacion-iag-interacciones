@@ -1,0 +1,13 @@
+{
+  "n": 1536,
+  "minimo": 32135,
+  "pasos": 32270,
+  "segunda": 31860,
+  "exactas": 410,
+  "excesos": [
+    1401,
+    135,
+    0
+  ],
+  "errores": 0
+}
