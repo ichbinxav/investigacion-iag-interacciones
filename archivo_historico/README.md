@@ -28,6 +28,6 @@ Sin destino solo verifica las huellas SHA-256. Para restaurar un paquete añade 
 ## Cobertura y límites
 
 - base.tsv contiene los 647 originales únicos de la primera búsqueda. extra.tsv añade 1.346. Columnas de paquete, ruta, SHA-256, bytes e índice automático. Se leyeron los contenidos por programa. Solo se revisaron y ejecutaron pruebas seleccionadas.
-- rutas.tsv recompone 7.969 rutas con duplicados por paquete. Los documentos sueltos se consultan también en fuentes/Documentos. files.json registra las huellas de 188 ficheros de Biblioteca. PENDIENTES.tsv identifica los otros 21 de 209, principalmente paquetes de pesos, con enlaces privados.
+- rutas.tsv recompone 7.969 rutas con duplicados por paquete. Los documentos sueltos se consultan también en fuentes/Documentos. files.json registra las huellas de los 209 archivos de Biblioteca. Se completó la lectura de los 21 inicialmente pendientes. Los binarios grandes siguen en Biblioteca.
 - originales contiene una selección de ZIP íntegros. El árbol de texto conserva código y documentación reconocidos en UTF-8 de hasta 3 MB, con búsqueda en ZIP anidados hasta profundidad 3 y límite de 200 MB por ZIP anidado. No incluye sistemáticamente datos, JSON, CSV, binarios, pesos ni registros de ejecución. Consultar el índice de Biblioteca para recuperar dependencias. No se localizaron paquetes completos independientes de XXXIII, XLIII y LV en lo revisado.
 - Mantener cerrados los exámenes reservados y phi_core/universos. No modificar agente_conjunto. Conservar las fuentes intactas y trabajar en copias.

@@ -2,6 +2,12 @@
 
 El objetivo histórico cambia según qué información esté disponible y qué salida se quiera conservar. Empezar por III para imágenes, V para el diseño general, VII para las cadenas, IX y XI para sensores, XXXVIII y XLIV para las consultas robustas, y WeightLab 23 para la cuantización conjunta.
 
+## Cobertura comprobada
+
+Se calcularon las huellas SHA-256 de los 209 ficheros localizados (14.457.036.201 bytes). leidos.tsv identifica cada uno. inventario.tsv contiene 9.854 entradas de primer nivel de los ZIP, con nombre del paquete, ruta, tamaño sin comprimir y CRC32. Los archivos pesados de pesos se conservan en Biblioteca. Los enlaces privados requieren acceso del titular.
+
+Se restauraron 2.113 contenidos del primer lote y 52 del segundo, con 8 comunes, en total 2.157 anexos distintos entre los dos ZIP. Hay duplicados respecto a otros paquetes originales. Se comparó el ZIP reconstruido de WL23 con el de Biblioteca y se ejecutaron sha256sum -c MANIFEST.sha256, la compilación indicada en reproducir.sh y verificar.py data desde la copia restaurada. Véase WL23.out. No se repitió el entrenamiento ni la búsqueda completa.
+
 ## Cómo usar los archivos
 
 Desde la raíz del repositorio con Python 3.9 o posterior, elegir rutas nuevas.

@@ -1,0 +1,21 @@
+data/H17.alt: OK
+data/LICENSE-QWEN: OK
+data/fair20.npz: OK
+data/norm.bf16: OK
+data/teacher20.npy: OK
+independent.bin: OK
+joint0.5.bin: OK
+audit.py: OK
+codec.py: OK
+compact.py: OK
+control.py: OK
+experimento.py: OK
+replica.py: OK
+verificar.py: OK
+codec.cpp: OK
+compact.json: OK
+control.json: OK
+replica.json: OK
+results.json: OK
+joint0.5 0.20524105 1146512
+independent 0.23323129 1146512
