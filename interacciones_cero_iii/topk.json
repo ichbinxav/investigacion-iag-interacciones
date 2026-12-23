@@ -1,0 +1,55 @@
+{
+  "controles": [
+    27344,
+    2457,
+    199
+  ],
+  "meteo": {
+    "n": 144,
+    "k": 5,
+    "resolucion": 10,
+    "registros": 473328,
+    "bloques": 3287,
+    "consultas": 15420,
+    "minimo": 15392,
+    "optimos": 3262,
+    "exceso_maximo": 3,
+    "errores": 0
+  },
+  "saale": {
+    "n": 144,
+    "k": 5,
+    "resolucion": 10,
+    "registros": 471456,
+    "bloques": 3274,
+    "consultas": 12309,
+    "minimo": 12265,
+    "optimos": 3235,
+    "exceso_maximo": 2,
+    "errores": 0
+  },
+  "jacksboro": {
+    "n": 256,
+    "k": 8,
+    "resolucion": 10,
+    "registros": 138496,
+    "bloques": 541,
+    "consultas": 1042,
+    "minimo": 1032,
+    "optimos": 531,
+    "exceso_maximo": 1,
+    "errores": 0
+  },
+  "foto": {
+    "n": 256,
+    "k": 8,
+    "resolucion": 16,
+    "registros": 307200,
+    "bloques": 1200,
+    "consultas": 27422,
+    "minimo": 27419,
+    "optimos": 1198,
+    "exceso_maximo": 2,
+    "errores": 0
+  }
+}

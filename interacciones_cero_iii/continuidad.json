@@ -1,0 +1,20 @@
+{
+  "8000": {
+    "primera": 5743,
+    "segunda": 3122,
+    "total": 8865,
+    "errores": 0
+  },
+  "7000": {
+    "primera": 12057,
+    "segunda": 7220,
+    "total": 19277,
+    "errores": 0
+  },
+  "9000": {
+    "primera": 2519,
+    "segunda": 1358,
+    "total": 3877,
+    "errores": 0
+  }
+}
