@@ -1,0 +1,8 @@
+{
+  "factors": 131072,
+  "variables": 1048576,
+  "queries": 529095,
+  "worst_excess": 229376,
+  "seconds": 0.5663374700015993,
+  "compile": 0.38817320200178074
+}
