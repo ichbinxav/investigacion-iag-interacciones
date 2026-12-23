@@ -1,0 +1,23 @@
+Chicago raw, complete 1640718 1640718
+Chicago 1640718 42 70
+['Chicago', 7200, 1, 1640718, 24114, 70, 42, 1, 118, 118, 1, 1, 55, 0, 0, 0] ['-(start_time - end_time)'] ['-(start_time - end_time)']
+['Chicago', 14400, 1, 1640718, 4296, 70, 42, 1, 65, 65, 1, 1, 5, 1, 0, 0] ['-(start_time - end_time)'] ['-(start_time - end_time)']
+['Chicago', 3600, 1, 1640718, 88397, 70, 42, 1, 345, 345, 1, 1, 292, 0, 0, 0] ['-(start_time - end_time)'] ['-(start_time - end_time)']
+Jena 420551 46 102
+['Jena', 25, 1, 420551, 117, 102, 46, 1, 70, 70, 1, 1, 9, 0, 0, 0] ['+(rh (%) * VPmax (mbar))'] ['+(rh (%) * VPmax (mbar))']
+['Jena', 24, 1, 420551, 203, 102, 46, 2, 89, 89, 1, 1, 11, 0, 0, 0] ['+(rh (%) * VPmax (mbar))'] ['+(rh (%) * VPmax (mbar))']
+['Jena', 22, 1, 420551, 897, 102, 46, 5, 146, 146, 1, 1, 51, 0, 0, 0] ['+(rh (%) * VPmax (mbar))'] ['+(rh (%) * VPmax (mbar))']
+Energia 2049280 8 24
+['Energia', 8, 1, 2049280, 367, 24, 8, 6, 133, 2049280, 0, 0, '', '', 0, 0] [] []
+['Energia', 7, 1, 2049280, 1623, 24, 8, 6, 101, 101, 1, 0, '', '', 19, 106] ['+(Global_intensity)'] []
+['Energia', 6, 1, 2049280, 5489, 24, 8, 9, 283, 283, 1, 0, '', '', 2, 1402] ['+(Global_intensity)'] []
+['Energia', 8, 10, 2049280, 367, 24, 8, 6, 710, 710, 1, 1, 617, 0, 0, 0] ['+(Voltage * Global_intensity)'] ['+(Voltage * Global_intensity)']
+['Energia', 7, 10, 2049280, 1623, 24, 8, 6, 1571, 1571, 3, 3, 1328, 0, 0, 0] ['+(Global_intensity)', '-(Global_reactive_power - Global_intensity)', '+(Voltage * Global_intensity)'] ['+(Global_intensity)', '-(Global_reactive_power - Global_intensity)', '+(Voltage * Global_intensity)']
+['Energia', 6, 10, 2049280, 5489, 24, 8, 9, 5240, 5240, 1, 1, 4260, 0, 0, 0] ['+(Voltage * Global_intensity)'] ['+(Voltage * Global_intensity)']
+['Energia', 8, 50, 2049280, 367, 24, 8, 7, 9443, 9443, 4, 4, 9408, 0, 0, 0] ['+(Global_intensity)', '+(Global_reactive_power + Global_intensity)', '-(Global_reactive_power - Global_intensity)', '+(Voltage * Global_intensity)'] ['+(Global_intensity)', '+(Global_reactive_power + Global_intensity)', '-(Global_reactive_power - Global_intensity)', '+(Voltage * Global_intensity)']
+['Energia', 7, 50, 2049280, 1623, 24, 8, 7, 24206, 24206, 4, 4, 24150, 0, 0, 0] ['+(Global_intensity)', '+(Global_reactive_power + Global_intensity)', '-(Global_reactive_power - Global_intensity)', '+(Voltage * Global_intensity)'] ['+(Global_intensity)', '+(Global_reactive_power + Global_intensity)', '-(Global_reactive_power - Global_intensity)', '+(Voltage * Global_intensity)']
+['Energia', 6, 50, 2049280, 5489, 24, 8, 9, 62207, 62207, 4, 4, 62158, 0, 0, 0] ['+(Global_intensity)', '+(Global_reactive_power + Global_intensity)', '-(Global_reactive_power - Global_intensity)', '+(Voltage * Global_intensity)'] ['+(Global_intensity)', '+(Global_reactive_power + Global_intensity)', '-(Global_reactive_power - Global_intensity)', '+(Voltage * Global_intensity)']
+Vuelos 327346 35 70
+['Vuelos', 180, 1, 327346, 3897, 70, 35, 8, 218, 327346, 0, 0, '', '', 0, 0] [] []
+['Vuelos', 120, 1, 327346, 10200, 70, 35, 8, 323313, 327346, 0, 0, '', '', 0, 0] [] []
+['Vuelos', 240, 1, 327346, 1571, 70, 35, 8, 129, 327346, 0, 0, '', '', 0, 0] [] []

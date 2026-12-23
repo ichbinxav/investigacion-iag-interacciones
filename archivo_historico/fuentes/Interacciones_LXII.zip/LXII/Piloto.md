@@ -1,0 +1,19 @@
+# Piloto de empresa propuesto • ejecución en sombra
+
+## Hipótesis que queda por vender
+
+En un asistente interno en inglés que ya recupera de dos a diez documentos y dispone de fuentes rastreables, un controlador puede elegir el volumen útil de contexto por pregunta. El posible valor está en evitar gastos de inferencia manteniendo las respuestas evaluadas, con visibilidad sobre qué se perdió. El cliente ideal ya registra los costes y puede mantener un control en paralelo. Evitar usos de alta consecuencia, equipos sin trazabilidad y cargas con una caché de contexto completo muy rentable. No se ha contactado a empresas ni se acredita intención de pago.
+
+## Comparación mínima
+
+Acordar con el equipo de producto y el responsable de datos un entorno local aislado y un presupuesto. En la primera semana documentar permisos, eliminación de datos, versiones, costes efectivos y clasificar la severidad de los errores. En la segunda, congelar un conjunto de desarrollo y una calibración por familias de documentos. No exponer respuestas ni etiquetas al selector. Mantener el tráfico real inalterado. En las semanas tercera y cuarta evaluar en paralelo la solución de producción, un corte simple entrenado por documentos, uno por títulos, un reranker, LLMLingua-2 en su mejor configuración elegida en desarrollo y LXII. Las rutas que hacen varias llamadas requieren el mismo índice y la misma calidad de candidatos iniciales. Registrar el presupuesto de toda la trayectoria, no solo el último prompt. Si el producto ya usa recuperación adaptativa, esa ruta completa es el rival económico.
+
+El selector matched de la investigación recibe del híbrido cuánto puede gastar. Es útil para aislar el orden pero el piloto debe incluir una alternativa autónoma que estime por sí misma cuánto enviar. Comparar métodos a igual calidad objetivo y a igual coste medio. En cada solicitud conservar localmente un ID seudónimo, el dominio y fecha, hash de instantánea, IDs autorizados de candidatos y retenidos, modelo y versión, plantilla, tokens cobrados de entrada, caché y salida, reintentos, herramientas, tiempos de servidor y CPU, denominación y tarifa aplicable. No guardar en servicios de terceros preguntas ni materiales sin permiso.
+
+## Garantía y criterios
+
+Evaluar las respuestas por dos revisores ciegos al método, con reglas para alias, precisión, citas y gravedad. Resolver discrepancias por un tercer revisor. Separar ausencia de documentos, pérdida de evidencia y fallo de interpretación con evidencia íntegra. Medir cobertura del recuperador original en una muestra anotada desde el corpus completo. Revisar casos límite en varios idiomas sin extrapolar el resultado inglés.
+
+Una puerta propuesta es un límite inferior unilateral del 95 % para la diferencia de exactitud superior a −1 punto, ningún daño crítico observado y menos del 1 % de pérdidas entre aciertos originales bajo un límite estadístico superior. Si existen cero pérdidas en n aciertos independientes, la cota superior unilateral exacta al 95 % es 1−0,05^(1/n). Para bajarla del 1 % hacen falta al menos 299 aciertos independientes, no 299 preguntas cualesquiera. Estimar potencia para la comparación pareada antes del ensayo. Si se repiten documentos o clientes, planificar por bloques y usar intervalos por conglomerados. Un margen para la media no protege cada respuesta.
+
+Exigir por separado reducción de entrada mayor del 50 %, coste neto al menos 20 % menor que el mejor rival admisible, ausencia de degradación de latencia p95 por encima de lo convenido y condiciones de retorno a contexto completo. Incluir recalibración, integración y mantenimiento. No activar si el modelo de producción o el índice cambian sin reevaluación. Si una petición no cabe o contiene información crítica solicitar revisión. Un posible piloto pagado se puede presupuestar con una parte fija para medición y otra dependiente de ahorro auditado. No hay cifra de contrato ni royalties validados.

@@ -1,0 +1,6 @@
+one ignored case at 1 would give one more omission
+['Chicago', 7200, 1, 1640718, 24114, 70, 42, 1, 118, 118, 1, 1, 55, 0, 0, 0] survivors ['-(start_time - end_time)'] true ['-(start_time - end_time)'] unresolved [] [('-(start_time - end_time)', 2, 7200, 7200)]
+one ignored case at 1 would give one more omission
+['Chicago', 14400, 1, 1640718, 4296, 70, 42, 1, 65, 65, 1, 1, 5, 1, 0, 0] survivors ['-(start_time - end_time)'] true ['-(start_time - end_time)'] unresolved ['-(from_station_id - to_station_id)'] [('-(start_time - end_time)', 2, 14400, 14402)]
+one ignored case at 1 would give one more omission
+['Chicago', 3600, 1, 1640718, 88397, 70, 42, 1, 345, 345, 1, 1, 292, 0, 0, 0] survivors ['-(start_time - end_time)'] true ['-(start_time - end_time)'] unresolved [] [('-(start_time - end_time)', 2, 3600, 3600)]

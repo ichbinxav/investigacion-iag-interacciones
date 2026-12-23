@@ -1,0 +1,25 @@
+['taxi', 'XV', 26846311, 112179160, 400556, 112168088, 0, 0.00987]
+['electricidad', 'XV', 819712, 1229568, 154, 168, 0, 99.98634]
+['agricultura', 'XV', 210384, 262948, 5360, 16138, 0, 93.86266]
+['meteorologia', 'XV', 473342, 471485, 3731, 4388, 0, 99.06932]
+['aviacion', 'XV', 130938, 196408, 2488, 19543, 4, 90.04979]
+['forestal', 'XV', 232404, 348608, 1613, 28287, 0, 91.88573]
+['joyeria', 'XV', 21576, 32364, 983, 11434, 0, 64.67062]
+['acero', 'XV', 776, 1165, 41, 218, 1, 81.28755]
+['vino', 'XV', 2598, 3899, 125, 3876, 1, 0.58989]
+['inmobiliario', 'XV', 8256, 12384, 605, 12384, 0, 0.0]
+['banca', 'XV', 18084, 27127, 3192, 27127, 0, 0.0]
+                                   prueba  consultas  omitidos  ahorro_pct
+modelo                                                                    
+AdaBoostClassifier              114765116  114741934        10     0.00000
+CorteSimple                     114765116  111849187        13    82.83262
+DecisionTreeClassifier          114765116  114765116         0     0.00000
+ExtraTreesClassifier            114765116  112345591        17    80.76866
+GaussianNB                      114765116  111858494        62    82.83262
+HistGradientBoostingClassifier  114765116  114276707        11     0.00000
+KNeighborsClassifier            114765116  113068722         0     0.00000
+LinearDiscriminantAnalysis      114765116  112295576        12    82.83262
+LogisticRegression              114765116  112295576        12    82.83262
+QuadraticDiscriminantAnalysis   114765116  111850469        26    82.83262
+RandomForestClassifier          114765116  113535943         0     0.00000
+XV                              114765116  112291651         6    81.28755

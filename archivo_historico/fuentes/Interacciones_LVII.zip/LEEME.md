@@ -1,0 +1,42 @@
+# Interacciones LVII · Investigación privada
+
+## Decisión
+
+El hallazgo útil es que se puede comprobar en 111 lecturas ya adquiridas si una propuesta cae en la familia discreta cubierta por la demostración. La búsqueda rápida resolvió los ensayos. La cota no limita su tiempo ni garantiza que encuentre siempre un testigo. En el caso matricial la proyección aleatoria es conocida. No hay ahorro facturado, patente acreditada ni superioridad frente a todos los algoritmos especializados.
+
+## Demostración para una señal fija
+
+Sea x un vector real de 256 componentes con soporte de tamaño s≤15 y módulos activos en [80,120]. A tiene 111 filas independientes de bits independientes equiprobables. El objeto está fijado antes de elegir A. Cada y corresponde a una suma con error total de módulo ≤1 salvo hasta cuatro respuestas arbitrarias. Una máscara binaria no implica una única exposición. La garantía presupone aritmética exacta en la comprobación, sin saturación de lecturas válidas. Dejar margen para redondeo o contabilizarlo en la unidad de error.
+
+Construir candidatos de hasta 15 posiciones con signo y módulos 82,5 + 5j, j de 0 a 7. Aceptar si |Az−y|≤38,5 en al menos 107 filas. Redondear el verdadero x al centro de cada celda altera cada suma en como máximo 15·2,5. Por eso existe siempre un candidato aceptable. Si se acepta un soporte distinto, |A(x−z)|≤39,5 en al menos 103 filas, descontando cuatro fallos y cuatro discrepancias.
+
+Fijar un candidato distinto en soporte. Sean q las posiciones comunes, w las nuevas y r las comunes con signo opuesto. Hay h=s−q+w+r coordenadas con módulo de diferencia ≥80. Condicionando en los demás bits de una fila e invirtiendo los bits de los coeficientes negativos queda una suma con coeficientes positivos más una constante. Los subconjuntos que caen en el intervalo de longitud 79 son incomparables por inclusión. Por Sperner, la probabilidad por fila no excede p=C(h,floor(h/2))/2^h. Se puede demostrar contando permutaciones de h elementos, pues cada cadena de prefijos contiene a lo sumo un subconjunto admisible y cada conjunto de tamaño j aparece en j!(h−j)! cadenas.
+
+Para m filas, la probabilidad del evento necesario se acota por T(h)=Σ de i=0 a 8 de C(m,i)(1−p)^i p^(m−i). Para cada s sumar T(h) multiplicado por C(s,q) C(256−s,w) C(q,r) 8^q 16^w, con q de 0 a s, w de 0 a 15−q, r de 0 a q y s−q+w positivo. Esto cuenta cada candidato con soporte incorrecto. Tomar máximo sobre s, sin sumar sobre los verdaderos objetos. grid.bound acumula enteros con denominador común 2^(30m) y compara antes de redondear. El peor s es 13 para 111, con cota 0,00076787739. Para 110 el límite supera 0,001, lo cual no prueba imposibilidad. La garantía es por señal fija y aleatoriedad nueva, no uniforme para todos los objetos que se elijan tras ver A. Tampoco es riesgo condicionado a que el buscador rápido conteste. No garantiza amplitudes exactas ni la corrección de un signo aislado.
+
+## Ejecución y límites
+
+Python 3.12. Desde este directorio ejecutar con OPENBLAS_NUM_THREADS=1 y OMP_NUM_THREADS=1, en orden, python solve.py, grid.py, validate.py, exact.py, stress.py, hpc.py, transfer.py y summary.py, anteponiendo python a cada archivo. CSV originales y protocolos locales incluidos. Las duraciones varían con la máquina y la carga. Los scripts sobrescriben resultados con el mismo nombre. Hacer copia antes de reproducir. LVI se incluye intacto como antecedente. No se recuperó LV ni el histórico completo. Las pruebas nuevas son independientes del código de LV.
+
+Acquire utiliza A nueva por mapa. Infer prueba correlaciones y mínimos cuadrados, luego residuos truncados con descarte de cuatro y finalmente programación lineal que minimiza norma uno de señal más 0,25 veces norma uno de errores. Certify redondea y comprueba la desigualdad anterior. Optimize detiene la búsqueda en el primer testigo válido. Ningún intento compra nuevas lecturas. El ensayo inicial trials.csv con salida continua fue desarrollo y no recibe la garantía de la rejilla. grid.csv compara tres variantes con el mismo test final. En 600 casos cada una, el método básico se abstuvo 133 veces, el truncado 4 y el lineal ninguna. No son implementaciones oficiales de terceros.
+
+validation.csv contiene 300 señales generadas, cada una evaluada en cinco escenarios, con 1, 8 o 15 cambios. La columna mode indica limpio, valores extremos, desviación moderada, ocultación parcial o inversión de cuatro lecturas. El ensayo usa verify111, con recorte solo durante los intentos rápidos y LP sobre datos originales. La interfaz locate de exact.py recorta todas las entradas al rango físico antes de procesar. Es una variante que conserva la prueba porque ninguna lectura válida sale del rango. stress.csv usa esa interfaz en 120 casos adicionales con pares compensados y ruido correlacionado, soporte fijo, sin fallos de localización ni abstenciones observados. El límite cubre el error de una respuesta incorrecta aunque se prueben varios métodos sobre las mismas filas, pues ya cuenta todos los candidatos posibles. Un candidato puede verificarse en O(111·15) sumando columnas activas. La búsqueda completa de emergencia en exact.py solo se ensayó en cinco dimensiones. Hasta 7,74·10^41 candidatos en el problema completo. Para uso práctico mantener complete=False y devolver abstención. No atribuir el tiempo mediano a la enumeración. El tiempo de validate.py incluye decodificación y comprobación, excluye crear A, simular mediciones y transporte.
+
+## Descubrir, comprobar y reparar
+
+Para un producto AB entregado como C se puede comprobar C R=A(B R). Una fila de error fija no nula tiene probabilidad ≤1/65536 de anularse frente a la columna aleatoria uniforme entera, condicionando en todas las entradas menos una. Para reparar hasta 15 filas la unión da ≤15/65536, bajo aritmética exacta y verificador fiable. Las filas detectadas se recalculan. El control de dos momentos es determinista si hay a lo sumo dos errores por fila en columnas diferentes, pues las dos ecuaciones tienen determinante no nulo. Por tanto las garantías difieren. El control de suma simple falla con pares opuestos. La comprobación de una propuesta puede costar mucho menos que descubrirla cuando formar la salida exige muchos productos por entrada y los datos están disponibles en local.
+
+hpc.csv repite Gram en cinco matrices. transfer.csv aplica la misma política a cinco tareas distintas. Datos de sklearn cuantizados, enteros pequeños representables en float64. Errores inyectados tras el producto, nunca fallos físicos. Tres repeticiones por escenario, diez semillas. En matrices de menos de 15 filas se modifica como máximo el número de filas disponible. Medianas de prueba y selección en summary.txt. El selector usa las primeras cinco semillas para elegir entre repetir, proyección y momentos, y evalúa las cinco restantes sobre la misma matriz. Son tareas de cálculo, no cinco pilotos industriales. En dígitos la proyección tarda 3,805 ms frente a 11,398 al repetir y 7,593 con momentos. En las otras cuatro conviene repetir. Los tiempos cubren verificación y reparación, no el cálculo original, energía, transferencias o integración. Si se añade el mismo coste inicial a ambos, el ahorro relativo baja. No hay superioridad frente al propio método de proyección ni euros observados.
+
+## Transferencia y propiedad intelectual
+
+Priorizar para revisión la combinación concreta de partición por solapamiento, umbral de rejilla y búsqueda con verificación común. La idea de recuperar señales y corrupciones con penalización conjunta tiene antecedentes. La reparación de productos y las sumas de comprobación también. Estudiar con un especialista si una implementación que conmute físicamente entre adquisición y cómputo, manteniendo las máscaras y un presupuesto de error, presenta diferencias técnicas. Falta comparar reivindicaciones, prioridad, jurisdicción, efecto técnico y libertad de explotación. No divulgar antes de esa revisión. Ninguna solicitud presentada. La línea de descubrimiento frente a certificación sigue abierta para XLIV y XLV. No se ha reproducido la estabilización ni acreditado su novedad.
+
+Fuentes de contraste
+
+- https://arxiv.org/abs/1104.1041
+- https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ITCS.2020.56
+- https://researcher.itu.dk/ws/portalfiles/portal/82367778/210583dcf7d6eb50d1c9aa65099011e66b17.pdf
+- https://patents.google.com/patent/US11853156B2/en
+- https://patents.google.com/patent/US9275294B2/en
+- https://scikit-learn.org/stable/datasets/toy_dataset.html

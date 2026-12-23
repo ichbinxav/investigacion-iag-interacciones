@@ -1,0 +1,19 @@
+# Interacciones AI · Anexo privado a LIX
+
+## Advertencia sobre la ejecución parcial
+
+La revisión automática rechazó la ejecución de ai.py por una conexión de telemetría hacia un destino externo no autorizado, sin información suficiente para identificar su contenido. Se detuvo también restricted.py. No se sabe qué se transmitió. Los prompts de estas pruebas usan IDs públicos y etiquetas de color artificiales. No se usaron documentos de empresa como prompts. No volver a ejecutar esos dos programas sin revisar las dependencias, telemetría y permisos de red en un entorno aislado. Se conservan como texto de auditoría. Para resumir los CSV ejecutar únicamente python analyze.py, que solo usa la biblioteca estándar y ficheros locales. models.sha256 identifica los pesos y el tokenizador de Xenova/flan-t5-small en Hugging Face. No se incluyen los pesos.
+
+## Resultado con garantía para preguntas de umbral
+
+Se completaron 78 preguntas estructuradas sobre 13 propiedades del conjunto Wine de sklearn y 6 cuotas por propiedad. Para cada una se conoce N=178, el umbral (media calculada sobre la tabla) y la cuota k. Una contestación positiva requiere k índices distintos que cumplan. Una negativa requiere N−k+1 que incumplan. Es suficiente por conteo. Es necesario si el umbral se toma como dado y los bits omitidos pueden completarse arbitrariamente, pues con menos testigos se pueden completar de las dos formas. El protocolo valida testigos respecto a la tabla de confianza. Hacen falta una instantánea completa, identidad de filas y valores auténticos. Si se altera la tabla o hay duplicados, este certificado deja de bastar.
+
+El texto íntegro sumó 52.447 tokens del tokenizador de FLAN-T5. Enviar el prefijo hasta poder decidir sumó 21.279 (−59,43 %). Enviar solo los testigos sumó 12.066 (−76,99 % frente al total, −43,30 % frente al prefijo). Se contaron textos, no se pasaron estos recuentos al generador. El límite mínimo es de filas testigo, no de tokens. Se accedió a los datos localmente para seleccionar. SQL puede calcular directamente estas respuestas sin generar lenguaje. Los números no acreditan ahorro de lecturas, precio API o razonamiento. Las 78 preguntas comparten datos.
+
+## Prueba de recuperación de contexto con un modelo de lenguaje
+
+Se obtuvo una parte de los dos ensayos previstos. Se incluyen incluso los grupos incompletos. Para comparar, audit.log conserva solo identificadores que tienen las cuatro condiciones. El CSV libre tiene 223 salidas y 55 grupos completos, el restringido 244 salidas y 61 grupos. Las últimas cifras de audit.log en el ensayo libre son un marcador cero porque no se hizo validación correctora en ese ensayo.
+
+En libre, la coincidencia literal fue 0/55 con tabla completa y 2/55 con clave, por lo que el formato no sirve como demostración de calidad. En restringido, elegir entre los tres primeros tokens posibles obtuvo 32/61 con tabla completa, 19/61 con cuatro filas que incluían la clave, 28/61 con la única fila relevante y 25/61 con cuatro aleatorias. El contexto bajó de 5.735 a 1.210 tokens en los 61 casos, pero hubo cuatro aciertos menos. La media de tiempo local del modelo bajó de 47,99 a 23,85 ms. Ensayo parcial de CPU, sin independencia entre contextos y sin demostrar no inferioridad. Los contadores son del modelo local. No se obtuvo un recuento verificado con o200k_base.
+
+La consulta directa por ID resolvió los 61 casos sin generación. Verificar y sustituir un resultado incorrecto devolvió la misma respuesta. En este banco la opción preferible es consulta directa. La posible utilidad de un selector con certificado aparece cuando el destinatario necesita examinar evidencia y el coste de enviarla es superior al coste de seleccionarla y verificarla. Falta comparar con recuperación indexada y compresión avanzada en texto abierto, y medir coste total. Ninguna prueba mide tokens internos de razonamiento.

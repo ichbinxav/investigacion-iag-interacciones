@@ -1,0 +1,4 @@
+h, certified L1, k, upper, lower 1 761 66 96063 100001
+h, certified L1, k, upper, lower 15 3568 77 100000 101249
+h, certified L1, k, upper, lower 60 2598 75 98415 100001
+additional tests 80 certified thresholds 654

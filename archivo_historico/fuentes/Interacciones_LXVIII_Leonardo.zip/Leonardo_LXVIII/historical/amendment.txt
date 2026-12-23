@@ -1,0 +1,1 @@
+Memory amendment after status 137 during shard 11 before scoring. Use fixed Gaussian projection to 256 dimensions seed 67, applied identically to all texts, static embedding control only.

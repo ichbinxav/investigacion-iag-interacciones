@@ -1,0 +1,1 @@
+Después del rechazo 101013, añadir reintento LP con pesos 0,1 y 0,5 y ajuste sobre conjuntos de magnitudes decrecientes. 102000..102059. Mismas métricas, incluir el caso original por separado. Sin lecturas extra.

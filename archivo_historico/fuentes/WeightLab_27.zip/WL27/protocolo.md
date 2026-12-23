@@ -1,0 +1,11 @@
+# Protocolo de WeightLab 27
+
+Qwen2.5-7B-Instruct. Las primeras cuatro ventanas históricas se usan para calibración. Los índices 20 a 25 inclusive se usan para evaluación exploratoria en secuencias de 24 predicciones. Se usa el mismo vector de objetivos para todos los métodos. Los datos se han usado en versiones anteriores. El experimento es una comparación pareada de diagnóstico sobre 144 predicciones agrupadas en seis ventanas.
+
+Se computan pérdida logarítmica, perplejidad, coincidencia del siguiente token y cambios pareados por posición. La comparación de calidad utiliza pesos originales BF16 con operaciones FP32 y los dos checkpoints oficiales Qwen GPTQ Int4 y AWQ. Se usa el mismo evaluador al decodificar los tres checkpoints. El peso de cada checkpoint comercial se expresa en bits por parámetro original e incluye los tensores de metadatos de cuantización. Las cuentas de WeightLab 27 para E8 se basan en bytes codificados y decodificados por matriz y una representación estimada para la parte escalar. Las cuentas no incluyen pesos de un archivo integrado ni la velocidad de inferencia de un kernel comprimido.
+
+La variante E8 usa un presupuesto de 2,8 bits por peso del cuerpo, escalas por canal y una salida escalar de 3 bits. La variante protegida usa cinco capas a 5 bits según el error aislado en las cuatro ventanas de calibración. En el resto mantiene el presupuesto de 2,8 bits. En Q, V y down de los bloques restantes se elige entre E8 con pesos uniformes y con ponderación por RMS del canal usando la salida local en calibración. Embedding y salida se cuantizan a 4 bits. Una tercera variante ejecuta el trellis de WeightLab 22 con rotación de Hadamard, a un presupuesto aproximado de 3,125 bits. Es una implementación interna.
+
+La prueba con salida compartida calcula KL respecto a BF16 en calibración y prueba pérdidas finales con los mismos estados y cuatro precisiones para la salida. Se puede seleccionar la menor tasa observada que satisfaga una tolerancia de KL dada en calibración. Esta regla no certifica el error en producción. Las ventanas reservadas se informan completas, incluidas las opciones desfavorables.
+
+Fin del experimento al completar referencias y candidatos, o al hallar un límite verificable de ejecución. Un resultado parcial se etiqueta como tal.

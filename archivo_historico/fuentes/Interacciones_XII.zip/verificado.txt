@@ -1,0 +1,27 @@
+bike 17379 [(1, 1)] 0 0
+meteo 473342 symmetry 0 outside .02 2
+2200 2234 miss raw dew 8 0 ask, errors 112 0
+laws depth path minerrors fp fn 14 4 4 6 12 1
+free zone, remaining patterns, depth outside, minimum total, unexplained 112 5 3 115 0
+actual queries 115
+2400 451 miss raw dew 1 0 ask, errors 19 0
+laws depth path minerrors fp fn 14 4 4 0 0 0
+free zone, remaining patterns, depth outside, minimum total, unexplained 19 4 2 21 0
+actual queries 21
+2500 90 miss raw dew 1 0 ask, errors 20 0
+laws depth path minerrors fp fn 10 4 4 0 0 0
+free zone, remaining patterns, depth outside, minimum total, unexplained 20 3 2 22 0
+actual queries 22
+saale 471485 symmetry 0 outside .02 0
+2200 3731 miss raw dew 13 0 ask, errors 135 0
+laws depth path minerrors fp fn 14 4 4 13 0 13
+free zone, remaining patterns, depth outside, minimum total, unexplained 135 5 3 138 0
+actual queries 138
+2400 961 miss raw dew 4 0 ask, errors 51 0
+laws depth path minerrors fp fn 14 4 4 4 6 0
+free zone, remaining patterns, depth outside, minimum total, unexplained 51 4 2 53 0
+actual queries 53
+2500 382 miss raw dew 3 0 ask, errors 26 0
+laws depth path minerrors fp fn 13 4 4 0 0 0
+free zone, remaining patterns, depth outside, minimum total, unexplained 26 4 2 28 0
+actual queries 28

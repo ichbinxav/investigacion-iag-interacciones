@@ -1,0 +1,1 @@
+Tercera muestra disjunta de filas, mismos estados. Prueba si el efecto se explica por la media. Centrar las activaciones de calibración y compensar el sesgo medio de cada logit con un FP16. Reservar tres bytes por máscara (rango combinatorio) y 7 bits por escala (intervalo -64 a 63). Comparar en la misma muestra contra los algoritmos sin centrar. 

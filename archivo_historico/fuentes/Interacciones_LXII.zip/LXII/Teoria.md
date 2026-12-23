@@ -1,0 +1,27 @@
+# Núcleo matemático • cuándo ampliar el contexto
+
+## Qué observa el selector
+
+Disponemos de una pregunta, títulos y textos candidatos completos en inglés. No pedimos al generador que decida si puede responder. Primero calculamos v por documento y w por pareja mediante clasificadores de árboles. Reciben señales locales de BM25, coincidencias léxicas, cobertura, títulos y menciones entre candidatos. Sea z_i la suma de w sobre las parejas incidentes a i, dividida por la suma sobre todas las parejas. El índice principal es u_i = √(v_i z_i). No es necesariamente una probabilidad. El orden, los empates y el formato de los títulos pueden alterarlo.
+
+Comenzamos por los dos mayores índices. Si otro candidato alcanza el corte h, se añade, incluso si se rebasa la mitad del contexto en esa petición. Se conservan todos si hay títulos repetidos. Es una ampliación local antes de generar la respuesta. Como el selector ya procesa el texto de todos los documentos, no evita descargar documentos de una base remota. No puede recuperar un documento ausente del conjunto inicial.
+
+## Garantía de rango y límite de la garantía
+
+Sea G el conjunto de títulos anotados, que se presupone disponible entre los candidatos. Definir M como el menor índice entre los elementos de G. Con el modelo y el procedimiento fijados antes de calibrar, sean n=1500, r=7 y h el séptimo menor M de calibración. Si los n+1 valores son intercambiables, la probabilidad marginal para una nueva pregunta de omitir algún título de G está acotada por 7/1501 ≈ 0,4664 %. La prueba es la simetría de rangos. Una omisión implica M futuro estrictamente menor que h y por tanto rango a lo sumo siete, incluso rompiendo empates al azar. Conservar también los dos más altos o todos en caso de duplicados solo amplía la elección. La prueba es una especialización de predicción conformal. El riesgo se promedia sobre calibración y nueva pregunta. No es una promesa para cada pregunta, para el umbral observado tras fijar los datos o para todos los lotes a la vez. La reutilización exploratoria del banco y la posible correlación temática impiden presentar la cota como certificación externa.
+
+Si se impone un presupuesto posterior, la inclusión deja de ser monótona. Dos apoyos enteros de 35 tokens entre cien ya hacen imposible conservar ambos con cincuenta. Si el primer recuperador puede omitir apoyos con probabilidad β, una cota por unión requiere añadir β a la cota condicional válida en la población recuperable. Sin una medida de β no hay certificado de extremo a extremo.
+
+Tampoco se deduce una garantía para la respuesta. Puede haber dos entradas con todos los apoyos, una con un distractor adicional, que provoquen respuestas distintas en un generador sensible al orden. El evento de perder un acierto se puede descomponer en pérdida con títulos omitidos y pérdida con todos los títulos. Controlar el primer sumando deja libre el segundo. Los casos del ensayo se registran en disagreements.csv. No se asigna a un error real el coste de perder un título sin evidencia adicional.
+
+## Decisión por coste y comparación con APS
+
+El experimento frontier.py elige con datos de desarrollo entre 15 órdenes según v^(1−a) z^a / (longitud/100)^b. Como se elige con los datos de ajuste, el corte se vuelve a estimar en otra partición. Se puede ignorar en el mínimo los dos documentos que siempre se incluyen, asignándoles puntuación infinita durante la calibración. Se usa una aproximación del consumo para elegir la política y el recuento real del prompt para evaluarla.
+
+En aps.py se prueba un control inspirado en conjuntos adaptativos de predicción. Normalizar puntuaciones y dar a cada documento como índice la masa que queda antes de añadirlo. El peor título determina hasta dónde hay que llegar. Se aplica el mismo rango y la misma protección de dos documentos. Esta prueba no incluye entrenamiento de agentes, recuperación abierta ni el resto de CAS.
+
+Otra rama en aps.py construye prefijos ordenados por v. Para cada prefijo j se estima F_j = producto de (1−v_i) sobre los omitidos. La expresión representa inclusión completa solo si las etiquetas son condicionalmente independientes y las probabilidades correctas. C_j es la suma de longitudes individuales. Para un precio λ≥0 queremos maximizar F_j−λC_j, entre prefijos de dos o más documentos. Los puntos estrictamente por debajo de un segmento entre otros dos prefijos no pueden ganar. Su objetivo es inferior al promedio ponderado de los dos extremos y por tanto al mayor. Basta mantener la envolvente cóncava superior con pendientes decrecientes. El incremento de objetivo en un segmento es ΔC por (pendiente−λ), de modo que se toman los segmentos con pendiente al menos λ. Calibrar esa pendiente como índice de entrada permite variar la longitud de forma anidada. La garantía de rango no exige que la independencia sea verdad. La optimalidad solo se refiere al objetivo estimado entre prefijos y a longitud aditiva. Este argumento de envolvente es conocido. No se reivindica como teorema nuevo.
+
+## Decisiones de producto
+
+El prototipo ofrece modo de contexto completo por defecto, modo experimental aprobado por dominio y revisión cuando el presupuesto no admite la propuesta. Que un documento sea seleccionado no prueba que sea verdadero o pertinente. Para activar un dominio hay que medir por separado recuperación inicial, cobertura de evidencias, corrección de respuestas y coste. Los límites de soporte de señales físicas de LXI no se trasladan a la interpretación de textos.

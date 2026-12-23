@@ -1,0 +1,60 @@
+import numpy as np,pandas as pd,csv,time
+from sklearn.datasets import load_wine
+from tokenizers import Tokenizer
+from pathlib import Path
+tok=Tokenizer.from_file('tokenizer.json').compile()
+wine=load_wine()
+clock=time.perf_counter_ns
+def cases():
+ rng=np.random.default_rng(5901)
+ for i in rng.choice(178,96,False):
+    ids=rng.choice(np.setdiff1d(np.arange(178),[i]),15,False)
+    rows=rng.permutation(np.r_[ids,i])
+    index={j:'red green blue'.split()[wine.target[j]] for j in rows}
+    assert len(index)==16
+    rand=rng.choice(rows,4,False)
+    for name in rng.permutation(['all','random','key4','key1']):
+        t=clock()
+        chosen={'all':rows,'random':rand,'key4':[j for j in rows if j==i or j in ids[:3]],'key1':[i]}[name]
+        prompt='\n'.join(f'ID {100+j}: {index[j]}' for j in chosen)+f'\nWhat color is ID {100+i}? Answer red, green or blue.'
+        yield i,name,prompt,index[i],int(i in chosen),(clock()-t)/1e6
+def thresholds():
+ with open('counts.csv','w') as f:
+    w=csv.writer(f);w.writerow('col k yes naive scan minimal full_tokens scan_tokens min_tokens'.split())
+    for name,x in zip(wine.feature_names,wine.data.T):
+        cut=x.mean();pos=np.flatnonzero(x>=cut);neg=np.flatnonzero(x<cut)
+        for k in [1,25,50,90,130,170]:
+            yes=len(pos)>=k
+            a=pos[:k] if yes else neg[:179-k]
+            b=np.arange(a[-1]+1)
+            assert len(a)==(k if yes else 179-k)
+            assert np.all((x[a]>=cut)==yes)
+            def count(j):
+                h=f'N=178. At least {k} records with {name} >= {cut!s}?\n'
+                return len(tok.encode(h+'\n'.join(f'{r} {x[r]}' for r in j)).ids)
+            w.writerow([name,k,int(yes),178,len(b),len(a),count(range(178)),count(b),count(a)])
+ d=pd.read_csv('counts.csv')
+ print(d.sum(numeric_only=True))
+if __name__=='__main__':
+ thresholds()
+ import onnxruntime as rt
+ opts=rt.SessionOptions();opts.intra_op_num_threads=1
+ enc,dec=[rt.InferenceSession(k+'_model_quantized.onnx',opts,providers=['CPUExecutionProvider']) for k in ('encoder','decoder')]
+ print([j.name for j in dec.get_inputs()],flush=True)
+ def predict(text):
+    ids=np.array([tok.encode(text).ids],dtype=np.int64)
+    mask=np.ones_like(ids)
+    H=enc.run(None,dict(input_ids=ids,attention_mask=mask))[0]
+    out=[0]
+    for _ in range(5):
+        d=dec.run(['logits'],dict(input_ids=np.array([out],dtype=np.int64),encoder_attention_mask=mask,encoder_hidden_states=H))[0]
+        j=int(d[0,-1].argmax());out.append(j)
+        if j==1:break
+    return tok.decode(out[1:]).lower().strip().strip('.'),ids.size,len(out)-1
+ predict('ID 0: red. What color is ID 0?')
+ with open('answers.csv','w') as f:
+    w=csv.writer(f);w.writerow('id method true present prediction correct input output prepare_ms model_ms'.split())
+    for i,name,prompt,answer,present,dt in cases():
+        t=clock();p,n,m=predict(prompt);ms=(clock()-t)/1e6
+        w.writerow([i,name,answer,present,p,int(answer==p),n,m,dt,ms]);f.flush()
+ print(pd.read_csv('answers.csv').groupby('method').mean(numeric_only=True).T)

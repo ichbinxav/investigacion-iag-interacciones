@@ -1,0 +1,14 @@
+todos             grupos  consultas    ahorro  fraccion_exitos
+metodo                                                  
+ET           312.0    33585.0  0.181612         0.064103
+XVII_adapt   312.0    33285.0  0.188857         0.064103
+ensemble     312.0    33715.0  0.178473         0.064103
+logistica    312.0    33540.0  0.182699         0.064103
+random       312.0    33544.0  0.205871         0.064103
+con_hit             grupos  consultas    ahorro  fraccion_exitos
+metodo                                                  
+ET            20.0     1025.0  0.889928              1.0
+XVII_adapt    20.0      725.0  0.921539              1.0
+ensemble      20.0     1155.0  0.876229              1.0
+logistica     20.0      980.0  0.894669              1.0
+random        20.0      984.0  0.898347              1.0

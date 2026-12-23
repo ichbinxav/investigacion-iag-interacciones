@@ -1,0 +1,1 @@
+Extensión exploratoria. Calcular en los mismos 2000 ejemplos el selector congelado Hotpot y una recalibración únicamente de su umbral con los 1500 ejemplos locales ya usados (rango 7). Evitar entrenar pesos en el destino. Mostrar también resultados por número de apoyos. Se conocen ejemplos de generación al fijar este control, no se elige con ellos el umbral.

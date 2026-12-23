@@ -1,0 +1,36 @@
+trials 960        wrong      abstain         ms                       
+         sum size     sum     median       mean         max
+weight                                                     
+0.00       0  480     120  65.285688  77.855539  301.536029
+0.25       0  480       0  51.902543  60.966912  333.640150
+grid 1800        wrong      abstain         ms                       
+         sum size     sum     median       mean         max
+method                                                     
+LP         0  600       0  52.297449  61.236683  276.528179
+greedy     0  600     133   1.577368   2.357343   42.017570
+trim       0  600       4   3.888910   6.683996  133.304588
+validation 1500        wrong       abstain         ms                       
+         sum  size     sum     median       mean         max
+method                                                      
+LP         0    11       0  87.923783  91.120470  113.453392
+greedy     0  1083       0   0.804790   1.406794   85.133778
+trim       0   406       0  10.413513  13.807851  135.466704
+          ms  wrong  abstain
+k                           
+1   0.177778      0        0
+8   1.071304      0        0
+15  3.528072      0        0 0.50     1.610681
+0.95    20.595618
+0.99    74.759283
+Name: ms, dtype: float64
+breast_cancer full {'full': 0.003776, 'moments': 0.03022, 'random': 0.021046000000000002}
+diabetes full {'full': 0.0051175000000000005, 'moments': 0.022293, 'random': 0.022533499999999998}
+digits random {'full': 11.397614, 'moments': 7.592693499999999, 'random': 3.805283}
+iris full {'full': 0.001682, 'moments': 0.0166495, 'random': 0.0169}
+wine full {'full': 0.004712, 'moments': 0.019388000000000002, 'random': 0.019193}
+method
+full         0
+moments      0
+random       0
+sum        150
+Name: wrong, dtype: int64

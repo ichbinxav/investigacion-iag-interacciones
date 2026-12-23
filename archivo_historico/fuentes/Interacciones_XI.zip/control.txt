@@ -1,0 +1,1 @@
+families 420 realizable targets, subsets checked, targets needing extra witnesses 7886 593604 2236

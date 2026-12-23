@@ -1,0 +1,20 @@
+mpi_roof_2017a.zip 26064 26064
+mpi_roof_2017b.zip 26496 26496
+mpi_roof_2018a.zip 26064 26064
+mpi_roof_2018b.zip 26453 26453
+mpi_roof_2019a.zip 26064 26064
+mpi_roof_2019b.zip 26496 26496
+mpi_roof_2020a.zip 26200 26200
+mpi_roof_2020b.zip 26496 26496
+mpi_roof_2021a.zip 26064 26064
+mpi_roof_2021b.zip 26496 26496
+mpi_roof_2022a.zip 26070 26070
+mpi_roof_2022b.zip 26415 26415
+mpi_roof_2023a.zip 26061 26061
+mpi_roof_2023b.zip 26639 26639
+mpi_roof_2024.zip 52704 52704
+mpi_roof_2025.zip 52560 52560
+ threshold year      n  pos  asked  fp  fn  direct_fp  direct_fn
+        25  all 473342   90     29   0   0          0          1
+        24  all 473342  451     23   0   0          0          1
+        22  all 473342 2234    108   0   1          0          8

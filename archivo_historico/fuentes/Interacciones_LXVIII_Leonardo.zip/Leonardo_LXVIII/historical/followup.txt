@@ -1,0 +1,1 @@
+Exploratory followup. Freeze mean. Seed 6702 50 splits of same pool. Sentence reduction within prior specialist, supervised lexical sentence scoring within prior documents. Test thresholds calibrated at 0, 5, 10, 20 misses per thousand on all gold documents in calibration. Require gold sentence indices, fallback full on duplicate titles.

@@ -1,0 +1,1 @@
+Extensión exploratoria. Cinco tareas con datos sklearn históricos, mismos diez seeds por escenario y tres repeticiones. Comparar proyección, momentos y recálculo. Medir coste de entregar resultado corregido, fuera del tiempo de formación de entradas y del producto original. Selección de control por mediana de semillas 0 a 4 y evaluación en 5 a 9. Verificador e inputs fiables.

@@ -1,0 +1,24 @@
+# Interacciones LXII • análisis privado de antecedentes
+
+## Decisión
+
+No recomendaría patentar ahora la idea amplia de recortar un prompt con garantías estadísticas. No hay una demostración de novedad mundial, actividad inventiva ni libertad de explotación. No se ha presentado una solicitud ni publicado los archivos. Este análisis técnico preliminar identifica puntos que debe revisar un especialista europeo antes de una divulgación. Los números A1 siguientes designan solicitudes publicadas. Falta verificar concesiones, modificaciones, estado, familias y ámbito territorial.
+
+| Referencia | Proximidad técnica | Diferencias que verificar |
+|---|---|---|
+| [US20250335492A1, reivindicaciones 1, 5 y 6](https://patents.google.com/patent/US20250335492A1/en) | Procesa fragmentos ordenados y usa un umbral sobre puntuaciones acumuladas para decidir qué documentos se recuperan y se usan en un LLM. Incluye conjuntos conformales multietiqueta. | El híbrido principal aplica un corte por documento a la media geométrica de dos puntuaciones y procesa candidatos ya disponibles. La comparación APS de LXII se acerca más al mecanismo acumulativo. Analizar por separado ambas variantes y los pasos de recuperación. |
+| [US20260147799A1, reivindicación 1](https://patents.google.com/patent/US20260147799A1/en) | Selección de un conjunto con información máxima bajo presupuesto de tokens. | LXII principal permite variar el presupuesto por pregunta. El control de coste sí considera la longitud. Determinar si la formulación concreta aporta alguna diferencia técnica no obvia. |
+| [US20260170265A1](https://patents.google.com/patent/US20260170265A1/en) | Umbrales de truncamiento de contexto en función de fuentes y parámetros de la petición. | Distinguir selección de documentos íntegros, truncamiento y recalibración por dominio. |
+| [US20260195184A1](https://patents.google.com/patent/US20260195184A1/en) | Optimización de prompts y adaptación entre modelos. | La presente evaluación no acredita compresión independiente del modelo ni transferencia universal. |
+
+La [OEP, G-II 3.3](https://www.epo.org/en/legal/guidelines-epc/2026/g_ii_3_3.html) distingue el carácter técnico del método del examen de qué rasgos contribuyen a la actividad inventiva. Correr una fórmula en un ordenador no resuelve por sí solo esa segunda cuestión. Una posible línea de trabajo sería demostrar cómo un controlador evita transferencias a memoria de acelerador con restauración incremental, mide bytes, latencia y consumo y actúa ante cambios del presupuesto. Ese mecanismo hardware no se ha construido aquí. No se aconseja reivindicar un equipo hipotético.
+
+Conservar en privado los conjuntos de ajuste autorizados, las reglas de activación, los pesos y las pruebas de fallo. Para una revisión profesional preparar un diagrama real de despliegue, fechas de concepción, aportaciones humanas, países y contratos. Revisar por separado derechos de los datos y licencias de cada biblioteca. La publicación científica debe esperar a la decisión sobre protección.
+
+## Antecedentes científicos y comparabilidad
+
+- [LLMLingua-2](https://arxiv.org/abs/2403.12968). Se ejecuta la biblioteca oficial 0.2.2 sobre el contexto con su variante BERT multilingüe y filtro de tokens. No representa todos los modelos ni parámetros disponibles. Tampoco es equivalente a pasar texto sin separar documentos. El coste local se ve afectado por el relleno a 512 posiciones por fragmento de esa implementación.
+- [Adaptive-RAG](https://arxiv.org/abs/2403.14403) y [repositorio](https://github.com/starsuzi/Adaptive-RAG). Se revisaron las instrucciones del proyecto, que selecciona rutas de búsqueda según complejidad. Su reproducción original incluye índice Elasticsearch, servidores, clasificador y generadores mayores. En LXII están precargados diez candidatos. No se montó esa infraestructura. Comparar las métricas de los artículos con este banco sería engañoso.
+- [CAS](https://aclanthology.org/2026.emnlp-main.1054/) y [código](https://github.com/S1llyBird/CAS). La implementación de referencia requiere servidores, CUDA y FAISS-GPU con un índice de Wikipedia. La adaptación APS compara únicamente el principio de corte por masa en el mismo conjunto local.
+- [TRAQ](https://aclanthology.org/2024.naacl-long.210/) y [código](https://github.com/shuoli90/TRAQ). La evaluación de conjuntos de respuestas y el material de generaciones requieren un protocolo distinto. La cobertura de títulos no certifica que un conjunto de respuestas incluya la correcta.
+- [PromptRank](https://aclanthology.org/2023.acl-long.885/) y [clasificación de rutas](https://arxiv.org/abs/2009.12756). Las relaciones entre documentos y el razonamiento en varios pasos son antecedentes claros. La técnica de rango usada aquí es una aplicación de calibración conformal. No se ha determinado prioridad para la combinación de rasgos, umbral y coste.

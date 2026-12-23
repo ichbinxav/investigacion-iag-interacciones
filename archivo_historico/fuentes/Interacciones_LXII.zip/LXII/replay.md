@@ -1,0 +1,1 @@
+Extensión descriptiva tras pruebas separadas. A petición de trazabilidad se vuelve a aplicar el SDK principal idéntico en 7500:9500 para informar de las 5076 peticiones 5500:10576 sin mezclar umbrales distintos. Los otros dos tramos ya tienen puntuación con la misma función. No presentar esto como nuevo ensayo ciego ni sumar experimentos sobre las mismas preguntas.

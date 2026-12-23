@@ -1,0 +1,1 @@
+Prueba secundaria de la regla de control de riesgo con los 3205 registros archivados LXV mezclados y 30 permutaciones 6605. 1000 calibración y 2205 evaluación. Señal de aceptación = confianza de clasificación del dominio, ahorro relativo u opción fija. Riesgo documental objetivo 0.001, 0.005, 0.01. No inferir corrección de respuestas.

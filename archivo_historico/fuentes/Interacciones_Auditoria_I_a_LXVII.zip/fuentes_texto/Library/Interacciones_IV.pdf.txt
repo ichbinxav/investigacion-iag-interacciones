@@ -1,0 +1,348 @@
+<PARSED TEXT FOR PAGE: 1 / 7>
+INTERACCIONES IV                                                          NOTA DE INVESTIGACIÓN      /   21 DIC 2026
+
+
+
+RESULTADO Y APLICACIÓN
+
+
+
+
+Qué información hace falta
+para decidir
+Cómo detectar el orden de las interacciones y cuándo se puede dejar de medir
+con una garantía matemática
+
+  Conclusión. La cantidad de información necesaria depende de lo que queremos conservar. En
+  una prueba con 101 árboles de decisión leímos un 28,3 % menos de píxeles distintos y
+  mantuvimos las 360 respuestas del clasificador original. Una segunda prueba con redes
+  neuronales ahorró parámetros con una pequeña pérdida media de precisión. Las garantías son
+  distintas.
+
+Dos preguntas diferentes
+¿Cuántas piezas intervienen juntas? Definimos el orden de una interacción como el número de
+piezas distintas que requiere. En el bosque, cada recorrido por un árbol necesita ciertos píxeles. En
+ambas muestras, el orden mínimo que cubrió al menos el 95 % de los recorridos fue 11. El algoritmo
+lo identificó sin conocer antes los recorridos individuales, consultando una función que devuelve el
+número de recorridos completos para cada selección.
+¿Cuántas piezas necesito leer ahora? Distintos árboles piden distintos píxeles. Para decidir el
+dígito final, el programa consultó entre 27 y 51 píxeles de los 64. Detuvo la lectura cuando el peor
+reparto posible de los votos pendientes ya no podía cambiar el resultado.
+ Clasificador                                      Píxeles leídos                 Acuerdo                 Aciertos
+ Bosque completo                                              50,44                   100 %                351/360
+ Bosque con parada certificada                                36,16                   100 %                351/360
+ Ocho redes completas                                            64                   100 %                 97,08 %
+ Redes con selección de 41                                       41                  99,55 %                96,98 %
+El acuerdo compara cada método con su propio modelo completo. La exactitud compara con las etiquetas reales. Las ocho
+redes usan las mismas imágenes de prueba.
+
+  Límite universal. Si solo se puede observar una función binaria arbitraria en puntos elegidos,
+  una entrada sin examinar puede distinguir la función siempre nula de una con un único uno.
+  Cualquier estimación común se equivoca en al menos 0,5 en uno de esos dos mundos. Las
+  garantías que siguen aprovechan una estructura verificable.
+
+
+
+
+ESTUDIO EXPLORATORIO      /   SIN REVISIÓN POR PARES                                                                  1
+<PARSED TEXT FOR PAGE: 2 / 7>
+INTERACCIONES IV                                                 NOTA DE INVESTIGACIÓN   /   21 DIC 2026
+
+
+
+
+1. Qué error puede garantizarse
+Sea 𝑁 un conjunto de 𝑛 piezas. Cada grupo 𝑇 ⊆ 𝑁 tiene un peso 𝑤𝑇 ≥ 0, con masa total 𝑊 > 0.
+La consulta devuelve 𝐹 (𝑆), la suma de las masas de los grupos completamente incluidos en 𝑆. La
+puntuación y el error de truncar al orden 𝑑 se definen como
+                                        1                   1
+                              𝑅(𝑆) =      ∑𝑤 ,       𝐻𝑑 =      ∑ 𝑤 .
+                                        𝑊 𝑇 ⊆𝑆 𝑇            𝑊 |𝑇 |>𝑑 𝑇
+
+Denotemos por 𝑅≤𝑑 la misma puntuación al omitir los grupos de tamaño mayor que 𝑑,
+manteniendo el denominador original.
+
+  Proposición 1. Error uniforme exacto.
+                                     max|𝑅(𝑆) − 𝑅≤𝑑 (𝑆)| = 𝐻𝑑 .
+                                     𝑆⊆𝑁
+
+  Demostración. La diferencia es la masa de los grupos omitidos contenidos en 𝑆, dividida por
+  𝑊 . Está entre cero y 𝐻𝑑 . Al tomar 𝑆 = 𝑁 alcanza el límite. Por tanto, el menor orden
+  admisible con tolerancia 𝜀 es el menor 𝑑 con 𝐻𝑑 ≤ 𝜀.
+
+Cuándo se puede ignorar una parte de la entrada
+Supongamos que solo se observa 𝑆 ∩ 𝑃 , con 𝑃 ⊆ 𝑁 . Para 𝐴 = 𝑆 ∩ 𝑃 y 𝑄 = 𝑁 ∖ 𝑃 el valor
+verdadero está entre 𝑅(𝐴) y 𝑅(𝐴 ∪ 𝑄). Los dos extremos son alcanzables. La anchura es máxima
+en 𝐴 = 𝑃 , pues la suma de los pesos de grupos que tocan 𝑄 y cuyas piezas de 𝑃 están disponibles
+solo puede crecer al ampliar 𝐴.
+El mejor estimador para el error máximo absoluto, entre todas las funciones del dato 𝐴, es el punto
+medio de esos extremos. Su error máximo es 1−𝑅(𝑃
+                                               2
+                                                  )
+                                                    . Ningún otro puede mejorarlo porque las
+selecciones 𝑃 y 𝑁 se observan igual. Si además se exige una estimación que nunca sobrevalore la
+puntuación, 𝑅(𝐴) logra el error óptimo 1 − 𝑅(𝑃 ).
+Dos recortes simultáneos
+Si se retienen solo los grupos de hasta 𝑑 piezas contenidos en 𝑃 , el error máximo vuelve a
+alcanzarse en 𝑁 y vale
+                                              1
+                                         1−        ∑ 𝑤 .
+                                              𝑊 𝑇 ⊆𝑃 ,|𝑇 |≤𝑑 𝑇
+
+Para los 49 primeros píxeles del orden aprendido en calibración y 𝑑 = 11, este error fue 4,396
+puntos porcentuales en calibración y 4,774 en prueba. Se recalculó la distribución de rutas en cada
+muestra manteniendo fija la selección de píxeles.
+
+  Alcance. El resultado controla la puntuación de todas las selecciones en una distribución fija.
+  Un margen pequeño entre clases permite que una variación pequeña cambie una predicción.
+  Para la etiqueta de una imagen individual se necesita otra garantía.
+
+
+
+
+ESTUDIO EXPLORATORIO   /   SIN REVISIÓN POR PARES                                                     2
+<PARSED TEXT FOR PAGE: 3 / 7>
+INTERACCIONES IV                                                 NOTA DE INVESTIGACIÓN   /   21 DIC 2026
+
+
+
+
+2. Cómo estimar el orden desconocido
+Se conocen las puntuaciones exactas que se piden al sistema. La no negatividad es una hipótesis del
+modelo. El algoritmo desconoce los pesos, el tamaño máximo de los grupos y su número. Primero
+mide 𝐹 (𝑁 ), 𝐹 (∅) y cada 𝐹 (𝑁 ∖ {𝑖}). Ordena las piezas por su incidencia 𝐼𝑖 = 𝐹 (𝑁 ) − 𝐹 (𝑁 ∖
+{𝑖}), de mayor a menor, con desempate por índice.
+Separar los grupos sin enumerarlos
+Sea 𝑃 el prefijo observado, 𝑄 = 𝑁 ∖ 𝑃 , 𝑞 = |𝑄|. Para cada subconjunto activo 𝐴 ⊆ 𝑃 se guardan
+dos cantidades.
+                                     𝑝𝐴 = ∑ 𝑤𝑇 ,        𝑎𝐴 = 𝑤𝐴 .
+                                            𝑇 ∩𝑃 =𝐴
+
+La masa ℎ𝐴 = 𝑝𝐴 − 𝑎𝐴 requiere al menos una pieza adicional. Si 𝑝𝐴 = 0 no queda nada que
+dividir. Esto depende de la no negatividad.
+Al incorporar 𝑖 ∈ 𝑄, ponemos 𝑄′ = 𝑄 ∖ {𝑖}. Para cada 𝐴 activo, por orden creciente de tamaño,
+calculamos la parte que omite 𝑖 y su complemento
+                            ′                             ′
+                           𝑝𝐴                    ′
+                              = 𝐹 (𝐴 ∪ 𝑄′ ) − ∑ 𝑝𝐵 ,     𝑝𝐴∪{𝑖}         ′
+                                                                = 𝑝𝐴 − 𝑝𝐴 .
+                                                𝐵⊊𝐴
+
+La identidad se obtiene al separar cada grupo contado en la primera consulta según su intersección
+exacta con el nuevo prefijo. Si 𝑎𝐴 = 𝑝𝐴 , la primera cantidad ya es conocida. Cada grupo activo
+nuevo 𝐶 = 𝐴 ∪ {𝑖} tiene masa propia 𝑎𝐶 = 𝐹 (𝐶) − ∑𝐵⊊𝐶 𝑎𝐵 . Toda masa propia positiva figura
+en una celda activa. El caso inicial es 𝑝∅ = 𝑊 y 𝑎∅ = 𝐹 (∅).
+
+  Coste de consultas. Si existen 𝑚 grupos con peso positivo, siempre hay a lo sumo 𝑚 celdas
+  activas. Bastan 𝑛 + 2 + 2𝑛𝑚 consultas escalares, contando incluso las que la caché evita. El
+  algoritmo puede detenerse antes. Si hay muchos grupos o medir es caro, la vía directa puede
+  ser preferible. El código de referencia recorre submáscaras para las restas y puede necesitar
+  tiempo exponencial en el mayor orden.
+
+Primer intervalo y regla de parada
+Agreguemos las masas 𝑎𝐴 y ℎ𝐴 según 𝑟 = |𝐴| y llamémoslas 𝑎𝑟 y ℎ𝑟 . Cada elemento pendiente
+tiene un tamaño entre 𝑟 + 1 y 𝑟 + 𝑞. Por tanto,
+                            ∑ 𝑎𝑟 + ∑ ℎ𝑟 ≤ 𝑊 𝐻𝑑 ≤ ∑ 𝑎𝑟 + ∑ ℎ𝑟 .
+                            𝑟>𝑑       𝑟≥𝑑               𝑟>𝑑      𝑟+𝑞>𝑑
+
+Se certifica 𝑑 si el extremo superior para 𝑑 no supera la tolerancia por 𝑊 y el inferior para 𝑑 − 1 la
+supera. A continuación se aprovechan las incidencias ya medidas para estrechar ambos extremos.
+
+
+
+
+ESTUDIO EXPLORATORIO   /   SIN REVISIÓN POR PARES                                                     3
+<PARSED TEXT FOR PAGE: 4 / 7>
+INTERACCIONES IV                                                   NOTA DE INVESTIGACIÓN   /   21 DIC 2026
+
+
+
+
+3. Cómo aprovechar las mediciones previas
+La cantidad 𝐺 = ∑𝑖∈𝑄 𝐼𝑖 cuenta cuántas piezas faltan en total, ponderadas por masa. Un grupo
+pendiente de tamaño observado 𝑟 aporta entre una y 𝑞 piezas por unidad de masa. Si 𝑞 = 0, toda la
+masa se conoce. Para 𝑞 > 0 sean
+                       𝐵 = ∑ 𝑎𝑟 + ∑ ℎ𝑟 ,            𝐽 = {𝑟 : 𝑟 + 1 ≤ 𝑑 < 𝑟 + 𝑞}.
+                              𝑟>𝑑       𝑟≥𝑑
+
+La masa 𝐵 supera el orden 𝑑 con seguridad. Solo los grupos en 𝐽 pueden cambiar de lado.
+Denotemos por 𝑧𝑟 la parte de ℎ𝑟 que lo supera, entre cero y ℎ𝑟 .
+Proposición 2. Cotas con la incidencia restante
+Extremo superior. Demos una pieza a cada unidad pendiente. Queda 𝐺 − ∑𝑟 ℎ𝑟 para hacer subir
+de orden a las celdas dudosas. Hacer que una unidad de 𝑟 supere 𝑑 cuesta 𝑑 − 𝑟 piezas más.
+Maximizar ∑𝑟∈𝐽 𝑧𝑟 con ese presupuesto se consigue llenando primero las celdas de mayor 𝑟.
+Extremo inferior. Se asignan hasta 𝑞 piezas a los grupos ya forzados a superar 𝑑 y hasta
+min(𝑞, 𝑑 − 𝑟) al resto para que permanezcan por debajo o en 𝑑. La capacidad resultante es
+                                 𝐶 = 𝑞 ∑ ℎ𝑟 + ∑ min(𝑞, 𝑑 − 𝑟)ℎ𝑟 .
+                                        𝑟≥𝑑         𝑟<𝑑
+
+Si 𝐺 > 𝐶, se debe absorber al menos 𝐺 − 𝐶 de exceso. Cada unidad de 𝑧𝑟 añade capacidad 𝑞 − 𝑑 +
+𝑟. Para minimizar la masa que sube se empieza también por el mayor 𝑟. Los extremos buscados son
+𝐵 + ∑𝑟∈𝐽 𝑧𝑟 en cada problema.
+Justificación. Para cualquier elección de las masas que cruzan, el conjunto de incidencias posibles
+es exactamente el intervalo entre el mínimo y el máximo descritos. Se obtiene cualquier punto
+intermedio repartiendo masa entre los extremos de tamaño. Para el máximo, si han sobrado piezas
+tras hacer cruzar a todos los candidatos, se distribuyen sin cambiar el conteo. Para el mínimo, si
+hay déficit, el último incremento agota exactamente el exceso con masas reales. En ambas
+optimizaciones un intercambio que favorezca el mayor 𝑟 nunca perjudica el objetivo.
+
+  Precisión de la afirmación. Los extremos son óptimos para el resumen formado por las
+  masas agregadas, 𝑞 y 𝐺, con pesos reales. Otras consultas individuales pueden excluir
+  distribuciones que este resumen permite. En los experimentos los conteos son enteros, por lo
+  que se redondeó hacia arriba la cota inferior y hacia abajo la superior.
+
+La implementación contrastó los redondeos con 27.180 casos pequeños de asignación entera. Es
+una comprobación de apoyo. La validez de las cotas se obtiene del argumento anterior.
+
+
+
+
+ESTUDIO EXPLORATORIO   /   SIN REVISIÓN POR PARES                                                       4
+<PARSED TEXT FOR PAGE: 5 / 7>
+INTERACCIONES IV                                                            NOTA DE INVESTIGACIÓN       /   21 DIC 2026
+
+
+
+
+4. Prueba sin revelar las interacciones
+Usamos los 1.797 dígitos de ocho por ocho píxeles de UCI [1]. La partición, fijada en el estudio
+anterior, contiene 1.221 imágenes de entrenamiento, 216 de calibración y 360 de prueba. Se
+ajustaron 101 árboles. Cada árbol emite un voto por su clase favorita. La decisión es la clase con
+más votos, con preferencia por el índice menor en caso de empate. Esta votación se implementó
+explícitamente.
+Para la imagen 𝑥 y el árbol 𝑏, sea 𝑇𝑥,𝑏 el conjunto de píxeles distintos que encuentra al recorrer su
+ruta completa. Con un conjunto 𝑆 de píxeles disponibles medimos
+                                            𝐹 (𝑆) = ∑ 𝟏[𝑇𝑥,𝑏 ⊆ 𝑆].
+                                                       𝑥,𝑏
+
+La consulta devuelve un único conteo. Las rutas se precalcularon para simular el acceso a ese dato
+y comprobar después la solución. El algoritmo de recuperación solo recibe los conteos de las
+máscaras que elige. En una aplicación con acceso directo a las rutas sería más barato contarlas sin
+reconstruirlas.
+ Resultado                                                                Calibración                         Prueba
+ Imágenes                                                                            216                           360
+ Rutas                                                                            21.816                        36.360
+ Conjuntos distintos de píxeles                                                    6.330                         7.527
+ Consultas hasta certificar el orden al 95 %                                    132.207                        144.260
+ Variables incorporadas al certificarlo                                               45                            42
+ Consultas hasta reconstruir todas las masas                                    135.210                        154.050
+ Mayor orden observado                                                                14                            16
+ Orden mínimo al 95 %                                                                 11                            11
+ Orden mínimo al 99 %                                                                 12                            12
+El espacio de 64 píxeles admite 264 selecciones. Cada columna muestra una auditoría separada del algoritmo. La tabla de
+prueba se analizó después de fijar la clasificación y sus criterios.
+El momento en que se pudo concluir
+En calibración, los límites para el error al cortar en diez píxeles fueron 1.110 a 1.335 rutas de 21.816.
+Para once fueron 308 a 496. La tolerancia del 5 % equivale a 1.090,8 rutas. Así, incluso el extremo
+favorable para diez falla y el desfavorable para once cumple. La reconstrucción completa encontró
+1.132 y 316, respectivamente.
+
+  Lo que ahorra esta prueba. Con el resumen de incidencias se pudo parar 3.003 consultas
+  antes de reconstruir todo en calibración. El ahorro adicional fue del 2,22 %. El principal ahorro
+  frente a recorrer todas las máscaras viene de la representación dispersa, ya estudiada [2].
+
+Alternativa si se puede observar una ruta individual
+Con 512 extracciones uniformes con reemplazo, se ordenan sus tamaños y se toman las posiciones
+476 y 497, empezando en uno. El intervalo para el orden mínimo al 95 % fue de 10 a 11 en ambas
+muestras. Para cada muestra, la cobertura de este procedimiento es al menos del 95 % sobre el
+sorteo de rutas. Si 𝐷 es el cuantil buscado, la probabilidad de sacar un tamaño menor que 𝐷 es
+inferior a 0,95 y la de sacar uno menor o igual es al menos 0,95. Las dos colas binomiales en esos
+rangos suman a lo sumo 0,05. Esta vía requiere otro tipo de acceso al sistema.
+
+
+
+
+
+ESTUDIO EXPLORATORIO       /   SIN REVISIÓN POR PARES                                                                     5
+<PARSED TEXT FOR PAGE: 6 / 7>
+INTERACCIONES IV                                                         NOTA DE INVESTIGACIÓN       /   21 DIC 2026
+
+
+
+
+5. Garantizar una decisión individual
+Para cada imagen se guardan las lecturas realizadas. Cuando un árbol necesita un píxel
+desconocido, se detiene temporalmente. El método adaptativo consulta el píxel que bloquea a más
+árboles. En caso de empate, elige el de índice menor. En cada árbol se conoce el conjunto de
+etiquetas de las hojas que descienden del nodo actual.
+Sea 𝐿𝑐 el número de árboles que ya solo pueden votar por 𝑐, y 𝑈𝑐 el número de árboles que todavía
+pueden votar por 𝑐, incluidos los primeros. El voto final 𝑣𝑐 satisface 𝐿𝑐 ≤ 𝑣𝑐 ≤ 𝑈𝑐 . Los límites
+pueden ser conservadores porque varias rutas comparten píxeles.
+
+  Certificado. Se puede devolver 𝑤 si 𝐿𝑤 > 𝑈𝑐 para cada 𝑐 < 𝑤 y 𝐿𝑤 ≥ 𝑈𝑐 para cada 𝑐 > 𝑤. El
+  primer grupo de desigualdades excluye incluso un empate perdido. El segundo admite los
+  empates que gana 𝑤. El criterio vale para todos los valores de los píxeles aún sin leer de la
+  entrada, dado el modelo fijo.
+
+En el primer dígito de prueba, el 6 tenía 39 votos seguros y su rival más peligroso podía conseguir
+como máximo 33. La decisión se volvió irreversible tras 30 lecturas. El certificado garantiza la
+etiqueta elegida, sin garantizar la misma distribución de votos. Los nueve errores del clasificador
+original se conservaron.
+ Regla                                                  Lecturas    Árboles resueltos                    CPU en µs
+ Bosque completo                                           50,44                 101,00                       14,10
+ Parada por votos, orden fijo                              48,76                  63,76                        7,59
+ Píxel más solicitado                                      37,86                  64,72                       17,26
+ Píxel y clases posibles                                   36,16                  57,59                       39,67
+Media por imagen salvo el tiempo de CPU, mediana de 12 rondas de 2.880 inferencias en C++ después de dos rondas de
+calentamiento. Datos en memoria. Una rutina independiente comprobó los 360 certificados con acceso limitado a las
+posiciones de cada máscara. Los tiempos fluctuaron y son específicos del entorno.
+¿Compensa en la práctica?
+En este equipo, la parada por votos resultó más rápida con datos en memoria. Si medir cada pieza
+añadiera un coste independiente y sucesivo de 𝑐 microsegundos, una estimación sería tiempo de
+CPU más 𝑐 por cada lectura. Según esas medianas, la regla del píxel más solicitado superaría a la
+parada por votos a partir de unos 0,89 µs adicionales por lectura. Este umbral es ilustrativo. Un
+sensor que capture todas las variables a la vez tendría otro coste.
+
+
+
+
+ESTUDIO EXPLORATORIO       /   SIN REVISIÓN POR PARES                                                                 6
+<PARSED TEXT FOR PAGE: 7 / 7>
+INTERACCIONES IV                                                             NOTA DE INVESTIGACIÓN        /   21 DIC 2026
+
+
+
+
+6. Redes neuronales y datos de olor
+Con las mismas imágenes se entrenaron ocho redes de dos capas ocultas de 128 neuronas. Para
+quitar una entrada se fijó su valor en la media de entrenamiento. En la primera capa se sumó su
+contribución constante al sesgo y se eliminó su fila de pesos. Se verificó que el modelo reducido
+reproduce las decisiones obtenidas sustituyendo las entradas por sus medias.
+ Criterio                                                     Píxeles                  Acierto                Acuerdo
+ Red original                                                       64                  97,08 %                    100 %
+ Máxima covarianza retenida                                         41                  96,98 %                  99,55 %
+ Mayor varianza individual                                          41                  97,08 %                  99,58 %
+ Ajuste a la salida en calibración                                  41                  97,12 %                  99,48 %
+ Azar, 99 selecciones por red                                       41                  84,47 %                  85,15 %
+ 32 píxeles comunes del estudio III                                 32                  94,90 %                  96,88 %
+
+Se eligió la selección de mayor covarianza retenida entre las 99 de tamaño mínimo que superaban
+el 95 % de esa medida en entrenamiento. En las 2.880 comparaciones cambió 13 predicciones. Se
+perdieron seis aciertos y se ganaron tres. Las 360 imágenes se repiten en las ocho redes. La
+reducción de 26.122 a 23.178 parámetros equivale al 11,27 %. La selección por varianza es un control
+sencillo y obtuvo un acierto medio ligeramente superior.
+Una comprobación para perfumería
+En 51 de las 222 filas de mezclas binarias del estudio de Ma y colaboradores [4], la intensidad media
+de la mezcla fue inferior a la del componente aislado más intenso. Esas filas corresponden a 48 de
+las 198 parejas distintas. En cinco casos, la diferencia fue de al menos medio punto. Se trata de
+comparaciones de medias con posible ruido y observaciones repetidas. La intensidad sensorial en
+esa escala incumple la monotonía de la puntuación propuesta. Para evaluar ingredientes
+convendría medir directamente el error de una predicción frente al panel.
+Antecedentes y límites de originalidad
+La recuperación por particiones extiende aquí un procedimiento conocido para funciones de
+cobertura [2]. La relación es 𝐹 (𝑁 ) − 𝐹 (𝑁 ∖ 𝑆) = ∑𝑇 ∩𝑆≠∅ 𝑤𝑇 . La parada anticipada por
+capacidad residual también cuenta con antecedentes [3]. La contribución específica a revisar es el
+uso de los dos límites de incidencia para certificar el orden durante la recuperación. No se ha
+establecido prioridad científica.
+[1] E. Alpaydin y C. Kaynak (1998). Optical Recognition of Handwritten Digits, UCI. Copia de scikit-learn.
+[2] D. Chakrabarty y Z. Huang. Recognizing Coverage Functions. Versión preliminar.
+[3] Instance-Adaptive Lazy Inference for Tree Ensembles via Stability Surrogates and Residual-Capacity Certificates.
+Mathematics 14 (2026), 2343.
+[4] Ma, Tang, Xu y Thomas-Danguin (2021). Datos de 222 mezclas. Descripción de los ensayos.
+Documento preparado con asistencia de IA. La muestra de prueba ya se había utilizado en otros experimentos de esta
+serie y no constituye una validación externa.
+
+
+
+
+ESTUDIO EXPLORATORIO       /   SIN REVISIÓN POR PARES                                                                      7

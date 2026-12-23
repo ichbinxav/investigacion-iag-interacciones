@@ -1,0 +1,25 @@
+Urbandale 1 separate, shared, panel 17045 9375 9405
+Clinton 1 separate, shared, panel 26490 13590 13680
+   tarifa                metodo   USD  FN  FP  referencia  ahorro_pct
+Urbandale                  fijo  7970   0   0        7970    0.000000
+Urbandale       4_transferencia  8210   0   0        7970   -3.011292
+Urbandale            2_paralelo  8445   0   0        7970   -5.959849
+Urbandale      3_sustituir_0.05  9045   0   0        7970  -13.488080
+Urbandale       3_sustituir_0.2  6645   5   0        7970   16.624843
+Urbandale       3_sustituir_0.5  2565  38   0        7970   67.816813
+Urbandale    6_hoja_sin_alertas  7970   0   0        7970    0.000000
+Urbandale   1_3_6_certificado_0  8020   0   0        7970   -0.627353
+Urbandale 1_3_6_certificado_0.5  7970   0   0        7970    0.000000
+Urbandale   1_3_6_certificado_1  8030   0   0        7970   -0.752823
+  Clinton                  fijo 11360   0   0       11360    0.000000
+  Clinton       4_transferencia 11360   0   0       11360    0.000000
+  Clinton            2_paralelo 12480   0   0       11360   -9.859155
+  Clinton      3_sustituir_0.05 13230   0   0       11360  -16.461268
+  Clinton       3_sustituir_0.2 10230   5   0       11360    9.947183
+  Clinton       3_sustituir_0.5  5130  38   0       11360   54.841549
+  Clinton    6_hoja_sin_alertas 11360   0   0       11360    0.000000
+  Clinton   1_3_6_certificado_0 11360   0   0       11360    0.000000
+  Clinton 1_3_6_certificado_0.5 11385   0   0       11360   -0.220070
+  Clinton   1_3_6_certificado_1 11370   0   0       11360   -0.088028
+5 separate, shared, reduction 5612.2 2252.3 0.5986778803321335
+all 374 117

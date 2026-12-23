@@ -1,0 +1,9 @@
+# Verify the CUDA-enabled PyTorch build provided by the selected Leonardo environment.
+# torch >=2.4 (CUDA execution must work)
+transformers==4.48.3
+huggingface_hub>=0.26,<1
+safetensors>=0.4.5
+accelerate>=1.2,<2
+llmlingua==0.2.2
+sentencepiece>=0.2
+protobuf>=4

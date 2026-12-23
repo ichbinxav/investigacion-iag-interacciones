@@ -1,0 +1,16 @@
+../xiii/MPI_Soil_2017a.zip 26064 26064
+../xiii/MPI_Soil_2017b.zip 26496 26496
+../xiii/MPI_Soil_2018a.zip 26064 26064
+../xiii/MPI_Soil_2018b.zip 26496 26496
+../xiii/MPI_Soil_2019a.zip 26064 26064
+../xiii/MPI_Soil_2019b.zip 26496 26496
+../xiii/MPI_Soil_2020a.zip 26208 26208
+../xiii/MPI_Soil_2020b.zip 26496 26496
+../xiii/MPI_Soil_2021a.zip 26064 26064
+../xiii/MPI_Soil_2021b.zip 26496 26496
+../xiii/MPI_Soil_2022a.zip 26066 26066
+../xiii/MPI_Soil_2022b.zip 26497 26497
+../xiii/MPI_Soil_2023a.zip 26064 26064
+../xiii/MPI_Soil_2023b.zip 26496 26495
+../xiii/MPI_Soil_2024.zip 52706 52706
+../xiii/MPI_Soil_2025.zip 52560 52560

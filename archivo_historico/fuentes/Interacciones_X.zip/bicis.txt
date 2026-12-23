@@ -1,0 +1,16 @@
+hourly 17379 8645 8734 day columns 15 hour columns 14 sum ['registered'] upper ['cnt']
+tightest cnt
+[400, 289, 995, 'sum', 7674, np.int64(0), np.int64(0)]
+[400, 289, 995, 'cap', 1752, np.int64(0), np.int64(0)]
+[400, 289, 995, 'both', 1744, np.int64(0), np.int64(0)]
+[500, 55, 625, 'sum', 7506, np.int64(0), np.int64(0)]
+[500, 55, 625, 'cap', 1116, np.int64(0), np.int64(0)]
+[500, 55, 625, 'both', 1116, np.int64(0), np.int64(0)]
+[600, 0, 383, 'sum', 7332, np.int64(0), np.int64(0)]
+[600, 0, 383, 'cap', 648, np.int64(0), np.int64(0)]
+[600, 0, 383, 'both', 648, np.int64(0), np.int64(0)]
+[700, 0, 174, 'sum', 7182, np.int64(0), np.int64(0)]
+[700, 0, 174, 'cap', 322, np.int64(0), np.int64(0)]
+[700, 0, 174, 'both', 322, np.int64(0), np.int64(0)]
+cnt cap failures test 0
+highest observed 567 886

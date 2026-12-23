@@ -1,0 +1,1 @@
+Extensión exploratoria después de conocer la retención del segundo banco. Evaluar las primeras 50 preguntas 1500:1550 de domain.csv con el mismo lector FP32 por documento y el mismo EM y F1. Comparar todas las selecciones existentes sin cambiar hiperparámetros. Sin inferencia generativa.

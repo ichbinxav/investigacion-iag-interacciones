@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qué podemos dejar de medir · Interacciones V</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#112f32;--teal:#02665c;--mint:#e1f1ea;--line:#c5d5d0;--muted:#456065;--sand:#f9eed4;--amber:#fcd888}
+body{margin:0;color:var(--ink);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f5f6f1}main{width:min(1000px,93%);margin:0 auto 50px}
+header{margin:24px 0 24px;padding-bottom:12px;border-bottom:1px solid;display:flex;justify-content:space-between;font-size:11px;letter-spacing:1.55px;font-weight:650}h1,h2,h3,p{margin:0 0 12px}h1,h2,.metric b{font:normal clamp(2.35rem,5.5vw,4.2rem)/1.04 Georgia,serif;letter-spacing:-.032em}h2{font-size:clamp(1.7rem,3.8vw,2.4rem);margin-bottom:20px}h3{font-size:1.05rem}
+.intro{max-width:750px;color:var(--muted);font-size:1.12rem}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:23px 0 13px}.tabs button,button{cursor:pointer;border:none;background:var(--mint);color:var(--teal);font:inherit;font-weight:650;padding:11px 16px;border-radius:8px}.tabs button[aria-pressed=true],button.strong{background:var(--ink);color:white}button:hover{box-shadow:inset 0 0 0 1.5px var(--teal)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #bc7105;outline-offset:3px}
+section{padding:clamp(15px,3vw,30px);background:white;border:1px solid var(--line);border-radius:16px}section[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.metric{background:var(--ink);border-radius:12px;padding:20px;color:white;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:17px 0}.metric b{display:block;color:var(--amber);font-size:clamp(1.7rem,3.4vw,2.5rem);margin-bottom:7px}.metric span{font-size:.92rem;color:#deede8}.label,label,.eyebrow{display:block;font-weight:650;font-size:.88rem;margin-bottom:8px}.eyebrow{color:var(--teal);font-size:.76rem;letter-spacing:1px;text-transform:uppercase}input,select,textarea{width:100%;font:inherit;color:var(--ink);border-radius:7px;padding:10px;border:1px solid #9db5b2;background:white;min-width:0}input[type=range]{accent-color:var(--teal);padding:0;width:100%;cursor:pointer;margin:8px 0}output{color:var(--teal);font-weight:700}#bigpct{float:right}small,.note,footer{font-size:.9rem;color:var(--muted)}.note{padding:14px 16px;background:var(--mint);border-radius:8px;margin:13px 0}.warn{background:var(--sand);color:#674321}.var{font-weight:650;color:var(--teal)}.break{border-top:1px solid var(--line);margin:20px 0 16px;padding-top:17px}a{color:var(--teal)}details{padding:12px 0;border-top:1px solid var(--line);margin-top:14px}summary{cursor:pointer;font-weight:650;margin-bottom:8px}
+.chart{margin:14px 0}.row{display:grid;grid-template-columns:32px 1fr 93px;align-items:center;font-size:.85rem;line-height:1.8;text-align:right;gap:10px}.row .rail{position:relative;height:10px;background:#edf2ee;border-radius:2px}.lev{background:#96b9b1;height:100%;border-radius:2px}.chosen .lev{background:#02665c}.chosen{color:var(--teal);font-weight:bold}.tick{height:16px;width:2px;background:#be7111;position:absolute;top:-3px}
+#ownResult{white-space:pre-wrap;overflow-wrap:anywhere;font-size:1rem}textarea{font:14px/1.6 ui-monospace,monospace;min-height:190px;resize:vertical;white-space:pre;overflow:auto}footer{margin-top:20px;max-width:850px}.buttons{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+@media(max-width:620px){main{width:94%}header{font-size:10px;letter-spacing:1px}h1{font-size:2.5rem}.intro{font-size:1rem}.grid{grid-template-columns:1fr;gap:10px}.metric{gap:7px;padding:14px 10px}.metric b{font-size:clamp(1.13rem,5.3vw,1.8rem)}.metric span{font-size:12px;line-height:1.2;display:block}.tabs button{padding:9px 10px;font-size:14px}.tabs{gap:5px}.row{grid-template-columns:25px 1fr 75px;font-size:13px}.label,label{margin-bottom:5px}section{border-radius:10px}.note{padding:12px}small{font-size:.84rem}}
+</style></head>
+<body><main>
+<header><span>INTERACCIONES &nbsp; / &nbsp; V</span><span>21 DIC 2026</span></header>
+<h1>¿Qué podemos dejar de medir?</h1>
+<p class="intro">Fija cuánto puede cambiar la respuesta. Descubre qué datos bastan y por qué quitar uno más puede impedir que se cumpla ese límite.</p>
+<nav class="tabs" aria-label="Modos de cálculo">
+<button id="tab0" aria-pressed="true" onclick="show(0)">Seis modelos</button>
+<button id="tab1" aria-pressed="false" onclick="show(1)">Tu tabla</button>
+<button id="tab2" aria-pressed="false" onclick="show(2)">Sensores y bits</button>
+</nav>
+<section id="panel0">
+<div class="grid">
+<div><label for="field">Problema</label><select id="field"></select></div>
+<div><label for="case">Qué debe conservarse</label><select id="case">
+<option value="width">Predicción del modelo completo</option><option value="missing1">Predicción con una lectura perdida</option><option value="corrupt1">Predicción con una lectura errónea</option><option value="observed">Valores reales de la muestra</option></select></div></div>
+<div style="margin-top:18px"><label for="range">Margen aceptado <output id="bigpct"></output></label><input id="range" min="0" max="60" step="1" type="range" value="10"><small id="rangehint"></small></div>
+<div class="metric" aria-live="polite">
+<div><b id="minimum"></b><span>Variables mínimas</span></div>
+<div><b id="error"></b><span id="errLabel"></span></div>
+<div><b id="previous"></b><span id="prevLabel">Con una menos</span></div>
+</div>
+<h3 id="solution"></h3><div id="variables"></div><div class="note" id="status"></div>
+<div class="grid break"><div>
+<h3>El precio de quitar información</h3><small id="chartLabel"></small>
+<div class="chart" id="chart"></div></div>
+<div><h3>Cómo interpretarlo</h3><p id="interpret"></p>
+<p class="note warn" id="extra"></p><small id="source"></small></div></div>
+<div id="powerDemo" class="break"><span class="eyebrow">Prueba el modelo de dos variables</span>
+<h3>¿Qué predicción da la tabla reducida?</h3>
+<p>Este ejemplo siempre usa temperatura y vacío de escape con lecturas correctas. Mueve los controles para ver cuánto podrían influir la presión y la humedad desconocidas.</p>
+<div class="grid"><div><label for="tem">Temperatura ambiente · <output id="tempOut"></output></label><input id="tem" type="range" min="1.81" max="37.11" step="0.01" value="20"></div>
+<div><label for="vac">Vacío de escape · <output id="vacOut"></output></label><input id="vac" type="range" min="25.36" max="81.56" step="0.01" value="50"></div></div>
+<div class="note" aria-live="polite" id="pred"></div><small id="seen"></small></div>
+<details><summary>Cómo se hizo el cálculo</summary><p>Para cada selección, agrupamos las entradas que se ven iguales. El mejor número para cada grupo es el punto medio entre sus extremos. La mitad de la mayor amplitud es el error máximo más pequeño posible. Una pérdida conocida y una lectura errónea desconocida obligan a estudiar conjuntos que pierden hasta una o dos columnas, respectivamente.</p><p>Las tablas de los seis bosques de regresión tienen entre 1.296 y 177.147 entradas. El control de signos detectó efectos mixtos de ambos signos en los 166 pares ordenables de variables estudiados. Son efectos de los modelos discretizados. No demuestran causalidad. Las variables tienen el mismo coste en este apartado.</p></details>
+</section>
+<section id="panel1" hidden>
+<span class="eyebrow">Prueba local · Tabla de casos</span>
+<h2>¿Qué columnas necesita tu decisión?</h2>
+<p>Pega una tabla pequeña. La última columna debe ser el resultado numérico que buscas reproducir. Las demás son lecturas posibles. Prueba primero el ejemplo ficticio de una tienda, donde el plazo de entrega cambia según el destino y el servicio.</p>
+<label for="own">Encabezados y datos</label>
+<textarea spellcheck="false" id="own" aria-describedby="hint"></textarea>
+<small id="hint">Admite entre 1 y 14 entradas y de 2 a 1.500 filas. Separa por tabuladores, punto y coma o comas. Usa punto decimal si separas por comas. Sin comillas ni celdas vacías. Los valores de entrada se comparan como texto exacto tras quitar espacios externos. Usa rangos para mediciones continuas. Evita identificadores únicos.</small>
+<div class="grid" style="margin-top:14px">
+<div><label for="tol">Error absoluto admisible</label><input id="tol" type="text" inputmode="decimal" value="0"></div>
+<div><label for="risk">Pérdidas y fallos</label><select id="risk"><option value="0">Lecturas correctas</option><option value="1">Falta una lectura y se sabe cuál</option><option value="2">Una lectura puede ser falsa</option></select></div>
+</div>
+<label for="cost" style="margin-top:13px">Coste de cada entrada, opcional</label>
+<input id="cost" placeholder="Ejemplo con tres entradas · 5 1 2" inputmode="text">
+<small>Escribe un entero positivo por entrada, separados por espacios. Se minimizará la suma de costes. Si lo dejas vacío, cada entrada vale uno.</small>
+<div class="buttons"><button class="strong" onclick="computeOwn()" id="run">Encontrar el mínimo</button><button onclick="example()" id="reset">Restaurar el ejemplo</button></div>
+<div class="note" id="ownResult" role="status"></div>
+<p class="note warn">La garantía se limita a estas filas. Una columna que identifica cada caso puede parecer suficiente aunque no sirva en datos futuros. Las filas no se envían a ningún servidor. El cálculo usa los pares de filas y sus diferencias para valorar las selecciones.</p>
+</section>
+<section id="panel2" hidden>
+<span class="eyebrow">Ocho zonas · Una vivienda real</span>
+<h2>¿Cuántos sensores y bits hacen falta?</h2>
+<p>Alguien necesita saber la temperatura de una habitación. Solo transmite una etiqueta que indica qué zona le interesa. El receptor ya está leyendo algunos termómetros. Elige cuántos y si puede fallar una lectura o un bit del mensaje. Se permite un error ilustrativo de 4,5 °C.</p>
+<div class="grid"><div><label for="fault">Fallos admitidos</label><select id="fault"><option value="1">Un sensor o un bit, en total</option><option value="0">Ninguno</option></select></div><div><label for="sensors">Número de sensores</label><select id="sensors"></select></div></div>
+<div class="metric" aria-live="polite"><div><b id="bits"></b><span>Bits mínimos</span></div><div><b id="bound"></b><span>Cota teórica en °C</span></div><div><b id="real"></b><span>Máximo de prueba en °C</span></div></div>
+<p id="setup"></p><div class="note" id="code"></div><p id="roomTest"></p><p class="note warn" id="drift"></p>
+<small>En orden, T1, T2, T3, T4, T5, T7, T8 y T9 son cocina, salón, lavadero, despacho, baño, cuarto de plancha y dos dormitorios. La etiqueta identifica un grupo. Las temperaturas de referencia se transmiten por separado. Las cotas se fijaron con 15.788 perfiles. Los 3.947 siguientes se reservaron para comprobarlas. Datos de <a href="https://doi.org/10.24432/C5VC8G">Candanedo, UCI</a>.</small>
+</section>
+<footer>Investigación exploratoria · Datos públicos de UCI, transformados para esta prueba. Consulta el informe para las pruebas, las fuentes y las limitaciones. Los cálculos de esta página se ejecutan sin conexión.</footer>
+</main><script>
+"use strict";
+const D=/*PAYLOAD*/;
+const $=id=>document.getElementById(id),set=(id,s)=>$(id).textContent=s;
+const f=(v,d=5)=>Number(v).toLocaleString('es-ES',{maximumFractionDigits:d}),qty=(v,d=5)=>f(v/20000,d);
+const pop=x=>{let n=0;for(;x;x&=x-1)n++;return n};
+const list=(mask,cols)=>cols.filter((v,j)=>mask&(1<<j)).join(' · ')||'Ninguna';
+function show(k){for(let j=0;j<3;j++){$('panel'+j).hidden=k!==j;$('tab'+j).setAttribute('aria-pressed',String(j===k))}}
+for(let [i,m] of D.fields.entries())$('field').add(new Option(m.name,i));
+function power(){
+ const T=+$('tem').value,V=+$('vac').value,P=D.power;
+ const i=P.cuts[0].filter(c=>T>c).length,j=P.cuts[1].filter(c=>V>c).length;
+ const L=P.lo[i][j],H=P.hi[i][j],n=P.obs[i][j];
+ set('tempOut',f(T,2)+' °C');set('vacOut',f(V,2)+' cm Hg');
+ set('pred','Predicción reducida de '+qty(H+L)+' MW. El modelo completo puede dar entre '+f(L/10000)+' y '+f(H/10000)+' MW para estos intervalos. La mayor diferencia posible es '+qty(H-L)+' MW.');
+ set('seen','Hay '+n+' registros con esta combinación de intervalos de temperatura y vacío. '+(n===0?'Esta combinación se evalúa únicamente en el modelo. ':'')+'Los límites describen predicciones del modelo. La potencia real puede quedar fuera de ellos.');
+}
+for(let id of ['tem','vac'])$(id).oninput=power;
+function draw(){
+ const a=D.fields[+$('field').value],n=a.cols.length,mode=$('case').value,pct=+$('range').value,
+ W=a.w[mode],lim=a.span*pct*2/100,T=lim/20000,best=Array(n+1).fill(-1);
+ for(let m=0;m<W.length;m++){let k=pop(m);if(best[k]<0||W[m]<W[best[k]])best[k]=m}
+ $('powerDemo').hidden=a.key!=='power'||mode!=='width';power();
+ const k=best.findIndex(m=>W[m]<=lim),ok=k>=0,j=ok?k:n,chosen=best[j],v=W[chosen];
+ set('bigpct',pct+' % · '+f(T,6)+' '+a.u);
+ set('rangehint','El porcentaje se aplica a la distancia entre los percentiles 10 y 90 del entrenamiento ('+f(a.span/10000)+' '+a.u+').');
+ set('minimum',ok?j+' de '+n:'Inviable');set('error',qty(v,5));set('errLabel',(ok?'Peor error':'Mínimo posible')+' en '+a.u);
+ set('previous',ok&&j?qty(W[best[j-1]],5):'—');
+ set('solution',ok?'Qué conservar':'El margen no se alcanza con todas las entradas');
+ const options=[];if(ok)for(let m=0;m<W.length;m++)if(pop(m)===j&&W[m]<=lim)options.push(m);
+ const core=options.reduce((l,r)=>l&r,W.length-1);
+ set('variables',ok?list(chosen,a.cols):'El menor margen que funcionaría es '+qty(v)+' '+a.u+'.');
+ $('variables').className='var';
+ set('status',ok?options.length===1?'Esta selección es la única de coste mínimo.':('Hay '+options.length+' selecciones mínimas. Se muestra una con el menor error. Coinciden en estas entradas → '+list(core,a.cols)+'.'):'Aumenta el margen o cambia las condiciones de lectura. Una selección parcial tampoco puede salvar esta diferencia.');
+ const model=mode==='width',raw=mode==='observed';
+ set('interpret',model?'En '+f(a.test)+' registros de prueba, el error medio absoluto frente al dato real pasa de '+f(a.full,4)+' a '+f(a.mae[j],4)+' '+a.u+'. El límite superior de arriba compara las dos versiones del modelo.':raw?'Este cálculo intenta reproducir las mediciones de toda la muestra. Si dos filas tienen las mismas entradas discretizadas y difieren en la respuesta, aparece un error inevitable incluso con todas las columnas.':'La cifra superior es el menor error máximo sobre todas las entradas del modelo, incluso si '+(mode==='missing1'?'se pierde una lectura y sabemos cuál.':'una lectura cualquiera es falsa y no sabemos cuál.'));
+ set('extra',model?(pct===10?'Para este margen, la búsqueda por contraejemplos examinó '+a.calls+' de '+f(W.length)+' selecciones para determinar el número mínimo. Después se comprobaron todas para elegir el menor error.':'El margen se aplica a las '+f(a.grid)+' entradas de la tabla del modelo, incluidas combinaciones que podrían no aparecer en la realidad.'):(raw?'La comprobación es retrospectiva. No es una prueba de predicción en casos futuros.':'El peor caso permite un fallo en cualquier posición medida. Las conclusiones cambian si algunos sensores están protegidos.'));
+ set('chartLabel','A la izquierda, número de entradas. A la derecha, mejor error máximo en '+a.u+'. La línea dorada marca el margen.');
+ const max=Math.max(W[0],lim,1);$('chart').replaceChildren();
+ for(let [i,m] of best.entries()){
+  let row=document.createElement('div');row.className='row'+(ok&&i===j?' chosen':'');
+  row.innerHTML='<span>'+i+'</span><div class="rail"><i class="tick" style="left:'+100*lim/max+'%"></i><div class="lev" style="width:'+100*W[m]/max+'%"></div></div><span>'+qty(W[m],5)+'</span>';$('chart').append(row)
+ }
+ $('source').innerHTML='Fuente · <a href="https://doi.org/10.24432/'+a.doi+'">'+a.name+' · UCI</a>.'+(a.key==='air'?' La ficha de aire especifica uso exclusivo para investigación.':'');
+}
+for(let id of ['field','case','range'])$(id).oninput=draw;
+draw();
+
+function example(){
+ $('own').value='Destino;Servicio;Color;Días\nLocal;Normal;Azul;2\nLocal;Normal;Rojo;2\nLocal;Exprés;Azul;1\nLocal;Exprés;Rojo;1\nLejano;Normal;Azul;6\nLejano;Normal;Rojo;6\nLejano;Exprés;Azul;2\nLejano;Exprés;Rojo;2';
+ $('tol').value='0';$('risk').value='0';$('cost').value='';computeOwn()
+}
+function numeric(txt){
+ const s=txt.trim().replace(',','.');
+ if(!/^[+-]?\d{1,8}(\.\d{1,6})?$/.test(s))throw Error('Usa números sin separador de miles, con hasta ocho dígitos enteros y seis decimales.');
+ return Math.round(Number(s)*1000000)
+}
+function computeOwn(){
+ try{
+ const lines=$('own').value.trim().split(/\r?\n/).filter(s=>s.trim().length);
+ if(lines.length<3||lines.length>1501)throw Error('Incluye encabezados y entre 2 y 1.500 filas.');
+ const sep=lines[0].includes('\t')?'\t':lines[0].includes(';')?';':',';
+ if(lines.some(l=>l.includes('"')))throw Error('Usa celdas sin comillas ni separadores internos.');
+ const parse=l=>l.split(sep).map(v=>v.trim()),headers=parse(lines[0]),n=headers.length-1,rows=lines.slice(1).map(parse);
+ if(n<1||n>14||new Set(headers).size!==headers.length||headers.includes(''))throw Error('Se necesitan entre 1 y 14 encabezados de entrada diferentes y una salida.');
+ if(rows.some(r=>r.length!==n+1||r.some(c=>!c)))throw Error('Revisa el número de celdas. Faltan o sobran valores en alguna fila.');
+ const names=headers.slice(0,n),v=rows.map(r=>numeric(r[n])),tol=numeric($('tol').value);
+ if(tol<0)throw Error('El margen no puede ser negativo.');
+ const costs=$('cost').value.trim() ? $('cost').value.trim().split(/\s+/).map(Number):Array(n).fill(1);
+ if(costs.length!==n||costs.some(c=>!Number.isInteger(c)||c<=0||c>1000000))throw Error('Indica un coste entero entre 1 y 1.000.000 por entrada, o deja el campo vacío.');
+ const total=(1<<n)-1,fee=m=>costs.reduce((z,c,j)=>z+((m>>j&1)?c:0),0),amt=z=>f(z/2000000,7);
+ let a=Array.from({length:total+1},()=>[0,0,0]);
+ for(let i=0;i<rows.length;i++)for(let j=0;j<i;j++){
+  const gap=Math.abs(v[i]-v[j]);if(gap===0)continue;
+  let m=0;for(let b=0;b<n;b++)if(rows[i][b]!==rows[j][b])m|=1<<b;
+  if(gap>a[m][0])a[m]=[gap,j,i]
+ }
+ for(let b=1;b<=total;b<<=1)for(let m=0;m<=total;m++)if((m&b)&&a[m^b][0]>a[m][0])a[m]=a[m^b];
+ let w=a.map((_,m)=>a[total^m]);
+ for(let s=0;s<+$('risk').value;s++){
+   let z=w.slice();for(let m=0;m<=total;m++)for(let b=1;b<=total;b<<=1)if((m&b)&&w[m^b][0]>z[m][0])z[m]=w[m^b];w=z
+ }
+ let winners=[],value=Infinity;
+ for(let m=0;m<=total;m++)if(w[m][0]<=tol*2){const c=fee(m);if(c<value){value=c;winners=[]}if(c===value)winners.push(m)}
+ const witness=m=>{let [d,i,j]=w[m];return 'Las filas de datos '+(i+1)+' y '+(j+1)+' pueden confundirse. Sus respuestas son '+rows[i][n]+' y '+rows[j][n]+'. El error inevitable es '+amt(d)+'.'};
+ $('ownResult').className='note';
+ if(!winners.length){set('ownResult','No hay solución con este margen. Incluso conservando todas las entradas, '+witness(total).replace('Las filas','las filas'));return}
+ winners.sort((x,y)=>w[x][0]-w[y][0]||pop(x)-pop(y)||x-y);
+ const mask=winners[0],core=winners.reduce((u,m)=>u&m,total);
+ let s='Conservar → '+list(mask,names)+'\nCoste mínimo de '+f(value)+' sobre '+f(fee(total))+'. El peor error de esta opción es '+amt(w[mask][0])+'.\n';
+ s+=winners.length===1?'Es la única selección de coste mínimo.':'Hay '+f(winners.length)+' selecciones óptimas por coste. Columnas comunes → '+list(core,names)+'.';
+ if(mask){let h=mask&-mask; s+='\n\nSi a esta selección le quitas «'+names[Math.log2(h)]+'» se pierde la garantía. '+witness(mask^h)}
+ if(rows.some((r,i)=>i===0&&names.some((_,b)=>new Set(rows.map(t=>t[b])).size===rows.length)))s+='\n\nAtención. Hay una columna con un valor distinto por fila. Comprueba que no sea un identificador.';
+ set('ownResult',s)
+ }catch(e){$('ownResult').className='note warn';set('ownResult',e.message)}
+}
+example();for(const id of ['own','cost','risk','tol'])$(id).oninput=()=>set('ownResult','Vuelve a calcular el mínimo para aplicar los cambios.');
+for(let i=1;i<=8;i++)$('sensors').add(new Option(i+' de 8',i));
+$('sensors').value='5';
+function house(){
+ const k=+$('sensors').value,t=+$('fault').value,h=D.house.find(o=>o.sensors===k&&o.t===t);
+ if(!h){set('bits','Inviable');set('bound','—');set('real','—');set('setup','Incluso si supiéramos exactamente qué habitación interesa, harían falta al menos cinco sensores con este margen y un fallo posible.');set('code','Ningún mensaje sobre la habitación aporta una temperatura que no se ha medido.');set('roomTest','');set('drift','Prueba con cinco sensores o sin fallos.');return}
+ const q=h.worst_single_fault;
+ set('bits',String(h.bits));set('bound',f(h.bound));set('real',f(q.maximum));
+ set('setup','Se conservan los termómetros '+h.anchors.join(', ')+'. Se ha minimizado el número de bits y después el error garantizado entre las soluciones con ese número de bits.');
+ set('code',h.bits?'Etiqueta por habitación → '+D.labels.map((z,i)=>z+' = '+h.code[i]).join(' · '):'No hace falta identificar la habitación a este nivel de tolerancia.');
+ set('roomTest','Sin alterar las lecturas, la desviación media fue de '+f(h.observed.mae,3)+' °C. '+(t?'Para simular el peor fallo se ensayó la inversión de cada bit y la sustitución extrema de cada lectura. ':'')+'En los 3.601 perfiles que respetaron las diferencias históricas, el máximo fue '+f(q.in_max)+' °C.');
+ set('drift','346 perfiles se salieron de las condiciones históricas. '+(t?'Con el peor fallo simulado, ':'Sin fallos, ')+'se superaron 4,5 °C en '+q.exceeds_4_5_times+' de los 3.947 momentos de prueba. El margen histórico no obliga a que las temperaturas futuras lo respeten.');
+}
+$('fault').onchange=house;$('sensors').onchange=house;house();
+</script></body></html>

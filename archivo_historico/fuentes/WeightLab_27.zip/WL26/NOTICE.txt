@@ -1,0 +1,4 @@
+WeightLab 5. Private exploratory experiment. 20 December 2026.
+All 70_*.bin files are modified versions of EleutherAI/pythia-70m, https://huggingface.co/EleutherAI/pythia-70m .
+Modified with lattice quantization, entropy coding, projection correction and frequency-based precision selection. Original model under Apache 2.0, see LICENSE-Pythia. Lossy models, no endorsement. The tokenizer.json is from the Pythia family.
+Small token ID windows and training counts follow WikiText-2 raw v1, Merity et al., Pointer Sentinel Mixture Models, 2016, CC BY-SA 3.0, https://huggingface.co/datasets/Salesforce/wikitext , https://creativecommons.org/licenses/by-sa/3.0/ . See data.py and prior.py for transformations. The excerpts and their derived data retain CC BY-SA 3.0.

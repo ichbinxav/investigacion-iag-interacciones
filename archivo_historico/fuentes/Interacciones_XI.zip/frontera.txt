@@ -1,0 +1,11 @@
+sorted lists with compatible labels 75768
+Jena 25 (9, 24, 19, 9)
+Jena 24 (11, 25, 19, 11)
+Jena 22 (51, 63, 19, 51)
+Chicago raw, complete 1640718 1640718
+Chicago 7200 (55, 68, 21, 63)
+Chicago 14400 (5, 23, 21, 5)
+Chicago 3600 (292, 303, 20, 292)
+Energia 8 (617, 628, 20, 709)
+Energia 7 (1244, 1253, 21, 1955)
+Energia 6 (4260, 4690, 21, 7972)

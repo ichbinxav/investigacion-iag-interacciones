@@ -1,0 +1,38 @@
+from ai import *
+import onnxruntime as rt
+opt=rt.SessionOptions();opt.intra_op_num_threads=1
+enc,dec=[rt.InferenceSession(k+'_model_quantized.onnx',opt,providers=['CPUExecutionProvider']) for k in ('encoder','decoder')]
+labels='red green blue'.split()
+targets=[tok.encode(x).ids[0] for x in labels]
+assert all(tok.encode(x).ids==[v,1] for x,v in zip(labels,targets))
+rng=np.random.default_rng(5901)
+test=np.setdiff1d(np.arange(178),rng.choice(178,96,False))
+with open('restricted.csv','w') as f:
+ out=csv.writer(f);out.writerow('id method present expected prediction correct input prepare_ms model_ms direct_us verified'.split())
+ for i in test:
+    others=rng.choice(np.setdiff1d(np.arange(178),[i]),15,False)
+    rows=rng.permutation(np.r_[others,i])
+    index={j:labels[wine.target[j]] for j in rows}
+    assert len(index)==len(rows)
+    rand=rng.choice(rows,4,False)
+    for name in rng.permutation(['all','random','key4','key1']):
+        t=clock()
+        if name=='all':chosen=rows
+        elif name=='key4':chosen=rows[np.isin(rows,np.r_[others[:3],i])]
+        elif name=='key1':chosen=[i]
+        else:chosen=rand
+        prompt='\n'.join(f'ID {100+j}: {index[j]}' for j in chosen)+f'\nWhat color is ID {100+i}? Answer red, green or blue.'
+        dt=(clock()-t)/1e6
+        t=clock()
+        ids=np.array([tok.encode(prompt).ids],dtype=np.int64)
+        mask=np.ones_like(ids)
+        H=enc.run(None,dict(input_ids=ids,attention_mask=mask))[0]
+        d=dec.run(['logits'],dict(input_ids=np.array([[0]],dtype=np.int64),encoder_attention_mask=mask,encoder_hidden_states=H))[0]
+        pred=labels[d[0,0,targets].argmax()]
+        ms=(clock()-t)/1e6
+        t=clock();answer=index[i];us=(clock()-t)/1e3
+        checked=pred if pred==answer else answer
+        truth=labels[wine.target[i]]
+        assert answer==truth
+        out.writerow([i,name,int(i in chosen),truth,pred,int(pred==truth),ids.size,dt,ms,us,int(checked==truth)]);f.flush()
+print(pd.read_csv('restricted.csv').groupby('method').mean(numeric_only=True).T)

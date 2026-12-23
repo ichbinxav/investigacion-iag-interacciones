@@ -1,0 +1,18 @@
+ tarifa          grupo  gamma  noise  politica  ratio_validacion  pruebas  mejor  coste_CHF  exhaustivo_CHF   ahorro
+     25        Aniline   0.08    400 prob_cost          0.245239        5     98      657.9          4827.6 0.863721
+     25      Benzamide   0.02    100 prob_cost          0.252954        1     90      907.9          3519.8 0.742059
+     25     Morpholine   0.20    100   EI_cost          0.188389       34     73     2468.3          2975.3 0.170403
+     25 Phenethylamine   0.02    100    barato          0.255928       20     99     1240.5          3639.5 0.659156
+    100        Aniline   0.08    100     media          0.135816        1     97      754.1         14652.6 0.948535
+    100      Benzamide   0.02    100     media          0.119274        1     90      982.9          9819.8 0.899906
+    100     Morpholine   0.08    100   EI_cost          0.070350       30     73     4610.3          8000.3 0.423734
+    100 Phenethylamine   0.02    100    barato          0.167766       20     99     2740.5         10539.5 0.739978
+    250        Aniline   0.08    100     media          0.082576        1     97      904.1         34302.6 0.973643
+    250      Benzamide   0.02    100     media          0.079004        1     90     1132.9         22419.8 0.949469
+    250     Morpholine   0.08    100   EI_cost          0.035937       30     73     9110.3         18050.3 0.495283
+    250 Phenethylamine   0.08    100     media          0.128861        1     97      919.1         24339.5 0.962238
+          coste     base    ahorro
+tarifa                            
+25       5274.6  14962.2  0.647472
+100      9087.8  43012.2  0.788716
+250     12066.4  99112.2  0.878255

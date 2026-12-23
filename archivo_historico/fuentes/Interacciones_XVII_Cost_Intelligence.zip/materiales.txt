@@ -1,0 +1,34 @@
+                           N  pruebas  ahorro  exitos
+material metodo                                      
+expt_gap ET          46040.0   1450.0  0.9674     7.0
+         RF          46040.0   1390.0  0.9688     7.0
+         XVII_adapt  46040.0   1450.0  0.9674     7.0
+         ensemble    46040.0   1440.0  0.9677     7.0
+         logistica   46040.0   1630.0  0.9635     7.0
+         random      46040.0   1998.0  0.9566     7.0
+glass    ET          56800.0     80.0  0.9982     8.0
+         RF          56800.0     80.0  0.9982     8.0
+         XVII_adapt  56800.0     80.0  0.9982     8.0
+         ensemble    56800.0     80.0  0.9982     8.0
+         logistica   56800.0    140.0  0.9971     8.0
+         random      56800.0    100.0  0.9982     8.0
+steels   ET           3120.0   2040.0  0.3267     5.0
+         RF           3120.0   1834.0  0.3940     5.0
+         XVII_adapt   3120.0   1850.0  0.3888     5.0
+         ensemble     3120.0   1850.0  0.3888     5.0
+         logistica    3120.0   1830.0  0.3953     5.0
+         random       3120.0   1892.0  0.3936     5.0
+screening                        N     P  consultas  omisiones
+material metodo                                     
+expt_gap ET         4604   655       3078         69
+         RF         4604   655       3364         40
+         ensemble   4604   655       3209         59
+         logistica  4604   655       3132        114
+glass    ET         5680  4035       5029        457
+         RF         5680  4035       5291        247
+         ensemble   5680  4035       4276        820
+         logistica  5680  4035       3921       1016
+steels   ET          312    29        257          7
+         RF          312    29        239          2
+         ensemble    312    29        236          4
+         logistica   312    29        268          4

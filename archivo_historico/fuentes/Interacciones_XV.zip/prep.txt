@@ -1,0 +1,10 @@
+electricidad 2049280 367
+forestal 581012 2747
+aviacion 327346 3897
+agricultura 473332 9145
+meteorologia 944827 5965
+inmobiliario 20640 992
+joyeria 53940 1656
+vino 6497 198
+acero 1941 72
+banca 45211 5289

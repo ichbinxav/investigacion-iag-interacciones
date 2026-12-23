@@ -1,0 +1,24 @@
+backup 0.00023272050267628578 +(Tdew (degC)) 1 1 0 1 Tdew (degC)
+25 2103 2107 1 labels 1048 mistakes 0
+24 2038 2039 1 labels 1047 mistakes 0
+22 1899 1899 1 labels 1076 mistakes 0
+mpi_saale_2017a.zip 26064 26064
+mpi_saale_2017b.zip 26502 26502
+mpi_saale_2018a.zip 26066 26066
+mpi_saale_2018b.zip 26499 26373
+mpi_saale_2019a.zip 26064 26064
+mpi_saale_2019b.zip 26470 26374
+mpi_saale_2020a.zip 26201 26201
+mpi_saale_2020b.zip 26333 26333
+mpi_saale_2021a.zip 26010 26010
+mpi_saale_2021b.zip 26496 26496
+mpi_saale_2022a.zip 26067 26067
+mpi_saale_2022b.zip 26497 26497
+mpi_saale_2023a.zip 26064 26064
+mpi_saale_2023b.zip 26497 26497
+mpi_saale_2024.zip 52703 52703
+mpi_saale_2025.zip 51174 51174
+ threshold year      n  pos  q1  fp1  fn1  q2  fp2  fn2  qdual  fpdual  fndual
+        25  all 471485  382  38    0    0  33    0    0     38       0       0
+        24  all 471485  961  57    0    0  43    0    0     57       0       0
+        22  all 471485 3731 135    0    0  97    0    0    135       0       0
