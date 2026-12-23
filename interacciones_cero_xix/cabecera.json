@@ -1,0 +1,9 @@
+{
+  "peak_range": [23,29],
+  "row_scale_percentiles_0_50_100": [0.00362396,0.01208496,0.01821899],
+  "projection_percentiles_0_50_100": [0.51768255,2.4195683,2.44374132],
+  "oracle_pruned_row_fraction": 0.006557629611959288,
+  "oracle_pruned_chunks": 0,
+  "total_chunks_over_32_states": 1600,
+  "note": "Optimistic real-arithmetic diagnostic ignoring FP32 correction rounding; reads compressed files; not a certified online filter or measured IO saving."
+}

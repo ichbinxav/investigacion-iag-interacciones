@@ -1,0 +1,6 @@
+{
+  "cases": 160,
+  "oracle_calls": 787,
+  "max_calls": 14,
+  "domain_size": 32
+}
