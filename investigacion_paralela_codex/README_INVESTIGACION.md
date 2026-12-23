@@ -51,3 +51,26 @@ Python estándar, sin descargas ni dependencias. Se probaron cuatro comprobacion
 5. Solo después, conectar programas a datos de desarrollo del repositorio. Antes de tocar un examen, congelar criterio y versión con el dueño de esa conversación.
 
 Estos experimentos no validan ahorro en producción, novedad científica ni IAG.
+
+## Segunda tanda: 23-12-2026
+
+`busca_or_homogeneo.py` amplía el barrido determinista de OR con mundos equiprobables y coste unitario:
+
+- 845 configuraciones de 5 bits, dos o tres tareas OR con subconjuntos de tamaño 1–3 que cubren las cinco variables: 0 pérdidas de la regla de pares.
+- 345 configuraciones de 6 bits, tres o cuatro tareas OR de pares que cubren las seis variables: 0 pérdidas.
+
+**Conjetura para investigar, no teorema:** la estructura OR con probabilidades y costes uniformes podría hacer óptima esta regla o una versión equivalente en alguna subclase. El barrido solo cubre las familias enumeradas. Buscar contraejemplo con 6–8 bits, hiper aristas mayores y distribución uniforme antes de intentar demostrarlo. No declarar el enunciado universal a partir de 1.190 casos.
+
+`experimento_pivotal.py` prueba otra puntuación: solo cuenta pares de mundos con decisiones distintas que difieren **exclusivamente** en el bit observado. Evita premiar un bit irrelevante en el XOR del primer experimento. En 255 estructuras OR de cuatro bits por escenario:
+
+| Escenario | Pérdidas de pares / 255 | Pérdidas de pivotal / 255 | Veces que pivotal mejora sobre pares |
+|---|---:|---:|---:|
+| Coste y probabilidad uniformes | 0 | 0 | 0 |
+| Costes (1,1,1,2), probabilidad uniforme | 171 | 86 | 133 |
+| Coste uniforme, probabilidades (1/8,1/8,1/2,7/8) | 113 | 69 | 59 |
+
+La regla pivotal **tampoco es óptima**: en el escenario de costes, su peor ejemplo gasta 19/4 frente a 7/2. En la distribución asimétrica, el peor es 233/64 frente a 109/32. Los pares se ponderan por el producto de las probabilidades de los dos mundos; los resultados son costes racionales exactos.
+
+**Lema condicionado para comprobar:** si la etiqueta de decisión no depende del bit i, los bits son independientes y leer i no cambia el coste de leer otros, existe una política óptima que no lee i. Prueba por simulación: su resultado no cambia ni la decisión ni la ley condicional de los otros bits; se elimina esa lectura y se siguen las mismas decisiones sorteando internamente un bit con su prior. Con bits correlacionados el argumento falla: el bit irrelevante para la fórmula puede informar sobre otro bit. Esto no es una novedad, es una condición necesaria al podar estados de Bellman.
+
+Antes de usar la conjetura OR en otro programa, contrastar las clases de funciones y garantías publicadas de SBFE y sus brechas de adaptatividad: https://arxiv.org/abs/2208.03810 y https://arxiv.org/abs/2507.05877.
