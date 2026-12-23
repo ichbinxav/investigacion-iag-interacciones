@@ -17,13 +17,33 @@ else:
 from refuerzo_costes import minimo
 
 
-def ensayo(x, model, coste, flip=None, ponderado=True):
+def decodifica_grupo(n, ask, grupo):
+    """Localiza el primer positivo por bisección tras un OR de grupo."""
+    y = []
+    while len(y) < n:
+        i = len(y)
+        j = min(n, i + grupo)
+        if not ask(i, j):
+            y.extend([0] * (j-i))
+            continue
+        while j-i > 1:
+            m = (i+j)//2
+            if ask(i,m): j=m
+            else:
+                y.extend([0]*(m-i)); i=m
+        y.append(1)
+    return y
+
+
+def ensayo(x, model, coste, flip=None, ponderado=True, grupo=None):
     log = []
     def ask(a, b):
         z = int(any(x[a:b])) ^ (len(log) == flip)
         log.append((a, b, z))
         return z
-    y = decode(len(x), ask, model)
+    def descubrir():
+        return decode(len(x), ask, model) if grupo is None else decodifica_grupo(len(x), ask, grupo)
+    y = descubrir()
     inicial = list(log)
     if ponderado:
         _, sol = minimo(y, inicial, 1, 16, coste)
@@ -36,7 +56,7 @@ def ensayo(x, model, coste, flip=None, ponderado=True):
         if ask(a, b) != z:
             recuperacion = True
             # Tras la primera discrepancia, el único error permitido se agotó.
-            y = decode(len(x), ask, model)
+            y = descubrir()
             break
     assert y == list(x), (x, y, flip)
     return dict(inicial=sum(coste(a,b) for a,b,_ in inicial),
@@ -62,11 +82,12 @@ def autocontrol():
     cases = 0
     for n in range(1, 7):
         for x in product((0,1), repeat=n):
-            a = ensayo(x, m, lambda i,j: 1)
-            for f in range(len(a['log_inicial'])):
-                z = ensayo(x, m, lambda i,j: 1, flip=f)
-                assert z['recuperacion']
-                cases += 1
+            for grupo in (None, 2, 4):
+                a = ensayo(x, m, lambda i,j: 1, grupo=grupo)
+                for f in range(len(a['log_inicial'])):
+                    z = ensayo(x, m, lambda i,j: 1, flip=f, grupo=grupo)
+                    assert z['recuperacion']
+                    cases += 1
     print(json.dumps(dict(autocontrol_inversiones=cases, ok=True)))
 
 
