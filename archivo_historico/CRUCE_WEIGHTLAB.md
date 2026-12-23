@@ -1,0 +1,7 @@
+# Interacciones y WeightLab originales
+
+El índice enlaza 209 registros de la biblioteca de Xavi por nombre, sin afirmar revisión completa. Los enlaces requieren acceso de su propietario. El código aquí es una selección de fuentes de los ZIP originales. Para ejecución usar los ZIP completos del índice con sus datos.
+
+WeightLab_23_Interacciones.zip contiene el cruce directo. En WL23 ejecutar sha256sum --check MANIFEST.sha256, compilar como en reproducir.sh y ejecutar python verificar.py data y python audit.py data. Verificado el 23 de diciembre. Los dos binarios de 1146512 bytes arrojan errores cuadráticos 0,23323129 y 0,20524105. La reducción del 12 % corresponde a la tercera muestra de la salida de Qwen, 1024 filas por 3584 pesos. Se usan estados guardados. No implica menos bytes frente al control ni equivalencia con cuatro bits. compact.py usa la interacción de los errores para elegir diez grupos de 128 entre 28 en cada fila. Es una búsqueda voraz.
+
+WeightLab_27.zip contiene los JSON originales. En WL27 se ejecutó verify.py, que recalculó las métricas guardadas de 49 variantes y comprobó las 28 capas. No se repitió la inferencia. Distinguir resultados de la matriz de salida y del modelo completo. La carpeta LX contiene además la conexión histórica con WL20.

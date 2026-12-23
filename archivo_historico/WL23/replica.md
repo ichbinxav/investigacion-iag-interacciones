@@ -1,0 +1,1 @@
+Réplica de filas, misma serie de activaciones. 1024 filas disjuntas, escalas por canal como log2 en pasos de 1/32 con un byte. Principal joint0.5 frente a independent. Sin elegir con etiquetas de la réplica. Recoger secuencias con 8-gramas compartidos.
