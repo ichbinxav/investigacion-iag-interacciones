@@ -1,0 +1,35 @@
+{
+  "setup": 0.12279245899844682,
+  "fresh": {
+    "steps": 256,
+    "old": 729,
+    "oracleVII": 674,
+    "old_excess_cases_zero_full": 16,
+    "full_in_excess_cases": 74,
+    "full": 358,
+    "sizes": [
+      9552646,
+      211802,
+      2426,
+      984
+    ],
+    "partial": 3.560693491024722,
+    "direct": 3.2922295320022386
+  },
+  "audit": {
+    "steps": 248,
+    "old": 742,
+    "oracleVII": 692,
+    "old_excess_cases_zero_full": 17,
+    "full_in_excess_cases": 87,
+    "full": 356,
+    "sizes": [
+      9697136,
+      251253,
+      2560,
+      990
+    ],
+    "partial": 3.5135566600583843,
+    "direct": 3.212814608050394
+  }
+}
