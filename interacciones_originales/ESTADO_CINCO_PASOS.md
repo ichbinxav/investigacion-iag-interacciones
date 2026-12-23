@@ -15,6 +15,8 @@ Relación de costes V2/simple = 1,03797; IC emparejado por 2.000 remuestras de c
 
 **Cierre requerido antes de examinar:** completar auditor; fijar cuatro aplicaciones y sus rivales, riesgo y presupuesto; resolver el reparto por grupos conectados de MuSiQue; especificar la suma de coste de calibración y auditoría y el horizonte de amortización; congelar huellas de código y protocolo. Si se sigue con V2 sin cambios, publicar el resultado desfavorable sin reajustar tras abrir el examen.
 
+**Auditoría parcial repetida aquí:** `a1_moneda.py fuga` pasó la prueba de separación entre datos de elección y de evaluación en tres semillas; enumeró 69 sucesiones de umbrales, con 0 diferencias frente al algoritmo, y el reparto de márgenes sumó 0,05 en seis repeticiones. Es una pieza del auditor, no el cierre de todos sus módulos.
+
 ## 2. Vigilancia
 
 Ya existe `nucleo_comun/v2/vigilancia.py`, con teoría y ensayos de desarrollo en `VIGILAR.md`: aviso en plazo en 95,1 % de 4.800 repeticiones cuando el riesgo se triplica, y 0 falsas alarmas en 4.000 órdenes estables. El retraso prometido puede ser ~10.962 casos a riesgo 1 % y auditoría 5 %. No he repetido aquí las 4.800 pruebas ni la integración con Galaxy Zoo. **La vigilancia no convierte por sí sola el riesgo de una política en una garantía tras cambio**: entre el cambio y el aviso puede haber fallos. El examen debe registrar esos fallos y medir el coste de todas las auditorías y el retorno a referencia.
